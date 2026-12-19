@@ -55,6 +55,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE, lastModified: lastModFor("app/page.tsx"), changeFrequency: "weekly" as const, priority: 1.0 },
     staticPage("/mushrooms", "weekly", 0.9),
     staticPage("/articles", "weekly", 0.9),
+    staticPage("/news", "weekly", 0.8),
+    staticPage("/news/pasadena-death-cap-warning", "weekly", 0.8),
     staticPage("/guides", "weekly", 0.9),
     staticPage("/authors", "monthly", 0.6),
     staticPage("/identify-a-mushroom", "monthly", 0.9),

@@ -45,6 +45,9 @@ export function Header() {
           >
             Scan Photo
           </a>
+          <Link href="/news" className={navClass("/news")}>
+            News
+          </Link>
           <Link href="/mushrooms" className={navClass("/mushrooms")}>
             Species
           </Link>
