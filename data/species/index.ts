@@ -26,7 +26,6 @@ import calvatiaGigantea from "./calvatia-gigantea";
 import cantharellusCibarius from "./cantharellus-cibarius";
 import cantharellusFormosus from "./cantharellus-formosus";
 import cantharellusCinnabarinus from "./cantharellus-cinnabarinus";
-import cantharellusTubaeformis from "./cantharellus-tubaeformis";
 import cerioporusSquamosus from "./cerioporus-squamosus";
 import chlorociboriaAeruginascens from "./chlorociboria-aeruginascens";
 import chlorophyllumMolybdites from "./chlorophyllum-molybdites";
@@ -187,7 +186,6 @@ export const allSpecies: SpeciesRecord[] = [
   cantharellusCibarius,
   cantharellusFormosus,
   cantharellusCinnabarinus,
-  cantharellusTubaeformis,
   cerioporusSquamosus,
   chlorophyllumMolybdites,
   chlorophyllumRhacodes,
