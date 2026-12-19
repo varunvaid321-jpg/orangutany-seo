@@ -158,18 +158,6 @@ export default function PasadenaDeathCapWarningPage() {
               year.
             </p>
           </div>
-          <figure className="my-6">
-            <img
-              src="/news/pasadena-death-cap-warning/death-caps-leaf-litter.jpg"
-              alt="Death caps of different ages growing in deep autumn leaf litter on a forest floor, with ferns behind"
-              className="w-full rounded-xl bg-black/40 object-contain"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Death caps rising through leaf litter: the kind of spot they appear in after rain.
-              <Credit by="Krzysztof Ślusarczyk" href="https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg" license="CC BY 3.0" />
-            </figcaption>
-          </figure>
           <div className={body}>
             <p>
               The state&apos;s own numbers explain the worry. On its{" "}
@@ -256,32 +244,32 @@ export default function PasadenaDeathCapWarningPage() {
             <figure>
               <img
                 src="/news/pasadena-death-cap-warning/pair-death-cap.jpg"
-                alt="A whole death cap in leaf litter: olive-green cap, white stem with a skirt, and a large white cup at the base"
-                className="aspect-[4/5] w-full rounded-lg bg-black/40 object-contain"
+                alt="A fully grown death cap from Sacramento, California, with its cap open, white gills and a skirt hanging on the stem"
+                className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain"
                 loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
-                <span role="img" aria-label="Deadly" title="Deadly" className="mb-1 inline-flex items-center rounded-md bg-red-600 px-2.5 py-0.5 text-lg font-bold leading-none text-white">
+                <span role="img" aria-label="Deadly" title="Deadly" className="mb-1.5 inline-flex h-8 w-8 items-center justify-center rounded-full bg-red-600 text-xl leading-none text-white">
                   ☠
                 </span>
                 <br />
-                Death cap (<em>Amanita phalloides</em>): white gills, a skirt on the stem, a cup at the base.
-                <Credit by="Björn S." href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_(29069663302).jpg" license="CC BY-SA 2.0" />
+                Death cap (<em>Amanita phalloides</em>), Sacramento: white gills and a skirt on the stem.
+                <Credit by="Daniel Neal" href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_-_Death_Cap_(15375669013).jpg" license="CC BY 2.0" />
               </figcaption>
             </figure>
             <figure>
               <img
                 src="/news/pasadena-death-cap-warning/pair-paddy-straw.jpg"
                 alt="A paddy straw mushroom growing in leaf litter: grey cap, pink gills, no skirt on the stem, and a brownish cup at the base"
-                className="aspect-[4/5] w-full rounded-lg bg-black/40 object-contain"
+                className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain"
                 loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
-                <span className="mb-1 inline-flex items-center gap-1.5 rounded-md bg-green-600 px-2.5 py-1 text-sm font-bold text-white">
-                  <span aria-hidden="true">✓</span> Edible (the kind sold in shops)
+                <span role="img" aria-label="Edible (the kind sold in shops)" title="Edible (the kind sold in shops)" className="mb-1.5 inline-flex h-8 w-8 items-center justify-center rounded-full bg-green-600 text-xl font-bold leading-none text-white">
+                  ✓
                 </span>
                 <br />
-                Paddy straw mushroom (<em>Volvariella volvacea</em>): pink gills and no skirt. Its egg stage is what gets confused with young death caps.
+                Paddy straw mushroom (<em>Volvariella volvacea</em>), the kind sold in shops: pink gills and no skirt. Its egg stage is what gets confused with young death caps.
                 <Credit by="Kurt Miller" href="https://www.inaturalist.org/observations/222666094" license="CC BY-SA" site="iNaturalist" />
               </figcaption>
             </figure>
@@ -460,8 +448,8 @@ export default function PasadenaDeathCapWarningPage() {
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             {[
               { href: "/articles/california-death-cap-outbreak", title: "California's death cap outbreak", img: "/images/species/amanita-phalloides/04-mature.jpg", alt: "A young and a mature death cap standing in moss and beech leaves", credit: ["Holger Krisp", "https://commons.wikimedia.org/wiki/File:Gr%C3%BCne_Gift-Wulstling_Amanita_phalloides.jpg", "CC BY-SA 4.0"] },
-              { href: "/articles/death-caps-spreading-north-america", title: "Death caps are spreading across North America", img: "/news/pasadena-death-cap-warning/related-death-cap-pair.jpg", alt: "Two death caps side by side in dark leaf litter", credit: ["Björn S.", "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_(29430269300).jpg", "CC BY-SA 2.0"] },
-              { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/news/pasadena-death-cap-warning/related-death-cap-young.jpg", alt: "Two young death caps emerging from white cups among pine needles", credit: ["Mars 2002", "https://commons.wikimedia.org/wiki/File:Amanita-phalloides-2106.jpg", "CC BY-SA 3.0"] },
+              { href: "/articles/death-caps-spreading-north-america", title: "Death caps are spreading across North America", img: "/news/pasadena-death-cap-warning/related-death-cap-open.jpg", alt: "A death cap with an open yellow-olive cap standing among leaves and grass", credit: ["Rocco Stasi", "https://commons.wikimedia.org/wiki/File:Amanita_Phalloides.JPG", "CC BY-SA 3.0"] },
+              { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/news/pasadena-death-cap-warning/related-death-cap-oak-litter.jpg", alt: "A greenish death cap and a small young one in oak leaf litter", credit: ["Mars 2002", "https://commons.wikimedia.org/wiki/File:Amanita-phalloides-2120.jpg", "CC BY-SA 3.0"] },
             ].map((r) => (
               <Link key={r.href} href={r.href} className="group rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
                 <img src={r.img} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" loading="lazy" />
