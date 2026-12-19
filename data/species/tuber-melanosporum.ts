@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Summer Truffle (Tuber aestivum)",
+      slug: "tuber-aestivum",
       distinction:
         "Very similar exterior with pyramidal warts, but the interior gleba is much paler, ranging from cream to light brown with white veins, never achieving the dark purplish-black of T. melanosporum. The aroma is much weaker, more nutty than earthy. Fruits in summer (May-August) rather than winter. Worth a fraction of the price. Often sold fraudulently as Perigord truffle in restaurants.",
       externalUrl: "https://en.wikipedia.org/wiki/Tuber_aestivum",

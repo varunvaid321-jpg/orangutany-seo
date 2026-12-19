@@ -40,6 +40,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Mica Cap (Coprinellus micaceus)",
+      slug: "coprinellus-micaceus",
       image: "lookalike-micaceus.jpg",
       distinction:
         "Smaller and more delicate with a tawny-brown cap covered in tiny glistening granules (like mica flakes) when young. Grows in similar clusters on buried wood. Edibility is debated — some sources say it may also cause mild alcohol reactions. If you see sparkly granules, think Mica Cap.",

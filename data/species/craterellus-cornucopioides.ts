@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Yellowfoot Chanterelle (Craterellus tubaeformis)",
+      slug: "craterellus-tubaeformis",
       image: "lookalike-yellowfoot.jpg",
       distinction:
         "Similar trumpet shape but yellowish-brown cap and distinctive yellow-orange stem. Has visible veins or ridges on the underside rather than the smooth surface of the Black Trumpet. Also edible and delicious — no danger in mixing these up.",

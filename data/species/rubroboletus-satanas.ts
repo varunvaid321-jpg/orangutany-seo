@@ -31,6 +31,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Porcini / King Bolete (Boletus edulis)",
+      slug: "boletus-edulis",
       image: "lookalike-edulis.jpg",
       distinction:
         "The prize catch that Satan's Bolete gets confused for. Porcini has a brown cap (not pale gray), a white-to-brown stem with fine white reticulation (not red mesh), and white pores that stay white or turn yellowish-green — never red. Flesh doesn't bruise blue.",

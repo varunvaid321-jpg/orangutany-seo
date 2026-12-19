@@ -33,6 +33,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Perigord Black Truffle (Tuber melanosporum)",
+      slug: "tuber-melanosporum",
       distinction:
         "More valuable and aromatic. Exterior warts are smaller and finer. Interior is much darker (dark brown to black with white veining). Aroma is significantly stronger and more complex. Prefers warmer Mediterranean climates. Fruits in winter (November-March).",
       externalUrl:
@@ -41,6 +42,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Common False Truffle (Scleroderma citrinum)",
+      slug: "scleroderma-citrinum",
       distinction:
         "Not a true truffle. Grows at or just below the soil surface, often partially exposed. Exterior is thick, yellowish, and warty. Interior is dark purple-black with white veining when young. Unpleasant rubbery odor. Mildly toxic. Much more common than true truffles.",
       externalUrl:

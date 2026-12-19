@@ -33,6 +33,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Orange Birch Bolete (Leccinum aurantiacum)",
+      slug: "leccinum-aurantiacum",
       distinction:
         "Very similar structure and habitat, but the cap is distinctly orange to reddish-orange rather than brown. The flesh also stains grayish to dark when cut. Both are edible.",
       externalUrl:
@@ -49,6 +50,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Bitter Bolete (Tylopilus felleus)",
+      slug: "tylopilus-felleus",
       distinction:
         "Can look similar at a glance, but grows near conifers rather than birch. The stem has a brownish net pattern instead of scabers, pores turn pinkish with age, and the taste is intensely bitter.",
       externalUrl:

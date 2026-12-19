@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Green-spored Parasol (Chlorophyllum molybdites)",
+      slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
         "The most dangerous look-alike and the #1 cause of mushroom poisonings in North America. Nearly identical when young. Key difference: its spore print is greenish (vs. white for the Shaggy Parasol), and mature gills develop a green tint. Does NOT bruise orange-red when cut. Always do a spore print.",
@@ -41,6 +42,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Parasol Mushroom (Macrolepiota procera)",
+      slug: "macrolepiota-procera",
       image: "lookalike-procera.jpg",
       distinction:
         "A prized edible that's taller and more slender. Its stem has a distinctive snakeskin pattern of brown zigzag bands — the Shaggy Parasol's stem is smooth. The Parasol's flesh does NOT bruise orange when cut. Cap scales are finer and more neatly arranged.",
@@ -50,6 +52,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Yellow-staining Mushroom (Agaricus xanthodermus)",
+      slug: "agaricus-xanthodermus",
       image: "lookalike-xanthodermus.jpg",
       distinction:
         "Toxic Agaricus species that causes GI upset. Superficially similar white-capped mushroom found in the same habitats. Bruises bright chrome yellow at the cap base (not orange-red). Has a strong unpleasant inky or chemical smell, especially when the base is scratched. Gills start pink, turn brown.",

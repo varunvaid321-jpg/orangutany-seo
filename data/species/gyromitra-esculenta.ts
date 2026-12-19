@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "True Morel (Morchella esculenta)",
+      slug: "morchella-esculenta",
       image: "lookalike-morchella.jpg",
       distinction:
         "This is THE critical confusion. True morels have a neat, honeycomb-like pattern of pits and ridges — not brain-like wrinkles. When sliced vertically, morels are completely hollow from cap to stem base. False morels have chambered, cottony interiors. If it looks like a sponge, it's a morel. If it looks like a brain, it's not.",
@@ -40,6 +41,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Wrinkled Thimble-Cap (Verpa bohemica)",
+      slug: "verpa-bohemica",
       image: "lookalike-verpa.jpg",
       distinction:
         "Verpa bohemica has a cap that hangs freely from the stem like a thimble — attached only at the very top. The False Morel's cap is attached at multiple points. Verpa also has a more elongated, less brain-like cap with vertical wrinkles rather than random convolutions. The stem of Verpa is stuffed with cottony fibers but more uniform than Gyromitra.",

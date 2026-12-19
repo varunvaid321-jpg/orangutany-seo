@@ -31,6 +31,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Deadly Galerina (Galerina marginata)",
+      slug: "galerina-marginata",
       image: "lookalike-galerina.jpg",
       distinction:
         "This is the dangerous one. Galerina marginata contains the same amatoxins as death caps and can grow on the same logs as honey fungus. Key differences: Galerina has a brown spore print (honey fungus is white), smaller and thinner overall, grows in small clusters or singly rather than massive clumps, and the ring is fragile and often disappears. Always do a spore print.",

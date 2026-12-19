@@ -53,6 +53,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Hairy Curtain Crust (Stereum hirsutum)",
+      slug: "stereum-hirsutum",
       distinction:
         "Orange to yellow-brown with a smooth, pore-less underside. Brighter yellow-orange colours than the violet-toothed polypore.",
       externalUrl: "https://en.wikipedia.org/wiki/Stereum_hirsutum",

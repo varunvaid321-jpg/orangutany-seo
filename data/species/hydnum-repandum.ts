@@ -49,6 +49,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Golden Chanterelle (Cantharellus cibarius)",
+      slug: "cantharellus-cibarius",
       image: "lookalike-chanterelle.jpg",
       distinction:
         "Similar color but has ridges (false gills) running down the stem — NOT spines. A quick flip will settle it instantly: spines vs. ridges. Both are excellent edibles, so this is a happy confusion either way.",
