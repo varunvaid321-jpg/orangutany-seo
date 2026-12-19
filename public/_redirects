@@ -19,3 +19,8 @@
 /authors/daniel-okafor /authors/orangutany-team 301
 /authors/arjun-mehra /authors/orangutany-team 301
 /authors/tomas-herrera /authors/orangutany-team 301
+
+# Duplicate species page (old name) merged into current name, 2026-12-19
+/mushrooms/cantharellus-tubaeformis /mushrooms/craterellus-tubaeformis 301
+/compare/cantharellus-tubaeformis-vs-craterellus-tubaeformis /mushrooms/craterellus-tubaeformis 301
+/compare/cantharellus-tubaeformis-vs-hygrophoropsis-aurantiaca /compare/craterellus-tubaeformis-vs-hygrophoropsis-aurantiaca 301

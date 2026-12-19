@@ -30,12 +30,6 @@ const species: SpeciesRecord = {
     "Widespread across Europe and North America. Very common in Scandinavia, the British Isles, Central Europe, and the Pacific Northwest of the US. Also found in boreal forests across Canada.",
   lookAlikes: [
     {
-      name: "Cantharellus tubaeformis (Yellowfoot Chanterelle)",
-      slug: "cantharellus-tubaeformis",
-      distinction:
-        "Essentially the same species under the old classification. Some authors treat them as synonyms, others as closely related but distinct. For foraging purposes, both are equally edible and virtually identical in the field.",
-    },
-    {
       name: "Hygrophoropsis aurantiaca (False Chanterelle)",
       slug: "hygrophoropsis-aurantiaca",
       distinction:
