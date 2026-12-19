@@ -38,6 +38,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Honey Mushroom (Armillaria mellea)",
+      slug: "armillaria-mellea",
       image: "lookalike-armillaria.jpg",
       distinction:
         "Grows in dense clusters at the base of living or dead trees. Has a prominent ring on the stem and honey-yellow to brown cap. Parasitic — it kills trees. Edible when cooked but causes stomach upset in some people. Lacks the white cracking pattern on the cap.",

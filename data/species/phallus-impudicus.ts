@@ -33,6 +33,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Dog Stinkhorn (Mutinus caninus)",
+      slug: "mutinus-caninus",
       distinction:
         "Smaller (5-12 cm tall), more slender, with a tapered orange-red tip rather than a distinct honeycomb head. Same putrid smell but less intense. Also grows from an egg. Edible at the egg stage but rarely collected.",
       externalUrl:

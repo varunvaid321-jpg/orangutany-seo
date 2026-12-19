@@ -42,6 +42,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "American Caesar's (Amanita jacksonii)",
+      slug: "amanita-jacksonii",
       image: "lookalike-jacksonii.jpg",
       distinction:
         "The North American counterpart. Very similar in appearance with an orange-red cap and yellow gills. Generally considered edible, but the cap tends to be deeper red and more striated at the margin. Found in eastern North America, not in Europe. If you're in the Americas, this is likely what you have.",
@@ -50,6 +51,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Death Cap (Amanita phalloides)",
+      slug: "amanita-phalloides",
       image: "lookalike-phalloides.jpg",
       distinction:
         "The egg stage of Caesar's Mushroom can be confused with the egg stage of the Death Cap — both emerge from a white universal veil. Never eat an Amanita egg unless you can clearly see yellow gills inside when you slice it open. Death Cap eggs reveal white-green gills. This confusion has killed people.",

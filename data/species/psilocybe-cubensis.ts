@@ -49,6 +49,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Funeral Bell (Galerina marginata)",
+      slug: "galerina-marginata",
       image: "lookalike-marginata.jpg",
       distinction:
         "DEADLY. Contains amatoxins — the same liver-destroying compounds found in Death Caps. Similar brown cap and ring on the stem, but grows on decaying wood (not dung), has a rusty-brown spore print (not purple-brown), and does NOT bruise blue. Confusing these two is a potentially fatal mistake. Always check the spore print and substrate.",

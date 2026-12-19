@@ -40,6 +40,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Honey Mushroom (Armillaria mellea)",
+      slug: "armillaria-mellea",
       image: "lookalike-armillaria.jpg",
       distinction:
         "Also grows in clusters on wood, but Honey Mushrooms have a prominent white ring on the stem, lighter tan-to-brown caps (not bright orange), and white spore prints. They also have tiny dark scales on the cap center. Edible when well-cooked, but easily confused with Jack O'Lanterns by beginners.",

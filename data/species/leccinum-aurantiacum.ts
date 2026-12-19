@@ -33,6 +33,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Brown Birch Bolete (Leccinum scabrum)",
+      slug: "leccinum-scabrum",
       distinction:
         "Very similar in structure and habitat but the cap is brown rather than orange. Flesh does not go through the dramatic pinkish-to-dark-gray color changes when cut. Both are edible.",
       externalUrl:

@@ -38,6 +38,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Honey Mushroom (Armillaria mellea)",
+      slug: "armillaria-mellea",
       image: "lookalike-armillaria.jpg",
       distinction:
         "Edible when cooked. Also grows in clusters on wood, but Honey Mushrooms are significantly larger, have a thick persistent ring, white spore print (not rusty brown), and often have fine dark scales on the cap center. If the spore print is white, it's not Galerina.",
@@ -46,6 +47,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Wavy Cap (Psilocybe cyanescens)",
+      slug: "psilocybe-cyanescens",
       image: "lookalike-psilocybe.jpg",
       distinction:
         "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Galerina never bruises blue and has a rusty brown spore print. Always check both features before consuming any wood-chip mushroom.",

@@ -42,6 +42,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Green-Spored Parasol (Chlorophyllum molybdites)",
+      slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
         "The most commonly eaten poisonous mushroom in North America. Has a similar white, scaly appearance when young but the cap flattens out into a broad parasol shape (Shaggy Mane stays cylindrical). Key tell: the spore print is green, and mature gills develop a greenish tint. Causes severe gastrointestinal distress.",
@@ -51,6 +52,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Magpie Fungus (Coprinopsis picacea)",
+      slug: "coprinus-picaceus",
       image: "lookalike-picacea.jpg",
       distinction:
         "Has a similar tall, elongated shape with patches on the cap, but the patches are white on a dark brown-black background (the inverse of Shaggy Mane's pattern). Smells unpleasant. Not considered edible and causes gastrointestinal upset.",

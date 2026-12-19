@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "St. George's Mushroom (Calocybe gambosa)",
+      slug: "calocybe-gambosa",
       image: "lookalike-gambosa.jpg",
       distinction:
         "The most dangerous confusion. St. George's has a thick, mealy smell (like wet flour), pure white gills that never stain pink, and a chunkier build. Deadly Fibrecap has fibrillose cap texture, gills that stain red, and a faintly spermatic odor. Always check for red staining.",

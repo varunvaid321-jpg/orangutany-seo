@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Common Earthball (Scleroderma citrinum)",
+      slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
         "This is the dangerous one. Earthballs are rounder, have a thick rubbery skin (not thin and papery), and the interior is dark purple-black even when young — never pure white. Cut it open: if the inside is dark, drop it immediately. Earthballs cause nasty gastrointestinal poisoning.",
@@ -48,6 +49,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Giant Puffball (Calvatia gigantea)",
+      slug: "calvatia-gigantea",
       image: "lookalike-calvatia.jpg",
       distinction:
         "Hard to confuse once mature — Giant Puffballs can reach soccer-ball size or larger. But small young specimens could overlap in size. Giants are perfectly round (no stem-like base), have a smooth white surface without gem-like warts, and grow in open grasslands. Also edible when white inside.",

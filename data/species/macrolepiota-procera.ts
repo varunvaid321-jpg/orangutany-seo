@@ -32,6 +32,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Shaggy Parasol (Chlorophyllum rhacodes)",
+      slug: "chlorophyllum-rhacodes",
       image: "lookalike-rhacodes.jpg",
       distinction:
         "Smaller overall and the flesh stains reddish-orange when cut or bruised — the true Parasol does not change color. The stem lacks the distinctive snakeskin pattern and is smoother. Edible for most people but causes GI upset in some. Always do the cut test: if the flesh turns red, it's a Shaggy, not a Parasol.",
@@ -41,6 +42,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Green-Spored Parasol (Chlorophyllum molybdites)",
+      slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
         "The most commonly eaten poisonous mushroom in North America. Looks very similar when young but the spore print is distinctly green (not white). Mature gills develop a greenish tinge. Causes severe vomiting and diarrhea. If you're in North America, ALWAYS take a spore print before eating any parasol-type mushroom.",
@@ -50,6 +52,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Deadly Dapperling (Lepiota brunneoincarnata)",
+      slug: "lepiota-brunneoincarnata",
       image: "lookalike-brunneoincarnata.jpg",
       distinction:
         "Much smaller (cap under 7 cm) — this is a critical difference. Contains deadly amatoxins, the same poisons found in Death Caps. The cap has pinkish-brown scales on a paler background. No movable ring on the stem. Rule of thumb: never eat a small parasol-shaped mushroom. If the cap is under 10 cm, leave it alone.",

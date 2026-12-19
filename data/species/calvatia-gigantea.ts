@@ -30,6 +30,7 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Common Earthball (Scleroderma citrinum)",
+      slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
         "The dangerous one to watch for. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is purplish-black even when young — not white. If you slice it open and see anything other than pure white, put it down. Earthballs cause vomiting and gastrointestinal distress.",
@@ -38,6 +39,7 @@ const species: SpeciesRecord = {
     },
     {
       name: "Common Puffball (Lycoperdon perlatum)",
+      slug: "lycoperdon-perlatum",
       image: "lookalike-lycoperdon.jpg",
       distinction:
         "Much smaller — golf ball to tennis ball sized. Covered in tiny spines or bumps that rub off. Has a visible stem-like base. Also edible when the interior is white, so this is a friendly look-alike. The key difference is simply size — Giant Puffballs dwarf these.",
