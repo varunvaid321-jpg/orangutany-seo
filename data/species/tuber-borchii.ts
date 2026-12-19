@@ -119,24 +119,6 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
-    {
-      filename: "02-field.jpg",
-      alt: "Bianchetto Truffle (Tuber borchii) close-up showing peridium texture",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tuber_borchii.png",
-      author: "Toislex",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
-      filename: "01-field.jpg",
-      alt: "Harvested Bianchetto truffles on display",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Truffes_de_Toscane,_Tuber_borchii_vitt._ou_Tuber_Albidum_Pico,_dite_truffe_blanche_de_Mars.jpg",
-      author: "UmbriaLovers",
-      license: "CC BY-SA 2.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
-    },
   ],
 };
 

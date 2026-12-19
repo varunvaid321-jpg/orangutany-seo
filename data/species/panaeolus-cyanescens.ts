@@ -107,15 +107,6 @@ const species: SpeciesRecord = {
   ],
   images: [
     {
-      filename: "01-cyanescens-1.jpg",
-      alt: "Panaeolus cyanescens mushroom photograph",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Copelandia_cyanescens.jpg",
-      author: "Alan Rockefeller",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
       filename: "02-field.jpg",
       alt: "Blue Meanies (Panaeolus cyanescens) cluster growing on dung in grass",
       source: "iNaturalist",

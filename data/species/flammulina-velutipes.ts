@@ -100,15 +100,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
-      filename: "01-habitat.jpg",
-      alt: "Velvet Shank (Flammulina velutipes) cluster on birch trunk in winter",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/334390938",
-      author: "Grace Merkert",
-      license: "CC BY 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/4.0",
-    },
-    {
       filename: "02-field.jpg",
       alt: "Velvet Shank (Flammulina velutipes) dense cluster on wet log in England",
       source: "iNaturalist",

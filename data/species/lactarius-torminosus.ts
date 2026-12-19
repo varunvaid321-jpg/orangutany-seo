@@ -132,16 +132,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by/2.0",
     },
     {
-      filename: "02-group.jpg",
-      alt: "Full Woolly Milk Cap specimen showing pink concentric zones on cap and stem in natural habitat",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_-_Flickr_-_S._Rae_(1).jpg",
-      author: "S. Rae",
-      license: "CC BY 2.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/2.0",
-    },
-    {
       filename: "03-gills.jpg",
       alt: "Woolly Milk Caps seen from above",
       source: "Wikimedia Commons",

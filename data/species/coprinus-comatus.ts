@@ -134,15 +134,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     },
     {
-      filename: "02-cap-top.jpg",
-      alt: "Shaggy Mane life-cycle collage from young to inky",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Coprinus_comatus_cap_inc_afler.jpg",
-      author: "Alun Williams333",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
       filename: "04-field.jpg",
       alt: "Shaggy Mane (Coprinus comatus) wild specimen",
       source: "Wikimedia Commons",

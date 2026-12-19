@@ -146,15 +146,6 @@ const species: SpeciesRecord = {
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
-    {
-      filename: "inat-235339352.jpg",
-      alt: "Birch Polypore in the field",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/photos/235339352",
-      author: "Paul Round",
-      license: "CC0 1.0",
-      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    },
   ],
 };
 

@@ -117,15 +117,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
-      filename: "03-field.jpg",
-      alt: "White truffles in a market display",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tuber_Magnatum_Pico.jpg",
-      author: "Lucarelli",
-      license: "Public domain",
-      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    },
-    {
       filename: "04-field.jpg",
       alt: "White Truffle (Tuber magnatum) wild specimen",
       source: "Wikimedia Commons",

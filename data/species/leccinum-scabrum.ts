@@ -122,15 +122,6 @@ const species: SpeciesRecord = {
       licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     },
     {
-      filename: "03-field.jpg",
-      alt: "Brown Birch Bolete (Leccinum scabrum) wild specimen",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:7544.3._Leccinum_scabrum_in_Sosnovka_Park.jpg",
-      author: "GAlexandrova",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
       filename: "04-field.jpg",
       alt: "Brown Birch Bolete (Leccinum scabrum) wild specimen",
       source: "Wikimedia Commons",
