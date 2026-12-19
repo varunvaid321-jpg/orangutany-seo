@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { existsSync } from "fs";
 import path from "path";
 import { Metadata } from "next";
@@ -291,7 +292,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           </section>
 
           {/* Scan entry point: possible matches only, never an eating decision */}
-          <ScanLink campaign={species.slug} />
+          <TryAndUpgrade campaign={species.slug} />
 
           {/* Related Species */}
           {(() => {

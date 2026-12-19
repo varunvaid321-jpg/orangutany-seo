@@ -125,16 +125,6 @@ const species: SpeciesRecord = {
   ],
   images: [
     {
-      filename: "03-base-cut.jpg",
-      alt: "Cross-section of Agaricus xanthodermus stem base showing chrome-yellow staining in flesh",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Agaricus_xanthodermus_section.jpg",
-      author: "Archenzo",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
-    {
       filename: "inat-144785717.jpg",
       alt: "Yellow Stainer in the field",
       source: "iNaturalist",
@@ -151,6 +141,16 @@ const species: SpeciesRecord = {
       author: "Cindy Trubovitz",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
+    {
+      filename: "03-base-cut.jpg",
+      alt: "Cross-section of Agaricus xanthodermus stem base showing chrome-yellow staining in flesh",
+      source: "Wikimedia Commons",
+      sourceUrl:
+        "https://commons.wikimedia.org/wiki/File:Agaricus_xanthodermus_section.jpg",
+      author: "Archenzo",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
   ],
 };
