@@ -28,7 +28,7 @@ export function TryAndUpgrade({ campaign }: { campaign: string }) {
             <li>✓ Your scan history, saved</li>
           </ul>
           <p className="mt-3 text-sm text-foreground">
-            <span className="font-semibold">$7.99/month</span> or <span className="font-semibold">$49.99 once</span> for lifetime access.
+            <span className="font-semibold">Pro Monthly</span> $7.99/month, or <span className="font-semibold">Pro Lifetime</span> $49.99 once.
           </p>
           <a href={`https://orangutany.com/upgrade?${utm("cta_pro")}`} className="mt-4 inline-flex min-h-[44px] items-center rounded-full border border-primary px-5 text-sm font-semibold text-primary hover:bg-primary/10">
             See Pro plans
