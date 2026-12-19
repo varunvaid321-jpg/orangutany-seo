@@ -48,12 +48,12 @@ export const PHOTOS: {
     license: "CC BY 4.0",
   },
   pairLeft: {
-    src: `${DIR}/turkey-tail-pored-underside-east-gwillimbury.jpg`,
-    alt: "Tiers of turkey tail brackets on a log seen from below, their white undersides covered in tiny pores",
-    caption: "Turkey tail from below: a white underside covered in tiny pores. East Gwillimbury, Ontario, December 3, 2026.",
-    author: "Andrew Sebastian",
+    src: `${DIR}/turkey-tail-pore-surface-detail.jpg`,
+    alt: "Close-up of the white underside of a turkey tail bracket, covered in tiny round pores",
+    caption: "Turkey tail from below, close up: a white surface of tiny round pores. Santa Cruz, California (cropped).",
+    author: "reagan peschke",
     site: "iNaturalist",
-    sourcePage: "https://www.inaturalist.org/observations/418482438",
+    sourcePage: "https://www.inaturalist.org/observations/190463751",
     license: "CC BY 4.0",
   },
   pairRight: {
