@@ -29,7 +29,7 @@ const jsonLd = {
   image: [`https://guide.orangutany.com${HERO}`],
   datePublished: "2026-12-19T09:00:00-08:00",
   dateModified: "2026-12-19T09:00:00-08:00",
-  author: { "@type": "Person", name: "Puja Vaid", url: "https://guide.orangutany.com/authors/puja-vaid" },
+  author: { "@type": "Person", name: "Sofia Andersson", url: "https://guide.orangutany.com/authors/sofia-andersson" },
   publisher: {
     "@type": "Organization",
     name: "Orangutany",
@@ -76,8 +76,8 @@ export default function PasadenaDeathCapWarningPage() {
           {/* 3. Byline and date */}
           <p className="mt-4 text-sm text-foreground/80 sm:text-base">
             By{" "}
-            <Link href="/authors/puja-vaid" className="font-semibold text-primary hover:underline">
-              Puja Vaid
+            <Link href="/authors/sofia-andersson" className="font-semibold text-primary hover:underline">
+              Sofia Andersson
             </Link>
             <span className="text-muted-foreground">
               {" "}· <time dateTime="2026-12-19">December 19, 2026</time> · Sources checked December 19, 2026
