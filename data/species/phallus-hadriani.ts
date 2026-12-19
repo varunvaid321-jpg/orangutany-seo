@@ -53,7 +53,7 @@ const species: SpeciesRecord = {
   edibility: "edible-with-caution",
   edibilityNote:
     "The egg stage is edible and consumed as a delicacy in parts of China and Southeast Asia. Eggs are sliced and added to soups or stir-fries, with a mild, slightly nutty flavor. Once the stalk has emerged and the gleba is present, the overwhelming carrion-like odor renders the mushroom unpalatable. Only consume the egg stage, and only if you can positively identify it. The mature fruiting body is not toxic but is practically inedible due to the smell.",
-  gbifKey: 5244023,
+  gbifKey: 2524103,
   stories: [
     {
       title: "The Suburban Garden Shock",

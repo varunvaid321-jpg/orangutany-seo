@@ -54,7 +54,7 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "An excellent edible mushroom with firm, meaty flesh and a mild, pleasant flavor. Less perfumed than the Wood Blewit. Should be cooked thoroughly before eating, as with all Blewit species. Traditionally sold in markets in parts of England and France. Excellent sauteed, in stews, or as a meat substitute in pies. The firm texture holds up well in longer cooking.",
-  gbifKey: 2533714,
+  gbifKey: 5242070,
   stories: [
     {
       title: "The Aylsham Blewit Market",

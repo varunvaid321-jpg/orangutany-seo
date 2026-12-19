@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
   edibility: "deadly",
   edibilityNote:
     "Contains orellanine, which causes delayed-onset renal failure. Symptoms may not appear for 3 to 20 days, beginning with extreme thirst, fatigue, and nausea, progressing to acute kidney failure. Permanent kidney damage or death can result. No antidote exists. Treatment involves dialysis and, in many cases, kidney transplantation. Cooking does not neutralize the toxin.",
-  gbifKey: 5241382,
+  gbifKey: 2528684,
   stories: [
     {
       title: "The 1952 Polish Market Poisoning",

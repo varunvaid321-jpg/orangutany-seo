@@ -47,7 +47,7 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "One of the most prized edible fungi in the world. Always eaten raw, shaved thinly over warm dishes to release the volatile aromatics. Cooking destroys the delicate flavor compounds. Best paired with simple preparations: fresh pasta, risotto, fried eggs, or fonduta. The aroma fades rapidly after harvest, so truffles should be consumed within days of being dug up.",
-  gbifKey: 5259647,
+  gbifKey: 5258456,
   stories: [
     {
       title: "The $330,000 Truffle of 2007",

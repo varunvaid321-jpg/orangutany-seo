@@ -54,7 +54,7 @@ const species: SpeciesRecord = {
   edibility: "inedible",
   edibilityNote:
     "Not edible. The fruiting bodies are thin, tough, and leathery with no culinary value. Not toxic, but physically impossible to chew or digest. Like Turkey Tail, it has been explored for potential medicinal compounds (particularly polysaccharides), but no significant therapeutic applications have been established for this species.",
-  gbifKey: 2551270,
+  gbifKey: 2553128,
   stories: [
     {
       title: "The Spalting Revolution",

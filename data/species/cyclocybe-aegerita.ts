@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "An excellent edible mushroom with firm, meaty texture and rich, nutty flavor. One of the most prized culinary mushrooms in southern Europe. Can be sauteed, braised, grilled, or added to sauces and risottos. The firm texture holds up well in long-cooked dishes. Cultivated commercially in Italy, China, and Japan. Store fresh specimens in paper bags in the refrigerator; they keep well for several days due to their dense flesh.",
-  gbifKey: 8284543,
+  gbifKey: 7941167,
   stories: [
     {
       title: "Rome's First Cultivated Mushroom",

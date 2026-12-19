@@ -55,7 +55,7 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "A supreme culinary ingredient. Unlike white truffles, black truffles tolerate and even benefit from gentle heat, which releases their aromatic compounds. Classic preparations include truffle-studded foie gras, Perigord sauce, truffle omelets, and sliced over mashed potatoes. Store wrapped in paper towels inside a sealed jar in the refrigerator; use within a week of harvest for best flavor.",
-  gbifKey: 5259640,
+  gbifKey: 5258468,
   stories: [
     {
       title: "The Richerenches Truffle Mass",
