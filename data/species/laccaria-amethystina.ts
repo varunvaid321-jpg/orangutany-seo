@@ -154,16 +154,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
     {
-      filename: "04-detail.jpg",
-      alt: "Close-up of Amethyst Deceiver showing widely spaced purple gills and fibrous stem",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Amethyst_Deceiver_-_Laccaria_amethystina_or_Laccaria_amethystea_-_02.jpg",
-      author: "Norbert Nagel",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
       filename: "05-group.jpg",
       alt: "Group of Amethyst Deceiver mushrooms showing characteristic purple color and widely spaced gills",
       source: "Wikimedia Commons",

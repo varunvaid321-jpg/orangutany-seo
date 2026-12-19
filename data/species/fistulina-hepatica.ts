@@ -113,15 +113,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
     {
-      filename: "03-young.jpg",
-      alt: "Young Beefsteak Fungus specimen",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:4_young_and_2_old_Fistulina_hepatica_(GB%3D_Beefsteak_polypore_fungus_or_Ox_Tongue,_D%3D_Leberreischling,_or_Ochsenzunge,_F%3D_Langue_de_b%C5%93uf,_NL%3D_Biefstukzwam),_pinkish_spores_and_causes_brown_rot_at_an_Oak_at_Deelerwoud_-_panoramio.jpg",
-      author: "Henk Monster",
-      license: "CC BY 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/3.0",
-    },
-    {
       filename: "04-field.jpg",
       alt: "Beefsteak Fungus (Fistulina hepatica) wild specimen",
       source: "Wikimedia Commons",

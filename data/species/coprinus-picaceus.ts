@@ -113,15 +113,6 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
-    {
-      filename: "04-cap-top.jpg",
-      alt: "Magpie Inkcap cap viewed from above showing surface texture",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Coprinopsis_picacea_(Magpie_Inkcap)_(50491120351).jpg",
-      author: "Lukas Large from Stourbridge, United Kingdom",
-      license: "CC BY-SA 2.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
-    },
   ],
 };
 

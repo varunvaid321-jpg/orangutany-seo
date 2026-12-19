@@ -118,15 +118,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     },
     {
-      filename: "02-habitat.jpg",
-      alt: "Violet-toothed Polypore growing in natural habitat",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Trichaptum_biforme_on_a_dead_tree.jpg",
-      author: "Redwood Enjoyer",
-      license: "CC0",
-      licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    },
-    {
       filename: "03-cap-top.jpg",
       alt: "Violet-toothed Polypore cap viewed from above showing surface texture",
       source: "Wikimedia Commons",
