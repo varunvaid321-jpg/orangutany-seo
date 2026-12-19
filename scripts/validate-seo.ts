@@ -126,6 +126,14 @@ if (laImageErrors === 0) {
 }
 
 // Summary
+// PHOTO-001A guard: edibility labels never sit on top of photos.
+{
+  const mark = fs.readFileSync(path.join(process.cwd(), "components/species/safety-mark.tsx"), "utf8");
+  if (/absolute\s+left-\S+\s+top-/.test(mark)) fail("safety-mark.tsx positions labels over photos");
+  else if (/Not rated in our guide/.test(mark)) fail("safety-mark.tsx still has the 'Not rated in our guide' fallback");
+  else pass("Photo labels sit below photos (no overlay, no 'Not rated')");
+}
+
 console.log(`\n${"=".repeat(40)}`);
 console.log(`Results: ${errors} errors, ${warnings} warnings`);
 if (errors > 0) {

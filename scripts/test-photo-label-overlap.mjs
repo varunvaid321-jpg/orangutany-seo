@@ -5,7 +5,7 @@ const engines = { chromium, webkit, firefox };
 let fails = 0;
 for (const [en, eng] of Object.entries(engines)) {
   const b = await eng.launch();
-  for (const w of [320, 390, 1280]) for (const pth of pages) {
+  for (const w of [320, 390, 768, 1280]) for (const pth of pages) {
     const p = await b.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: 2 });
     const r = await p.goto(base + pth, { waitUntil: "load" }).catch(() => null);
     await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 30)); } });
