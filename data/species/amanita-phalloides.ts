@@ -127,6 +127,8 @@ const species: SpeciesRecord = {
       author: "George Chernilevsky",
       license: "Public domain",
       licenseUrl: "",
+      view: "habitat",
+      note: "On the ground under oak, beech and other hardwoods, in late summer and autumn. Introduced to parts of North America, notably the Pacific Coast and the northeastern United States.",
     },
     {
       filename: "03-young.jpg",
@@ -136,6 +138,8 @@ const species: SpeciesRecord = {
       author: "P Holroyd",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+      view: "stem",
+      note: "Dig out the base: a white, sac-like cup (volva) wraps the bulb. It is often hidden underground, so always check.",
     },
     {
       filename: "04-mature.jpg",
@@ -145,6 +149,8 @@ const species: SpeciesRecord = {
       author: "Holger Krisp",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      view: "full",
+      note: "Olive to yellow-green cap, white gills, a skirt-like ring and a bulbous base. Every part is deadly.",
     },
     {
       filename: "05-forest.jpg",
@@ -154,6 +160,8 @@ const species: SpeciesRecord = {
       author: "George Chernilevsky",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+      view: "cap",
+      note: "Smooth, slightly shiny cap, often with a white veil patch. Colour ranges from olive-green to yellowish or almost white.",
     },
   ],
 };

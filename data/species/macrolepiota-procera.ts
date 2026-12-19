@@ -152,7 +152,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "05-nature-reserve.jpg",
-      alt: "Parasol Mushroom in a nature reserve near Bottingen, Germany, showing the fully expanded cap with brown scales",
+      alt: "Parasol Mushroom with a closed cap in winter snow",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:B%C3%B6ttingen-1997.jpg",

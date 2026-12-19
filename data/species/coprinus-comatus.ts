@@ -133,7 +133,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "02-cap-top.jpg",
-      alt: "Shaggy Mane cap viewed from above showing surface texture",
+      alt: "Shaggy Mane life-cycle collage from young to inky",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Coprinus_comatus_cap_inc_afler.jpg",
       author: "Alun Williams333",

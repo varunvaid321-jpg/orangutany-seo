@@ -143,23 +143,13 @@ const species: SpeciesRecord = {
     },
     {
       filename: "03-gills.jpg",
-      alt: "Pair of Lactarius torminosus on moss showing woolly cap margins and concentric pink zones from above",
+      alt: "Woolly Milk Caps seen from above",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_G2.jpg",
       author: "George Chernilevsky",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
-    {
-      filename: "04-habitat.jpg",
-      alt: "Woolly milk cap mushroom growing among moss and birch roots in natural forest habitat",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_(Schaeff.)_Pers._541813.jpg",
-      author: "Wikimedia Commons contributor",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
     {
       filename: "05-young.jpg",
@@ -170,6 +160,15 @@ const species: SpeciesRecord = {
       author: "S. Rae",
       license: "CC BY 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    },
+    {
+      filename: "inat-29239661.jpg",
+      alt: "Woolly Milk Cap in the field",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/29239661",
+      author: "Davide Puddu",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
   ],
 };

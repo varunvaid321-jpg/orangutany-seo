@@ -129,16 +129,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
-      filename: "02-forest-floor.jpg",
-      alt: "Gyromitra esculenta growing among leaf litter and pine needles on sandy soil",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Gyromitra_esculenta_2011-04-17.JPG",
-      author: "Toffel",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
-    {
       filename: "03-conifer.jpg",
       alt: "False Morel specimen near conifer debris showing reddish-brown convoluted cap",
       source: "Wikimedia Commons",

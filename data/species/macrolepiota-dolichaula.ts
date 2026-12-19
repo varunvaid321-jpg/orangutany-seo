@@ -127,7 +127,7 @@ const species: SpeciesRecord = {
       alt: "Long-stemmed Parasol (Macrolepiota dolichaula) held up to show its very long slender stem and ring",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2007-10-17_Macrolepiota_dolichaula_(Berk._%26_Broome)_Pegler_%26_R.W._Rayner_6980.jpg",
-      author: "This image was created by user chuah at Mushroom Observer, a source for mycologi",
+      author: "chuah (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

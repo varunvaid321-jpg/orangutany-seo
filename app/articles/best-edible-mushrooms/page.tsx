@@ -126,11 +126,11 @@ export default function BestEdiblePage() {
 
       <section className="mt-12 rounded-xl border border-border bg-card p-6 text-center">
         <p className="text-sm text-foreground/70">
-          Not sure if what you found is safe to eat?{" "}
+          Found something you can&apos;t name?{" "}
           <a href="https://orangutany.com" className="text-primary hover:underline">
             Orangutany
           </a>{" "}
-          can help you identify it from a photo.
+          can suggest possible matches from a photo. A scan never tells you a mushroom is safe to eat.
         </p>
       </section>
     </div>

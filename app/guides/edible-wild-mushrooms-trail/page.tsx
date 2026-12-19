@@ -554,8 +554,8 @@ export default function EdibleWildMushroomsTrailPage() {
               <p>
                 If you&rsquo;re nervous about foraging,and you should be
                 a little nervous, that&rsquo;s healthy,start with
-                hedgehogs. The teeth make them unmistakable. No guesswork, no
-                anxiety. Just a good, safe, delicious mushroom.
+                hedgehogs. The teeth make them one of the easiest mushrooms to
+                recognise. Still check every feature, and if in doubt, leave it.
               </p>
             </div>
           </section>

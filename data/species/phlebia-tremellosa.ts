@@ -98,7 +98,7 @@ const species: SpeciesRecord = {
       alt: "Jelly Rot (Phlebia tremellosa) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Phlebia_tremellosa_63160.jpg",
-      author: "This image was created by user Phalluscybe (phonehenge) at Mushroom Observer, a source for mycological images.You can co",
+      author: "Phalluscybe (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

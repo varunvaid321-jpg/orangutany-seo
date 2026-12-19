@@ -105,15 +105,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
-      filename: "02-field.jpg",
-      alt: "Early Morel (Verpa bohemica) wild specimen",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Verpa_bohemica_84787.jpg",
-      author: "Amadej Trnkoczy (amadej)",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
-    {
       filename: "03-cross-section.jpg",
       alt: "Early Morel cross section",
       source: "Wikimedia Commons",

@@ -143,7 +143,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "03-forest-floor.jpg",
-      alt: "Morel mushroom emerging from leaf litter on the forest floor",
+      alt: "Common Morel held in the hand",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_36771717.jpg",

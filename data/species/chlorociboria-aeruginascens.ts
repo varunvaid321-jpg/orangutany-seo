@@ -99,7 +99,7 @@ const species: SpeciesRecord = {
       alt: "Green Elfcup (Chlorociboria aeruginascens) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Chlorociboria_aeruginascens-336907.jpg",
-      author: "This image was created by user Sava Krstic (sava) at Mushroom Observer, a source for mycological images.You can contact",
+      author: "Sava Krstic (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

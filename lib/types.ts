@@ -61,4 +61,8 @@ export type SpeciesImage = {
   author: string;
   license: string;
   licenseUrl: string;
+  /** Set only after a person has checked the photo shows this view of this species. */
+  view?: "full" | "cap" | "underside" | "stem" | "habitat";
+  /** One-line field note shown under the photo in Field views. */
+  note?: string;
 };

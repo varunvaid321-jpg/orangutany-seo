@@ -117,7 +117,7 @@ const species: SpeciesRecord = {
       alt: "Hoof Fungus (Fomes fomentarius) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_45113.jpg",
-      author: "This image was created by user Paul Derbyshire (Twizzler) at Mushroom Observer, a source for mycological images.You can",
+      author: "Paul Derbyshire (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

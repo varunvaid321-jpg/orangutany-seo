@@ -144,7 +144,7 @@ const species: SpeciesRecord = {
       license: "CC0",
       licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0",
     },
-{
+    {
       filename: "04-cogwheel.jpg",
       alt: "Horse Mushrooms in grass showing the distinctive cogwheel pattern on the underside of the double ring",
       source: "Wikimedia Commons",
@@ -153,16 +153,6 @@ const species: SpeciesRecord = {
       author: "Luridiformis",
       license: "CC BY 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by/3.0",
-    },
-    {
-      filename: "05-fairy-ring.jpg",
-      alt: "White mushrooms growing in a fairy ring arc formation on grass meadow",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Hexenring_auf_einer_Wiese_nahe_Gelnhausen_(Hessen,_Deutschland).png",
-      author: "Josua Wuppermann",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
   ],
 };

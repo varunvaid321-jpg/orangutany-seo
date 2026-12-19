@@ -125,7 +125,7 @@ const species: SpeciesRecord = {
       alt: "Teonanácatl / Mexican Magic Mushroom (Psilocybe mexicana) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2012-07-18_Psilocybe_mexicana_R._Heim_239432.jpg",
-      author: "This image was created by user Alan Rockefeller (Alan Rockefeller) at Mushroom Observer, a source for mycological images",
+      author: "Alan Rockefeller (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

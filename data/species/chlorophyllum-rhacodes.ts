@@ -152,7 +152,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "04-specimen.jpg",
-      alt: "Mature Shaggy Parasol mushroom showing full parasol shape with upturned brown scales",
+      alt: "Shaggy Parasol underside showing the gills",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Chlorophyllum_rhacodes_4.jpg",

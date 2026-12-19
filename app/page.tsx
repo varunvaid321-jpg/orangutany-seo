@@ -247,7 +247,7 @@ export default function Home() {
           </div>
         </div>
         <p className="mt-6 text-sm text-foreground/60">
-          Orangutany is a Canadian company building the mushroom identification experience that foragers, mycologists, and the wild-mushroom curious actually deserve. No clutter, no ads, no guesswork.
+          Orangutany is a Canadian company building the mushroom identification experience that foragers, mycologists, and the wild-mushroom curious actually deserve: clear photos, possible matches rather than verdicts, and look-alikes side by side.
         </p>
       </section>
     </div>

@@ -3,12 +3,12 @@ import Link from "next/link";
 import { CtaBlock } from "@/components/shared/cta-block";
 
 export const metadata: Metadata = {
-  title: "The 10 Rarest Mushrooms in the World (With Photos)",
+  title: "What Is the Rarest Mushroom in the World? 10 Rare Fungi (Photos)",
   description:
-    "From a fungus that exists only in Texas and Japan to a glowing mushroom used in ancient spirit lore. Meet the ten rarest mushrooms on Earth — with stunning photos and the stories behind them.",
+    "The devil's cigar, found only in Texas and Japan, and the critically endangered Ferla mushroom of Sicily are among the rarest mushrooms on Earth. See all 10, with photos and where they grow.",
   alternates: { canonical: "/articles/rarest-mushrooms-in-the-world" },
   openGraph: {
-    title: "The 10 Rarest Mushrooms in the World (With Photos)",
+    title: "What Is the Rarest Mushroom in the World? 10 Rare Fungi (Photos)",
     description:
       "From a fungus that exists only in Texas and Japan to a glowing mushroom used in ancient spirit lore. Meet the ten rarest mushrooms on Earth.",
     images: [
@@ -148,6 +148,14 @@ export default function RarestMushroomsPage() {
           <p>
             These are the ten rarest mushrooms on Earth — and the remarkable
             stories of how they have shaped science, culture, and human lives.
+          </p>
+          <p className="rounded-lg border border-primary/30 bg-primary/5 p-3">
+            <strong>Short answer:</strong> there is no single official &ldquo;rarest
+            mushroom&rdquo;, because most fungi have never been surveyed. Two strong
+            candidates are the devil&apos;s cigar (<em>Chorioactis geaster</em>), known
+            only from Texas and Japan, and the Ferla mushroom (<em>Pleurotus
+            nebrodensis</em>), listed as critically endangered by the IUCN and found
+            only in the mountains of Sicily.
           </p>
         </section>
 

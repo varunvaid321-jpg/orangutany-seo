@@ -120,7 +120,7 @@ const species: SpeciesRecord = {
       alt: "Reishi (Ganoderma lucidum) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2015-08-17_Ganoderma_lucidum_(Curtis)_P._Karst_713895.jpg",
-      author: "This image was created by user Vihane (wihane) at Mushroom Observer, a source for mycological images.You can contact thi",
+      author: "Vihane (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

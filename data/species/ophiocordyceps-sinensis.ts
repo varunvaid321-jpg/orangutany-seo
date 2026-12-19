@@ -109,7 +109,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "02-field.jpg",
-      alt: "Caterpillar Fungus (Ophiocordyceps sinensis) wild specimen",
+      alt: "Dried Caterpillar Fungus specimens arranged on white",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Cordyceps_Sinensis.jpg",
       author: "The original uploader was Rafti Institute at English Wikipedia.",

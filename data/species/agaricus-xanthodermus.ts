@@ -125,26 +125,6 @@ const species: SpeciesRecord = {
   ],
   images: [
     {
-      filename: "01-classic.jpg",
-      alt: "Agaricus xanthodermus Yellow Stainer mushroom showing white cap in grassy habitat",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Agaricus_xanthodermus_01.jpg",
-      author: "Strobilomyces",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
-    {
-      filename: "02-yellow-stain.jpg",
-      alt: "Yellow Stainer mushroom showing bright chrome-yellow staining on cap surface after scratching",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Agaricus_xanthodermus_Genevier_582163.jpg",
-      author: "Jean-Pol Grandmont",
-      license: "CC BY 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/3.0",
-    },
-    {
       filename: "03-base-cut.jpg",
       alt: "Cross-section of Agaricus xanthodermus stem base showing chrome-yellow staining in flesh",
       source: "Wikimedia Commons",
@@ -153,6 +133,24 @@ const species: SpeciesRecord = {
       author: "Archenzo",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    },
+    {
+      filename: "inat-144785717.jpg",
+      alt: "Yellow Stainer in the field",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/144785717",
+      author: "Anisha Kumra",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+    {
+      filename: "inat-29713843.jpg",
+      alt: "Yellow Stainer in the field",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/29713843",
+      author: "Cindy Trubovitz",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     },
   ],
 };

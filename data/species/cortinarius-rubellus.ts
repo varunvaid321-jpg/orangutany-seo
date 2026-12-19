@@ -126,15 +126,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
-      filename: "04-field.jpg",
-      alt: "Deadly Webcap (Cortinarius rubellus) wild specimen",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cortinarius_rubellus_with_Craterellus_tubaeformis.jpg",
-      author: "Wkee4ager",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
       filename: "05-field.jpg",
       alt: "Deadly Webcap (Cortinarius rubellus) wild specimen",
       source: "Wikimedia Commons",

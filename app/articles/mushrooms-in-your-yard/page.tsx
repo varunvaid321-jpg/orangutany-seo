@@ -221,7 +221,7 @@ export default function MushroomsInYourYardPage() {
                   (<Link href="/mushrooms/coprinus-comatus" className="text-primary hover:underline">Coprinus comatus</Link>)
                 </span>
               </h3>
-              <img src="/images/species/coprinus-comatus/01-young-cluster.jpg" alt="Shaggy mane mushrooms growing in grass" className="mt-3 rounded-lg w-full max-h-56 object-contain" loading="lazy" />
+              <img src="/images/species/coprinus-comatus/04-field.jpg" alt="Shaggy mane mushrooms growing in grass" className="mt-3 rounded-lg w-full max-h-56 object-contain" loading="lazy" />
               <p className="mt-2 text-sm leading-relaxed text-foreground/80">
                 The shaggy mane looks like a lawyer&apos;s wig sitting in your
                 lawn. Tall, white, covered in shaggy scales that curl outward.
@@ -342,7 +342,7 @@ export default function MushroomsInYourYardPage() {
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">
             Can My Dog Eat Yard Mushrooms?
           </h2>
-          <img src="/images/species/galerina-marginata/01-cluster-log.jpg" alt="Galerina marginata, a deadly lawn mushroom that looks harmless" className="mt-4 rounded-lg w-full max-h-64 object-contain" loading="lazy" />
+          <img src="/images/species/galerina-marginata/01-field.jpg" alt="Galerina marginata, a deadly lawn mushroom that looks harmless" className="mt-4 rounded-lg w-full max-h-64 object-contain" loading="lazy" />
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
             <p>
               Short answer: assume no. Assume every mushroom in your yard is

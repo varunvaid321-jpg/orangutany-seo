@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { getSpeciesBySlug } from "@/data/species";
 import Link from "next/link";
 import { CtaBlock } from "@/components/shared/cta-block";
 
@@ -153,13 +155,14 @@ export default function MorelVsFalseMorelPage() {
             </p>
 
             {/* Side-by-side: True Morel vs False Morel */}
-            <div className="mt-6 grid grid-cols-2 gap-3">
+            <ComparisonDisclaimer className="mt-6" />
+            <div className="grid grid-cols-2 gap-3">
               <figure>
-                <img src="/images/species/morchella-esculenta/01-solo.jpg" alt="True Morel (Morchella esculenta) showing distinctive honeycomb cap pattern" className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+                <div className="relative"><img src="/images/species/morchella-esculenta/01-solo.jpg" alt="True Morel (Morchella esculenta) showing distinctive honeycomb cap pattern" className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("morchella-esculenta")?.edibility} /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-green-400">True Morel (edible)</figcaption>
               </figure>
               <figure>
-                <img src="/images/species/gyromitra-esculenta/01-brain-cap.jpg" alt="False Morel (Gyromitra esculenta) showing brain-like wrinkled cap" className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+                <div className="relative"><img src="/images/species/gyromitra-esculenta/01-brain-cap.jpg" alt="False Morel (Gyromitra esculenta) showing brain-like wrinkled cap" className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("gyromitra-esculenta")?.edibility} /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-red-400">False Morel (toxic)</figcaption>
               </figure>
             </div>
@@ -235,13 +238,14 @@ export default function MorelVsFalseMorelPage() {
             </p>
 
             {/* Cap texture comparison */}
-            <div className="mt-4 grid grid-cols-2 gap-3">
+            <ComparisonDisclaimer className="mt-4" />
+            <div className="grid grid-cols-2 gap-3">
               <figure>
-                <img src="/images/species/morchella-esculenta/cap-detail.jpg" alt="True morel cap close-up showing regular honeycomb pits and ridges" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" />
+                <div className="relative"><img src="/images/species/morchella-esculenta/cap-detail.jpg" alt="True morel cap close-up showing regular honeycomb pits and ridges" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("morchella-esculenta")?.edibility} /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">Honeycomb pattern (true morel)</figcaption>
               </figure>
               <figure>
-                <img src="/images/species/gyromitra-esculenta/cap-detail.jpg" alt="False morel cap close-up showing irregular brain-like wrinkles and folds" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" />
+                <div className="relative"><img src="/images/species/gyromitra-esculenta/cap-detail.jpg" alt="False morel cap close-up showing irregular brain-like wrinkles and folds" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("gyromitra-esculenta")?.edibility} /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">Brain-like wrinkles (false morel)</figcaption>
               </figure>
             </div>
@@ -269,7 +273,7 @@ export default function MorelVsFalseMorelPage() {
               considered a traditional food in some regions.
             </p>
             <figure className="mt-4">
-              <img src="/images/species/gyromitra-esculenta/02-forest-floor.jpg" alt="Gyromitra esculenta growing on the forest floor among leaf litter" className="w-full rounded-xl border border-border/30 object-cover" loading="lazy" />
+              <div className="relative"><img src="/images/species/gyromitra-esculenta/03-conifer.jpg" alt="Gyromitra esculenta growing on the forest floor among leaf litter" className="w-full rounded-xl border border-border/30 object-cover" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("gyromitra-esculenta")?.edibility} /></div>
               <figcaption className="mt-2 text-center text-xs text-muted-foreground italic">Gyromitra esculenta on the forest floor. The Latin name means &ldquo;edible&rdquo; — a name that has killed people.</figcaption>
             </figure>
 
@@ -307,7 +311,7 @@ export default function MorelVsFalseMorelPage() {
               like this.
             </p>
             <figure className="mt-4">
-              <img src="/images/species/morchella-esculenta/lookalike-verpa-bohemica.jpg" alt="Verpa bohemica — the false morel most likely to fool foragers, with its wrinkled cap that resembles a true morel" className="w-full rounded-xl border border-border/30 object-cover" loading="lazy" />
+              <div className="relative"><img src="/images/species/verpa-bohemica/01-field.jpg" alt="Verpa bohemica — the false morel most likely to fool foragers, with its wrinkled cap that resembles a true morel" className="w-full rounded-xl border border-border/30 object-cover" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("verpa-bohemica")?.edibility} /></div>
               <figcaption className="mt-2 text-center text-xs text-muted-foreground italic">Verpa bohemica — note how the cap attaches only at the top of the stem, hanging free like a thimble.</figcaption>
             </figure>
 

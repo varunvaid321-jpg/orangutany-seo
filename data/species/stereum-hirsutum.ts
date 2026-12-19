@@ -137,7 +137,7 @@ const species: SpeciesRecord = {
       alt: "Hairy Curtain Crust (Stereum hirsutum) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2014-01-18_Stereum_hirsutum_(Willd.)_Pers_399536.jpg",
-      author: "This image was created by user zaca at Mushroom Observer, a source for mycological images.You can contact this user here",
+      author: "zaca (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

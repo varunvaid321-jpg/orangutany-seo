@@ -130,7 +130,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "01-field.jpg",
-      alt: "Bianchetto Truffle (Tuber borchii) at Italian truffle market with price labels",
+      alt: "Harvested Bianchetto truffles on display",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Truffes_de_Toscane,_Tuber_borchii_vitt._ou_Tuber_Albidum_Pico,_dite_truffe_blanche_de_Mars.jpg",
       author: "UmbriaLovers",

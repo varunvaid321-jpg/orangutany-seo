@@ -5,7 +5,7 @@ import { organizationSchema } from "@/lib/schema";
 export const metadata = {
   title: "About Orangutany Guide — Canadian Mushroom Identification",
   description:
-    "Orangutany takes the guesswork out of mushroom identification. Upload a photo and get species matches, distribution maps, and seasonality. Built in Canada. Think global, forage local.",
+    "Orangutany suggests possible matches for a mushroom photo, with distribution maps, seasonality and look-alikes. Built in Canada. Think global, forage local.",
   alternates: { canonical: "/about" },
 };
 
