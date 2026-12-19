@@ -21,6 +21,6 @@ export const newsItems: NewsItem[] = [
     image: "/images/species/amanita-phalloides/04-mature.jpg",
     imageAlt: "Two death cap mushrooms (Amanita phalloides) standing whole on a leafy forest floor",
     region: "Southern California",
-    author: "Puja Vaid",
+    author: "Sofia Andersson",
   },
 ];
