@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/shared/breadcrumb";
 import { CtaBlock } from "@/components/shared/cta-block";
 
-const title = "How to Find Morels: Everything I Learned After Failing for an Entire Season";
+const title = "How to Find Morels: Where to Look, When, and What Beginners Miss";
 const description =
   "A practical guide to finding morel mushrooms, from soil temperature tricks to habitat clues. Written by a forager who spent weeks finding nothing before figuring it out.";
 const slug = "how-to-find-morels";
@@ -63,7 +63,7 @@ export default function HowToFindMorelsPage() {
       <article>
         <header>
           <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
-            How to Find Morels: Everything I Learned After Failing for an Entire Season
+            How to Find Morels: Where to Look, When, and What Beginners Miss
           </h1>
           <p className="mt-2 text-sm text-muted-foreground">
             By{" "}
@@ -76,42 +76,17 @@ export default function HowToFindMorelsPage() {
           </p>
         </header>
 
-        {/* --- Opening Story --- */}
+        {/* --- Opening --- */}
         <div className="mt-6 space-y-4 text-sm leading-relaxed text-foreground/80">
           <p>
-            Let me tell you about my first <Link href="/mushrooms/morchella-esculenta" className="text-primary underline hover:text-primary/80 transition">morel</Link> season, because it will make you feel better about
-            yours.
+            Most people&apos;s first <Link href="/mushrooms/morchella-esculenta" className="text-primary underline hover:text-primary/80 transition">morel</Link> season
+            goes the same way: weeks of walking the woods, staring at the ground, and finding nothing but sticks that look like
+            morels from twenty feet away. If that&apos;s you, you&apos;re in good company.
           </p>
           <p>
-            I spent three weeks driving around the mountains outside Asheville, hiking into spots
-            people on foraging forums had vaguely alluded to, squinting at the ground until my neck
-            hurt, and finding absolutely nothing. Zero morels. I found some cool rocks. I found a
-            lot of sticks that looked like morels from twenty feet away. I found a deflated
-            basketball in a creek bed once. But no morels.
-          </p>
-          <p>
-            I was checking the Shroomery forums at 2 AM. I was reading Reddit threads from 2014
-            where someone said &quot;try near the old railroad tracks off Highway 9&quot; and then
-            driving there the next morning like a person who has lost control of their life. My wife
-            started asking if I was okay. I told her I was &quot;just really into nature right
-            now.&quot; She did not believe me.
-          </p>
-          <p>
-            Then one afternoon in late April, I was walking along a ridgeline in Henderson County
-            and I noticed a dying elm. The bark was peeling, the canopy was thin, and something
-            in the back of my brain from all those forum posts went off. I looked at the base of
-            the tree and there they were. A cluster of maybe eight yellow morels, just sitting
-            there in the leaf litter like they&apos;d been waiting for me to stop being an idiot.
-          </p>
-          <p>
-            I will not pretend I didn&apos;t almost cry. I definitely took twelve photos before
-            I picked a single one. I called my buddy Marcus and he said &quot;cool&quot; in the
-            tone of someone who does not understand what just happened.
-          </p>
-          <p>
-            Since that day I&apos;ve gotten considerably better at this, mostly because I stopped
-            looking at the ground and started paying attention to everything else. Here&apos;s
-            what I know now that I wish someone had told me then.
+            The breakthrough usually comes when you stop scanning the ground at random and start reading the forest: which trees
+            are dying, how warm the soil is, which slopes get sun first. Morels follow those clues closely. Here&apos;s what
+            experienced hunters look for.
           </p>
         </div>
 
@@ -175,8 +150,7 @@ export default function HowToFindMorelsPage() {
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
             <p>
               There are three habitat types that produce morels more reliably than anything else.
-              Once I understood this, my success rate went from &quot;zero mushrooms in three
-              weeks&quot; to &quot;I have more morels than I can reasonably eat.&quot;
+              Once you understand this, finding morels stops being luck.
             </p>
 
             <h3 className="text-base font-semibold text-foreground pt-2">

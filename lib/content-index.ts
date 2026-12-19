@@ -109,7 +109,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/how-to-identify-poisonous-mushrooms", "/articles/australian-mushroom-poisoning", "/articles/most-dangerous-mushrooms"],
     published: true,
     featured: true,
-    author: "elena-marchetti",
+    author: "orangutany-team",
   },
   {
     title: "My Dog Ate a Mushroom",
@@ -122,7 +122,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/mushrooms-in-your-yard", "/articles/how-to-identify-poisonous-mushrooms"],
     published: true,
     featured: true,
-    author: "daniel-okafor",
+    author: "orangutany-team",
   },
   {
     title: "Mushrooms in Your Yard",
@@ -148,7 +148,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/mushrooms-that-can-kill-you", "/articles/how-to-identify-poisonous-mushrooms"],
     published: true,
     featured: false,
-    author: "sofia-andersson",
+    author: "orangutany-team",
   },
   {
     title: "Psychoactive Mushrooms: What Science Actually Knows",
@@ -161,7 +161,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/mushrooms/psilocybe-cubensis", "/mushrooms/psilocybe-semilanceata"],
     published: true,
     featured: false,
-    author: "mei-lin-chen",
+    author: "orangutany-team",
   },
   {
     title: "Why Do Mushrooms Grow in Circles?",
@@ -213,7 +213,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/guides/mushroom-foraging-by-season"],
     published: true,
     featured: false,
-    author: "priya-sharma",
+    author: "orangutany-team",
   },
   {
     title: "Chicken of the Woods: A Field Guide",
@@ -224,6 +224,32 @@ export const articles: ContentEntry[] = [
     ctaType: "identify",
     hub: "/articles",
     relatedSlugs: ["/articles/how-to-identify-poisonous-mushrooms", "/guides/edible-wild-mushrooms-trail", "/articles/best-edible-mushrooms"],
+    published: true,
+    featured: true,
+    author: "varun-vaid",
+  },
+  {
+    title: "How to Find Chanterelles",
+    slug: "/articles/how-to-find-chanterelles",
+    type: "article",
+    summary: "Where chanterelles grow, which species live in your region, and how to avoid Jack O'Lantern and False Chanterelle.",
+    keyword: "how to find chanterelles",
+    ctaType: "identify",
+    hub: "/articles",
+    relatedSlugs: ["/mushrooms/cantharellus-cibarius", "/articles/how-to-find-porcini", "/guides/mushroom-foraging-by-season"],
+    published: true,
+    featured: true,
+    author: "varun-vaid",
+  },
+  {
+    title: "How to Find Porcini",
+    slug: "/articles/how-to-find-porcini",
+    type: "article",
+    summary: "Where porcini grow, when they peak by region, and how to tell them from bitter and toxic boletes.",
+    keyword: "how to find porcini",
+    ctaType: "identify",
+    hub: "/articles",
+    relatedSlugs: ["/mushrooms/boletus-edulis", "/mushrooms/genus/boletus", "/guides/mushroom-foraging-by-season"],
     published: true,
     featured: true,
     author: "varun-vaid",
@@ -252,7 +278,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/how-to-find-morels", "/articles/how-to-identify-poisonous-mushrooms", "/articles/mushrooms-that-can-kill-you"],
     published: true,
     featured: true,
-    author: "daniel-okafor",
+    author: "orangutany-team",
   },
   {
     title: "The Most Expensive Mushrooms in the World",
@@ -265,7 +291,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/best-edible-mushrooms", "/guides/edible-wild-mushrooms-trail"],
     published: true,
     featured: false,
-    author: "elena-marchetti",
+    author: "orangutany-team",
   },
   {
     title: "The 10 Rarest Mushrooms in the World (With Photos)",
@@ -369,7 +395,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/how-to-find-morels", "/articles/morel-vs-false-morel"],
     published: true,
     featured: true,
-    author: "james-whitfield",
+    author: "orangutany-team",
   },
   {
     title: "The Largest Living Organism on Earth Is a Fungus",
@@ -382,7 +408,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/mycoremediation-fungi-cleaning-pollution", "/articles/climate-change-mushroom-season"],
     published: true,
     featured: false,
-    author: "priya-sharma",
+    author: "orangutany-team",
   },
   {
     title: "Mycoremediation: How Fungi Are Cleaning Up Pollution",
@@ -408,7 +434,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/mushrooms-by-region", "/articles/largest-living-organism-fungus", "/articles/mycoremediation-fungi-cleaning-pollution"],
     published: true,
     featured: false,
-    author: "priya-sharma",
+    author: "orangutany-team",
   },
   {
     title: "When Familiar Mushrooms Turn Deadly: Poisoning in Immigrant Communities",
@@ -434,7 +460,7 @@ export const articles: ContentEntry[] = [
     relatedSlugs: ["/articles/most-expensive-mushrooms", "/articles/best-edible-mushrooms"],
     published: true,
     featured: false,
-    author: "elena-marchetti",
+    author: "orangutany-team",
   },
 ];
 
@@ -477,20 +503,20 @@ export const guides: ContentEntry[] = [
     relatedSlugs: ["/guides/beginners-guide-to-mushroom-foraging", "/articles/best-edible-mushrooms"],
     published: true,
     featured: true,
-    author: "tomas-herrera",
+    author: "orangutany-team",
   },
 ];
 
 // --- Authors ---
 export const authors: ContentEntry[] = [
+  { title: "Puja Vaid", slug: "/authors/puja-vaid", type: "author", summary: "MBA, trekker and outdoors lover. Lived in many countries; joins Varun on his mushroom hunts.", keyword: "puja vaid", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: true },
+  { title: "Orangutany Team", slug: "/authors/orangutany-team", type: "author", summary: "The Orangutany editorial team: researched, sourced guides reviewed before publishing.", keyword: "orangutany team", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
+  { title: "Elena Marchetti", slug: "/authors/elena-marchetti", type: "author", summary: "Writes about dangerous and rare mushrooms.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
+  { title: "James Whitfield", slug: "/authors/james-whitfield", type: "author", summary: "Writes about beginner foraging.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
+  { title: "Mei Lin Chen", slug: "/authors/mei-lin-chen", type: "author", summary: "Writes about mushroom science, medicine and technology.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
+  { title: "Priya Sharma", slug: "/authors/priya-sharma", type: "author", summary: "Writes about fungal ecology and the seasons.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
+  { title: "Sofia Andersson", slug: "/authors/sofia-andersson", type: "author", summary: "Writes about mushroom poisoning cases and public health.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
   { title: "Varun Vaid", slug: "/authors/varun-vaid", type: "author", summary: "Software engineer and hobby forager. Founder of Orangutany. Based in Markham, Ontario.", keyword: "varun vaid mushroom", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: true },
-  { title: "Elena Marchetti", slug: "/authors/elena-marchetti", type: "author", summary: "Freelance journalist covering true crime and forensic mycology.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
-  { title: "James Whitfield", slug: "/authors/james-whitfield", type: "author", summary: "Outdoor recreation coordinator and beginner foraging guide writer.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
-  { title: "Priya Sharma", slug: "/authors/priya-sharma", type: "author", summary: "Environmental scientist and fungal ecology writer.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
-  { title: "Daniel Okafor", slug: "/authors/daniel-okafor", type: "author", summary: "Veterinary technician specializing in pet mushroom safety.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
-  { title: "Mei Lin Chen", slug: "/authors/mei-lin-chen", type: "author", summary: "Science writer covering psychedelics and neuroscience.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
-  { title: "Sofia Andersson", slug: "/authors/sofia-andersson", type: "author", summary: "Investigative journalist based in Stockholm.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
-  { title: "Arjun Mehra", slug: "/authors/arjun-mehra", type: "author", summary: "Ethnomycologist studying psychoactive and traditional fungi in the Aravalli hills and across South Asia.", keyword: "", ctaType: "none", hub: "/authors", relatedSlugs: [], published: true, featured: false },
 ];
 
 // --- All content (combined) ---

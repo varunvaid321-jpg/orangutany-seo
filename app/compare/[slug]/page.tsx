@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
@@ -220,6 +221,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           </Link>
         </div>
       </section>
+      <TryAndUpgrade campaign={`compare-${slug}`} />
     </article>
   );
 }

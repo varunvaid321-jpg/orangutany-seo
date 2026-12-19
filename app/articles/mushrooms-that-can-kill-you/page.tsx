@@ -19,8 +19,8 @@ export default function MushroomsThatCanKillYouPage() {
     "@type": "Article",
     headline: "Mushrooms That Can Kill You: Real Cases, Real Species",
     author: {
-      "@type": "Person",
-      name: "Elena Marchetti",
+      "@type": "Organization",
+      name: "Orangutany Team",
     },
     publisher: {
       "@type": "Organization",
@@ -44,8 +44,8 @@ export default function MushroomsThatCanKillYouPage() {
           </h1>
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
-            <Link href="/authors/elena-marchetti" className="text-primary hover:underline">
-              Elena Marchetti
+            <Link href="/authors/orangutany-team" className="text-primary hover:underline">
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany
           </p>
@@ -103,10 +103,8 @@ export default function MushroomsThatCanKillYouPage() {
               ill for weeks.
             </p>
             <p>
-              In my family, growing up between Emilia-Romagna and New Jersey,
-              mushroom foraging was something you learned from your nonno. You
-              didn&apos;t pick anything you couldn&apos;t identify with your eyes
-              closed. But here&apos;s the problem: the Death Cap looks almost
+              In many foraging traditions, you never pick anything you
+              can&apos;t identify with certainty. But here&apos;s the problem: the Death Cap looks almost
               exactly like several edible species from Asia.
             </p>
             <p>
@@ -165,9 +163,10 @@ export default function MushroomsThatCanKillYouPage() {
               suburban neighborhoods.
             </p>
             <p>
-              In Europe, we call the white variety <em>Amanita virosa</em>. In
-              North America, it&apos;s typically <em>Amanita bisporigera</em>.
-              Both will end you.
+              Its all-white relatives, the destroying angels, are separate
+              species: <em>Amanita virosa</em> in Europe and{" "}
+              <em>Amanita bisporigera</em> in eastern North America. They carry
+              the same toxins and are just as deadly.
             </p>
             <p>
               <Link
@@ -260,8 +259,7 @@ export default function MushroomsThatCanKillYouPage() {
             </p>
             <p>
               That&apos;s the insidious part. Death Caps are not native to North
-              America. They&apos;re European immigrants, just like half my family.
-              But unlike my family, they&apos;ve been silently colonizing the West
+              America. They arrived from Europe, and they&apos;ve been silently colonizing the West
               Coast since the early 1900s, and they&apos;re still spreading.
             </p>
           </div>

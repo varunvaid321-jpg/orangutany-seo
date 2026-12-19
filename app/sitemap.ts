@@ -1,3 +1,6 @@
+import { regions } from "@/lib/regions";
+import { MONTHS } from "@/lib/months";
+import { generaWith, genusSlug } from "@/lib/genera";
 import type { MetadataRoute } from "next";
 import { allSpecies } from "@/data/species";
 import { articles, guides, authors } from "@/lib/content-index";
@@ -61,6 +64,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     staticPage("/resources", "monthly", 0.6),
     staticPage("/privacy", "monthly", 0.3),
     staticPage("/compare", "weekly", 0.8),
+    staticPage("/ontario", "monthly", 0.7),
+    { url: `${BASE}/ontario/toronto-gta`, lastModified: lastModFor("app/ontario/toronto-gta/page.tsx"), changeFrequency: "monthly" as const, priority: 0.7 },
+    staticPage("/season", "monthly", 0.7),
+    staticPage("/regions", "monthly", 0.7),
+    ...regions.filter((r) => r.slug !== "ontario").map((r) => ({ url: `${BASE}/regions/${r.slug}`, lastModified: lastModFor("data/local/regions.json"), changeFrequency: "monthly" as const, priority: 0.7 })),
+    ...MONTHS.map((m) => ({ url: `${BASE}/season/${m}`, lastModified: lastModFor("app/season/[month]/page.tsx"), changeFrequency: "monthly" as const, priority: 0.7 })),
+    { url: `${BASE}/mushrooms/genus`, lastModified: lastModFor("app/mushrooms/genus/page.tsx"), changeFrequency: "monthly" as const, priority: 0.6 },
+    ...generaWith(3).map((g) => ({ url: `${BASE}/mushrooms/genus/${genusSlug(g.genus)}`, lastModified: lastModFor("app/mushrooms/genus/[genus]/page.tsx"), changeFrequency: "monthly" as const, priority: 0.7 })),
     ...allComparisons().map((p) => ({
       url: `${BASE}/compare/${p.slug}`,
       // A comparison's content comes from both species files — use the newer.

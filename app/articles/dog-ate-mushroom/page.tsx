@@ -38,8 +38,8 @@ export default function DogAteMushroomPage() {
         </h1>
         <p className="mt-2 text-xs text-muted-foreground">
           By{" "}
-          <Link href="/authors/daniel-okafor" className="text-primary hover:underline">
-            Daniel Okafor
+          <Link href="/authors/orangutany-team" className="text-primary hover:underline">
+            Orangutany Team
           </Link>{" "}
           &middot; Orangutany
         </p>
@@ -649,8 +649,8 @@ export default function DogAteMushroomPage() {
             description:
               "Your dog ate a wild mushroom. Here's exactly what to do: call your vet, save the mushroom, and get to the clinic. Covers toxic species, symptoms, timelines, and treatment.",
             author: {
-              "@type": "Person",
-              name: "Daniel Okafor",
+              "@type": "Organization",
+              name: "Orangutany Team",
               url: "https://orangutany.com",
             },
             publisher: {
