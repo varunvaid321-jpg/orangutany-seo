@@ -20,7 +20,7 @@ Every news article must follow these before a preview goes to Varun.
 
 ## Process
 11. Preview link on a phone first; merge and deploy only after Varun says yes.
-12. Byline: one of the guide's authors (e.g. Sofia Andersson). Never Varun, never Orangutany Team.
+12. Byline: always visible under the headline and dek, linking to the author page, and on the /news card (the `author` field in components/news/news-list.ts is required). Author is whoever Varun names (the first article: Puja Vaid). Never Orangutany Team.
 13. Label colours must stand out against whatever is behind them (no red skull on a red background, no green tick on green). Small labels, never over any part of the mushroom or the text.
 14. Image selection is expert level and slow: shortlist several candidates per spot, look at each at full size, top-model review, then my own check. Never rush photos.
 15. Never two photos of the same specimen or scene on one page (a close shot and a wide shot of the same mushrooms count as a repeat).

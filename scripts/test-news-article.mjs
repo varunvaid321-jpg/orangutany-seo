@@ -25,7 +25,7 @@ for (const [en, eng] of Object.entries({ chromium, webkit, firefox })) {
         uncredited: [...document.querySelectorAll("article figure")].filter((f) => !/Photo:/.test(f.textContent)).length,
         ads: document.querySelectorAll("[data-ad-slot]").length,
         ld: ld ? ld.author?.name + "|" + ld.headline.slice(0, 20) : null,
-        byline: /By\s+Sofia Andersson/.test(t), badByline: /Varun|Orangutany Team/.test(document.querySelector("article").innerText),
+        byline: /By\s+Puja Vaid/.test(t) && !!document.querySelector('article header a[href="/authors/puja-vaid"]'), badByline: /Varun|Orangutany Team/.test(document.querySelector("article").innerText),
         endLine: t.includes("Never eat a wild mushroom based on an app, a photo or an article."),
         newsAfterScan: nav.indexOf("News") === nav.indexOf("Scan Photo") + 1,
         missing: blocks, danger,
@@ -39,13 +39,13 @@ for (const [en, eng] of Object.entries({ chromium, webkit, firefox })) {
       ok(!dups.length, `${tag}: same photo used twice: ${dups.join("; ")}`);
     }
     ok(r.ovf <= 1, `${tag}: sideways scroll ${r.ovf}px`); ok(!r.broken.length, `${tag}: broken images ${r.broken}`); ok(r.cover === 0, `${tag}: ${r.cover} cropped photos`);
-    ok(r.uncredited === 0, `${tag}: ${r.uncredited} photos without credit`); ok(r.ads === 0, `${tag}: ad slot visible`); ok(r.ld === "Sofia Andersson|Death Caps Are Back:", `${tag}: NewsArticle schema ${r.ld}`);
+    ok(r.uncredited === 0, `${tag}: ${r.uncredited} photos without credit`); ok(r.ads === 0, `${tag}: ad slot visible`); ok(r.ld === "Puja Vaid|Death Caps Are Back:", `${tag}: NewsArticle schema ${r.ld}`);
     ok(r.byline && !r.badByline, `${tag}: byline`); ok(r.endLine, `${tag}: closing safety line`); ok(r.newsAfterScan, `${tag}: News tab not right after Scan Photo`);
     ok(!r.missing.length, `${tag}: missing blocks ${r.missing}`); ok(!r.danger.length, `${tag}: says safe/edible: ${r.danger}`); ok(!errs.length, `${tag}: page error ${errs[0]}`);
     if (SHOT && en === "webkit" && (w === 390 || w === 1280)) await p.screenshot({ path: `${SHOT}/news-${w}.png`, fullPage: true });
     await p.close();
   }
-  const p = await b.newPage(); await p.goto(BASE + "/news"); ok(await p.locator('a[href="/news/pasadena-death-cap-warning"]').count() === 1, `${en}: /news lists the article`); await p.close();
+  const p = await b.newPage(); await p.goto(BASE + "/news"); ok(await p.locator('a[href="/news/pasadena-death-cap-warning"]').count() === 1, `${en}: /news lists the article`); ok(/By Puja Vaid/.test(await p.innerText("body")), `${en}: /news card byline`); await p.close();
   await b.close();
 }
 console.log(fails.join("\n")); console.log(`${n - fails.length}/${n} pass`); process.exit(fails.length ? 1 : 0);

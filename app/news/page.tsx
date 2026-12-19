@@ -25,6 +25,7 @@ export default function NewsIndexPage() {
               <img src={n.image} alt={n.imageAlt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" loading="lazy" />
               <div>
                 <p className="text-xs uppercase tracking-wider text-primary">{n.region} · {n.dateLabel}</p>
+                <p className="mt-1 text-xs text-muted-foreground">By {n.author}</p>
                 <h2 className="mt-1 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground group-hover:text-primary sm:text-xl">{n.title}</h2>
                 <p className="mt-2 text-sm text-foreground/75">{n.dek}</p>
               </div>
