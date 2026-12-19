@@ -6,7 +6,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Authors - Mushroom Guide",
   description:
-    "Meet the writers behind the Orangutany mushroom guide. Foragers, scientists, and journalists who know their fungi.",
+    "Meet the writers behind the Orangutany mushroom guide. The people behind the Orangutany mushroom guide.",
   alternates: { canonical: "/authors" },
 };
 

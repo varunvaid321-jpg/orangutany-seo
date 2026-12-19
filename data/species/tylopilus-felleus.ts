@@ -157,7 +157,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "05-comparison.jpg",
-      alt: "Bitter Bolete stem showing dark brown net reticulation pattern",
+      alt: "Bitter Bolete stem detail",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Tylopilus_felleus_net.jpg",
       author: "phillymycobeth",

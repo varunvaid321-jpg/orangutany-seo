@@ -139,7 +139,7 @@ const species: SpeciesRecord = {
       alt: "Violet-toothed Polypore (Trichaptum biforme) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Trichaptum_biforme_63216.jpg",
-      author: "This image was created by user Paul Derbyshire (Twizzler) at Mushroom Observer, a source for mycological images.You can",
+      author: "Paul Derbyshire (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

@@ -129,6 +129,8 @@ const species: SpeciesRecord = {
       author: "George Chernilevsky",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+      view: "cap",
+      note: "Velvety, banded upper surface with a pale wavy margin. Flip one over: the underside is white with tiny pores, not gills.",
     },
     {
       filename: "02-log-cluster.jpg",
@@ -139,6 +141,8 @@ const species: SpeciesRecord = {
       author: "Norbert Nagel",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      view: "full",
+      note: "Thin, leathery fans in overlapping rosettes on dead hardwood, with bands of brown, grey, blue or rust.",
     },
     {
       filename: "03-close-up.jpg",
@@ -159,16 +163,8 @@ const species: SpeciesRecord = {
       author: "Odinn",
       license: "CC BY-SA 2.5 CA",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/ca",
-    },
-    {
-      filename: "05-bear-creek.jpg",
-      alt: "Turkey Tail bracket fungi with vivid color zones at Bear Creek",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Trametes_versicolor_Bear_Creek.jpg",
-      author: "Kimikel",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      view: "habitat",
+      note: "On dead hardwood stumps, logs and branches all year round; it is one of the most common fungi in Ontario.",
     },
   ],
 };

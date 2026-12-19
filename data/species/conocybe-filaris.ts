@@ -119,7 +119,7 @@ const species: SpeciesRecord = {
       alt: "Deadly Conocybe mushroom, field identification reference",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Conocybe_filaris_10151.jpg",
-      author: "This image was created by user Nathan Wilson (nathan) at Mushroom Observer, a source for mycological images.You can cont",
+      author: "Nathan Wilson (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

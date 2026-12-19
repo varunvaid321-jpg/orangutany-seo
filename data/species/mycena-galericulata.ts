@@ -136,7 +136,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "02-gills.jpg",
-      alt: "Underside of Mycena galericulata showing pinkish gills with visible cross-veins between them",
+      alt: "Common Bonnet cluster seen from above",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Rosabl%C3%A4ttrige_Helmling_Mycena_galericulata.jpg",
@@ -156,7 +156,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "05-cluster.jpg",
-      alt: "Close-up of Mycena galericulata gills showing the distinctive intervenation pattern with cross-veins",
+      alt: "Common Bonnet underside close-up showing gills",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Mycena_galericulata_(30446034657).jpg",

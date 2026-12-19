@@ -46,9 +46,9 @@ const articleJsonLd = {
   description:
     "From $85,000 white truffles to Tibetan cordyceps worth more than gold. The stories, crime, and economics behind the world's most expensive mushrooms.",
   author: {
-    "@type": "Person",
-    name: "Elena Marchetti",
-    url: "https://orangutany.com/authors/elena-marchetti",
+    "@type": "Organization",
+    name: "Orangutany Team",
+    url: "https://orangutany.com/authors/orangutany-team",
   },
   publisher: {
     "@type": "Organization",
@@ -105,10 +105,10 @@ export default function MostExpensiveMushroomsPage() {
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
             <Link
-              href="/authors/elena-marchetti"
+              href="/authors/orangutany-team"
               className="text-primary hover:underline"
             >
-              Elena Marchetti
+              Orangutany Team
             </Link>
           </p>
         </header>
@@ -134,8 +134,7 @@ export default function MostExpensiveMushroomsPage() {
             around 12,000 euros for it. The auction house took the rest.
           </p>
           <p>
-            I have been writing about food economies for a decade, and nothing
-            comes close to mushrooms. Not saffron, not vanilla, not even caviar.
+            Few foods command prices like mushrooms. Not saffron, not vanilla, not even caviar.
             The most expensive mushrooms in the world occupy a space where
             gastronomy collides with ecology, organized crime, and sheer human
             obsession. This is what that looks like.
@@ -591,9 +590,8 @@ export default function MostExpensiveMushroomsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
             <p>
-              I started reporting this piece thinking it would be about luxury
-              food. Rich people and their truffles. What I found was something
-              more complicated.
+              It is easy to think of these prices as a story about luxury food.
+              The reality is more complicated.
             </p>
             <p>
               In Piedmont, truffle hunters poison each other&apos;s dogs. In

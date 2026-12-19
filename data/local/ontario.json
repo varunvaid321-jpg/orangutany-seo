@@ -1,0 +1,1111 @@
+{
+ "meta": {
+  "source": "GBIF occurrence records (mostly iNaturalist observations)",
+  "dateRange": "2015–2026",
+  "retrieved": "2026-12-19",
+  "ontarioBoundary": "Records with state/province = Ontario, Canada",
+  "gtaBoundary": "Records inside a rectangle around the Greater Toronto Area: 43.35°N to 44.35°N, 78.75°W to 80.25°W",
+  "fruitingMethod": "Months holding at least 8% of a species' Ontario records"
+ },
+ "species": [
+  {
+   "slug": "agaricus-arvensis",
+   "gbifKey": 5243403,
+   "ontarioRecords": 19,
+   "gtaRecords": 1,
+   "fruiting": "June to October"
+  },
+  {
+   "slug": "agaricus-bisporus",
+   "gbifKey": 5243447,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "agaricus-campestris",
+   "gbifKey": 5243458,
+   "ontarioRecords": 25,
+   "gtaRecords": 7,
+   "fruiting": "May to October"
+  },
+  {
+   "slug": "agaricus-xanthodermus",
+   "gbifKey": 5243412,
+   "ontarioRecords": 5,
+   "gtaRecords": 0,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "agrocybe-pediades",
+   "gbifKey": 9050242,
+   "ontarioRecords": 28,
+   "gtaRecords": 4,
+   "fruiting": "June to October"
+  },
+  {
+   "slug": "agrocybe-praecox",
+   "gbifKey": 8997022,
+   "ontarioRecords": 45,
+   "gtaRecords": 18,
+   "fruiting": "May to June"
+  },
+  {
+   "slug": "amanita-caesarea",
+   "gbifKey": 5240269,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "amanita-citrina",
+   "gbifKey": 3328320,
+   "ontarioRecords": 13,
+   "gtaRecords": 1,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "amanita-fulva",
+   "gbifKey": 7765582,
+   "ontarioRecords": 93,
+   "gtaRecords": 0,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "amanita-gemmata",
+   "gbifKey": 5240292,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "amanita-jacksonii",
+   "gbifKey": 5452395,
+   "ontarioRecords": 72,
+   "gtaRecords": 0,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "amanita-muscaria",
+   "gbifKey": 8168319,
+   "ontarioRecords": 3672,
+   "gtaRecords": 291,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "amanita-novinupta",
+   "gbifKey": 5452054,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "amanita-pantherina",
+   "gbifKey": 8961574,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "amanita-phalloides",
+   "gbifKey": 5240325,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "amanita-rubescens",
+   "gbifKey": 7496350,
+   "ontarioRecords": 37,
+   "gtaRecords": 1,
+   "fruiting": "July to August"
+  },
+  {
+   "slug": "amanita-virosa",
+   "gbifKey": 5240323,
+   "ontarioRecords": 2,
+   "gtaRecords": 0,
+   "fruiting": "August"
+  },
+  {
+   "slug": "armillaria-mellea",
+   "gbifKey": 2536891,
+   "ontarioRecords": 159,
+   "gtaRecords": 11,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "artomyces-pyxidatus",
+   "gbifKey": 2550493,
+   "ontarioRecords": 1589,
+   "gtaRecords": 283,
+   "fruiting": "June to September"
+  },
+  {
+   "slug": "auricularia-auricula-judae",
+   "gbifKey": 5249271,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "bolbitius-titubans",
+   "gbifKey": 9127230,
+   "ontarioRecords": 32,
+   "gtaRecords": 6,
+   "fruiting": "May to October"
+  },
+  {
+   "slug": "boletus-edulis",
+   "gbifKey": 5954958,
+   "ontarioRecords": 175,
+   "gtaRecords": 8,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "boletus-pinophilus",
+   "gbifKey": 5954949,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "boletus-reticulatus",
+   "gbifKey": 5954691,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "calocybe-gambosa",
+   "gbifKey": 8936224,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "calvatia-gigantea",
+   "gbifKey": 2536058,
+   "ontarioRecords": 2270,
+   "gtaRecords": 810,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "cantharellus-cibarius",
+   "gbifKey": 5249504,
+   "ontarioRecords": 27,
+   "gtaRecords": 0,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "cantharellus-cinnabarinus",
+   "gbifKey": 5249599,
+   "ontarioRecords": 128,
+   "gtaRecords": 12,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "cantharellus-formosus",
+   "gbifKey": 5466954,
+   "ontarioRecords": 1,
+   "gtaRecords": 0,
+   "fruiting": "September"
+  },
+  {
+   "slug": "cantharellus-tubaeformis",
+   "gbifKey": 2554536,
+   "ontarioRecords": 131,
+   "gtaRecords": 1,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "cerioporus-squamosus",
+   "gbifKey": 2547092,
+   "ontarioRecords": 8380,
+   "gtaRecords": 2409,
+   "fruiting": "May to September"
+  },
+  {
+   "slug": "chlorociboria-aeruginascens",
+   "gbifKey": 8411734,
+   "ontarioRecords": 342,
+   "gtaRecords": 77,
+   "fruiting": "August to November"
+  },
+  {
+   "slug": "chlorophyllum-molybdites",
+   "gbifKey": 5243168,
+   "ontarioRecords": 4,
+   "gtaRecords": 0,
+   "fruiting": "June to September"
+  },
+  {
+   "slug": "chlorophyllum-rhacodes",
+   "gbifKey": 5955395,
+   "ontarioRecords": 61,
+   "gtaRecords": 23,
+   "fruiting": "September to November"
+  },
+  {
+   "slug": "clathrus-ruber",
+   "gbifKey": 5239476,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "clitocybe-dealbata",
+   "gbifKey": 2531052,
+   "ontarioRecords": 4,
+   "gtaRecords": 0,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "clitocybe-nebularis",
+   "gbifKey": 2531072,
+   "ontarioRecords": 2,
+   "gtaRecords": 1,
+   "fruiting": "October"
+  },
+  {
+   "slug": "clitocybe-nuda",
+   "gbifKey": 5242048,
+   "ontarioRecords": 45,
+   "gtaRecords": 1,
+   "fruiting": "September to November"
+  },
+  {
+   "slug": "conocybe-filaris",
+   "gbifKey": 2529789,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "coprinellus-micaceus",
+   "gbifKey": 2534578,
+   "ontarioRecords": 440,
+   "gtaRecords": 184,
+   "fruiting": "April to October"
+  },
+  {
+   "slug": "coprinopsis-atramentaria",
+   "gbifKey": 5242740,
+   "ontarioRecords": 170,
+   "gtaRecords": 33,
+   "fruiting": "May to October"
+  },
+  {
+   "slug": "coprinus-comatus",
+   "gbifKey": 7987658,
+   "ontarioRecords": 3297,
+   "gtaRecords": 735,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "coprinus-picaceus",
+   "gbifKey": 5242777,
+   "ontarioRecords": 4,
+   "gtaRecords": 0,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "cordyceps-militaris",
+   "gbifKey": 7567077,
+   "ontarioRecords": 8,
+   "gtaRecords": 0,
+   "fruiting": "May to September"
+  },
+  {
+   "slug": "cortinarius-orellanus",
+   "gbifKey": 2528684,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "cortinarius-rubellus",
+   "gbifKey": 2528663,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "cortinarius-vanduzerensis",
+   "gbifKey": 3349103,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "craterellus-cornucopioides",
+   "gbifKey": 2554662,
+   "ontarioRecords": 493,
+   "gtaRecords": 5,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "craterellus-tubaeformis",
+   "gbifKey": 2554536,
+   "ontarioRecords": 131,
+   "gtaRecords": 1,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "cyclocybe-aegerita",
+   "gbifKey": 7941167,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "daldinia-concentrica",
+   "gbifKey": 2576893,
+   "ontarioRecords": 6,
+   "gtaRecords": 1,
+   "fruiting": "March to September"
+  },
+  {
+   "slug": "entoloma-sinuatum",
+   "gbifKey": 2539308,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "fistulina-hepatica",
+   "gbifKey": 2531012,
+   "ontarioRecords": 3,
+   "gtaRecords": 0,
+   "fruiting": "August to September"
+  },
+  {
+   "slug": "flammulina-velutipes",
+   "gbifKey": 3341441,
+   "ontarioRecords": 563,
+   "gtaRecords": 135,
+   "fruiting": "September to December"
+  },
+  {
+   "slug": "fomes-fomentarius",
+   "gbifKey": 8068867,
+   "ontarioRecords": 1871,
+   "gtaRecords": 329,
+   "fruiting": "April to November"
+  },
+  {
+   "slug": "fomitopsis-betulina",
+   "gbifKey": 9819973,
+   "ontarioRecords": 2910,
+   "gtaRecords": 470,
+   "fruiting": "April to October"
+  },
+  {
+   "slug": "fomitopsis-mounceae",
+   "gbifKey": 10825597,
+   "ontarioRecords": 2579,
+   "gtaRecords": 209,
+   "fruiting": "April to October"
+  },
+  {
+   "slug": "galerina-marginata",
+   "gbifKey": 8118872,
+   "ontarioRecords": 373,
+   "gtaRecords": 65,
+   "fruiting": "October to November"
+  },
+  {
+   "slug": "ganoderma-applanatum",
+   "gbifKey": 2549834,
+   "ontarioRecords": 548,
+   "gtaRecords": 134,
+   "fruiting": "April to October"
+  },
+  {
+   "slug": "ganoderma-lucidum",
+   "gbifKey": 2549730,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "gliophorus-chromolimoneus",
+   "gbifKey": 2538851,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "grifola-frondosa",
+   "gbifKey": 2540800,
+   "ontarioRecords": 319,
+   "gtaRecords": 50,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "gymnopilus-junonius",
+   "gbifKey": 2533674,
+   "ontarioRecords": 4,
+   "gtaRecords": 0,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "gymnopilus-luteofolius",
+   "gbifKey": 3343100,
+   "ontarioRecords": 15,
+   "gtaRecords": 1,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "gymnopilus-viridans",
+   "gbifKey": 3343088,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "gyromitra-esculenta",
+   "gbifKey": 5258510,
+   "ontarioRecords": 245,
+   "gtaRecords": 1,
+   "fruiting": "April to June"
+  },
+  {
+   "slug": "hericium-coralloides",
+   "gbifKey": 5248532,
+   "ontarioRecords": 774,
+   "gtaRecords": 135,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "hericium-erinaceus",
+   "gbifKey": 5248508,
+   "ontarioRecords": 49,
+   "gtaRecords": 14,
+   "fruiting": "September to December"
+  },
+  {
+   "slug": "hydnellum-peckii",
+   "gbifKey": 2522210,
+   "ontarioRecords": 36,
+   "gtaRecords": 1,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "hydnum-repandum",
+   "gbifKey": 2554716,
+   "ontarioRecords": 17,
+   "gtaRecords": 0,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "hygrocybe-coccinea",
+   "gbifKey": 2538445,
+   "ontarioRecords": 127,
+   "gtaRecords": 6,
+   "fruiting": "June to October"
+  },
+  {
+   "slug": "hygrophoropsis-aurantiaca",
+   "gbifKey": 2525710,
+   "ontarioRecords": 145,
+   "gtaRecords": 6,
+   "fruiting": "August to November"
+  },
+  {
+   "slug": "hypholoma-fasciculare",
+   "gbifKey": 3293632,
+   "ontarioRecords": 11,
+   "gtaRecords": 0,
+   "fruiting": "September to November"
+  },
+  {
+   "slug": "hypholoma-lateritium",
+   "gbifKey": 2533424,
+   "ontarioRecords": 97,
+   "gtaRecords": 13,
+   "fruiting": "September to November"
+  },
+  {
+   "slug": "hypomyces-lactifluorum",
+   "gbifKey": 2561802,
+   "ontarioRecords": 1828,
+   "gtaRecords": 43,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "imleria-badia",
+   "gbifKey": 7832732,
+   "ontarioRecords": 21,
+   "gtaRecords": 0,
+   "fruiting": "June to September"
+  },
+  {
+   "slug": "inocybe-aeruginascens",
+   "gbifKey": 3331845,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "inocybe-erubescens",
+   "gbifKey": 10776858,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "inonotus-obliquus",
+   "gbifKey": 2521089,
+   "ontarioRecords": 878,
+   "gtaRecords": 26,
+   "fruiting": "April to October"
+  },
+  {
+   "slug": "kuehneromyces-mutabilis",
+   "gbifKey": 2533962,
+   "ontarioRecords": 2,
+   "gtaRecords": 0,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "laccaria-amethystina",
+   "gbifKey": 2530983,
+   "ontarioRecords": 96,
+   "gtaRecords": 3,
+   "fruiting": "June to October"
+  },
+  {
+   "slug": "laccaria-laccata",
+   "gbifKey": 2530926,
+   "ontarioRecords": 82,
+   "gtaRecords": 6,
+   "fruiting": "July to November"
+  },
+  {
+   "slug": "lactarius-deliciosus",
+   "gbifKey": 5248629,
+   "ontarioRecords": 32,
+   "gtaRecords": 2,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "lactarius-indigo",
+   "gbifKey": 7240044,
+   "ontarioRecords": 747,
+   "gtaRecords": 87,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "lactarius-torminosus",
+   "gbifKey": 8122710,
+   "ontarioRecords": 13,
+   "gtaRecords": 1,
+   "fruiting": "September"
+  },
+  {
+   "slug": "laetiporus-sulphureus",
+   "gbifKey": 9072021,
+   "ontarioRecords": 2056,
+   "gtaRecords": 402,
+   "fruiting": "June to October"
+  },
+  {
+   "slug": "leccinum-aurantiacum",
+   "gbifKey": 2524513,
+   "ontarioRecords": 70,
+   "gtaRecords": 5,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "leccinum-scabrum",
+   "gbifKey": 9141390,
+   "ontarioRecords": 43,
+   "gtaRecords": 1,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "lentinula-edodes",
+   "gbifKey": 2537743,
+   "ontarioRecords": 4,
+   "gtaRecords": 0,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "lepiota-brunneoincarnata",
+   "gbifKey": 2535390,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "lepiota-cristata",
+   "gbifKey": 2535471,
+   "ontarioRecords": 103,
+   "gtaRecords": 24,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "lepista-saeva",
+   "gbifKey": 5242070,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "leucocoprinus-birnbaumii",
+   "gbifKey": 2535598,
+   "ontarioRecords": 128,
+   "gtaRecords": 41,
+   "fruiting": "June to September"
+  },
+  {
+   "slug": "lycoperdon-perlatum",
+   "gbifKey": 5243258,
+   "ontarioRecords": 844,
+   "gtaRecords": 87,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "lycoperdon-pyriforme",
+   "gbifKey": 10852503,
+   "ontarioRecords": 1879,
+   "gtaRecords": 283,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "macrolepiota-dolichaula",
+   "gbifKey": 2536755,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "macrolepiota-procera",
+   "gbifKey": 8914748,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "marasmius-oreades",
+   "gbifKey": 2537250,
+   "ontarioRecords": 84,
+   "gtaRecords": 14,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "morchella-elata",
+   "gbifKey": 2594626,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "morchella-esculenta",
+   "gbifKey": 2594602,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "mutinus-caninus",
+   "gbifKey": 5239473,
+   "ontarioRecords": 1,
+   "gtaRecords": 0,
+   "fruiting": "September"
+  },
+  {
+   "slug": "mycena-galericulata",
+   "gbifKey": 2526880,
+   "ontarioRecords": 53,
+   "gtaRecords": 8,
+   "fruiting": "June to October"
+  },
+  {
+   "slug": "mycena-haematopus",
+   "gbifKey": 2526942,
+   "ontarioRecords": 434,
+   "gtaRecords": 84,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "omphalotus-olearius",
+   "gbifKey": 2538088,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "ophiocordyceps-sinensis",
+   "gbifKey": 2560562,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "panaeolus-cyanescens",
+   "gbifKey": 2526769,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "paxillus-involutus",
+   "gbifKey": 5240002,
+   "ontarioRecords": 89,
+   "gtaRecords": 9,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "phallus-hadriani",
+   "gbifKey": 2524103,
+   "ontarioRecords": 23,
+   "gtaRecords": 7,
+   "fruiting": "July to November"
+  },
+  {
+   "slug": "phallus-impudicus",
+   "gbifKey": 3314876,
+   "ontarioRecords": 32,
+   "gtaRecords": 7,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "phlebia-tremellosa",
+   "gbifKey": 2544300,
+   "ontarioRecords": 1017,
+   "gtaRecords": 268,
+   "fruiting": "September to November"
+  },
+  {
+   "slug": "phyllotopsis-nidulans",
+   "gbifKey": 2531625,
+   "ontarioRecords": 711,
+   "gtaRecords": 130,
+   "fruiting": "April to December"
+  },
+  {
+   "slug": "pisolithus-arhizus",
+   "gbifKey": 2525455,
+   "ontarioRecords": 1,
+   "gtaRecords": 0,
+   "fruiting": "August"
+  },
+  {
+   "slug": "pleurotus-ostreatus",
+   "gbifKey": 2526530,
+   "ontarioRecords": 159,
+   "gtaRecords": 34,
+   "fruiting": "September to December"
+  },
+  {
+   "slug": "pleurotus-pulmonarius",
+   "gbifKey": 2526548,
+   "ontarioRecords": 184,
+   "gtaRecords": 47,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "pluteus-salicinus",
+   "gbifKey": 5241274,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "podostroma-cornu-damae",
+   "gbifKey": 9698565,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psathyrella-candolleana",
+   "gbifKey": 12008655,
+   "ontarioRecords": 209,
+   "gtaRecords": 47,
+   "fruiting": "June to August"
+  },
+  {
+   "slug": "psilocybe-allenii",
+   "gbifKey": 8351552,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-azurescens",
+   "gbifKey": 5242469,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-caerulescens",
+   "gbifKey": 5242497,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-cubensis",
+   "gbifKey": 5242510,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-cyanescens",
+   "gbifKey": 5242465,
+   "ontarioRecords": 1,
+   "gtaRecords": 0,
+   "fruiting": "October"
+  },
+  {
+   "slug": "psilocybe-mexicana",
+   "gbifKey": 5242538,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-semilanceata",
+   "gbifKey": 5242507,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-stuntzii",
+   "gbifKey": 5242543,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "psilocybe-tampanensis",
+   "gbifKey": 5242500,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "ramaria-botrytis",
+   "gbifKey": 7486196,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "rubroboletus-satanas",
+   "gbifKey": 7722553,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "russula-brevipes",
+   "gbifKey": 7240188,
+   "ontarioRecords": 160,
+   "gtaRecords": 4,
+   "fruiting": "August to October"
+  },
+  {
+   "slug": "russula-cyanoxantha",
+   "gbifKey": 2551542,
+   "ontarioRecords": 135,
+   "gtaRecords": 1,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "russula-emetica",
+   "gbifKey": 2551213,
+   "ontarioRecords": 18,
+   "gtaRecords": 1,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "russula-virescens",
+   "gbifKey": 2551423,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "sarcomyxa-serotina",
+   "gbifKey": 11011338,
+   "ontarioRecords": 800,
+   "gtaRecords": 130,
+   "fruiting": "October to November"
+  },
+  {
+   "slug": "schizophyllum-commune",
+   "gbifKey": 5241128,
+   "ontarioRecords": 1341,
+   "gtaRecords": 359,
+   "fruiting": "April to November"
+  },
+  {
+   "slug": "scleroderma-citrinum",
+   "gbifKey": 5239982,
+   "ontarioRecords": 352,
+   "gtaRecords": 44,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "sparassis-crispa",
+   "gbifKey": 2550247,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "stereum-hirsutum",
+   "gbifKey": 2553128,
+   "ontarioRecords": 12,
+   "gtaRecords": 0,
+   "fruiting": "March to November"
+  },
+  {
+   "slug": "stropharia-rugosoannulata",
+   "gbifKey": 2533347,
+   "ontarioRecords": 19,
+   "gtaRecords": 4,
+   "fruiting": "May to October"
+  },
+  {
+   "slug": "suillus-granulatus",
+   "gbifKey": 8146046,
+   "ontarioRecords": 39,
+   "gtaRecords": 5,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "suillus-luteus",
+   "gbifKey": 7777157,
+   "ontarioRecords": 64,
+   "gtaRecords": 8,
+   "fruiting": "September to November"
+  },
+  {
+   "slug": "trametes-gibbosa",
+   "gbifKey": 9208081,
+   "ontarioRecords": 1212,
+   "gtaRecords": 335,
+   "fruiting": "April to November"
+  },
+  {
+   "slug": "trametes-versicolor",
+   "gbifKey": 2548311,
+   "ontarioRecords": 8052,
+   "gtaRecords": 2564,
+   "fruiting": "April to November"
+  },
+  {
+   "slug": "tremella-fuciformis",
+   "gbifKey": 5237434,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "tremella-mesenterica",
+   "gbifKey": 11945016,
+   "ontarioRecords": 254,
+   "gtaRecords": 27,
+   "fruiting": "April to December"
+  },
+  {
+   "slug": "trichaptum-biforme",
+   "gbifKey": 5247228,
+   "ontarioRecords": 717,
+   "gtaRecords": 150,
+   "fruiting": "August to November"
+  },
+  {
+   "slug": "tricholoma-equestre",
+   "gbifKey": 3324883,
+   "ontarioRecords": 57,
+   "gtaRecords": 1,
+   "fruiting": "September to October"
+  },
+  {
+   "slug": "tricholoma-matsutake",
+   "gbifKey": 5241820,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "tuber-aestivum",
+   "gbifKey": 7364443,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "tuber-borchii",
+   "gbifKey": 5258463,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "tuber-magnatum",
+   "gbifKey": 5258456,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "tuber-melanosporum",
+   "gbifKey": 5258468,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "tylopilus-felleus",
+   "gbifKey": 2524910,
+   "ontarioRecords": 176,
+   "gtaRecords": 7,
+   "fruiting": "July to October"
+  },
+  {
+   "slug": "verpa-bohemica",
+   "gbifKey": 5259057,
+   "ontarioRecords": 32,
+   "gtaRecords": 0,
+   "fruiting": "April to May"
+  },
+  {
+   "slug": "volvariella-volvacea",
+   "gbifKey": 5241445,
+   "ontarioRecords": 0,
+   "gtaRecords": 0,
+   "fruiting": null
+  },
+  {
+   "slug": "xerocomellus-chrysenteron",
+   "gbifKey": 2519413,
+   "ontarioRecords": 22,
+   "gtaRecords": 0,
+   "fruiting": "July to September"
+  },
+  {
+   "slug": "xeromphalina-campanella",
+   "gbifKey": 2527302,
+   "ontarioRecords": 115,
+   "gtaRecords": 4,
+   "fruiting": "May to October"
+  },
+  {
+   "slug": "xylaria-polymorpha",
+   "gbifKey": 8956209,
+   "ontarioRecords": 845,
+   "gtaRecords": 273,
+   "fruiting": "May to September"
+  }
+ ]
+}

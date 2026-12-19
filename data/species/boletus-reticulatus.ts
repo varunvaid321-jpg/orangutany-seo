@@ -105,7 +105,7 @@ const species: SpeciesRecord = {
       alt: "Summer Cep (Boletus reticulatus) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2012-08-26_Boletus_reticulatus_Schaeff_254757.jpg",
-      author: "This image was created by user Gerhard Koller (Gerhard) at Mushroom Observer, a source for mycological images.You can co",
+      author: "Gerhard Koller (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

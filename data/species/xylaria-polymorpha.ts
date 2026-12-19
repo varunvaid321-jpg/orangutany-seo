@@ -133,16 +133,6 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     },
     {
-      filename: "02-group.jpg",
-      alt: "Immature bluish-white Xylaria polymorpha specimens with rounded tops emerging from decaying wood",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Xylaria_polymorpha_2013-09-16.jpg",
-      author: "Holger Krisp",
-      license: "CC BY 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/3.0",
-    },
-    {
       filename: "03-immature.jpg",
       alt: "Young Xylaria polymorpha specimens in pale green immature stage with powdery conidia coating growing from wood",
       source: "Wikimedia Commons",
@@ -154,7 +144,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "04-cross-section.jpg",
-      alt: "Single mature Xylaria polymorpha fruiting body showing dark club-shaped form on autumn leaves",
+      alt: "Dead Man's Fingers, whole black fruiting body",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Xylaria_polymorpha_103137775.jpg",
@@ -171,6 +161,15 @@ const species: SpeciesRecord = {
       author: "Holger Krisp",
       license: "CC BY 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by/3.0",
+    },
+    {
+      filename: "inat-44594153.jpg",
+      alt: "Dead Man's Fingers in the field",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/44594153",
+      author: "aarongunnar",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
   ],
 };

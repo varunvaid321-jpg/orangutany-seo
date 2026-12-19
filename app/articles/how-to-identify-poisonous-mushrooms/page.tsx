@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import type { SpeciesRecord } from "@/lib/types";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -47,20 +49,29 @@ function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption
 }
 
 function ComparisonImages({ left, right }: {
-  left: { src: string; alt: string; label: string };
-  right: { src: string; alt: string; label: string };
+  left: { src: string; alt: string; label: string; edibility: SpeciesRecord["edibility"] };
+  right: { src: string; alt: string; label: string; edibility: SpeciesRecord["edibility"] };
 }) {
   return (
-    <div className="my-6 grid grid-cols-2 gap-3">
+    <>
+    <ComparisonDisclaimer className="mt-6" />
+    <div className="mb-6 grid grid-cols-2 gap-3">
       <figure>
-        <img src={left.src} alt={left.alt} className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+        <div className="relative">
+          <img src={left.src} alt={left.alt} className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+          <SafetyMark edibility={left.edibility} />
+        </div>
         <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">{left.label}</figcaption>
       </figure>
       <figure>
-        <img src={right.src} alt={right.alt} className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+        <div className="relative">
+          <img src={right.src} alt={right.alt} className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+          <SafetyMark edibility={right.edibility} />
+        </div>
         <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">{right.label}</figcaption>
       </figure>
     </div>
+    </>
   );
 }
 
@@ -111,11 +122,13 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               src: "/images/species/amanita-phalloides/01-cap-top.jpg",
               alt: "Death Cap mushroom (Amanita phalloides) showing olive-green cap from above",
               label: "Death Cap (deadly)",
+              edibility: "deadly",
             }}
             right={{
-              src: "/images/species/amanita-phalloides/lookalike-volvacea.jpg",
+              src: "/images/species/volvariella-volvacea/03-field.jpg",
               alt: "Paddy Straw Mushroom (Volvariella volvacea) — a popular edible in Southeast Asia that looks dangerously similar to the Death Cap",
               label: "Paddy Straw Mushroom (edible)",
+              edibility: "edible",
             }}
           />
           <p className="text-xs text-center text-muted-foreground -mt-4 mb-4">
@@ -419,11 +432,13 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
                     src: "/images/species/amanita-phalloides/03-young.jpg",
                     alt: "Young Death Cap mushroom — can look like a common button mushroom to untrained eyes",
                     label: "Young Death Cap (deadly)",
+              edibility: "deadly",
                   }}
                   right={{
-                    src: "/images/species/amanita-phalloides/lookalike-campestris.jpg",
+                    src: "/images/species/agaricus-campestris/01-field.jpg",
                     alt: "Field Mushroom (Agaricus campestris) — common edible species that can be confused with Death Cap",
                     label: "Field Mushroom (edible)",
+              edibility: "edible",
                   }}
                 />
               </div>

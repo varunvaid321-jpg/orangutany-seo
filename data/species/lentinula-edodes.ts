@@ -118,24 +118,6 @@ const species: SpeciesRecord = {
       license: "CC BY 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by/3.0",
     },
-    {
-      filename: "02-field.jpg",
-      alt: "Shiitake (Lentinula edodes) fruiting on a log showing cap and gill detail",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/66490108",
-      author: "Keeper Trout",
-      license: "CC BY-NC 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0",
-    },
-    {
-      filename: "03-field.jpg",
-      alt: "Shiitake (Lentinula edodes) single specimen fruiting on a mossy log in forest",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/199777226",
-      author: "Joseph Pallante",
-      license: "CC BY-NC 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0",
-    },
   ],
 };
 

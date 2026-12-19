@@ -33,7 +33,7 @@ Soil was pretty damp from all the rain we got this week. Is this a yellow morel 
   {
     id: 2,
     platform: "Reddit r/foraging",
-    image: "/images/species/pleurotus-ostreatus/02-on-tree.jpg",
+    image: "/images/species/pleurotus-ostreatus/04-caps-detail.jpg",
     imageAlt: "Oyster mushrooms growing on a tree",
     title: "These keep popping up on the same dead tree in my yard every fall — oysters right?",
     body: `Third year in a row this tree pumps these out. They grow in a shelf pattern, white-ish gills running down a stubby stem. Smells kinda like anise?
@@ -69,7 +69,7 @@ Are the white spots always there or do they wash off in rain? We saw a couple th
   {
     id: 5,
     platform: "Reddit r/foraging",
-    image: "/images/species/laetiporus-sulphureus/02-tree-trunk.jpg",
+    image: "/images/species/laetiporus-sulphureus/05-vibrant.jpg",
     imageAlt: "Chicken of the woods on a tree trunk",
     title: "Is this chicken of the woods? Found on a big oak in the park near my house",
     body: `Walking the dog and saw this bright orange thing on a tree. Looks like what people call chicken of the woods? The edges are yellow and the whole thing is kinda rubbery and firm.
@@ -123,7 +123,7 @@ If you want a second opinion there's this thing called orangutany — you upload
   {
     id: 10,
     platform: "Reddit r/foraging",
-    image: "/images/species/hericium-erinaceus/02-on-tree.jpg",
+    image: "/images/species/hericium-erinaceus/03-close-up.jpg",
     imageAlt: "Lion's mane mushroom growing on tree",
     title: "This white fuzzy thing is growing on a log in the woods near my house — lion's mane?",
     body: `Found this on a fallen hardwood log. It's like a single white blob with long dangling spines. About the size of my fist. Doesn't have branches which I think rules out some similar species?

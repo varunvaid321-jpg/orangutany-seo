@@ -1,9 +1,15 @@
 import { notFound } from "next/navigation";
+import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
+import { existsSync } from "fs";
+import path from "path";
 import { Metadata } from "next";
 import { allSpecies, getSpeciesBySlug } from "@/data/species";
 import { ImageGallery } from "@/components/species/image-gallery";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { DistributionMapSection } from "@/components/species/distribution-map";
+import { FieldViews } from "@/components/species/field-views";
+import { ScanLink } from "@/components/species/scan-link";
+import { MarkedPhoto, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getAuthor } from "@/lib/authors";
 import Link from "next/link";
 import { getCardImage } from "@/lib/card-image";
@@ -64,9 +70,13 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
 
   return (
     <article className="mx-auto max-w-5xl px-6 py-6">
-      {/* Header */}
+      {/* Header: names first, then safety status and actions */}
       <div className="mb-4">
-        <div className="mb-2 flex flex-wrap items-center gap-3">
+        <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+          {species.commonName}
+        </h1>
+        <p className="text-base italic text-muted-foreground">{species.scientificName}</p>
+        <div className="mt-3 flex flex-wrap items-center gap-3">
           <EdibilityBadge edibility={species.edibility} psychoactive={species.psychoactive} />
           {species.edibility !== "edible" && (
             <span className="text-xs text-muted-foreground">
@@ -77,14 +87,18 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             </span>
           )}
         </div>
-        <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
-          {species.commonName}
-        </h1>
-        <p className="text-base italic text-muted-foreground">{species.scientificName}</p>
         <p className="mt-1 text-xs text-muted-foreground">
           By {getAuthor(species.slug)} &middot;{" "}
           <a href="https://orangutany.com" className="text-primary hover:underline">Orangutany</a>
         </p>
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          {species.lookAlikes.length > 0 && (
+            <a href="#look-alikes" className="inline-flex min-h-[44px] items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-foreground hover:border-primary">
+              Compare {species.lookAlikes.length} look-alike{species.lookAlikes.length > 1 ? "s" : ""}
+            </a>
+          )}
+          <ScanLink campaign={species.slug} compact />
+        </div>
       </div>
 
       {/* Two-column layout on desktop */}
@@ -93,6 +107,9 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
         <div className="space-y-8">
           {/* Gallery */}
           <ImageGallery images={species.images} slug={species.slug} />
+
+          {/* Verified field views with notes and credits */}
+          <FieldViews images={species.images} slug={species.slug} />
 
           {/* The Story: fun intro */}
           <section>
@@ -195,27 +212,35 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
 
           {/* Look-alikes */}
           {species.lookAlikes.length > 0 && (
-            <section>
+            <section id="look-alikes" className="scroll-mt-24">
               <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
                 Mushrooms That Look Like {titleName(species.commonName)}
               </h2>
+              <ComparisonDisclaimer />
               <div className="space-y-3">
                 {species.lookAlikes.map((la) => {
                   const linkedSpecies = la.slug ? getSpeciesBySlug(la.slug) : undefined;
                   const laImage = linkedSpecies && linkedSpecies.images.length > 0
                     ? `/images/species/${la.slug}/${linkedSpecies.images[0].filename}`
-                    : la.image ? `${imgBase}/${la.image}` : undefined;
+                    : la.image && existsSync(path.join(process.cwd(), "public", imgBase, la.image)) ? `${imgBase}/${la.image}` : undefined;
                   return (
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
                     <div className="flex flex-col sm:flex-row gap-0">
-                      {laImage && (
-                        <img
-                          src={laImage}
-                          alt={la.name}
-                          className="h-40 w-full object-contain bg-[#1a1a1a] sm:h-auto sm:w-36 flex-shrink-0"
-                          loading="lazy"
-                        />
-                      )}
+                      <div className="grid grid-cols-2 sm:w-72 flex-shrink-0">
+                        <figure className="m-0">
+                          <MarkedPhoto
+                            src={species.images[0] ? `${imgBase}/${species.images[0].filename}` : undefined}
+                            alt={species.commonName}
+                            edibility={species.edibility}
+                            className="aspect-square"
+                          />
+                          <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">{titleName(species.commonName)}</figcaption>
+                        </figure>
+                        <figure className="m-0">
+                          <MarkedPhoto src={laImage} alt={la.name} edibility={linkedSpecies?.edibility} className="aspect-square" />
+                          <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
+                        </figure>
+                      </div>
                       <div className="flex flex-col justify-center p-3">
                         {la.slug && linkedSpecies ? (
                           <Link href={`/mushrooms/${la.slug}`} className="text-sm font-semibold text-primary hover:underline">
@@ -266,19 +291,8 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             </p>
           </section>
 
-          {/* Soft Orangutany mention: helpful nudge to the identifier app */}
-          <section className="rounded-xl border border-border bg-card p-4 text-center">
-            <p className="text-sm text-foreground/70">
-              Found something that looks like this in the wild? Don&apos;t guess —{" "}
-              <a
-                href={`https://orangutany.com/?utm_source=guide&utm_medium=species_cta&utm_campaign=${species.slug}`}
-                className="font-semibold text-primary hover:underline"
-              >
-                identify it from a photo with Orangutany
-              </a>{" "}
-              and check it against look-alikes before you touch it.
-            </p>
-          </section>
+          {/* Scan entry point: possible matches only, never an eating decision */}
+          <TryAndUpgrade campaign={species.slug} />
 
           {/* Related Species */}
           {(() => {

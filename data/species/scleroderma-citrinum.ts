@@ -105,7 +105,7 @@ const species: SpeciesRecord = {
       alt: "Common Earthball (Scleroderma citrinum) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2009-09-03_Scleroderma_citrinum_Pers_55647.jpg",
-      author: "This image was created by user Herbert Baker (Herbert Baker) at Mushroom Observer, a source for mycological images.You c",
+      author: "Herbert Baker (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

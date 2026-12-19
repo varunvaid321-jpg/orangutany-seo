@@ -20,8 +20,8 @@ const jsonLd = {
   description:
     "Psilocybin clinical trials, brain effects, microdosing evidence, and real risks. A science-based look at what we know about psychoactive mushrooms.",
   author: {
-    "@type": "Person",
-    name: "Mei Lin Chen",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -51,8 +51,8 @@ export default function PsychoactiveMushroomsSciencePage() {
           </h1>
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
-            <Link href="/authors/mei-lin-chen" className="text-primary hover:underline">
-              Mei Lin Chen
+            <Link href="/authors/orangutany-team" className="text-primary hover:underline">
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany
           </p>

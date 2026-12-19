@@ -110,7 +110,7 @@ const species: SpeciesRecord = {
       alt: "Button Mushroom (Agaricus bisporus) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2011-06-25_Agaricus_bisporus_3_70149.jpg",
-      author: "This image was created by user I. G. Safonov (IGSafonov) at Mushroom Observer, a source for mycological images.You can c",
+      author: "I. G. Safonov (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
@@ -134,7 +134,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "05-field.jpg",
-      alt: "Button Mushroom (Agaricus bisporus) wild specimen",
+      alt: "Cultivated button mushrooms (Agaricus bisporus)",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Agaricus_bisporus_Zuchtchampignon2.jpg",
       author: "böhringer friedrich",

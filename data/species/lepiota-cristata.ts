@@ -127,7 +127,7 @@ const species: SpeciesRecord = {
       alt: "Stinking Dapperling (Lepiota cristata) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2011-12-01_Lepiota_cristata_(Bolton)_P._Kumm_186612.jpg",
-      author: "This image was created by user Copyright ©2011 the tnihekr at Mushroom Observer, a source for mycological images.You can",
+      author: "Copyright ©2011 the tnihekr (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

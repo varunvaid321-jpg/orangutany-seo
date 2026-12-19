@@ -109,7 +109,7 @@ const species: SpeciesRecord = {
       alt: "Scarlet Waxcap growing in natural habitat",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2010-10-02_Hygrocybe_coccinea_ecology_55652.jpg",
-      author: "This image was created by user amadej trnkoczy (amadej) at Mushroom Observer, a source for mycological images.You can co",
+      author: "amadej trnkoczy (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

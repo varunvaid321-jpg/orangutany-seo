@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const title = "Mushroom Foraging by Season: What to Find Each Month";
+const title = "Mushroom Hunting Season: When to Find Morels, Chanterelles and Porcini";
 const description =
-  "A month-by-month guide to mushroom foraging in the Northern Hemisphere. Learn when morels, chanterelles, porcini, and other species fruit, and where to find them.";
+  "Morels: April to June. Chanterelles: July to September. Porcini: August to October. A month-by-month guide to mushroom hunting season in North America and Europe, and where to look.";
 const url = "/guides/mushroom-foraging-by-season";
 
 export const metadata: Metadata = {
@@ -80,6 +80,29 @@ export default function MushroomForagingBySeasonPage() {
             <p className="mt-4 text-sm text-muted-foreground">
               By Priya Sharma &middot; March 2026
             </p>
+            <div className="mt-6 overflow-x-auto rounded-lg border border-border">
+              <table className="w-full text-left text-sm">
+                <caption className="sr-only">Typical fruiting seasons in temperate North America and Europe</caption>
+                <thead className="bg-card text-muted-foreground">
+                  <tr><th className="p-2">Mushroom</th><th className="p-2">Typical season</th></tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["Morels", "/mushrooms/morchella-esculenta", "April to June"],
+                    ["Chicken of the woods", "/mushrooms/laetiporus-sulphureus", "June to October"],
+                    ["Chanterelles", "/mushrooms/cantharellus-cibarius", "July to September"],
+                    ["Porcini", "/mushrooms/boletus-edulis", "August to October"],
+                    ["Hen of the woods", "/mushrooms/grifola-frondosa", "September to November"],
+                  ].map(([n, h, m]) => (
+                    <tr key={n} className="border-t border-border">
+                      <td className="p-2"><Link href={h} className="text-primary hover:underline">{n}</Link></td>
+                      <td className="p-2">{m}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="p-2 text-xs text-muted-foreground">Dates shift by a few weeks with latitude, elevation and the weather each year.</p>
+            </div>
           </header>
 
           <figure className="my-8">
@@ -611,9 +634,8 @@ export default function MushroomForagingBySeasonPage() {
                   <strong className="text-foreground">Keep a journal.</strong>{" "}
                   Same species, same spot, similar dates,year after
                   year. After two or three seasons your journal becomes a
-                  calendar that tells you exactly when to check each location. I
-                  use a notes app with GPS pins but a notebook works just as
-                  well.
+                  calendar that tells you exactly when to check each location. A
+                  notes app with GPS pins works, and so does a notebook.
                 </li>
                 <li>
                   <strong className="text-foreground">

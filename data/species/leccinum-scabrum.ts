@@ -112,7 +112,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "02-habitat.jpg",
-      alt: "Brown Birch Bolete growing in natural habitat",
+      alt: "Picked Brown Birch Boletes arranged on boards",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Birch_boletes_on_wood_table.JPG",
       author: "Anonimski",
@@ -142,7 +142,7 @@ const species: SpeciesRecord = {
       alt: "Brown Birch Bolete (Leccinum scabrum) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2007-10-13_Leccinum_scabrum_(Bull.)_Gray_12300_crop.jpg",
-      author: "This image was created by user vesna maric (kalipso) at Mushroom Observer, a source for mycological images.You can conta",
+      author: "vesna maric (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

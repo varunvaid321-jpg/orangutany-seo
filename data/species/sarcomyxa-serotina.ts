@@ -103,7 +103,7 @@ const species: SpeciesRecord = {
       alt: "Late Oyster (Sarcomyxa serotina) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2012-10-16_Sarcomyxa_serotina_(Pers.)_P._Karst_272414.jpg",
-      author: "This image was created by user Dave W (Dave W) at Mushroom Observer, a source for mycological images.You can contact thi",
+      author: "Dave W (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

@@ -146,7 +146,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "03-pores-view.jpg",
-      alt: "Porcini mushroom showing white pore surface underneath the cap",
+      alt: "Two upright Porcini in the field",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:King_Bolete_(Boletus_edulis)_(33540493432).jpg",

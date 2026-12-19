@@ -1,8 +1,10 @@
 import { notFound } from "next/navigation";
+import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
+import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getCardImage } from "@/lib/card-image";
 import type { SpeciesRecord } from "@/lib/types";
 
@@ -39,14 +41,17 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
       href={`/mushrooms/${s.slug}`}
       className="group overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/50"
     >
-      {img && (
-        <img
-          src={img.src}
-          alt={img.alt}
-          className="aspect-[3/2] w-full object-cover object-center transition group-hover:scale-105"
-          loading="eager"
-        />
-      )}
+      <div className="relative">
+        {img && (
+          <img
+            src={img.src}
+            alt={img.alt}
+            className="aspect-[3/2] w-full object-cover object-center transition group-hover:scale-105"
+            loading="eager"
+          />
+        )}
+        <SafetyMark edibility={s.edibility} />
+      </div>
       <div className="p-4">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
           {s.commonName}
@@ -126,7 +131,8 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         </div>
       )}
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+      <ComparisonDisclaimer className="mt-6" />
+      <div className="grid gap-4 sm:grid-cols-2">
         <SpeciesCard s={a} />
         <SpeciesCard s={b} />
       </div>
@@ -215,6 +221,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           </Link>
         </div>
       </section>
+      <TryAndUpgrade campaign={`compare-${slug}`} />
     </article>
   );
 }

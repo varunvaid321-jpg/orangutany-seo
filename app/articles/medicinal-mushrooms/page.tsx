@@ -88,21 +88,14 @@ export default function MedicinalMushroomsPage() {
           {/* --- Opening: The Supplement Expo --- */}
           <section>
             <p>
-              Last January I spent three days at SupplySide West in Las Vegas,
-              wandering the convention floor with a press badge and a growing
-              sense of fatigue. Every third booth was selling a mushroom product.
+              Walk through any supplement aisle or trade show and every third
+              product seems to be a mushroom.
               <Link href="/mushrooms/hericium-erinaceus" className="text-primary underline hover:text-primary/80 transition">Lion&apos;s mane</Link> gummies for &ldquo;brain power.&rdquo; <Link href="/mushrooms/ganoderma-lucidum" className="text-primary underline hover:text-primary/80 transition">Reishi</Link>
-              tinctures for &ldquo;immune optimization.&rdquo; <Link href="/mushrooms/inonotus-obliquus" className="text-primary underline hover:text-primary/80 transition">Chaga</Link> coffee that
-              would, according to its label, &ldquo;support cellular health.&rdquo;
-              A <Link href="/mushrooms/ophiocordyceps-sinensis" className="text-primary underline hover:text-primary/80 transition">cordyceps</Link> energy shot promised to &ldquo;unlock peak athletic
-              performance.&rdquo; One company had a banner that literally read
-              &ldquo;Nature&apos;s Pharmacy.&rdquo;
-            </p>
-            <p>
-              None of these claims had citations. None of the booth reps could
-              name a specific study when I asked. One guy handed me a pamphlet
-              referencing &ldquo;thousands of years of traditional use,&rdquo;
-              which is a real thing but is not the same as clinical evidence.
+              tinctures for &ldquo;immune optimization.&rdquo; <Link href="/mushrooms/inonotus-obliquus" className="text-primary underline hover:text-primary/80 transition">Chaga</Link> coffee to
+              &ldquo;support cellular health.&rdquo; A <Link href="/mushrooms/ophiocordyceps-sinensis" className="text-primary underline hover:text-primary/80 transition">cordyceps</Link> shot to
+              &ldquo;unlock peak athletic performance.&rdquo; Most of these labels
+              cite no study at all, and &ldquo;thousands of years of traditional
+              use&rdquo; is a real thing but is not the same as clinical evidence.
             </p>
             <p>
               Here is the frustrating part: there is real science behind some
@@ -115,7 +108,7 @@ export default function MedicinalMushroomsPage() {
               not.
             </p>
             <p>
-              I am here to separate signal from noise. Species by species, study
+              This guide separates signal from noise. Species by species, study
               by study. What does the research actually show, and where are the
               gaps that the supplement industry would rather you not think about?
             </p>
@@ -445,33 +438,6 @@ export default function MedicinalMushroomsPage() {
                 beta-glucan content. They do not have to disclose extraction
                 methods. The consumer is largely on their own, which is exactly
                 how the industry likes it.
-              </p>
-            </div>
-          </section>
-
-          {/* --- What I Actually Take --- */}
-          <section>
-            <h2 className="text-xl font-bold text-foreground">
-              What I Actually Take
-            </h2>
-            <div className="mt-4 space-y-3">
-              <p>
-                I get asked this constantly, so here it is. I take one
-                supplement: a lion&apos;s mane extract made from fruiting bodies,
-                dual extracted (hot water and alcohol), from a company that
-                publishes third-party beta-glucan testing on every batch. I
-                take it daily. I have been doing this for about two years. I
-                notice... maybe something? Slightly better focus on writing days.
-                It could absolutely be placebo. I am okay with that. The safety
-                profile is good, the cost is reasonable, and the preclinical
-                evidence is strong enough that I consider it a worthwhile bet.
-              </p>
-              <p>
-                Beyond that, I cook with fresh <Link href="/mushrooms/lentinula-edodes" className="text-primary underline hover:text-primary/80 transition">shiitake</Link> mushrooms several times
-                a week. That is it. I do not take reishi, chaga, or cordyceps
-                supplements. The evidence does not justify the cost for me
-                personally. If the research changes, I will change my mind.
-                That is how this is supposed to work.
               </p>
             </div>
           </section>

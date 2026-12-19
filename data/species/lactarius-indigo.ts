@@ -123,16 +123,6 @@ const species: SpeciesRecord = {
   ],
   images: [
     {
-      filename: "01-classic.jpg",
-      alt: "Close-up of Lactarius indigo mushroom cap showing deep indigo blue color and torn flesh",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Lactarius_indigo_48568_edit.jpg",
-      author: "Dan Molter (shroomydan)",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
-    {
       filename: "02-full-specimen.jpg",
       alt: "Lactarius indigo mushroom showing indigo blue cap and gills from above",
       source: "Wikimedia Commons",

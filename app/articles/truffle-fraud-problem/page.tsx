@@ -20,8 +20,8 @@ const jsonLd = {
   description:
     "The multi-billion-dollar truffle industry is rife with fraud, from synthetic truffle oil to origin laundering. An investigation into how the deception works and how to spot it.",
   author: {
-    "@type": "Person",
-    name: "Elena Marchetti",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -53,10 +53,10 @@ export default function TruffleFraudProblemPage() {
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
             <Link
-              href="/authors/elena-marchetti"
+              href="/authors/orangutany-team"
               className="text-primary hover:underline"
             >
-              Elena Marchetti
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany &middot; March 2026
           </p>

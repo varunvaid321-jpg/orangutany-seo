@@ -99,7 +99,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "02-stem.jpg",
-      alt: "Golden Trumpet stem, ring, and base detail",
+      alt: "Golden Trumpet cluster seen from above",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Kelluk-nabaseen1.jpg",
       author: "Svencapoeira",
@@ -111,7 +111,7 @@ const species: SpeciesRecord = {
       alt: "Golden Trumpet (Xeromphalina campanella) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Xeromphalina_campanella_63413.jpg",
-      author: "This image was created by user Christian (Christian Schwarz) at Mushroom Observer, a source for mycological images.You c",
+      author: "Christian (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

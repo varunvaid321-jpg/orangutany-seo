@@ -117,15 +117,6 @@ const species: SpeciesRecord = {
   ],
   images: [
     {
-      filename: "01-white-cap.jpg",
-      alt: "Destroying Angel mushroom showing pure white cap and stem emerging from woodland floor",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Amanita_virosa_UL_01.jpg",
-      author: "Cephas",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    },
-    {
       filename: "02-forest.jpg",
       alt: "Amanita virosa fruiting body in natural forest habitat showing classic white form",
       source: "Wikimedia Commons",

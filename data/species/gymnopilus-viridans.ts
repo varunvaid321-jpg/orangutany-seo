@@ -159,7 +159,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "05-underside.jpg",
-      alt: "Gymnopilus viridans stem base cross-section showing yellow flesh and fibrous texture",
+      alt: "Green-Staining Gymnopilus cap in profile",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Gymnopilus_viridans_363910.jpg",

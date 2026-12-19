@@ -1,7 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { allSpecies } from "@/data/species";
-import { getCardImage } from "@/lib/card-image";
+import { AuthorArticles } from "@/components/library/author-articles";
 
 export const metadata: Metadata = {
   title: "Varun Vaid, Mushroom Guide Author & Forager",
@@ -19,11 +18,6 @@ export const metadata: Metadata = {
 const imgBase = "/images/authors/varun-vaid";
 
 export default function VarunVaidPage() {
-  const mySpecies = allSpecies.filter((s) => {
-    let hash = 0;
-    for (let i = 0; i < s.slug.length; i++) hash = (hash * 31 + s.slug.charCodeAt(i)) | 0;
-    return Math.abs(hash) % 100 < 65;
-  });
 
   return (
     <article className="mx-auto max-w-4xl px-6 py-8">
@@ -305,40 +299,7 @@ export default function VarunVaidPage() {
         </dl>
       </section>
 
-      {/* Articles by this author */}
-      <section className="mt-10">
-        <h2 className="mb-4 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-          Species Guides by Varun
-        </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {mySpecies.slice(0, 12).map((s) => (
-            <Link
-              key={s.slug}
-              href={`/mushrooms/${s.slug}`}
-              className="group overflow-hidden rounded-lg border border-border bg-card transition hover:border-primary/50"
-            >
-              {getCardImage(s) && (
-                <img
-                  src={getCardImage(s)!.src}
-                  alt={getCardImage(s)!.alt}
-                  className="aspect-[3/2] w-full object-cover object-top transition group-hover:scale-105"
-                  loading="lazy"
-                />
-              )}
-              <div className="p-2">
-                <p className="text-sm font-semibold text-foreground">{s.commonName}</p>
-                <p className="text-xs italic text-muted-foreground">{s.scientificName}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
-        {mySpecies.length > 12 && (
-          <p className="mt-3 text-center text-xs text-muted-foreground">
-            And {mySpecies.length - 12} more species guides.{" "}
-            <Link href="/mushrooms" className="text-primary hover:underline">View all &rarr;</Link>
-          </p>
-        )}
-      </section>
+      <AuthorArticles author="varun-vaid" heading="Articles by Varun" />
 
       {/* JSON-LD */}
       <script

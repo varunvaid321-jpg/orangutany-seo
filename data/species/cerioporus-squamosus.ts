@@ -147,7 +147,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "04-top-scales.jpg",
-      alt: "Top view of Dryad's Saddle cap showing concentric dark brown scales",
+      alt: "Dryad's Saddle cluster on a tree, side view",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_148112331.jpg",
       author: "iNaturalist user",
@@ -156,7 +156,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "05-habitat.jpg",
-      alt: "Dryad's Saddle growing from wound on living hardwood tree trunk",
+      alt: "Dryad's Saddle cap from above showing brown scales",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Polyporus_squamosus_2022_G1.jpg",
       author: "George Chernilevsky",

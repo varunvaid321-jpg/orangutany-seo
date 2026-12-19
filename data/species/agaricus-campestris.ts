@@ -154,7 +154,7 @@ const species: SpeciesRecord = {
       alt: "Group of Field Mushroom mushrooms in the wild",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2012-07-11_Agaricus_campestris_group_236668.jpg",
-      author: "This image was created by user Christine Braaten (wintersbefore) at Mushroom Observer, a source for mycological images.Y",
+      author: "Christine Braaten (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

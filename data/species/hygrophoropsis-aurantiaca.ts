@@ -154,26 +154,6 @@ const species: SpeciesRecord = {
       license: "CC BY 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by/3.0",
     },
-    {
-      filename: "04-rufa.jpg",
-      alt: "Hygrophoropsis rufa variety showing darker rufous-brown cap and orange gills",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Hygrophoropsis_rufa_syn_Hygrophoropsis_aurantiaca_var._rufa.jpg",
-      author: "Holger Krisp",
-      license: "CC BY 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/3.0",
-    },
-    {
-      filename: "05-habitat.jpg",
-      alt: "Hygrophoropsis aurantiaca growing on forest floor among conifer needles",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Hygrophoropsis_aurantiaca.jpg",
-      author: "W.J.Pilsak",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    },
   ],
 };
 

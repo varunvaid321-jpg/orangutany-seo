@@ -23,8 +23,8 @@ const jsonLd = {
   description:
     "The full story of the 2023 Leongatha mushroom poisoning. How Erin Patterson served death cap mushrooms to her former in-laws, killing three.",
   author: {
-    "@type": "Person",
-    name: "Sofia Andersson",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -56,8 +56,8 @@ export default function AustralianMushroomPoisoningPage() {
           </h1>
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
-            <Link href="/authors/sofia-andersson" className="text-primary hover:underline">
-              Sofia Andersson
+            <Link href="/authors/orangutany-team" className="text-primary hover:underline">
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany &middot; January 2025
           </p>

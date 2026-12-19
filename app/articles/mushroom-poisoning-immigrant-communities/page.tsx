@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -186,28 +187,29 @@ export default function MushroomPoisoningImmigrantCommunitiesPage() {
                 </li>
               </ul>
             </div>
-            <div className="my-8 grid grid-cols-2 gap-4">
+            <ComparisonDisclaimer className="mt-8" />
+            <div className="mb-8 grid grid-cols-2 gap-4">
               <figure>
-                <img
+                <div className="relative"><img
                   src="/articles/mushroom-poisoning-immigrant-communities/01.jpg"
                   alt="Amanita phalloides (Death Cap) — greenish-yellow cap, deadly poisonous"
                   className="w-full rounded-xl"
                   style={{ aspectRatio: "3/4" }}
                   loading="lazy"
-                />
+                /><SafetyMark edibility="deadly" /></div>
                 <figcaption className="mt-2 text-center text-xs text-muted-foreground">
                   <span className="font-semibold text-red-400">DEADLY</span> — Death Cap (<em>Amanita phalloides</em>)<br />
                   Photo: Wikimedia Commons (CC BY 2.0)
                 </figcaption>
               </figure>
               <figure>
-                <img
+                <div className="relative"><img
                   src="/articles/mushroom-poisoning-immigrant-communities/02.jpg"
                   alt="Volvariella volvacea (Paddy Straw Mushroom) — edible, commonly foraged in Southeast Asia"
                   className="w-full rounded-xl"
                   style={{ aspectRatio: "3/4" }}
                   loading="lazy"
-                />
+                /><SafetyMark edibility="edible" /></div>
                 <figcaption className="mt-2 text-center text-xs text-muted-foreground">
                   <span className="font-semibold text-green-400">EDIBLE</span> — Paddy Straw Mushroom (<em>Volvariella volvacea</em>)<br />
                   Photo: Susan Slater / Wikimedia Commons (CC BY-SA 4.0)

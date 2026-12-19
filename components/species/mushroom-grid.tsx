@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 import type { SpeciesRecord } from "@/lib/types";
 import { EdibilityBadge } from "./edibility-badge";
+import { shapeOf, habitatsOf, seasonsOf, SHAPE_LABEL, type Shape, type Habitat, type Season } from "@/lib/traits";
 import cardImageIndex from "@/data/images/card-image-index.json";
 import { articles, guides, authors, type ContentEntry } from "@/lib/content-index";
 import { RECIPES } from "@/data/recipes";
@@ -85,6 +86,9 @@ function searchContent(q: string): ContentEntry[] {
 export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
   const [filter, setFilter] = useState("all");
   const [search, setSearch] = useState("");
+  const [shape, setShape] = useState<"" | Shape>("");
+  const [habitat, setHabitat] = useState<"" | Habitat>("");
+  const [season, setSeason] = useState<"" | Season>("");
 
   // Hydrate search from ?q= URL param (cross-domain continuity)
   useEffect(() => {
@@ -127,9 +131,15 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
     filter === "all" ? species :
     filter === "psychoactive" ? species.filter((s) => s.psychoactive) :
     species.filter((s) => s.edibility === filter);
+  const byTraits = byFilter.filter(
+    (s) =>
+      (!shape || shapeOf(s) === shape) &&
+      (!habitat || habitatsOf(s).includes(habitat)) &&
+      (!season || seasonsOf(s).includes(season)),
+  );
 
   const filtered = q
-    ? byFilter
+    ? byTraits
         .map((s) => {
           const cn = s.commonName.toLowerCase();
           const sn = s.scientificName.toLowerCase();
@@ -158,7 +168,7 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
         .filter((r) => r.score > 0)
         .sort((a, b) => b.score - a.score)
         .map((r) => r.species)
-    : byFilter;
+    : byTraits;
 
   // Search content (articles, guides, authors) when there's a query
   const contentResults = searchContent(q);
@@ -175,7 +185,7 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
-            placeholder="Search species, articles, guides, authors..."
+            placeholder="Search by common, scientific or other name..."
             className="w-full rounded-xl border-2 border-primary/40 bg-card pl-12 pr-12 py-3.5 text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-lg shadow-primary/5"
           />
           {search.trim() && (
@@ -193,6 +203,34 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
         </div>
       </div>
 
+
+      <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+        <label className="flex flex-col text-xs text-muted-foreground">
+          Shape
+          <select value={shape} onChange={(e) => setShape(e.target.value as "" | Shape)} className="mt-1 min-h-[44px] rounded-lg border border-border bg-card px-3 text-base text-foreground">
+            <option value="">Any shape</option>
+            {(Object.keys(SHAPE_LABEL) as Shape[]).map((k) => <option key={k} value={k}>{SHAPE_LABEL[k]}</option>)}
+          </select>
+        </label>
+        <label className="flex flex-col text-xs text-muted-foreground">
+          Grows on
+          <select value={habitat} onChange={(e) => setHabitat(e.target.value as "" | Habitat)} className="mt-1 min-h-[44px] rounded-lg border border-border bg-card px-3 text-base text-foreground">
+            <option value="">Any habitat</option>
+            <option value="wood">Wood (logs, stumps, trees)</option>
+            <option value="ground">Ground (soil, grass, leaf litter)</option>
+          </select>
+        </label>
+        <label className="flex flex-col text-xs text-muted-foreground">
+          Season
+          <select value={season} onChange={(e) => setSeason(e.target.value as "" | Season)} className="mt-1 min-h-[44px] rounded-lg border border-border bg-card px-3 text-base text-foreground">
+            <option value="">Any season</option>
+            <option value="spring">Spring</option>
+            <option value="summer">Summer</option>
+            <option value="autumn">Autumn</option>
+            <option value="winter">Winter</option>
+          </select>
+        </label>
+      </div>
       <div className="mt-3 flex flex-wrap gap-2">
         {FILTERS.map((f) => (
           <button

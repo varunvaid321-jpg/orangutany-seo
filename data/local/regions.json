@@ -1,0 +1,2309 @@
+{
+ "meta": {
+  "source": "GBIF occurrence records (mostly iNaturalist observations)",
+  "dateRange": "2015–2026",
+  "retrieved": "2026-12-19",
+  "method": "Species ranked by number of research-grade records in each region, limited to species in our guide. Peak months are the months with the most records."
+ },
+ "regions": [
+  {
+   "country": "Canada",
+   "region": "Ontario",
+   "slug": "ontario",
+   "species": [
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 1,
+     "records": 8380,
+     "peak": "May Jun"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 2,
+     "records": 8052,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 3,
+     "records": 3672,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 4,
+     "records": 3297,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 5,
+     "records": 2910,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 6,
+     "records": 2579,
+     "peak": "May"
+    },
+    {
+     "slug": "calvatia-gigantea",
+     "rank": 7,
+     "records": 2270,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 9,
+     "records": 2056,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 11,
+     "records": 1879,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 12,
+     "records": 1871,
+     "peak": "Apr May Oct"
+    },
+    {
+     "slug": "hypomyces-lactifluorum",
+     "rank": 13,
+     "records": 1828,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "artomyces-pyxidatus",
+     "rank": 14,
+     "records": 1589,
+     "peak": "Jun Jul Aug"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 16,
+     "records": 1341,
+     "peak": "Apr Oct Nov"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 18,
+     "records": 1212,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 20,
+     "records": 1017,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "inonotus-obliquus",
+     "rank": 23,
+     "records": 878,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "xylaria-polymorpha",
+     "rank": 25,
+     "records": 845,
+     "peak": "Jun Jul Aug Sep"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 26,
+     "records": 844,
+     "peak": ""
+    },
+    {
+     "slug": "sarcomyxa-serotina",
+     "rank": 27,
+     "records": 800,
+     "peak": ""
+    },
+    {
+     "slug": "hericium-coralloides",
+     "rank": 28,
+     "records": 774,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "lactarius-indigo",
+     "rank": 29,
+     "records": 747,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "trichaptum-biforme",
+     "rank": 30,
+     "records": 717,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "phyllotopsis-nidulans",
+     "rank": 31,
+     "records": 711,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "flammulina-velutipes",
+     "rank": 38,
+     "records": 563,
+     "peak": ""
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 39,
+     "records": 548,
+     "peak": ""
+    },
+    {
+     "slug": "craterellus-cornucopioides",
+     "rank": 41,
+     "records": 493,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 45,
+     "records": 440,
+     "peak": ""
+    },
+    {
+     "slug": "mycena-haematopus",
+     "rank": 46,
+     "records": 434,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "galerina-marginata",
+     "rank": 59,
+     "records": 373,
+     "peak": ""
+    }
+   ]
+  },
+  {
+   "country": "Canada",
+   "region": "Quebec",
+   "slug": "quebec",
+   "species": [
+    {
+     "slug": "trametes-versicolor",
+     "rank": 1,
+     "records": 1588,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 2,
+     "records": 1516,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 3,
+     "records": 1426,
+     "peak": "May Jun"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 4,
+     "records": 1109,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 5,
+     "records": 977,
+     "peak": "May"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 6,
+     "records": 741,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "hypomyces-lactifluorum",
+     "rank": 7,
+     "records": 694,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 8,
+     "records": 494,
+     "peak": "Apr May Oct"
+    },
+    {
+     "slug": "inonotus-obliquus",
+     "rank": 9,
+     "records": 489,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 10,
+     "records": 486,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 13,
+     "records": 383,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 14,
+     "records": 383,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "artomyces-pyxidatus",
+     "rank": 16,
+     "records": 347,
+     "peak": "Jun Jul Aug"
+    },
+    {
+     "slug": "sarcomyxa-serotina",
+     "rank": 19,
+     "records": 275,
+     "peak": ""
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 22,
+     "records": 243,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-jacksonii",
+     "rank": 23,
+     "records": 228,
+     "peak": "Jul Aug"
+    },
+    {
+     "slug": "scleroderma-citrinum",
+     "rank": 25,
+     "records": 220,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "hericium-coralloides",
+     "rank": 26,
+     "records": 217,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "calvatia-gigantea",
+     "rank": 32,
+     "records": 171,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 33,
+     "records": 170,
+     "peak": "Apr Oct Nov"
+    },
+    {
+     "slug": "amanita-fulva",
+     "rank": 34,
+     "records": 167,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 37,
+     "records": 152,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "phyllotopsis-nidulans",
+     "rank": 39,
+     "records": 145,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 50,
+     "records": 122,
+     "peak": ""
+    },
+    {
+     "slug": "gyromitra-esculenta",
+     "rank": 55,
+     "records": 115,
+     "peak": "Apr May Jun"
+    },
+    {
+     "slug": "tylopilus-felleus",
+     "rank": 56,
+     "records": 114,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "xylaria-polymorpha",
+     "rank": 59,
+     "records": 109,
+     "peak": "Jun Jul Aug Sep"
+    }
+   ]
+  },
+  {
+   "country": "Canada",
+   "region": "British Columbia",
+   "slug": "british-columbia",
+   "species": [
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 1,
+     "records": 7762,
+     "peak": "May"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 2,
+     "records": 6124,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 3,
+     "records": 3054,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 5,
+     "records": 1958,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "sarcomyxa-serotina",
+     "rank": 6,
+     "records": 1505,
+     "peak": ""
+    },
+    {
+     "slug": "hypomyces-lactifluorum",
+     "rank": 8,
+     "records": 1340,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 12,
+     "records": 999,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 14,
+     "records": 866,
+     "peak": "Apr Oct Nov"
+    },
+    {
+     "slug": "craterellus-tubaeformis",
+     "rank": 15,
+     "records": 860,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "cantharellus-formosus",
+     "rank": 19,
+     "records": 767,
+     "peak": ""
+    },
+    {
+     "slug": "mycena-haematopus",
+     "rank": 26,
+     "records": 634,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 29,
+     "records": 613,
+     "peak": ""
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 31,
+     "records": 568,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 34,
+     "records": 524,
+     "peak": ""
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 37,
+     "records": 461,
+     "peak": "Apr May Oct"
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 38,
+     "records": 457,
+     "peak": ""
+    },
+    {
+     "slug": "hydnellum-peckii",
+     "rank": 39,
+     "records": 409,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 41,
+     "records": 402,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "hygrophoropsis-aurantiaca",
+     "rank": 43,
+     "records": 395,
+     "peak": ""
+    },
+    {
+     "slug": "stereum-hirsutum",
+     "rank": 46,
+     "records": 351,
+     "peak": ""
+    },
+    {
+     "slug": "gyromitra-esculenta",
+     "rank": 53,
+     "records": 299,
+     "peak": "Apr May Jun"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 54,
+     "records": 282,
+     "peak": ""
+    }
+   ]
+  },
+  {
+   "country": "Canada",
+   "region": "Alberta",
+   "slug": "alberta",
+   "species": [
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 1,
+     "records": 910,
+     "peak": "May"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 2,
+     "records": 694,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 4,
+     "records": 416,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "hericium-coralloides",
+     "rank": 5,
+     "records": 364,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 7,
+     "records": 335,
+     "peak": "Apr May Oct"
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 10,
+     "records": 218,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "marasmius-oreades",
+     "rank": 11,
+     "records": 193,
+     "peak": "Jun Jul Aug Sep Oct"
+    },
+    {
+     "slug": "artomyces-pyxidatus",
+     "rank": 13,
+     "records": 178,
+     "peak": "Jun Jul Aug"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 16,
+     "records": 153,
+     "peak": "Apr Oct Nov"
+    },
+    {
+     "slug": "coprinopsis-atramentaria",
+     "rank": 17,
+     "records": 142,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 18,
+     "records": 142,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 21,
+     "records": 106,
+     "peak": ""
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 27,
+     "records": 96,
+     "peak": ""
+    },
+    {
+     "slug": "chlorophyllum-rhacodes",
+     "rank": 28,
+     "records": 94,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "hydnellum-peckii",
+     "rank": 30,
+     "records": 89,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "phyllotopsis-nidulans",
+     "rank": 32,
+     "records": 84,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "psathyrella-candolleana",
+     "rank": 35,
+     "records": 70,
+     "peak": ""
+    },
+    {
+     "slug": "mycena-haematopus",
+     "rank": 37,
+     "records": 66,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "verpa-bohemica",
+     "rank": 39,
+     "records": 56,
+     "peak": ""
+    },
+    {
+     "slug": "xeromphalina-campanella",
+     "rank": 45,
+     "records": 41,
+     "peak": ""
+    },
+    {
+     "slug": "chlorociboria-aeruginascens",
+     "rank": 46,
+     "records": 41,
+     "peak": ""
+    },
+    {
+     "slug": "bolbitius-titubans",
+     "rank": 47,
+     "records": 40,
+     "peak": "Jun Jul Oct"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 48,
+     "records": 38,
+     "peak": ""
+    }
+   ]
+  },
+  {
+   "country": "Italy",
+   "region": "Lombardy",
+   "slug": "lombardy",
+   "species": [
+    {
+     "slug": "amanita-muscaria",
+     "rank": 1,
+     "records": 380,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 2,
+     "records": 372,
+     "peak": "Feb Mar Apr"
+    },
+    {
+     "slug": "macrolepiota-procera",
+     "rank": 3,
+     "records": 242,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 4,
+     "records": 224,
+     "peak": "Feb Oct"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 5,
+     "records": 167,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "amanita-rubescens",
+     "rank": 6,
+     "records": 165,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "auricularia-auricula-judae",
+     "rank": 7,
+     "records": 124,
+     "peak": ""
+    },
+    {
+     "slug": "fistulina-hepatica",
+     "rank": 9,
+     "records": 115,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "amanita-citrina",
+     "rank": 10,
+     "records": 113,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 11,
+     "records": 113,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 12,
+     "records": 107,
+     "peak": ""
+    },
+    {
+     "slug": "armillaria-mellea",
+     "rank": 15,
+     "records": 96,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 17,
+     "records": 94,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "amanita-phalloides",
+     "rank": 18,
+     "records": 92,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 19,
+     "records": 86,
+     "peak": ""
+    },
+    {
+     "slug": "imleria-badia",
+     "rank": 20,
+     "records": 82,
+     "peak": "May Sep Oct Nov"
+    },
+    {
+     "slug": "clitocybe-nebularis",
+     "rank": 21,
+     "records": 76,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 22,
+     "records": 74,
+     "peak": "Oct"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 25,
+     "records": 64,
+     "peak": ""
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 27,
+     "records": 63,
+     "peak": ""
+    },
+    {
+     "slug": "cantharellus-cibarius",
+     "rank": 29,
+     "records": 59,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "laccaria-amethystina",
+     "rank": 30,
+     "records": 57,
+     "peak": ""
+    },
+    {
+     "slug": "clathrus-ruber",
+     "rank": 31,
+     "records": 55,
+     "peak": ""
+    },
+    {
+     "slug": "marasmius-oreades",
+     "rank": 32,
+     "records": 52,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "phallus-impudicus",
+     "rank": 33,
+     "records": 52,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-gemmata",
+     "rank": 37,
+     "records": 44,
+     "peak": "May Jun Oct Nov"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 40,
+     "records": 40,
+     "peak": "Apr May Oct Nov"
+    },
+    {
+     "slug": "scleroderma-citrinum",
+     "rank": 42,
+     "records": 39,
+     "peak": ""
+    },
+    {
+     "slug": "stereum-hirsutum",
+     "rank": 43,
+     "records": 38,
+     "peak": "Jan Oct Nov"
+    },
+    {
+     "slug": "pleurotus-ostreatus",
+     "rank": 44,
+     "records": 37,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "psilocybe-semilanceata",
+     "rank": 45,
+     "records": 37,
+     "peak": "May Sep Oct"
+    },
+    {
+     "slug": "hypholoma-lateritium",
+     "rank": 47,
+     "records": 31,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "amanita-pantherina",
+     "rank": 50,
+     "records": 29,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 54,
+     "records": 27,
+     "peak": "Aug Oct"
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 56,
+     "records": 26,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "russula-cyanoxantha",
+     "rank": 60,
+     "records": 25,
+     "peak": "Jan May Nov"
+    }
+   ]
+  },
+  {
+   "country": "Italy",
+   "region": "Piedmont",
+   "slug": "piedmont",
+   "species": [
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 1,
+     "records": 375,
+     "peak": "Feb Mar Apr"
+    },
+    {
+     "slug": "macrolepiota-procera",
+     "rank": 2,
+     "records": 335,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 3,
+     "records": 294,
+     "peak": "Feb Oct"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 4,
+     "records": 289,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 5,
+     "records": 179,
+     "peak": ""
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 6,
+     "records": 178,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 7,
+     "records": 137,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "fistulina-hepatica",
+     "rank": 9,
+     "records": 98,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "armillaria-mellea",
+     "rank": 11,
+     "records": 90,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "amanita-rubescens",
+     "rank": 12,
+     "records": 87,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 13,
+     "records": 79,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 14,
+     "records": 65,
+     "peak": ""
+    },
+    {
+     "slug": "clitocybe-nebularis",
+     "rank": 15,
+     "records": 61,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "auricularia-auricula-judae",
+     "rank": 16,
+     "records": 59,
+     "peak": ""
+    },
+    {
+     "slug": "phallus-impudicus",
+     "rank": 17,
+     "records": 58,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-citrina",
+     "rank": 21,
+     "records": 54,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "amanita-phalloides",
+     "rank": 24,
+     "records": 49,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "stereum-hirsutum",
+     "rank": 25,
+     "records": 47,
+     "peak": "Jan Oct Nov"
+    },
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 26,
+     "records": 46,
+     "peak": ""
+    },
+    {
+     "slug": "clathrus-ruber",
+     "rank": 27,
+     "records": 46,
+     "peak": ""
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 28,
+     "records": 43,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "boletus-reticulatus",
+     "rank": 30,
+     "records": 42,
+     "peak": "Jun Jul Sep"
+    },
+    {
+     "slug": "amanita-pantherina",
+     "rank": 31,
+     "records": 42,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "omphalotus-olearius",
+     "rank": 32,
+     "records": 41,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "scleroderma-citrinum",
+     "rank": 36,
+     "records": 37,
+     "peak": ""
+    },
+    {
+     "slug": "artomyces-pyxidatus",
+     "rank": 38,
+     "records": 36,
+     "peak": "May Sep Oct Nov"
+    },
+    {
+     "slug": "marasmius-oreades",
+     "rank": 40,
+     "records": 35,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "morchella-esculenta",
+     "rank": 41,
+     "records": 35,
+     "peak": ""
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 42,
+     "records": 35,
+     "peak": ""
+    },
+    {
+     "slug": "pleurotus-ostreatus",
+     "rank": 44,
+     "records": 32,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "imleria-badia",
+     "rank": 45,
+     "records": 32,
+     "peak": "May Sep Oct Nov"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 46,
+     "records": 30,
+     "peak": "Apr May Oct Nov"
+    },
+    {
+     "slug": "laccaria-amethystina",
+     "rank": 47,
+     "records": 28,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-caesarea",
+     "rank": 50,
+     "records": 27,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "craterellus-cornucopioides",
+     "rank": 51,
+     "records": 26,
+     "peak": ""
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 52,
+     "records": 26,
+     "peak": "Oct"
+    },
+    {
+     "slug": "cantharellus-cibarius",
+     "rank": 57,
+     "records": 23,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "russula-virescens",
+     "rank": 58,
+     "records": 21,
+     "peak": "Jan Jul Aug Sep Nov"
+    }
+   ]
+  },
+  {
+   "country": "Italy",
+   "region": "Tuscany",
+   "slug": "tuscany",
+   "species": [
+    {
+     "slug": "clathrus-ruber",
+     "rank": 1,
+     "records": 195,
+     "peak": ""
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 2,
+     "records": 128,
+     "peak": "Feb Mar Apr"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 3,
+     "records": 84,
+     "peak": "Oct"
+    },
+    {
+     "slug": "macrolepiota-procera",
+     "rank": 4,
+     "records": 73,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 8,
+     "records": 64,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 9,
+     "records": 56,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "amanita-pantherina",
+     "rank": 10,
+     "records": 54,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "omphalotus-olearius",
+     "rank": 11,
+     "records": 52,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 12,
+     "records": 50,
+     "peak": "Feb Oct"
+    },
+    {
+     "slug": "armillaria-mellea",
+     "rank": 13,
+     "records": 49,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "amanita-rubescens",
+     "rank": 15,
+     "records": 47,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "auricularia-auricula-judae",
+     "rank": 16,
+     "records": 46,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-phalloides",
+     "rank": 17,
+     "records": 44,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "amanita-caesarea",
+     "rank": 19,
+     "records": 42,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "fistulina-hepatica",
+     "rank": 20,
+     "records": 40,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "coprinus-picaceus",
+     "rank": 23,
+     "records": 30,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "marasmius-oreades",
+     "rank": 24,
+     "records": 27,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "trichaptum-biforme",
+     "rank": 25,
+     "records": 27,
+     "peak": ""
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 26,
+     "records": 27,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "phallus-impudicus",
+     "rank": 27,
+     "records": 26,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-citrina",
+     "rank": 28,
+     "records": 26,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "ganoderma-lucidum",
+     "rank": 29,
+     "records": 25,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 30,
+     "records": 24,
+     "peak": ""
+    },
+    {
+     "slug": "craterellus-cornucopioides",
+     "rank": 31,
+     "records": 23,
+     "peak": ""
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 33,
+     "records": 21,
+     "peak": ""
+    },
+    {
+     "slug": "cantharellus-cibarius",
+     "rank": 34,
+     "records": 20,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "clitocybe-nebularis",
+     "rank": 36,
+     "records": 19,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "stereum-hirsutum",
+     "rank": 37,
+     "records": 19,
+     "peak": "Jan Oct Nov"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 40,
+     "records": 18,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "bolbitius-titubans",
+     "rank": 41,
+     "records": 18,
+     "peak": ""
+    },
+    {
+     "slug": "russula-virescens",
+     "rank": 51,
+     "records": 13,
+     "peak": "Jan Jul Aug Sep Nov"
+    },
+    {
+     "slug": "rubroboletus-satanas",
+     "rank": 52,
+     "records": 13,
+     "peak": ""
+    },
+    {
+     "slug": "suillus-granulatus",
+     "rank": 58,
+     "records": 11,
+     "peak": ""
+    }
+   ]
+  },
+  {
+   "country": "Italy",
+   "region": "Trentino-Alto Adige",
+   "slug": "trentino-alto-adige",
+   "species": [
+    {
+     "slug": "amanita-muscaria",
+     "rank": 1,
+     "records": 701,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 2,
+     "records": 367,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "macrolepiota-procera",
+     "rank": 4,
+     "records": 260,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 5,
+     "records": 212,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "amanita-rubescens",
+     "rank": 7,
+     "records": 120,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "cantharellus-cibarius",
+     "rank": 9,
+     "records": 103,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 12,
+     "records": 80,
+     "peak": ""
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 14,
+     "records": 74,
+     "peak": "Feb Mar Apr"
+    },
+    {
+     "slug": "amanita-citrina",
+     "rank": 15,
+     "records": 72,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 16,
+     "records": 67,
+     "peak": "Feb Oct"
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 21,
+     "records": 51,
+     "peak": ""
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 23,
+     "records": 48,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "gyromitra-esculenta",
+     "rank": 24,
+     "records": 47,
+     "peak": "Apr May Jun"
+    },
+    {
+     "slug": "amanita-phalloides",
+     "rank": 30,
+     "records": 41,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "laccaria-amethystina",
+     "rank": 33,
+     "records": 34,
+     "peak": ""
+    },
+    {
+     "slug": "clitocybe-nebularis",
+     "rank": 37,
+     "records": 32,
+     "peak": "May Oct Nov"
+    },
+    {
+     "slug": "tylopilus-felleus",
+     "rank": 40,
+     "records": 29,
+     "peak": "May Jul Aug Sep"
+    },
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 41,
+     "records": 29,
+     "peak": ""
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 42,
+     "records": 29,
+     "peak": ""
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 43,
+     "records": 28,
+     "peak": ""
+    },
+    {
+     "slug": "craterellus-tubaeformis",
+     "rank": 46,
+     "records": 26,
+     "peak": ""
+    },
+    {
+     "slug": "imleria-badia",
+     "rank": 49,
+     "records": 25,
+     "peak": "May Sep Oct Nov"
+    },
+    {
+     "slug": "kuehneromyces-mutabilis",
+     "rank": 51,
+     "records": 24,
+     "peak": ""
+    },
+    {
+     "slug": "phallus-impudicus",
+     "rank": 52,
+     "records": 24,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-pantherina",
+     "rank": 54,
+     "records": 24,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "auricularia-auricula-judae",
+     "rank": 59,
+     "records": 21,
+     "peak": ""
+    }
+   ]
+  },
+  {
+   "country": "USA",
+   "region": "Michigan",
+   "slug": "michigan",
+   "species": [
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 1,
+     "records": 3845,
+     "peak": "Apr May"
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 2,
+     "records": 2751,
+     "peak": ""
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 4,
+     "records": 1886,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 5,
+     "records": 1742,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "artomyces-pyxidatus",
+     "rank": 6,
+     "records": 1446,
+     "peak": ""
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 8,
+     "records": 1130,
+     "peak": ""
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 9,
+     "records": 1031,
+     "peak": ""
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 10,
+     "records": 978,
+     "peak": ""
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 12,
+     "records": 877,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 13,
+     "records": 862,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "grifola-frondosa",
+     "rank": 14,
+     "records": 801,
+     "peak": ""
+    },
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 15,
+     "records": 727,
+     "peak": ""
+    },
+    {
+     "slug": "trichaptum-biforme",
+     "rank": 17,
+     "records": 693,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 18,
+     "records": 693,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 19,
+     "records": 656,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 25,
+     "records": 514,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 27,
+     "records": 471,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "calvatia-gigantea",
+     "rank": 28,
+     "records": 465,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "mycena-haematopus",
+     "rank": 33,
+     "records": 402,
+     "peak": ""
+    },
+    {
+     "slug": "galerina-marginata",
+     "rank": 35,
+     "records": 394,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "armillaria-mellea",
+     "rank": 36,
+     "records": 393,
+     "peak": "Sep Oct Dec"
+    },
+    {
+     "slug": "flammulina-velutipes",
+     "rank": 38,
+     "records": 388,
+     "peak": "Jan Oct Nov Dec"
+    },
+    {
+     "slug": "hypomyces-lactifluorum",
+     "rank": 39,
+     "records": 387,
+     "peak": ""
+    },
+    {
+     "slug": "sarcomyxa-serotina",
+     "rank": 40,
+     "records": 380,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "scleroderma-citrinum",
+     "rank": 42,
+     "records": 361,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "cantharellus-cinnabarinus",
+     "rank": 49,
+     "records": 320,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "phyllotopsis-nidulans",
+     "rank": 52,
+     "records": 302,
+     "peak": "Jan Oct Nov Dec"
+    },
+    {
+     "slug": "hericium-coralloides",
+     "rank": 55,
+     "records": 294,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "pleurotus-pulmonarius",
+     "rank": 58,
+     "records": 287,
+     "peak": ""
+    },
+    {
+     "slug": "xylaria-polymorpha",
+     "rank": 60,
+     "records": 281,
+     "peak": "May Jun Jul Aug"
+    }
+   ]
+  },
+  {
+   "country": "USA",
+   "region": "New York",
+   "slug": "new-york",
+   "species": [
+    {
+     "slug": "trametes-versicolor",
+     "rank": 1,
+     "records": 4641,
+     "peak": ""
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 2,
+     "records": 2883,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 3,
+     "records": 2557,
+     "peak": "Apr May"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 4,
+     "records": 1432,
+     "peak": ""
+    },
+    {
+     "slug": "artomyces-pyxidatus",
+     "rank": 7,
+     "records": 1276,
+     "peak": ""
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 8,
+     "records": 1259,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 9,
+     "records": 1257,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 10,
+     "records": 1210,
+     "peak": ""
+    },
+    {
+     "slug": "grifola-frondosa",
+     "rank": 11,
+     "records": 1187,
+     "peak": ""
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 16,
+     "records": 994,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 19,
+     "records": 931,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "trichaptum-biforme",
+     "rank": 21,
+     "records": 769,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 23,
+     "records": 695,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "calvatia-gigantea",
+     "rank": 27,
+     "records": 591,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "phyllotopsis-nidulans",
+     "rank": 29,
+     "records": 579,
+     "peak": "Jan Oct Nov Dec"
+    },
+    {
+     "slug": "sarcomyxa-serotina",
+     "rank": 31,
+     "records": 567,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 36,
+     "records": 496,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 37,
+     "records": 493,
+     "peak": ""
+    },
+    {
+     "slug": "scleroderma-citrinum",
+     "rank": 41,
+     "records": 441,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 45,
+     "records": 428,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "hypomyces-lactifluorum",
+     "rank": 47,
+     "records": 399,
+     "peak": ""
+    },
+    {
+     "slug": "cantharellus-cinnabarinus",
+     "rank": 48,
+     "records": 395,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 52,
+     "records": 368,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "xylaria-polymorpha",
+     "rank": 53,
+     "records": 364,
+     "peak": "May Jun Jul Aug"
+    },
+    {
+     "slug": "stropharia-rugosoannulata",
+     "rank": 54,
+     "records": 363,
+     "peak": "May Jun"
+    },
+    {
+     "slug": "craterellus-cornucopioides",
+     "rank": 58,
+     "records": 341,
+     "peak": "Jul Aug Sep"
+    }
+   ]
+  },
+  {
+   "country": "USA",
+   "region": "Pacific Northwest (Washington)",
+   "slug": "pacific-northwest-washington",
+   "species": [
+    {
+     "slug": "amanita-muscaria",
+     "rank": 1,
+     "records": 5376,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 2,
+     "records": 4533,
+     "peak": ""
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 3,
+     "records": 2839,
+     "peak": ""
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 7,
+     "records": 1631,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "hypomyces-lactifluorum",
+     "rank": 8,
+     "records": 1620,
+     "peak": ""
+    },
+    {
+     "slug": "cantharellus-formosus",
+     "rank": 9,
+     "records": 1529,
+     "peak": ""
+    },
+    {
+     "slug": "sarcomyxa-serotina",
+     "rank": 10,
+     "records": 1474,
+     "peak": "Oct Nov Dec"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 12,
+     "records": 1208,
+     "peak": ""
+    },
+    {
+     "slug": "phlebia-tremellosa",
+     "rank": 14,
+     "records": 1139,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 15,
+     "records": 1093,
+     "peak": "Jan Oct Nov Dec"
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 17,
+     "records": 978,
+     "peak": ""
+    },
+    {
+     "slug": "mycena-haematopus",
+     "rank": 21,
+     "records": 793,
+     "peak": ""
+    },
+    {
+     "slug": "ganoderma-applanatum",
+     "rank": 23,
+     "records": 760,
+     "peak": "Jul Aug Sep Oct"
+    },
+    {
+     "slug": "russula-brevipes",
+     "rank": 25,
+     "records": 746,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "craterellus-tubaeformis",
+     "rank": 27,
+     "records": 711,
+     "peak": ""
+    },
+    {
+     "slug": "psilocybe-cyanescens",
+     "rank": 35,
+     "records": 642,
+     "peak": ""
+    },
+    {
+     "slug": "pleurotus-pulmonarius",
+     "rank": 39,
+     "records": 564,
+     "peak": ""
+    },
+    {
+     "slug": "hygrophoropsis-aurantiaca",
+     "rank": 42,
+     "records": 529,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 43,
+     "records": 529,
+     "peak": "Apr May Oct"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 56,
+     "records": 421,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 57,
+     "records": 417,
+     "peak": "Aug Sep Oct"
+    }
+   ]
+  },
+  {
+   "country": "USA",
+   "region": "California",
+   "slug": "california",
+   "species": [
+    {
+     "slug": "trametes-versicolor",
+     "rank": 1,
+     "records": 11275,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 3,
+     "records": 9743,
+     "peak": "Aug Sep Oct Nov"
+    },
+    {
+     "slug": "stereum-hirsutum",
+     "rank": 5,
+     "records": 7318,
+     "peak": ""
+    },
+    {
+     "slug": "schizophyllum-commune",
+     "rank": 6,
+     "records": 6771,
+     "peak": ""
+    },
+    {
+     "slug": "bolbitius-titubans",
+     "rank": 7,
+     "records": 6097,
+     "peak": "Jan Feb Nov Dec"
+    },
+    {
+     "slug": "clathrus-ruber",
+     "rank": 8,
+     "records": 5023,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-phalloides",
+     "rank": 12,
+     "records": 4300,
+     "peak": "Jan Nov Dec"
+    },
+    {
+     "slug": "chlorophyllum-molybdites",
+     "rank": 15,
+     "records": 3875,
+     "peak": "Jul Aug Sep"
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 16,
+     "records": 3831,
+     "peak": "Jan Oct Nov Dec"
+    },
+    {
+     "slug": "armillaria-mellea",
+     "rank": 20,
+     "records": 3333,
+     "peak": "Sep Oct Dec"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 21,
+     "records": 3037,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 32,
+     "records": 1933,
+     "peak": ""
+    },
+    {
+     "slug": "psathyrella-candolleana",
+     "rank": 34,
+     "records": 1850,
+     "peak": ""
+    },
+    {
+     "slug": "agaricus-xanthodermus",
+     "rank": 35,
+     "records": 1819,
+     "peak": ""
+    },
+    {
+     "slug": "fomitopsis-mounceae",
+     "rank": 40,
+     "records": 1750,
+     "peak": ""
+    },
+    {
+     "slug": "phyllotopsis-nidulans",
+     "rank": 47,
+     "records": 1403,
+     "peak": "Jan Oct Nov Dec"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 48,
+     "records": 1379,
+     "peak": "Apr May Oct"
+    },
+    {
+     "slug": "pleurotus-ostreatus",
+     "rank": 50,
+     "records": 1371,
+     "peak": "Jan Nov Dec"
+    },
+    {
+     "slug": "hericium-coralloides",
+     "rank": 51,
+     "records": 1362,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "amanita-novinupta",
+     "rank": 53,
+     "records": 1305,
+     "peak": "Feb Mar Apr"
+    },
+    {
+     "slug": "psilocybe-cyanescens",
+     "rank": 55,
+     "records": 1282,
+     "peak": ""
+    },
+    {
+     "slug": "hygrophoropsis-aurantiaca",
+     "rank": 58,
+     "records": 1253,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "agrocybe-pediades",
+     "rank": 59,
+     "records": 1205,
+     "peak": "May Jun"
+    },
+    {
+     "slug": "mycena-haematopus",
+     "rank": 60,
+     "records": 1176,
+     "peak": ""
+    }
+   ]
+  },
+  {
+   "country": "UK",
+   "region": "England",
+   "slug": "england",
+   "species": [
+    {
+     "slug": "auricularia-auricula-judae",
+     "rank": 1,
+     "records": 13506,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-muscaria",
+     "rank": 2,
+     "records": 12309,
+     "peak": ""
+    },
+    {
+     "slug": "trametes-versicolor",
+     "rank": 3,
+     "records": 11887,
+     "peak": ""
+    },
+    {
+     "slug": "fomitopsis-betulina",
+     "rank": 5,
+     "records": 11583,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "hypholoma-fasciculare",
+     "rank": 6,
+     "records": 9563,
+     "peak": ""
+    },
+    {
+     "slug": "stereum-hirsutum",
+     "rank": 7,
+     "records": 8346,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "coprinus-comatus",
+     "rank": 8,
+     "records": 7133,
+     "peak": ""
+    },
+    {
+     "slug": "daldinia-concentrica",
+     "rank": 9,
+     "records": 7096,
+     "peak": "Apr Oct"
+    },
+    {
+     "slug": "laetiporus-sulphureus",
+     "rank": 10,
+     "records": 6657,
+     "peak": "May Jun Aug Sep"
+    },
+    {
+     "slug": "cerioporus-squamosus",
+     "rank": 11,
+     "records": 6071,
+     "peak": ""
+    },
+    {
+     "slug": "amanita-rubescens",
+     "rank": 12,
+     "records": 5655,
+     "peak": ""
+    },
+    {
+     "slug": "clitocybe-nebularis",
+     "rank": 15,
+     "records": 4829,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "laccaria-amethystina",
+     "rank": 17,
+     "records": 4551,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "laccaria-laccata",
+     "rank": 18,
+     "records": 4546,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "scleroderma-citrinum",
+     "rank": 20,
+     "records": 4121,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "coprinellus-micaceus",
+     "rank": 21,
+     "records": 3967,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "bolbitius-titubans",
+     "rank": 23,
+     "records": 3455,
+     "peak": ""
+    },
+    {
+     "slug": "lycoperdon-perlatum",
+     "rank": 24,
+     "records": 3391,
+     "peak": ""
+    },
+    {
+     "slug": "fistulina-hepatica",
+     "rank": 25,
+     "records": 3298,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "paxillus-involutus",
+     "rank": 26,
+     "records": 3228,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "lycoperdon-pyriforme",
+     "rank": 29,
+     "records": 3167,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "amanita-citrina",
+     "rank": 31,
+     "records": 2937,
+     "peak": ""
+    },
+    {
+     "slug": "mycena-galericulata",
+     "rank": 33,
+     "records": 2845,
+     "peak": ""
+    },
+    {
+     "slug": "macrolepiota-procera",
+     "rank": 36,
+     "records": 2763,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "phallus-impudicus",
+     "rank": 37,
+     "records": 2752,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "hygrocybe-coccinea",
+     "rank": 39,
+     "records": 2675,
+     "peak": "Oct Nov"
+    },
+    {
+     "slug": "fomes-fomentarius",
+     "rank": 40,
+     "records": 2673,
+     "peak": "Sep Oct"
+    },
+    {
+     "slug": "armillaria-mellea",
+     "rank": 41,
+     "records": 2648,
+     "peak": "Sep Oct Nov"
+    },
+    {
+     "slug": "pleurotus-ostreatus",
+     "rank": 46,
+     "records": 2389,
+     "peak": ""
+    },
+    {
+     "slug": "imleria-badia",
+     "rank": 47,
+     "records": 2359,
+     "peak": ""
+    },
+    {
+     "slug": "boletus-edulis",
+     "rank": 48,
+     "records": 2326,
+     "peak": "Aug Sep Oct"
+    },
+    {
+     "slug": "trametes-gibbosa",
+     "rank": 51,
+     "records": 2279,
+     "peak": ""
+    },
+    {
+     "slug": "hygrophoropsis-aurantiaca",
+     "rank": 55,
+     "records": 2106,
+     "peak": "Sep Oct Nov"
+    }
+   ]
+  }
+ ]
+}
