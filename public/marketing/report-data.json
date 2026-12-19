@@ -1,0 +1,578 @@
+{
+  "generated_at": "2026-03-22T20:23:01.613Z",
+  "summary": {
+    "total_posts": 113,
+    "total_impressions": 114,
+    "total_engagement": 0,
+    "platforms_active": 2
+  },
+  "platforms": {
+    "quora": {
+      "total_posts": 25,
+      "today": 25,
+      "this_week": 25,
+      "impressions": 114,
+      "clicks": 0,
+      "saves": 0,
+      "upvotes": 0,
+      "comments": 0,
+      "top_posts": [
+        {
+          "title": "How do mushrooms become poisonous",
+          "url": "https://www.quora.com/How-do-mushrooms-become-poisonous?topAns=1477743692797136",
+          "upvotes": 0,
+          "impressions": 46,
+          "comments": 0
+        },
+        {
+          "title": "Can shiitake mushrooms be poisonous",
+          "url": "https://www.quora.com/Can-shiitake-mushrooms-be-poisonous?topAns=159680834",
+          "upvotes": 0,
+          "impressions": 37,
+          "comments": 0
+        },
+        {
+          "title": "How long does it take to learn how to safely identify wild mushrooms Is it worth",
+          "url": "https://www.quora.com/unanswered/How-long-does-it-take-to-learn-how-to-safely-identify-wild-mushrooms-Is-it-worth-learning-or-is-it-better-to-buy-them-from-stores",
+          "upvotes": 0,
+          "impressions": 31,
+          "comments": 0
+        },
+        {
+          "title": "Can you learn how to identify wild mushrooms without taking classes or having an",
+          "url": "https://www.quora.com/Can-you-learn-how-to-identify-wild-mushrooms-without-taking-classes-or-having-an-expert-show-you?topAns=398773829",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        },
+        {
+          "title": "How can I identify wild mushrooms at Castle in the Clouds",
+          "url": "https://www.quora.com/unanswered/How-can-I-identify-wild-mushrooms-at-Castle-in-the-Clouds",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        }
+      ],
+      "recent_posts": [
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/Where-should-a-foraging-beginner-start?topAns=137998840",
+          "posted_at": "2026-03-22T18:52:47.118Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/Ive-always-heard-about-how-dangerous-eating-wild-mushrooms-can-be-but-people-do-it-all-over-the-world-How-dangerous-are-wild-mushrooms-in-reality?topAns=109309516",
+          "posted_at": "2026-03-22T18:36:47.973Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/How-would-the-casual-wildlife-forager-recognize-poisonous-mushrooms-Death-cap-Amanita-phalloides-Just-half-of-the-tasty-fungi-contains-enough-toxin-to-kill-an-adult-human-and-is-responsible-for-90-of-mushroom?topAns=134971392",
+          "posted_at": "2026-03-22T18:25:41.488Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/Why-do-people-enjoy-foraging-for-mushrooms-despite-the-risks-and-what-are-some-tips-for-beginners-to-start-safely?topAns=1477743863148812",
+          "posted_at": "2026-03-22T18:17:18.182Z",
+          "has_link": true
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/What-are-the-best-books-for-beginner-mushroom-foragers?topAns=260721691",
+          "posted_at": "2026-03-22T18:00:03.190Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/When-you-are-out-in-nature-how-do-you-identify-an-edible-mushroom-from-a-non-edible-one?topAns=253206153",
+          "posted_at": "2026-03-22T17:42:38.387Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/How-can-you-distinguish-poisonous-mushrooms-from-edible-ones-2?topAns=98331018",
+          "posted_at": "2026-03-22T17:24:34.866Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/Ive-always-heard-about-how-dangerous-eating-wild-mushrooms-can-be-but-people-do-it-all-over-the-world-How-dangerous-are-wild-mushrooms-in-reality?topAns=1477743798535269",
+          "posted_at": "2026-03-22T17:17:52.651Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/unanswered/How-can-someone-learn-to-safely-identify-edible-wild-mushrooms",
+          "posted_at": "2026-03-22T17:10:55.307Z",
+          "has_link": false
+        },
+        {
+          "species": "chlorociboria-aeruginascens",
+          "content_type": "answer",
+          "url": "https://www.quora.com/How-do-you-identify-a-death-cap-mushroom?topAns=179542143",
+          "posted_at": "2026-03-22T17:10:47.886Z",
+          "has_link": false
+        }
+      ],
+      "questions_found": 61,
+      "questions_answered": 20,
+      "questions_remaining": 41
+    },
+    "pinterest": {
+      "total_posts": 88,
+      "today": 88,
+      "this_week": 88,
+      "impressions": 0,
+      "clicks": 0,
+      "saves": 0,
+      "upvotes": 0,
+      "comments": 0,
+      "top_posts": [
+        {
+          "title": "Board: Mushroom Identification Guide",
+          "url": "https://ca.pinterest.com/OrangutanyMushrooms/mushroom-identification-guide/",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        },
+        {
+          "title": "Board: Poisonous Mushrooms To Avoid",
+          "url": "https://ca.pinterest.com/OrangutanyMushrooms/poisonous-mushrooms-to-avoid/",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        },
+        {
+          "title": "Board: Edible Wild Mushrooms",
+          "url": "https://ca.pinterest.com/OrangutanyMushrooms/edible-wild-mushrooms/",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        },
+        {
+          "title": "Board: Mushroom Facts",
+          "url": "https://ca.pinterest.com/OrangutanyMushrooms/mushroom-facts/",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        },
+        {
+          "title": "All Pins (aggregate)",
+          "url": "https://ca.pinterest.com/OrangutanyMushrooms/",
+          "upvotes": 0,
+          "impressions": 0,
+          "comments": 0
+        }
+      ],
+      "recent_posts": [
+        {
+          "species": "lycoperdon-perlatum",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lycoperdon-perlatum",
+          "posted_at": "2026-03-22T20:21:18.811Z",
+          "has_link": true
+        },
+        {
+          "species": "lycoperdon-perlatum",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lycoperdon-perlatum",
+          "posted_at": "2026-03-22T20:20:51.568Z",
+          "has_link": true
+        },
+        {
+          "species": "leucocoprinus-birnbaumii",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/leucocoprinus-birnbaumii",
+          "posted_at": "2026-03-22T20:19:19.283Z",
+          "has_link": true
+        },
+        {
+          "species": "leucocoprinus-birnbaumii",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/leucocoprinus-birnbaumii",
+          "posted_at": "2026-03-22T20:17:46.911Z",
+          "has_link": true
+        },
+        {
+          "species": "lepista-saeva",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lepista-saeva",
+          "posted_at": "2026-03-22T20:16:19.468Z",
+          "has_link": true
+        },
+        {
+          "species": "lepista-saeva",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lepista-saeva",
+          "posted_at": "2026-03-22T20:14:38.431Z",
+          "has_link": true
+        },
+        {
+          "species": "lepiota-cristata",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lepiota-cristata",
+          "posted_at": "2026-03-22T20:13:48.242Z",
+          "has_link": true
+        },
+        {
+          "species": "lepiota-cristata",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lepiota-cristata",
+          "posted_at": "2026-03-22T20:12:24.622Z",
+          "has_link": true
+        },
+        {
+          "species": "lepiota-brunneoincarnata",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lepiota-brunneoincarnata",
+          "posted_at": "2026-03-22T20:10:49.300Z",
+          "has_link": true
+        },
+        {
+          "species": "lepiota-brunneoincarnata",
+          "content_type": "pin",
+          "url": "https://guide.orangutany.com/mushrooms/lepiota-brunneoincarnata",
+          "posted_at": "2026-03-22T20:09:47.843Z",
+          "has_link": true
+        }
+      ],
+      "pins_uploaded": 89,
+      "pins_total": 144,
+      "upload_pct": 62
+    },
+    "facebook": {
+      "total_posts": 0,
+      "today": 0,
+      "this_week": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "saves": 0,
+      "upvotes": 0,
+      "comments": 0,
+      "top_posts": [],
+      "recent_posts": []
+    },
+    "tiktok": {
+      "total_posts": 0,
+      "today": 0,
+      "this_week": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "saves": 0,
+      "upvotes": 0,
+      "comments": 0,
+      "top_posts": [],
+      "recent_posts": []
+    },
+    "instagram": {
+      "total_posts": 0,
+      "today": 0,
+      "this_week": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "saves": 0,
+      "upvotes": 0,
+      "comments": 0,
+      "top_posts": [],
+      "recent_posts": []
+    }
+  },
+  "pinterest": {
+    "total_posts": 88,
+    "today": 88,
+    "this_week": 88,
+    "impressions": 0,
+    "clicks": 0,
+    "saves": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "top_posts": [
+      {
+        "title": "Board: Mushroom Identification Guide",
+        "url": "https://ca.pinterest.com/OrangutanyMushrooms/mushroom-identification-guide/",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      },
+      {
+        "title": "Board: Poisonous Mushrooms To Avoid",
+        "url": "https://ca.pinterest.com/OrangutanyMushrooms/poisonous-mushrooms-to-avoid/",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      },
+      {
+        "title": "Board: Edible Wild Mushrooms",
+        "url": "https://ca.pinterest.com/OrangutanyMushrooms/edible-wild-mushrooms/",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      },
+      {
+        "title": "Board: Mushroom Facts",
+        "url": "https://ca.pinterest.com/OrangutanyMushrooms/mushroom-facts/",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      },
+      {
+        "title": "All Pins (aggregate)",
+        "url": "https://ca.pinterest.com/OrangutanyMushrooms/",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      }
+    ],
+    "recent_posts": [
+      {
+        "species": "lycoperdon-perlatum",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lycoperdon-perlatum",
+        "posted_at": "2026-03-22T20:21:18.811Z",
+        "has_link": true
+      },
+      {
+        "species": "lycoperdon-perlatum",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lycoperdon-perlatum",
+        "posted_at": "2026-03-22T20:20:51.568Z",
+        "has_link": true
+      },
+      {
+        "species": "leucocoprinus-birnbaumii",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/leucocoprinus-birnbaumii",
+        "posted_at": "2026-03-22T20:19:19.283Z",
+        "has_link": true
+      },
+      {
+        "species": "leucocoprinus-birnbaumii",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/leucocoprinus-birnbaumii",
+        "posted_at": "2026-03-22T20:17:46.911Z",
+        "has_link": true
+      },
+      {
+        "species": "lepista-saeva",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lepista-saeva",
+        "posted_at": "2026-03-22T20:16:19.468Z",
+        "has_link": true
+      },
+      {
+        "species": "lepista-saeva",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lepista-saeva",
+        "posted_at": "2026-03-22T20:14:38.431Z",
+        "has_link": true
+      },
+      {
+        "species": "lepiota-cristata",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lepiota-cristata",
+        "posted_at": "2026-03-22T20:13:48.242Z",
+        "has_link": true
+      },
+      {
+        "species": "lepiota-cristata",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lepiota-cristata",
+        "posted_at": "2026-03-22T20:12:24.622Z",
+        "has_link": true
+      },
+      {
+        "species": "lepiota-brunneoincarnata",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lepiota-brunneoincarnata",
+        "posted_at": "2026-03-22T20:10:49.300Z",
+        "has_link": true
+      },
+      {
+        "species": "lepiota-brunneoincarnata",
+        "content_type": "pin",
+        "url": "https://guide.orangutany.com/mushrooms/lepiota-brunneoincarnata",
+        "posted_at": "2026-03-22T20:09:47.843Z",
+        "has_link": true
+      }
+    ],
+    "pins_uploaded": 89,
+    "pins_total": 144,
+    "upload_pct": 62
+  },
+  "quora": {
+    "total_posts": 25,
+    "today": 25,
+    "this_week": 25,
+    "impressions": 114,
+    "clicks": 0,
+    "saves": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "top_posts": [
+      {
+        "title": "How do mushrooms become poisonous",
+        "url": "https://www.quora.com/How-do-mushrooms-become-poisonous?topAns=1477743692797136",
+        "upvotes": 0,
+        "impressions": 46,
+        "comments": 0
+      },
+      {
+        "title": "Can shiitake mushrooms be poisonous",
+        "url": "https://www.quora.com/Can-shiitake-mushrooms-be-poisonous?topAns=159680834",
+        "upvotes": 0,
+        "impressions": 37,
+        "comments": 0
+      },
+      {
+        "title": "How long does it take to learn how to safely identify wild mushrooms Is it worth",
+        "url": "https://www.quora.com/unanswered/How-long-does-it-take-to-learn-how-to-safely-identify-wild-mushrooms-Is-it-worth-learning-or-is-it-better-to-buy-them-from-stores",
+        "upvotes": 0,
+        "impressions": 31,
+        "comments": 0
+      },
+      {
+        "title": "Can you learn how to identify wild mushrooms without taking classes or having an",
+        "url": "https://www.quora.com/Can-you-learn-how-to-identify-wild-mushrooms-without-taking-classes-or-having-an-expert-show-you?topAns=398773829",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      },
+      {
+        "title": "How can I identify wild mushrooms at Castle in the Clouds",
+        "url": "https://www.quora.com/unanswered/How-can-I-identify-wild-mushrooms-at-Castle-in-the-Clouds",
+        "upvotes": 0,
+        "impressions": 0,
+        "comments": 0
+      }
+    ],
+    "recent_posts": [
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/Where-should-a-foraging-beginner-start?topAns=137998840",
+        "posted_at": "2026-03-22T18:52:47.118Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/Ive-always-heard-about-how-dangerous-eating-wild-mushrooms-can-be-but-people-do-it-all-over-the-world-How-dangerous-are-wild-mushrooms-in-reality?topAns=109309516",
+        "posted_at": "2026-03-22T18:36:47.973Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/How-would-the-casual-wildlife-forager-recognize-poisonous-mushrooms-Death-cap-Amanita-phalloides-Just-half-of-the-tasty-fungi-contains-enough-toxin-to-kill-an-adult-human-and-is-responsible-for-90-of-mushroom?topAns=134971392",
+        "posted_at": "2026-03-22T18:25:41.488Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/Why-do-people-enjoy-foraging-for-mushrooms-despite-the-risks-and-what-are-some-tips-for-beginners-to-start-safely?topAns=1477743863148812",
+        "posted_at": "2026-03-22T18:17:18.182Z",
+        "has_link": true
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/What-are-the-best-books-for-beginner-mushroom-foragers?topAns=260721691",
+        "posted_at": "2026-03-22T18:00:03.190Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/When-you-are-out-in-nature-how-do-you-identify-an-edible-mushroom-from-a-non-edible-one?topAns=253206153",
+        "posted_at": "2026-03-22T17:42:38.387Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/How-can-you-distinguish-poisonous-mushrooms-from-edible-ones-2?topAns=98331018",
+        "posted_at": "2026-03-22T17:24:34.866Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/Ive-always-heard-about-how-dangerous-eating-wild-mushrooms-can-be-but-people-do-it-all-over-the-world-How-dangerous-are-wild-mushrooms-in-reality?topAns=1477743798535269",
+        "posted_at": "2026-03-22T17:17:52.651Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/unanswered/How-can-someone-learn-to-safely-identify-edible-wild-mushrooms",
+        "posted_at": "2026-03-22T17:10:55.307Z",
+        "has_link": false
+      },
+      {
+        "species": "chlorociboria-aeruginascens",
+        "content_type": "answer",
+        "url": "https://www.quora.com/How-do-you-identify-a-death-cap-mushroom?topAns=179542143",
+        "posted_at": "2026-03-22T17:10:47.886Z",
+        "has_link": false
+      }
+    ],
+    "questions_found": 61,
+    "questions_answered": 20,
+    "questions_remaining": 41
+  },
+  "facebook": {
+    "total_posts": 0,
+    "today": 0,
+    "this_week": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "saves": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "top_posts": [],
+    "recent_posts": []
+  },
+  "tiktok": {
+    "total_posts": 0,
+    "today": 0,
+    "this_week": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "saves": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "top_posts": [],
+    "recent_posts": []
+  },
+  "instagram": {
+    "total_posts": 0,
+    "today": 0,
+    "this_week": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "saves": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "top_posts": [],
+    "recent_posts": []
+  },
+  "activity_by_day": [
+    {
+      "day": "2026-03-22",
+      "quora": 25,
+      "pinterest": 88
+    }
+  ]
+}

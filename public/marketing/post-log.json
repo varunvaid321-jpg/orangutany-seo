@@ -1,0 +1,1549 @@
+[
+  {
+    "id": "pin-backfill-host-reishi-pin",
+    "platform": "pinterest",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-chlorociboria-aeruginascens",
+    "platform": "pinterest",
+    "species": "chlorociboria-aeruginascens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/chlorociboria-aeruginascens",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-agaricus-arvensis",
+    "platform": "pinterest",
+    "species": "agaricus-arvensis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/agaricus-arvensis",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-agaricus-bisporus",
+    "platform": "pinterest",
+    "species": "agaricus-bisporus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/agaricus-bisporus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-agaricus-campestris",
+    "platform": "pinterest",
+    "species": "agaricus-campestris",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/agaricus-campestris",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-agaricus-xanthodermus",
+    "platform": "pinterest",
+    "species": "agaricus-xanthodermus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/agaricus-xanthodermus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-agrocybe-praecox",
+    "platform": "pinterest",
+    "species": "agrocybe-praecox",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/agrocybe-praecox",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-caesarea",
+    "platform": "pinterest",
+    "species": "amanita-caesarea",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-caesarea",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-citrina",
+    "platform": "pinterest",
+    "species": "amanita-citrina",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-citrina",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-gemmata",
+    "platform": "pinterest",
+    "species": "amanita-gemmata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-gemmata",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-jacksonii",
+    "platform": "pinterest",
+    "species": "amanita-jacksonii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-jacksonii",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-muscaria",
+    "platform": "pinterest",
+    "species": "amanita-muscaria",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-muscaria",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-pantherina",
+    "platform": "pinterest",
+    "species": "amanita-pantherina",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-pantherina",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-phalloides",
+    "platform": "pinterest",
+    "species": "amanita-phalloides",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-phalloides",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-novinupta",
+    "platform": "pinterest",
+    "species": "amanita-novinupta",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-novinupta",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-rubescens",
+    "platform": "pinterest",
+    "species": "amanita-rubescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-rubescens",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-fulva",
+    "platform": "pinterest",
+    "species": "amanita-fulva",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-fulva",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-amanita-virosa",
+    "platform": "pinterest",
+    "species": "amanita-virosa",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/amanita-virosa",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-armillaria-mellea",
+    "platform": "pinterest",
+    "species": "armillaria-mellea",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/armillaria-mellea",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-auricularia-auricula-judae",
+    "platform": "pinterest",
+    "species": "auricularia-auricula-judae",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/auricularia-auricula-judae",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-bolbitius-titubans",
+    "platform": "pinterest",
+    "species": "bolbitius-titubans",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/bolbitius-titubans",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-boletus-edulis",
+    "platform": "pinterest",
+    "species": "boletus-edulis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/boletus-edulis",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-boletus-pinophilus",
+    "platform": "pinterest",
+    "species": "boletus-pinophilus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/boletus-pinophilus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-boletus-reticulatus",
+    "platform": "pinterest",
+    "species": "boletus-reticulatus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/boletus-reticulatus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-calocybe-gambosa",
+    "platform": "pinterest",
+    "species": "calocybe-gambosa",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/calocybe-gambosa",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-calvatia-gigantea",
+    "platform": "pinterest",
+    "species": "calvatia-gigantea",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/calvatia-gigantea",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cantharellus-cibarius",
+    "platform": "pinterest",
+    "species": "cantharellus-cibarius",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cantharellus-cibarius",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cantharellus-formosus",
+    "platform": "pinterest",
+    "species": "cantharellus-formosus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cantharellus-formosus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cantharellus-cinnabarinus",
+    "platform": "pinterest",
+    "species": "cantharellus-cinnabarinus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cantharellus-cinnabarinus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cantharellus-tubaeformis",
+    "platform": "pinterest",
+    "species": "cantharellus-tubaeformis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cantharellus-tubaeformis",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cerioporus-squamosus",
+    "platform": "pinterest",
+    "species": "cerioporus-squamosus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cerioporus-squamosus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-chlorophyllum-molybdites",
+    "platform": "pinterest",
+    "species": "chlorophyllum-molybdites",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/chlorophyllum-molybdites",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-chlorophyllum-rhacodes",
+    "platform": "pinterest",
+    "species": "chlorophyllum-rhacodes",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/chlorophyllum-rhacodes",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-clathrus-ruber",
+    "platform": "pinterest",
+    "species": "clathrus-ruber",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/clathrus-ruber",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-clitocybe-nebularis",
+    "platform": "pinterest",
+    "species": "clitocybe-nebularis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/clitocybe-nebularis",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-clitocybe-dealbata",
+    "platform": "pinterest",
+    "species": "clitocybe-dealbata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/clitocybe-dealbata",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-clitocybe-nuda",
+    "platform": "pinterest",
+    "species": "clitocybe-nuda",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/clitocybe-nuda",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-conocybe-filaris",
+    "platform": "pinterest",
+    "species": "conocybe-filaris",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/conocybe-filaris",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-coprinellus-micaceus",
+    "platform": "pinterest",
+    "species": "coprinellus-micaceus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/coprinellus-micaceus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-coprinopsis-atramentaria",
+    "platform": "pinterest",
+    "species": "coprinopsis-atramentaria",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/coprinopsis-atramentaria",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-coprinus-comatus",
+    "platform": "pinterest",
+    "species": "coprinus-comatus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/coprinus-comatus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-coprinus-picaceus",
+    "platform": "pinterest",
+    "species": "coprinus-picaceus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/coprinus-picaceus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cordyceps-militaris",
+    "platform": "pinterest",
+    "species": "cordyceps-militaris",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cordyceps-militaris",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cortinarius-vanduzerensis",
+    "platform": "pinterest",
+    "species": "cortinarius-vanduzerensis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cortinarius-vanduzerensis",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-backfill-cortinarius-orellanus",
+    "platform": "pinterest",
+    "species": "cortinarius-orellanus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/cortinarius-orellanus",
+    "posted_at": "2026-03-22T10:00:00Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-fomitopsis-betulina",
+    "platform": "pinterest",
+    "species": "fomitopsis-betulina",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/fomitopsis-betulina",
+    "posted_at": "2026-03-22T16:30:03.275Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-galerina-marginata",
+    "platform": "pinterest",
+    "species": "galerina-marginata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/galerina-marginata",
+    "posted_at": "2026-03-22T16:32:18.157Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-ganoderma-lucidum",
+    "platform": "pinterest",
+    "species": "ganoderma-lucidum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/ganoderma-lucidum",
+    "posted_at": "2026-03-22T16:35:17.405Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-grifola-frondosa",
+    "platform": "pinterest",
+    "species": "grifola-frondosa",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/grifola-frondosa",
+    "posted_at": "2026-03-22T16:38:09.175Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-gliophorus-chromolimoneus",
+    "platform": "pinterest",
+    "species": "gliophorus-chromolimoneus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/gliophorus-chromolimoneus",
+    "posted_at": "2026-03-22T16:40:51.132Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-gymnopilus-junonius",
+    "platform": "pinterest",
+    "species": "gymnopilus-junonius",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/gymnopilus-junonius",
+    "posted_at": "2026-03-22T16:44:38.261Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-gymnopilus-luteofolius",
+    "platform": "pinterest",
+    "species": "gymnopilus-luteofolius",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/gymnopilus-luteofolius",
+    "posted_at": "2026-03-22T16:47:22.213Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-gymnopilus-viridans",
+    "platform": "pinterest",
+    "species": "gymnopilus-viridans",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/gymnopilus-viridans",
+    "posted_at": "2026-03-22T16:49:41.110Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-gyromitra-esculenta",
+    "platform": "pinterest",
+    "species": "gyromitra-esculenta",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/gyromitra-esculenta",
+    "posted_at": "2026-03-22T16:52:27.421Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hericium-coralloides",
+    "platform": "pinterest",
+    "species": "hericium-coralloides",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hericium-coralloides",
+    "posted_at": "2026-03-22T16:54:31.702Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hericium-erinaceus",
+    "platform": "pinterest",
+    "species": "hericium-erinaceus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hericium-erinaceus",
+    "posted_at": "2026-03-22T17:10:30.227Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hydnum-repandum",
+    "platform": "pinterest",
+    "species": "hydnum-repandum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hydnum-repandum",
+    "posted_at": "2026-03-22T17:17:28.623Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hydnellum-peckii",
+    "platform": "pinterest",
+    "species": "hydnellum-peckii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hydnellum-peckii",
+    "posted_at": "2026-03-22T17:24:08.563Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hygrocybe-coccinea",
+    "platform": "pinterest",
+    "species": "hygrocybe-coccinea",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hygrocybe-coccinea",
+    "posted_at": "2026-03-22T17:41:58.884Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hygrophoropsis-aurantiaca",
+    "platform": "pinterest",
+    "species": "hygrophoropsis-aurantiaca",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hygrophoropsis-aurantiaca",
+    "posted_at": "2026-03-22T17:59:36.401Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hypholoma-lateritium",
+    "platform": "pinterest",
+    "species": "hypholoma-lateritium",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hypholoma-lateritium",
+    "posted_at": "2026-03-22T18:16:48.032Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-hypholoma-fasciculare",
+    "platform": "pinterest",
+    "species": "hypholoma-fasciculare",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/hypholoma-fasciculare",
+    "posted_at": "2026-03-22T18:25:05.594Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-inocybe-aeruginascens",
+    "platform": "pinterest",
+    "species": "inocybe-aeruginascens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/inocybe-aeruginascens",
+    "posted_at": "2026-03-22T18:36:22.720Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-inocybe-erubescens",
+    "platform": "pinterest",
+    "species": "inocybe-erubescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/inocybe-erubescens",
+    "posted_at": "2026-03-22T18:52:17.798Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-imleria-badia",
+    "platform": "pinterest",
+    "species": "imleria-badia",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/imleria-badia",
+    "posted_at": "2026-03-22T18:54:07.489Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-inonotus-obliquus",
+    "platform": "pinterest",
+    "species": "inonotus-obliquus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/inonotus-obliquus",
+    "posted_at": "2026-03-22T18:56:52.295Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-kuehneromyces-mutabilis",
+    "platform": "pinterest",
+    "species": "kuehneromyces-mutabilis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/kuehneromyces-mutabilis",
+    "posted_at": "2026-03-22T18:59:19.202Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-laccaria-amethystina",
+    "platform": "pinterest",
+    "species": "laccaria-amethystina",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/laccaria-amethystina",
+    "posted_at": "2026-03-22T19:02:21.422Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-laccaria-laccata",
+    "platform": "pinterest",
+    "species": "laccaria-laccata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/laccaria-laccata",
+    "posted_at": "2026-03-22T19:20:07.545Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lactarius-deliciosus",
+    "platform": "pinterest",
+    "species": "lactarius-deliciosus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lactarius-deliciosus",
+    "posted_at": "2026-03-22T19:35:57.696Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lactarius-indigo",
+    "platform": "pinterest",
+    "species": "lactarius-indigo",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lactarius-indigo",
+    "posted_at": "2026-03-22T19:40:28.379Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lactarius-torminosus",
+    "platform": "pinterest",
+    "species": "lactarius-torminosus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lactarius-torminosus",
+    "posted_at": "2026-03-22T19:57:55.922Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-laetiporus-sulphureus",
+    "platform": "pinterest",
+    "species": "laetiporus-sulphureus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/laetiporus-sulphureus",
+    "posted_at": "2026-03-22T20:00:58.969Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-leccinum-aurantiacum",
+    "platform": "pinterest",
+    "species": "leccinum-aurantiacum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/leccinum-aurantiacum",
+    "posted_at": "2026-03-22T20:03:32.666Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-leccinum-scabrum",
+    "platform": "pinterest",
+    "species": "leccinum-scabrum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/leccinum-scabrum",
+    "posted_at": "2026-03-22T20:05:25.022Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-leccinum-scabrum",
+    "platform": "pinterest",
+    "species": "leccinum-scabrum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/leccinum-scabrum",
+    "posted_at": "2026-03-22T20:05:30.465Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lentinula-edodes",
+    "platform": "pinterest",
+    "species": "lentinula-edodes",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lentinula-edodes",
+    "posted_at": "2026-03-22T20:07:47.043Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lentinula-edodes",
+    "platform": "pinterest",
+    "species": "lentinula-edodes",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lentinula-edodes",
+    "posted_at": "2026-03-22T20:08:00.611Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lepiota-brunneoincarnata",
+    "platform": "pinterest",
+    "species": "lepiota-brunneoincarnata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lepiota-brunneoincarnata",
+    "posted_at": "2026-03-22T20:09:47.843Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lepiota-brunneoincarnata",
+    "platform": "pinterest",
+    "species": "lepiota-brunneoincarnata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lepiota-brunneoincarnata",
+    "posted_at": "2026-03-22T20:10:49.300Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lepiota-cristata",
+    "platform": "pinterest",
+    "species": "lepiota-cristata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lepiota-cristata",
+    "posted_at": "2026-03-22T20:12:24.622Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lepiota-cristata",
+    "platform": "pinterest",
+    "species": "lepiota-cristata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lepiota-cristata",
+    "posted_at": "2026-03-22T20:13:48.242Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lepista-saeva",
+    "platform": "pinterest",
+    "species": "lepista-saeva",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lepista-saeva",
+    "posted_at": "2026-03-22T20:14:38.431Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lepista-saeva",
+    "platform": "pinterest",
+    "species": "lepista-saeva",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lepista-saeva",
+    "posted_at": "2026-03-22T20:16:19.468Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-leucocoprinus-birnbaumii",
+    "platform": "pinterest",
+    "species": "leucocoprinus-birnbaumii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/leucocoprinus-birnbaumii",
+    "posted_at": "2026-03-22T20:17:46.911Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-leucocoprinus-birnbaumii",
+    "platform": "pinterest",
+    "species": "leucocoprinus-birnbaumii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/leucocoprinus-birnbaumii",
+    "posted_at": "2026-03-22T20:19:19.283Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lycoperdon-perlatum",
+    "platform": "pinterest",
+    "species": "lycoperdon-perlatum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lycoperdon-perlatum",
+    "posted_at": "2026-03-22T20:20:51.568Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lycoperdon-perlatum",
+    "platform": "pinterest",
+    "species": "lycoperdon-perlatum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lycoperdon-perlatum",
+    "posted_at": "2026-03-22T20:21:18.811Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lycoperdon-pyriforme",
+    "platform": "pinterest",
+    "species": "lycoperdon-pyriforme",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lycoperdon-pyriforme",
+    "posted_at": "2026-03-22T20:23:48.276Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-lycoperdon-pyriforme",
+    "platform": "pinterest",
+    "species": "lycoperdon-pyriforme",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/lycoperdon-pyriforme",
+    "posted_at": "2026-03-22T20:24:21.356Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-macrolepiota-procera",
+    "platform": "pinterest",
+    "species": "macrolepiota-procera",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/macrolepiota-procera",
+    "posted_at": "2026-03-22T20:26:11.279Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-macrolepiota-procera",
+    "platform": "pinterest",
+    "species": "macrolepiota-procera",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/macrolepiota-procera",
+    "posted_at": "2026-03-22T20:26:46.994Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-marasmius-oreades",
+    "platform": "pinterest",
+    "species": "marasmius-oreades",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/marasmius-oreades",
+    "posted_at": "2026-03-22T20:29:14.239Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-marasmius-oreades",
+    "platform": "pinterest",
+    "species": "marasmius-oreades",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/marasmius-oreades",
+    "posted_at": "2026-03-22T20:29:22.909Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-morchella-elata",
+    "platform": "pinterest",
+    "species": "morchella-elata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/morchella-elata",
+    "posted_at": "2026-03-22T20:32:01.931Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-morchella-elata",
+    "platform": "pinterest",
+    "species": "morchella-elata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/morchella-elata",
+    "posted_at": "2026-03-22T20:32:42.567Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-morchella-esculenta",
+    "platform": "pinterest",
+    "species": "morchella-esculenta",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/morchella-esculenta",
+    "posted_at": "2026-03-22T20:35:39.350Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-mutinus-caninus",
+    "platform": "pinterest",
+    "species": "mutinus-caninus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/mutinus-caninus",
+    "posted_at": "2026-03-22T20:38:49.674Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-mycena-galericulata",
+    "platform": "pinterest",
+    "species": "mycena-galericulata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/mycena-galericulata",
+    "posted_at": "2026-03-22T20:41:51.412Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-mycena-haematopus",
+    "platform": "pinterest",
+    "species": "mycena-haematopus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/mycena-haematopus",
+    "posted_at": "2026-03-22T20:44:27.139Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-omphalotus-olearius",
+    "platform": "pinterest",
+    "species": "omphalotus-olearius",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/omphalotus-olearius",
+    "posted_at": "2026-03-22T20:47:12.998Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-ophiocordyceps-sinensis",
+    "platform": "pinterest",
+    "species": "ophiocordyceps-sinensis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/ophiocordyceps-sinensis",
+    "posted_at": "2026-03-22T20:49:05.596Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-panaeolus-cyanescens",
+    "platform": "pinterest",
+    "species": "panaeolus-cyanescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/panaeolus-cyanescens",
+    "posted_at": "2026-03-22T20:51:01.495Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-paxillus-involutus",
+    "platform": "pinterest",
+    "species": "paxillus-involutus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/paxillus-involutus",
+    "posted_at": "2026-03-22T20:54:08.989Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-phallus-hadriani",
+    "platform": "pinterest",
+    "species": "phallus-hadriani",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/phallus-hadriani",
+    "posted_at": "2026-03-22T20:57:24.493Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-phallus-impudicus",
+    "platform": "pinterest",
+    "species": "phallus-impudicus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/phallus-impudicus",
+    "posted_at": "2026-03-22T21:00:40.013Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-pisolithus-arhizus",
+    "platform": "pinterest",
+    "species": "pisolithus-arhizus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/pisolithus-arhizus",
+    "posted_at": "2026-03-22T21:02:56.638Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-2",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Are-there-any-edible-mushrooms-that-have-poisonous-look-alikes-If-so-how-can-they-be-identified-in-the-wild?topAns=1477743798366453",
+    "posted_at": "2026-03-22T21:04:10.014Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-pleurotus-ostreatus",
+    "platform": "pinterest",
+    "species": "pleurotus-ostreatus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/pleurotus-ostreatus",
+    "posted_at": "2026-03-22T21:04:55.436Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-pleurotus-pulmonarius",
+    "platform": "pinterest",
+    "species": "pleurotus-pulmonarius",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/pleurotus-pulmonarius",
+    "posted_at": "2026-03-22T21:08:11.069Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-pluteus-salicinus",
+    "platform": "pinterest",
+    "species": "pluteus-salicinus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/pluteus-salicinus",
+    "posted_at": "2026-03-22T21:10:56.001Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-podostroma-cornu-damae",
+    "platform": "pinterest",
+    "species": "podostroma-cornu-damae",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/podostroma-cornu-damae",
+    "posted_at": "2026-03-22T21:13:43.761Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-allenii",
+    "platform": "pinterest",
+    "species": "psilocybe-allenii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-allenii",
+    "posted_at": "2026-03-22T21:16:33.388Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-azurescens",
+    "platform": "pinterest",
+    "species": "psilocybe-azurescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-azurescens",
+    "posted_at": "2026-03-22T21:19:06.094Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-caerulescens",
+    "platform": "pinterest",
+    "species": "psilocybe-caerulescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-caerulescens",
+    "posted_at": "2026-03-22T21:22:15.689Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-cubensis",
+    "platform": "pinterest",
+    "species": "psilocybe-cubensis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-cubensis",
+    "posted_at": "2026-03-22T21:25:22.211Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-cyanescens",
+    "platform": "pinterest",
+    "species": "psilocybe-cyanescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-cyanescens",
+    "posted_at": "2026-03-22T21:28:41.571Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-mexicana",
+    "platform": "pinterest",
+    "species": "psilocybe-mexicana",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-mexicana",
+    "posted_at": "2026-03-22T21:30:58.228Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-semilanceata",
+    "platform": "pinterest",
+    "species": "psilocybe-semilanceata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-semilanceata",
+    "posted_at": "2026-03-22T21:33:13.877Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-stuntzii",
+    "platform": "pinterest",
+    "species": "psilocybe-stuntzii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-stuntzii",
+    "posted_at": "2026-03-22T21:36:24.672Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-psilocybe-tampanensis",
+    "platform": "pinterest",
+    "species": "psilocybe-tampanensis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/psilocybe-tampanensis",
+    "posted_at": "2026-03-22T21:52:31.147Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-ramaria-botrytis",
+    "platform": "pinterest",
+    "species": "ramaria-botrytis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/ramaria-botrytis",
+    "posted_at": "2026-03-22T21:55:21.830Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-rubroboletus-satanas",
+    "platform": "pinterest",
+    "species": "rubroboletus-satanas",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/rubroboletus-satanas",
+    "posted_at": "2026-03-22T21:57:46.559Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-russula-brevipes",
+    "platform": "pinterest",
+    "species": "russula-brevipes",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/russula-brevipes",
+    "posted_at": "2026-03-22T22:00:17.100Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-russula-cyanoxantha",
+    "platform": "pinterest",
+    "species": "russula-cyanoxantha",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/russula-cyanoxantha",
+    "posted_at": "2026-03-22T22:02:08.093Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-russula-emetica",
+    "platform": "pinterest",
+    "species": "russula-emetica",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/russula-emetica",
+    "posted_at": "2026-03-22T22:04:12.908Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-russula-virescens",
+    "platform": "pinterest",
+    "species": "russula-virescens",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/russula-virescens",
+    "posted_at": "2026-03-22T22:21:39.630Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-scleroderma-citrinum",
+    "platform": "pinterest",
+    "species": "scleroderma-citrinum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/scleroderma-citrinum",
+    "posted_at": "2026-03-22T22:23:55.378Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-sparassis-crispa",
+    "platform": "pinterest",
+    "species": "sparassis-crispa",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/sparassis-crispa",
+    "posted_at": "2026-03-22T22:26:21.634Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-stereum-hirsutum",
+    "platform": "pinterest",
+    "species": "stereum-hirsutum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/stereum-hirsutum",
+    "posted_at": "2026-03-22T22:28:20.496Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-stropharia-rugosoannulata",
+    "platform": "pinterest",
+    "species": "stropharia-rugosoannulata",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/stropharia-rugosoannulata",
+    "posted_at": "2026-03-22T22:31:18.276Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-suillus-granulatus",
+    "platform": "pinterest",
+    "species": "suillus-granulatus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/suillus-granulatus",
+    "posted_at": "2026-03-22T22:34:01.820Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-suillus-luteus",
+    "platform": "pinterest",
+    "species": "suillus-luteus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/suillus-luteus",
+    "posted_at": "2026-03-22T22:35:50.354Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-trametes-versicolor",
+    "platform": "pinterest",
+    "species": "trametes-versicolor",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/trametes-versicolor",
+    "posted_at": "2026-03-22T22:38:55.919Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tremella-fuciformis",
+    "platform": "pinterest",
+    "species": "tremella-fuciformis",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tremella-fuciformis",
+    "posted_at": "2026-03-22T22:40:44.611Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tremella-mesenterica",
+    "platform": "pinterest",
+    "species": "tremella-mesenterica",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tremella-mesenterica",
+    "posted_at": "2026-03-22T22:43:57.252Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tricholoma-equestre",
+    "platform": "pinterest",
+    "species": "tricholoma-equestre",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tricholoma-equestre",
+    "posted_at": "2026-03-22T22:47:00.081Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tricholoma-matsutake",
+    "platform": "pinterest",
+    "species": "tricholoma-matsutake",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tricholoma-matsutake",
+    "posted_at": "2026-03-22T22:48:44.567Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tuber-aestivum",
+    "platform": "pinterest",
+    "species": "tuber-aestivum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tuber-aestivum",
+    "posted_at": "2026-03-22T22:51:12.636Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-1",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-can-you-tell-if-a-mushroom-is-safe-to-eat-and-what-are-some-poisonous-mushrooms-to-avoid?topAns=1477743657549589",
+    "posted_at": "2026-03-22T22:53:46.387Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tuber-borchii",
+    "platform": "pinterest",
+    "species": "tuber-borchii",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tuber-borchii",
+    "posted_at": "2026-03-22T22:54:07.202Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tuber-magnatum",
+    "platform": "pinterest",
+    "species": "tuber-magnatum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tuber-magnatum",
+    "posted_at": "2026-03-22T22:56:47.035Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tuber-melanosporum",
+    "platform": "pinterest",
+    "species": "tuber-melanosporum",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tuber-melanosporum",
+    "posted_at": "2026-03-22T22:59:48.039Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-2",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Ive-always-heard-about-how-dangerous-eating-wild-mushrooms-can-be-but-people-do-it-all-over-the-world-How-dangerous-are-wild-mushrooms-in-reality?topAns=1477743840356558",
+    "posted_at": "2026-03-22T23:00:09.580Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-tylopilus-felleus",
+    "platform": "pinterest",
+    "species": "tylopilus-felleus",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/tylopilus-felleus",
+    "posted_at": "2026-03-22T23:02:57.591Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-morchella-esculenta-3",
+    "platform": "quora",
+    "species": "morchella-esculenta",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Are-morel-mushrooms-poisonous?topAns=400339143",
+    "posted_at": "2026-03-22T23:04:27.245Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-verpa-bohemica",
+    "platform": "pinterest",
+    "species": "verpa-bohemica",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/verpa-bohemica",
+    "posted_at": "2026-03-22T23:05:47.561Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-1",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Are-all-mushrooms-safe-to-eat-How-can-we-tell-if-a-mushroom-is-poisonous-or-not?topAns=390702196",
+    "posted_at": "2026-03-22T23:07:34.118Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-volvariella-volvacea",
+    "platform": "pinterest",
+    "species": "volvariella-volvacea",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/volvariella-volvacea",
+    "posted_at": "2026-03-22T23:07:56.392Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-morchella-esculenta-4",
+    "platform": "quora",
+    "species": "morchella-esculenta",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Where-can-I-sell-wild-fresh-morel-mushrooms-in-Eastern-Canada-for-top-dollar?topAns=1477743857095442",
+    "posted_at": "2026-03-22T23:10:05.333Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-xerocomellus-chrysenteron",
+    "platform": "pinterest",
+    "species": "xerocomellus-chrysenteron",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/xerocomellus-chrysenteron",
+    "posted_at": "2026-03-22T23:10:39.732Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-xeromphalina-campanella",
+    "platform": "pinterest",
+    "species": "xeromphalina-campanella",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/xeromphalina-campanella",
+    "posted_at": "2026-03-22T23:12:51.180Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-2",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Is-there-any-dependable-method-to-learn-how-to-safely-pick-wild-edible-mushrooms-so-as-not-to-be-constantly-worried-that-one-will-poison-themselves-or-their-family?topAns=117353250",
+    "posted_at": "2026-03-22T23:14:38.175Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-amanita-virosa-5",
+    "platform": "quora",
+    "species": "amanita-virosa",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-do-I-get-rid-of-destroying-angel-mushrooms?topAns=247039385",
+    "posted_at": "2026-03-22T23:14:54.622Z",
+    "has_link": true
+  },
+  {
+    "id": "pin-2026-03-22-xylaria-polymorpha",
+    "platform": "pinterest",
+    "species": "xylaria-polymorpha",
+    "content_type": "pin",
+    "url": "https://guide.orangutany.com/mushrooms/xylaria-polymorpha",
+    "posted_at": "2026-03-22T23:15:13.025Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-1",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Are-all-mushrooms-safe-to-eat-How-can-we-tell-if-a-mushroom-is-poisonous-or-not?topAns=390702196",
+    "posted_at": "2026-03-22T23:17:22.077Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-6",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Is-Strophariaceae-a-medicinal-mushroom?topAns=202168996",
+    "posted_at": "2026-03-22T23:19:57.821Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-morchella-esculenta-3",
+    "platform": "quora",
+    "species": "morchella-esculenta",
+    "content_type": "answer",
+    "url": "https://www.quora.com/What-do-poisonous-morel-mushrooms-look-like?topAns=289721836",
+    "posted_at": "2026-03-22T23:20:22.276Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-morchella-esculenta-2",
+    "platform": "quora",
+    "species": "morchella-esculenta",
+    "content_type": "answer",
+    "url": "https://www.quora.com/What-do-poisonous-morel-mushrooms-look-like?topAns=289721836",
+    "posted_at": "2026-03-22T23:24:24.803Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-4",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Where-can-you-get-a-lions-mane-mushroom-to-eat-in-India?topAns=347747870",
+    "posted_at": "2026-03-22T23:25:57.391Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-7",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-dangerous-is-it-to-gather-mushrooms-to-eat?topAns=96248938",
+    "posted_at": "2026-03-22T23:26:07.120Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-8",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Are-there-edible-mushrooms-in-your-area-Have-you-tried-them?topAns=251909394",
+    "posted_at": "2026-03-22T23:30:09.181Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-amanita-virosa-3",
+    "platform": "quora",
+    "species": "amanita-virosa",
+    "content_type": "answer",
+    "url": "https://www.quora.com/What-is-the-difference-between-death-angel-mushrooms-and-destroying-angel-mushrooms?topAns=1477743795329041",
+    "posted_at": "2026-03-22T23:32:25.576Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-amanita-virosa-5",
+    "platform": "quora",
+    "species": "amanita-virosa",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-do-I-get-rid-of-destroying-angel-mushrooms?topAns=247039385",
+    "posted_at": "2026-03-22T23:32:46.007Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-9",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-do-I-make-a-mushroom-spore-print?topAns=294848682",
+    "posted_at": "2026-03-22T23:36:59.000Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-6",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Is-Strophariaceae-a-medicinal-mushroom?topAns=202168996",
+    "posted_at": "2026-03-22T23:37:03.148Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-4",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Do-poisonous-mushrooms-bruise-blue?topAns=221578254",
+    "posted_at": "2026-03-22T23:37:20.760Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-10",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-do-I-save-mushrooms-spores-prints?topAns=121031346",
+    "posted_at": "2026-03-22T23:43:10.300Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-5",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/When-on-an-impromptu-raucous-outing-how-would-you-know-for-sure-who-was-a-really-good-identifier-of-non-poisonous-wild-mushrooms?topAns=99007429",
+    "posted_at": "2026-03-22T23:43:24.821Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-7",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/Do-poisonous-mushrooms-bruise-blue?topAns=221578254",
+    "posted_at": "2026-03-22T23:43:47.409Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-11",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-long-does-it-take-for-a-mushroom-spore-print-to-grow?topAns=1477743719565839",
+    "posted_at": "2026-03-22T23:49:42.323Z",
+    "has_link": true
+  },
+  {
+    "id": "quora-2026-03-22-general-8",
+    "platform": "quora",
+    "species": "general",
+    "content_type": "answer",
+    "url": "https://www.quora.com/How-dangerous-is-it-to-gather-mushrooms-to-eat?topAns=96248938",
+    "posted_at": "2026-03-22T23:51:07.885Z",
+    "has_link": true
+  }
+]

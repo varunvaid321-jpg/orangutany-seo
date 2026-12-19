@@ -156,6 +156,33 @@ When spawning sub-agents (research, image download, etc.), they do NOT read CLAU
 - Never delete or modify backup files after creation — they are permanent records
 - Backups with real user PII (emails, names) must NOT be committed to git — keep them local in `backups/` only. Test data backups can be committed.
 
+## Marketing Automation Rules (MANDATORY)
+
+### Content Matching (CRITICAL — violated March 22 2026, posted 23 wrong answers to Quora)
+- **NEVER match content to species using generic keywords** like "mushroom", "fungi", "foraging". These match EVERY species and the first one in the array wins, producing irrelevant answers.
+- **Species matching must use ONLY the species' common name or scientific name.** If neither appears in the question, the match is "general".
+- **Every generated answer MUST pass audit before posting.** Use `quora-audit.ts` to validate: question-answer relevance, edibility safety, no placeholder text, correct species data.
+- **If audit fails, fall back to a general topic-aware answer.** If that also fails, SKIP — never post garbage.
+- **General questions get general answers.** Questions about books, safety tips, foraging basics, cooking, or locations must NEVER get a species-specific answer unless the question explicitly names that species.
+- **Test content matching with a dry run before any batch.** Check 5-10 sample outputs manually before posting.
+
+### Posting Safety (CRITICAL — spam alert received March 22 2026)
+- **Max 5 answers/day on Quora** — we got flagged at 20/day. Hardcoded in quora.ts.
+- **Max 25 answers/week** — spread across days, never batch
+- **50% of answers include orangutany mention**, 50% pure value — 100% link rate triggers spam
+- **10-15 min delay between answers** — 3-7 min was too fast, flagged
+- **Every answer must end with "- Varun"** signature
+- **Skip unanswered question URLs** (different UI, editor doesn't load) — check for "/unanswered/" in URL
+- **Never answer our own questions** — script checks asker name against our accounts
+- **After any spam warning**: stop posting for 2-3 days minimum before resuming
+- **Select "Forager, orangutany.com" credential** before submitting each answer
+
+### Marketing File Structure
+- `scripts/marketing/` — all automation scripts
+- `scripts/marketing/quora-audit.ts` — answer validation (MUST be used before posting)
+- `public/marketing/post-log.json` — unified tracker for all platforms
+- `MARKETING-PLAN.md` — hardcoded priorities and execution order
+
 ## Deploy Command
 ```
 source /Users/varunvaid/amushroom/.env.production && CLOUDFLARE_ACCOUNT_ID=e03e2882012ddf881ecf0753cf8a7c92 CLOUDFLARE_API_KEY=$CLOUDFLARE_API_KEY CLOUDFLARE_EMAIL=vvaid365@icloud.com npx wrangler pages deploy out --project-name orangutany-guide

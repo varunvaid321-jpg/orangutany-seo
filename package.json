@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npx tsx scripts/generate-guide-manifest.ts && next build",
+    "build": "npx tsx scripts/generate-guide-manifest.ts && npx tsx scripts/marketing/generate-report-data.ts && next build",
     "generate-manifest": "npx tsx scripts/generate-guide-manifest.ts",
     "validate-seo": "npx tsx scripts/validate-seo.ts",
     "check:authors": "node scripts/check-author-links.mjs",
@@ -21,6 +21,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "playwright": "^1.58.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
