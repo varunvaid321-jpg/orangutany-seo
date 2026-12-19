@@ -166,7 +166,7 @@ export default function SocialPostsPage() {
                 <img
                   src={post.image}
                   alt={post.imageAlt}
-                  className="w-full object-cover"
+                  className="w-full object-contain bg-black/40"
                   style={{ maxHeight: 400 }}
                 />
                 <div className="absolute bottom-2 right-2 rounded bg-black/60 px-2 py-1 text-[10px] text-white">

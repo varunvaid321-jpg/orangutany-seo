@@ -107,7 +107,7 @@ export default function CookingWildMushroomsPage() {
                 <img
                   src={imgSrc}
                   alt={`${species.commonName} — ${recipe.recipeName}`}
-                  className="aspect-[3/2] w-full object-cover transition group-hover:scale-105"
+                  className="aspect-[3/2] w-full object-contain bg-black/40 transition group-hover:scale-105"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />

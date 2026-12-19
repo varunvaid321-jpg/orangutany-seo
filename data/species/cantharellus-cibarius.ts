@@ -42,7 +42,7 @@ const species: SpeciesRecord = {
       slug: "hygrophoropsis-aurantiaca",
       image: "lookalike-aurantiaca.jpg",
       distinction:
-        "Much more common mix-up than Jack O'Lantern. Has true forked gills (thin and blade-like, not blunt ridges). Cap is more orange-brown and often has a slightly fuzzy or felt-like surface. Thinner flesh. Grows on decaying wood and wood chips. Mildly toxic to some people — causes GI upset.",
+        "Much more common mix-up than Jack O'Lantern. Has true forked gills (thin and blade-like, not blunt ridges). Cap is more orange-brown and often has a slightly fuzzy or felt-like surface. Thinner flesh. Grows on decaying wood and wood chips. Do not eat: sources disagree on its safety and it causes GI upset in some people.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Hygrophoropsis_aurantiaca",
       externalSource: "Wikipedia",

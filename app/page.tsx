@@ -158,7 +158,7 @@ export default function Home() {
                 <img
                   src={imgSrc}
                   alt={`${species.commonName} — ${recipe.recipeName}`}
-                  className="aspect-[4/3] w-full object-cover transition group-hover:scale-105"
+                  className="aspect-[4/3] w-full object-contain bg-black/40 transition group-hover:scale-105"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
@@ -198,7 +198,7 @@ export default function Home() {
               <img
                 src={card.src}
                 alt={card.alt}
-                className="aspect-[3/2] w-full object-cover object-top transition group-hover:scale-105"
+                className="aspect-[3/2] w-full object-contain bg-black/40 object-top transition group-hover:scale-105"
                 loading="lazy"
               />
             )}

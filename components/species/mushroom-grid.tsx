@@ -297,7 +297,7 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
                   <img
                     src={`/images/species/${s.slug}/${(s.images[cardIdx[s.slug] ?? 0] ?? s.images[0]).filename}`}
                     alt={`${s.commonName} (${s.scientificName})`}
-                    className="aspect-[3/2] w-full object-cover object-top transition group-hover:scale-105"
+                    className="aspect-[3/2] w-full object-contain bg-black/40 object-top transition group-hover:scale-105"
                     loading="lazy"
                   />
                 )}

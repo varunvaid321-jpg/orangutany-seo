@@ -33,7 +33,7 @@ export function MarkedPhoto({ src, alt, edibility, className = "" }: { src?: str
     <div className="overflow-hidden bg-[#1a1a1a]">
       <div className={`relative ${className}`}>
         {src ? (
-          <img src={src} alt={alt} className="h-full w-full object-cover" loading="lazy" />
+          <img src={src} alt={alt} className="h-full w-full object-contain bg-black/40" loading="lazy" />
         ) : (
           <div className="flex h-full min-h-[8rem] w-full items-center justify-center p-3 text-center text-xs text-muted-foreground">
             No verified photo yet

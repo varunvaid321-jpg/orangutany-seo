@@ -26,7 +26,7 @@ export default function VarunVaidPage() {
         <img
           src={`${imgBase}/forest-backpack.jpg`}
           alt="Varun Vaid in an Ontario forest during a foraging trip"
-          className="aspect-[3/4] w-full rounded-xl object-cover"
+          className="aspect-[3/4] w-full rounded-xl object-contain bg-black/40"
         />
         <div className="flex flex-col justify-center">
           <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">

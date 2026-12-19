@@ -36,7 +36,7 @@ function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption
       <img
         src={src}
         alt={alt}
-        className="w-full rounded-xl border border-border/30 object-cover"
+        className="w-full rounded-xl border border-border/30 object-contain bg-black/40"
         loading="lazy"
       />
       {caption && (
@@ -58,14 +58,14 @@ function ComparisonImages({ left, right }: {
     <div className="mb-6 grid grid-cols-2 gap-3">
       <figure>
         <div className="relative">
-          <img src={left.src} alt={left.alt} className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+          <img src={left.src} alt={left.alt} className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-[4/3]" loading="lazy" />
           <SafetyMark edibility={left.edibility} />
         </div>
         <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">{left.label}</figcaption>
       </figure>
       <figure>
         <div className="relative">
-          <img src={right.src} alt={right.alt} className="w-full rounded-xl border border-border/30 object-cover aspect-[4/3]" loading="lazy" />
+          <img src={right.src} alt={right.alt} className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-[4/3]" loading="lazy" />
           <SafetyMark edibility={right.edibility} />
         </div>
         <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">{right.label}</figcaption>
@@ -321,17 +321,17 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             <figure>
-              <img src="/images/species/amanita-phalloides/04-mature.jpg" alt="Two Death Cap mushrooms at different growth stages in woodland, showing olive-green caps and white stems" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" />
+              <img src="/images/species/amanita-phalloides/04-mature.jpg" alt="Two Death Cap mushrooms at different growth stages in woodland, showing olive-green caps and white stems" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-square" loading="lazy" />
               <figcaption className="mt-1.5 text-center text-xs text-foreground">Death Cap</figcaption>
               <p className="text-center text-[10px] text-red-400 font-medium">90% of all deaths</p>
             </figure>
             <figure>
-              <img src="/images/species/amanita-virosa/03-mature.jpg" alt="Destroying Angel mushroom — full white specimen with cap and stem visible in woodland" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" />
+              <img src="/images/species/amanita-virosa/03-mature.jpg" alt="Destroying Angel mushroom — full white specimen with cap and stem visible in woodland" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-square" loading="lazy" />
               <figcaption className="mt-1.5 text-center text-xs text-foreground">Destroying Angel</figcaption>
               <p className="text-center text-[10px] text-red-400 font-medium">Identical toxin to Death Cap</p>
             </figure>
             <figure>
-              <img src="/images/species/galerina-marginata/01-field.jpg" alt="Funeral Bell mushroom growing on decaying wood" className="w-full rounded-xl border border-border/30 object-cover aspect-square" loading="lazy" />
+              <img src="/images/species/galerina-marginata/01-field.jpg" alt="Funeral Bell mushroom growing on decaying wood" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-square" loading="lazy" />
               <figcaption className="mt-1.5 text-center text-xs text-foreground">Funeral Bell</figcaption>
               <p className="text-center text-[10px] text-red-400 font-medium">Looks like any brown mushroom</p>
             </figure>
