@@ -634,9 +634,8 @@ export default function MushroomForagingBySeasonPage() {
                   <strong className="text-foreground">Keep a journal.</strong>{" "}
                   Same species, same spot, similar dates,year after
                   year. After two or three seasons your journal becomes a
-                  calendar that tells you exactly when to check each location. I
-                  use a notes app with GPS pins but a notebook works just as
-                  well.
+                  calendar that tells you exactly when to check each location. A
+                  notes app with GPS pins works, and so does a notebook.
                 </li>
                 <li>
                   <strong className="text-foreground">

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: "Orangutany",
     type: "article",
     publishedTime: "2026-03-06T00:00:00Z",
-    authors: ["Tomas Herrera"],
+    authors: ["Orangutany Team"],
   },
   twitter: {
     card: "summary_large_image",
@@ -35,8 +35,8 @@ const jsonLd = {
   headline: title,
   description,
   author: {
-    "@type": "Person",
-    name: "Tomas Herrera",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -81,7 +81,7 @@ export default function EdibleWildMushroomsTrailPage() {
                 href="https://orangutany.com"
                 className="font-medium text-foreground hover:underline"
               >
-                Tomas Herrera
+                Orangutany Team
               </a>{" "}
               &middot; March 6, 2026
             </p>
@@ -786,7 +786,7 @@ export default function EdibleWildMushroomsTrailPage() {
             </div>
 
             <p className="mt-6 text-xs text-muted-foreground">
-              Tomas Herrera writes about wild mushrooms and trail foraging for{" "}
+              Orangutany Team writes about wild mushrooms and trail foraging for{" "}
               <a
                 href="https://orangutany.com"
                 className="text-primary hover:underline"

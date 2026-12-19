@@ -62,9 +62,9 @@ const articleJsonLd = {
   description:
     "Learn to distinguish true morels from false morels (Gyromitra). The cut test, cap attachment, cap texture, and a 30-second safety check that could save your life.",
   author: {
-    "@type": "Person",
-    name: "Daniel Okafor",
-    url: "https://guide.orangutany.com/authors/daniel-okafor",
+    "@type": "Organization",
+    name: "Orangutany Team",
+    url: "https://guide.orangutany.com/authors/orangutany-team",
   },
   publisher: {
     "@type": "Organization",
@@ -120,10 +120,10 @@ export default function MorelVsFalseMorelPage() {
           <p className="mt-4 text-sm text-muted-foreground">
             By{" "}
             <Link
-              href="/authors/daniel-okafor"
+              href="/authors/orangutany-team"
               className="text-primary hover:underline"
             >
-              Daniel Okafor
+              Orangutany Team
             </Link>{" "}
             &middot; Veterinary Technician, Portland, OR
           </p>
