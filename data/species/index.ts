@@ -147,6 +147,16 @@ import agrocybePediades from "./agrocybe-pediades";
 import psathyrellaCandolleana from "./psathyrella-candolleana";
 import macrolepiotaDolichaula from "./macrolepiota-dolichaula";
 import trichaptumBiforme from "./trichaptum-biforme";
+import schizophyllumCommune from "./schizophyllum-commune";
+import fomesFomentarius from "./fomes-fomentarius";
+import fomitopsisMounceae from "./fomitopsis-mounceae";
+import phlebiaTremellosa from "./phlebia-tremellosa";
+import trametesGibbosa from "./trametes-gibbosa";
+import ganodermaApplanatum from "./ganoderma-applanatum";
+import hypomycesLactifluorum from "./hypomyces-lactifluorum";
+import sarcomyxaSerotina from "./sarcomyxa-serotina";
+import artomycesPyxidatus from "./artomyces-pyxidatus";
+import phyllotopsisNidulans from "./phyllotopsis-nidulans";
 
 export const allSpecies: SpeciesRecord[] = [
   chlorociboriaAeruginascens,
@@ -296,6 +306,16 @@ export const allSpecies: SpeciesRecord[] = [
   psathyrellaCandolleana,
   macrolepiotaDolichaula,
   trichaptumBiforme,
+  schizophyllumCommune,
+  fomesFomentarius,
+  fomitopsisMounceae,
+  phlebiaTremellosa,
+  trametesGibbosa,
+  ganodermaApplanatum,
+  hypomycesLactifluorum,
+  sarcomyxaSerotina,
+  artomycesPyxidatus,
+  phyllotopsisNidulans,
 ];
 
 export function getSpeciesBySlug(slug: string): SpeciesRecord | undefined {

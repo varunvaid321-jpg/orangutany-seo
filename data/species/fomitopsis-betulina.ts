@@ -43,12 +43,9 @@ const species: SpeciesRecord = {
     },
     {
       name: "Artist's Bracket (Ganoderma applanatum)",
-      image: "lookalike-ganoderma.jpg",
+      slug: "ganoderma-applanatum",
       distinction:
         "Much harder and woodier, with a rough, concentrically zoned upper surface that is gray-brown to dark brown. The white pore surface bruises brown instantly when scratched (artists use this to draw — hence the name). Produces a brown spore deposit that often dusts the surrounding area. Grows on many hardwood species, not just birch.",
-      externalUrl:
-        "https://en.wikipedia.org/wiki/Ganoderma_applanatum",
-      externalSource: "Wikipedia",
     },
     {
       name: "Piptoporus (synonym)",

@@ -31,11 +31,8 @@ const species: SpeciesRecord = {
     {
       name: "Artist's Conk (Ganoderma applanatum)",
       slug: "ganoderma-applanatum",
-      image: "lookalike-applanatum.jpg",
       distinction:
         "Flatter, harder, and lacks the glossy lacquered surface of Reishi. The top is dull brown and often bumpy with cocoa-like spore dust. The white underside can be scratched to draw on (hence 'Artist's Conk'). No medicinal hype around this one.",
-      externalUrl: "https://www.inaturalist.org/taxa/48473-Ganoderma-applanatum",
-      externalSource: "iNaturalist",
     },
     {
       name: "Hemlock Varnish Shelf (Ganoderma tsugae)",

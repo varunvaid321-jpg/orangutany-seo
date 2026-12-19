@@ -1615,5 +1615,115 @@
     "gbifKey": 5258456,
     "occurrenceCount": 189,
     "fileSizeBytes": 42079
+  },
+  "schizophyllum-commune": {
+    "speciesSlug": "schizophyllum-commune",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 5241128,
+    "occurrenceCount": 119699,
+    "fileSizeBytes": 233392,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "fomes-fomentarius": {
+    "speciesSlug": "fomes-fomentarius",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 8068867,
+    "occurrenceCount": 181029,
+    "fileSizeBytes": 135637,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "fomitopsis-mounceae": {
+    "speciesSlug": "fomitopsis-mounceae",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 10825597,
+    "occurrenceCount": 29568,
+    "fileSizeBytes": 137962,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "phlebia-tremellosa": {
+    "speciesSlug": "phlebia-tremellosa",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 2544300,
+    "occurrenceCount": 56782,
+    "fileSizeBytes": 148036,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "trametes-gibbosa": {
+    "speciesSlug": "trametes-gibbosa",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 9208081,
+    "occurrenceCount": 72166,
+    "fileSizeBytes": 123086,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "ganoderma-applanatum": {
+    "speciesSlug": "ganoderma-applanatum",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 2549834,
+    "occurrenceCount": 57213,
+    "fileSizeBytes": 171506,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "hypomyces-lactifluorum": {
+    "speciesSlug": "hypomyces-lactifluorum",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 2561802,
+    "occurrenceCount": 15157,
+    "fileSizeBytes": 144964,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "sarcomyxa-serotina": {
+    "speciesSlug": "sarcomyxa-serotina",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 11011338,
+    "occurrenceCount": 30071,
+    "fileSizeBytes": 112323,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "artomyces-pyxidatus": {
+    "speciesSlug": "artomyces-pyxidatus",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 2550493,
+    "occurrenceCount": 40295,
+    "fileSizeBytes": 134302,
+    "renderingApproved": true,
+    "approved": true
+  },
+  "phyllotopsis-nidulans": {
+    "speciesSlug": "phyllotopsis-nidulans",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 2531625,
+    "occurrenceCount": 22520,
+    "fileSizeBytes": 141101,
+    "renderingApproved": true,
+    "approved": true
   }
 }
