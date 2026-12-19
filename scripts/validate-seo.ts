@@ -134,6 +134,15 @@ if (laImageErrors === 0) {
   else pass("Photo labels sit below photos (no overlay, no 'Not rated')");
 }
 
+// Visual crawl guard: no <figure> inside <p> (invalid HTML, React hydration error #418).
+{
+  const bad: string[] = [];
+  const walk = (d: string) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (p.endsWith(".tsx")) { const s = fs.readFileSync(p, "utf8"); if (/<p(\s[^>]*)?>\s*<figure/.test(s)) bad.push(path.relative(process.cwd(), p)); } } };
+  walk(path.join(process.cwd(), "app")); walk(path.join(process.cwd(), "components"));
+  if (bad.length) fail(`<figure> nested inside <p> in: ${bad.join(", ")}`);
+  else pass("No <figure> nested inside <p>");
+}
+
 console.log(`\n${"=".repeat(40)}`);
 console.log(`Results: ${errors} errors, ${warnings} warnings`);
 if (errors > 0) {

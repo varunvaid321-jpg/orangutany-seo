@@ -43,12 +43,12 @@ export default function AuthorsPage() {
           <li key={author.slug} className="py-3">
             <Link
               href={author.slug}
-              className="group flex items-baseline justify-between gap-4"
+              className="group flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
             >
               <span className="text-sm font-medium text-foreground group-hover:text-primary transition">
                 {author.title}
               </span>
-              <span className="text-xs text-muted-foreground flex-shrink-0">
+              <span className="text-xs text-muted-foreground sm:text-right">
                 {author.summary}
               </span>
             </Link>

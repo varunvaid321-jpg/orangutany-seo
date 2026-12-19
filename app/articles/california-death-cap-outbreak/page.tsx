@@ -546,7 +546,6 @@ export default function CaliforniaDeathCapOutbreakPage() {
                 to distinguish from a young death cap without cutting it open.
               </li>
             </ul>
-            <p>
             <figure className="my-8">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/StrawMushroom.jpg/960px-StrawMushroom.jpg"
@@ -558,6 +557,7 @@ export default function CaliforniaDeathCapOutbreakPage() {
                 Paddy straw mushrooms (<em>Volvariella volvacea</em>), the edible species most commonly confused with death caps — Photo: Chong Fat / <a href="https://commons.wikimedia.org/wiki/File:StrawMushroom.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (Public domain)
               </figcaption>
             </figure>
+            <p>
 
               Related toxic species that also grow in California include the{" "}
               <Link
