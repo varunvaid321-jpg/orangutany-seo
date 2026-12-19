@@ -18,6 +18,7 @@ for (const [en, eng] of Object.entries({ chromium, webkit, firefox })) {
       const blocks = ["30-second version", "Species card", "In Southern California", "the first hour", "What officials are saying", "The bigger picture", "Did you know?", "Sources", "Related"].filter((k) => !t.toLowerCase().includes(k.toLowerCase()));
       const danger = [...document.querySelectorAll("article *")].filter((e) => /safe to eat|is edible|are edible/i.test(e.childNodes[0]?.nodeValue || "")).map((e) => e.textContent.slice(0, 60));
       return {
+        srcs: imgs.map((i) => i.currentSrc || i.src),
         ovf: document.documentElement.scrollWidth - innerWidth,
         broken: imgs.filter((i) => i.complete && i.naturalWidth === 0).map((i) => i.src.slice(-40)),
         cover: imgs.filter((i) => getComputedStyle(i).objectFit === "cover").length,
@@ -31,6 +32,12 @@ for (const [en, eng] of Object.entries({ chromium, webkit, firefox })) {
       };
     });
     const tag = `${en} ${w}`;
+    if (w === 390) {
+      const hashes = await p.evaluate(async (srcs) => Promise.all(srcs.map(async (u) => { const buf = await (await fetch(u)).arrayBuffer(); const h = await crypto.subtle.digest("SHA-256", buf); return [...new Uint8Array(h)].slice(0, 8).map((x) => x.toString(16)).join(""); })), r.srcs);
+      const seen = new Map(); const dups = [];
+      hashes.forEach((h, i) => { if (seen.has(h)) dups.push(r.srcs[seen.get(h)].split("/").slice(-2).join("/") + " = " + r.srcs[i].split("/").slice(-2).join("/")); else seen.set(h, i); });
+      ok(!dups.length, `${tag}: same photo used twice: ${dups.join("; ")}`);
+    }
     ok(r.ovf <= 1, `${tag}: sideways scroll ${r.ovf}px`); ok(!r.broken.length, `${tag}: broken images ${r.broken}`); ok(r.cover === 0, `${tag}: ${r.cover} cropped photos`);
     ok(r.uncredited === 0, `${tag}: ${r.uncredited} photos without credit`); ok(r.ads === 0, `${tag}: ad slot visible`); ok(r.ld === "Sofia Andersson|Death Caps Are Back:", `${tag}: NewsArticle schema ${r.ld}`);
     ok(r.byline && !r.badByline, `${tag}: byline`); ok(r.endLine, `${tag}: closing safety line`); ok(r.newsAfterScan, `${tag}: News tab not right after Scan Photo`);

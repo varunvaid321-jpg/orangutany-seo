@@ -451,9 +451,9 @@ export default function PasadenaDeathCapWarningPage() {
           <h2 className={h2}>Related</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             {[
-              { href: "/articles/california-death-cap-outbreak", title: "California's death cap outbreak", img: "/images/species/amanita-phalloides/01-cap-top.jpg", alt: "Death caps on a forest floor" },
-              { href: "/articles/death-caps-spreading-north-america", title: "Death caps are spreading across North America", img: "/images/species/amanita-phalloides/05-forest.jpg", alt: "A whole death cap" },
-              { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/images/species/amanita-phalloides/03-young.jpg", alt: "Young death cap showing its cup" },
+              { href: "/articles/california-death-cap-outbreak", title: "California's death cap outbreak", img: "/articles/california-death-cap-outbreak/01.jpg", alt: "A young and an open death cap lying on bare soil" },
+              { href: "/articles/death-caps-spreading-north-america", title: "Death caps are spreading across North America", img: "/articles/death-caps-spreading-north-america/03.jpg", alt: "A row of death caps from small buttons to open caps on moss" },
+              { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/images/species/amanita-phalloides/cap-detail.jpg", alt: "A pale greenish death cap standing whole among dry leaves" },
             ].map((r) => (
               <Link key={r.href} href={r.href} className="group rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
                 <img src={r.img} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" loading="lazy" />
