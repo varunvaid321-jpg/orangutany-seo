@@ -6,7 +6,7 @@ const TITLE = "Death Caps Are Back: Why Pasadena Is Telling People Not to Pick M
 const DEK =
   "After El Niño rains, Pasadena's health department is warning residents not to forage. California's last season brought 50 poisonings, 4 liver transplants and 4 deaths.";
 const URL = "https://guide.orangutany.com/news/pasadena-death-cap-warning";
-const HERO = "/images/species/amanita-phalloides/04-mature.jpg";
+const HERO = "/news/pasadena-death-cap-warning/hero-death-cap-mature.jpg";
 
 export const metadata: Metadata = {
   title: "Pasadena Death Cap Warning After El Niño Rains (Dec 2026)",
@@ -45,13 +45,13 @@ const link = "text-primary underline hover:text-primary/80 transition";
 const body = "space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed";
 const h2 = "font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl";
 
-function Credit({ by, href, license }: { by: string; href: string; license: string }) {
+function Credit({ by, href, license, site = "Wikimedia Commons" }: { by: string; href: string; license: string; site?: string }) {
   return (
     <>
       {" "}
       Photo: {by} /{" "}
       <a href={href} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
-        Wikimedia Commons
+        {site}
       </a>{" "}
       ({license})
     </>
@@ -79,13 +79,13 @@ export default function PasadenaDeathCapWarningPage() {
         <figure className="my-6">
           <img
             src={HERO}
-            alt="Two death cap mushrooms (Amanita phalloides), one young and one open, standing whole on a leafy forest floor"
+            alt="A fully grown death cap (Amanita phalloides) with a wide, open yellow-green cap, standing in beech leaf litter with a young one beside it"
             className="w-full rounded-xl bg-black/40 object-contain"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Death caps (<em>Amanita phalloides</em>) at two ages. The pale skirt on the stem and the cup at the base are
-            typical.
-            <Credit by="Holger Krisp" href="https://commons.wikimedia.org/wiki/File:Gr%C3%BCne_Gift-Wulstling_Amanita_phalloides.jpg" license="CC BY-SA 4.0" />
+            A fully grown death cap (<em>Amanita phalloides</em>), cap opened wide, with a young one beside it. Note the
+            skirt on the stem and the cup at the base.
+            <Credit by="Krzysztof Ślusarczyk" href="https://commons.wikimedia.org/wiki/File:03_Amanita_phalloides_in_Zalas,_Poland.jpg" license="CC BY 3.0" />
           </figcaption>
         </figure>
 
@@ -130,7 +130,7 @@ export default function PasadenaDeathCapWarningPage() {
             <li>The danger: the death cap (<em>Amanita phalloides</em>) and Western destroying angel (<em>Amanita ocreata</em>).</li>
             <li>California&apos;s 2025&ndash;26 season: 50 poisonings, at least 4 liver transplants, 4 deaths (CDPH).</li>
             <li>Cooking, boiling, freezing or drying does not make them safe.</li>
-            <li>Symptoms can take 6 to 24 hours to start. Call Poison Control at 1-800-222-1222 straight away, before any symptoms.</li>
+            <li>Symptoms can take 6 to 24 hours to start. If you think someone ate one, call Poison Control at 1-800-222-1222 right away. Don&apos;t wait for symptoms.</li>
           </ul>
         </aside>
 
@@ -160,14 +160,14 @@ export default function PasadenaDeathCapWarningPage() {
           </div>
           <figure className="my-6">
             <img
-              src="/images/species/amanita-phalloides/01-cap-top.jpg"
-              alt="Two greenish death caps growing whole among fallen leaves and twigs"
+              src="/news/pasadena-death-cap-warning/death-caps-leaf-litter.jpg"
+              alt="Death caps of different ages growing in deep autumn leaf litter on a forest floor, with ferns behind"
               className="w-full rounded-xl bg-black/40 object-contain"
               loading="lazy"
             />
             <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Death caps among fallen leaves, the kind of spot they appear in after rain.
-              <Credit by="George Chernilevsky" href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_2011_G1.jpg" license="Public domain" />
+              Death caps rising through leaf litter: the kind of spot they appear in after rain.
+              <Credit by="Krzysztof Ślusarczyk" href="https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg" license="CC BY 3.0" />
             </figcaption>
           </figure>
           <div className={body}>
@@ -184,8 +184,8 @@ export default function PasadenaDeathCapWarningPage() {
               Last season&apos;s hospital cases were spread across Northern and Central California, from Humboldt and
               Sonoma down to Monterey and San Luis Obispo, plus the Sacramento area and Yuba County. Los Angeles County
               was not on that list. A wet winter in the south is exactly why officials are speaking up early. Since June
-              2026, doctors in California have had to report amatoxin poisonings to public health, so this season will
-              be tracked more closely than ever.
+              2026, doctors in California have had to report amatoxin poisonings to public health, so cases this season will
+              be counted more completely than before.
             </p>
           </div>
         </section>
@@ -194,14 +194,14 @@ export default function PasadenaDeathCapWarningPage() {
         <section className="mt-10 grid gap-5 rounded-xl border border-red-500/30 bg-red-500/5 p-5 sm:grid-cols-[minmax(0,240px)_1fr]">
           <figure>
             <img
-              src="/images/species/amanita-phalloides/03-young.jpg"
-              alt="Young death cap mushroom pulled up whole, showing its white stem, skirt and the white cup (volva) at the base"
+              src="/news/pasadena-death-cap-warning/species-card-death-cap-young.jpg"
+              alt="A young death cap growing in leaf litter, its olive cap still rounded and its white cup (volva) visible at the base"
               className="w-full rounded-lg bg-black/40 object-contain"
               loading="lazy"
             />
             <figcaption className="mt-2 text-xs text-muted-foreground">
-              Young death cap with the base dug up, so the cup is visible.
-              <Credit by="P Holroyd" href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_168332340.jpg" license="CC BY 4.0" />
+              A young death cap in place, with the white cup at its base showing.
+              <Credit by="Krzysztof Ślusarczyk" href="https://commons.wikimedia.org/wiki/File:02_Amanita_phalloides_in_Zalas,_Poland.jpg" license="CC BY 3.0" />
             </figcaption>
           </figure>
           <div>
@@ -232,7 +232,7 @@ export default function PasadenaDeathCapWarningPage() {
             <li><strong>California Poison Control:</strong> <a href="tel:18002221222" className={link}>1-800-222-1222</a>, free, 24/7, many languages.</li>
             <li><strong>Pasadena City Service Center:</strong> <a href="tel:6267447311" className={link}>(626) 744-7311</a> for questions about the city&apos;s notice.</li>
             <li><strong>Emergency:</strong> call <a href="tel:911" className={link}>911</a> if someone is very unwell.</li>
-            <li>Bring any leftover mushroom to the hospital in a <strong>paper bag</strong>, not plastic (CDPH).</li>
+            <li>Bring any leftover mushroom to the hospital in a <strong>paper bag</strong> or waxed paper, not plastic, and keep it in the fridge (CDPH).</li>
           </ul>
         </aside>
 
@@ -241,7 +241,7 @@ export default function PasadenaDeathCapWarningPage() {
           <h2 className={h2}>Why it fools experienced foragers</h2>
           <div className={`mt-4 ${body}`}>
             <p>
-              Pasadena&apos;s officials put it plainly: these mushrooms can look and taste like the ones people buy and cook every day.
+              Pasadena&apos;s public health director, Manuel Carmona, warns that they can look and taste just like the mushrooms people buy and cook.
               There is no warning smell or bitter taste. The danger is the delay. By the time someone feels sick, the
               toxin has already reached the liver.
             </p>
@@ -255,24 +255,24 @@ export default function PasadenaDeathCapWarningPage() {
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <figure>
               <img
-                src="/images/species/amanita-phalloides/05-forest.jpg"
-                alt="A whole death cap with an olive-yellow cap, white skirt on the stem and a cup at the base"
+                src="/news/pasadena-death-cap-warning/pair-death-cap.jpg"
+                alt="A whole death cap in leaf litter: olive-green cap, white stem with a skirt, and a large white cup at the base"
                 className="aspect-[4/5] w-full rounded-lg bg-black/40 object-contain"
                 loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
-                <span className="mb-1 inline-flex items-center gap-1.5 rounded-md bg-red-600 px-2.5 py-1 text-sm font-bold text-white">
-                  <span aria-hidden="true">☠</span> Deadly
+                <span role="img" aria-label="Deadly" title="Deadly" className="mb-1 inline-flex items-center rounded-md bg-red-600 px-2.5 py-0.5 text-lg font-bold leading-none text-white">
+                  ☠
                 </span>
                 <br />
-                Death cap (<em>Amanita phalloides</em>), with skirt and cup.
-                <Credit by="George Chernilevsky" href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_2025_G1.jpg" license="CC BY 4.0" />
+                Death cap (<em>Amanita phalloides</em>): white gills, a skirt on the stem, a cup at the base.
+                <Credit by="Björn S." href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_(29069663302).jpg" license="CC BY-SA 2.0" />
               </figcaption>
             </figure>
             <figure>
               <img
-                src="/images/species/volvariella-volvacea/01-field.jpg"
-                alt="Paddy straw mushrooms growing in a cultivation bed, many still closed as egg-shaped buttons"
+                src="/news/pasadena-death-cap-warning/pair-paddy-straw.jpg"
+                alt="A paddy straw mushroom growing in leaf litter: grey cap, pink gills, no skirt on the stem, and a brownish cup at the base"
                 className="aspect-[4/5] w-full rounded-lg bg-black/40 object-contain"
                 loading="lazy"
               />
@@ -281,8 +281,8 @@ export default function PasadenaDeathCapWarningPage() {
                   <span aria-hidden="true">✓</span> Edible (the kind sold in shops)
                 </span>
                 <br />
-                Paddy straw mushroom (<em>Volvariella volvacea</em>), at the egg stage that gets confused with young death caps.
-                <Credit by="Kembangraps" href="https://commons.wikimedia.org/wiki/File:Volv_volvacea_yogya_DSC_0969.jpg" license="CC BY-SA 4.0" />
+                Paddy straw mushroom (<em>Volvariella volvacea</em>): pink gills and no skirt. Its egg stage is what gets confused with young death caps.
+                <Credit by="Kurt Miller" href="https://www.inaturalist.org/observations/222666094" license="CC BY-SA" site="iNaturalist" />
               </figcaption>
             </figure>
           </div>
@@ -299,8 +299,8 @@ export default function PasadenaDeathCapWarningPage() {
             If someone may have eaten a wild mushroom: the first hour
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/90 sm:text-base">
-            <li>Call your poison centre now. Do not wait for symptoms; they can take 6 to 24 hours.</li>
-            <li>Keep any leftover mushroom, cooked or raw, in a paper bag for the doctors.</li>
+            <li>Call your poison center now. Do not wait for symptoms; they can take 6 to 24 hours.</li>
+            <li>Keep any leftover mushroom, cooked or raw, in a paper bag or waxed paper (not plastic) in the fridge, for the doctors.</li>
             <li>Note what was eaten, how much and when.</li>
             <li>If the person is very unwell, call your emergency number.</li>
           </ol>
@@ -335,8 +335,8 @@ export default function PasadenaDeathCapWarningPage() {
             </p>
             <p>
               CDPH describes how the poisoning unfolds. In the first stage, from about 6 hours to a day after eating,
-              people get stomach pain, vomiting and diarrhoea. Around 18 to 36 hours they may seem to recover. Then, two
-              to four days in, serious liver damage can set in. That false recovery is why calling early matters so much.
+              people get stomach pain and cramps, nausea, vomiting and diarrhea. Around 18 to 36 hours they may seem to recover. Then, two
+              to four days in, serious liver damage and kidney injury can set in, sometimes needing a transplant. That false recovery is why calling early matters so much.
             </p>
           </div>
         </section>
@@ -372,14 +372,14 @@ export default function PasadenaDeathCapWarningPage() {
           </div>
           <figure className="mt-6">
             <img
-              src="/images/species/amanita-virosa/03-mature.jpg"
-              alt="A pure white destroying angel mushroom standing whole among leaves and small plants"
+              src="/news/pasadena-death-cap-warning/destroying-angel.jpg"
+              alt="A tall, pure white destroying angel with a skirt on its stem, growing on a forest floor with green woodland behind"
               className="w-full rounded-xl bg-black/40 object-contain"
               loading="lazy"
             />
             <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              A destroying angel (<em>Amanita virosa</em>), a close relative of California&apos;s Western destroying angel (<em>Amanita ocreata</em>). Both are deadly.
-              <Credit by="Ben DeRoy" href="https://commons.wikimedia.org/wiki/File:Destroying_Angel_02.jpg" license="Public domain" />
+              A destroying angel photographed in Quebec, a close relative of California&apos;s Western destroying angel (<em>Amanita ocreata</em>). All destroying angels are deadly.
+              <Credit by="Cephas" href="https://commons.wikimedia.org/wiki/File:Amanita_virosa_UL_01.jpg" license="CC BY-SA 4.0" />
             </figcaption>
           </figure>
         </section>
@@ -459,13 +459,14 @@ export default function PasadenaDeathCapWarningPage() {
           <h2 className={h2}>Related</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             {[
-              { href: "/articles/california-death-cap-outbreak", title: "California's death cap outbreak", img: "/articles/california-death-cap-outbreak/01.jpg", alt: "A young and an open death cap lying on bare soil" },
-              { href: "/articles/death-caps-spreading-north-america", title: "Death caps are spreading across North America", img: "/articles/death-caps-spreading-north-america/03.jpg", alt: "A row of death caps from small buttons to open caps on moss" },
-              { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/images/species/amanita-phalloides/cap-detail.jpg", alt: "A pale greenish death cap standing whole among dry leaves" },
+              { href: "/articles/california-death-cap-outbreak", title: "California's death cap outbreak", img: "/images/species/amanita-phalloides/04-mature.jpg", alt: "A young and a mature death cap standing in moss and beech leaves", credit: ["Holger Krisp", "https://commons.wikimedia.org/wiki/File:Gr%C3%BCne_Gift-Wulstling_Amanita_phalloides.jpg", "CC BY-SA 4.0"] },
+              { href: "/articles/death-caps-spreading-north-america", title: "Death caps are spreading across North America", img: "/news/pasadena-death-cap-warning/related-death-cap-pair.jpg", alt: "Two death caps side by side in dark leaf litter", credit: ["Björn S.", "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_(29430269300).jpg", "CC BY-SA 2.0"] },
+              { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/news/pasadena-death-cap-warning/related-death-cap-young.jpg", alt: "Two young death caps emerging from white cups among pine needles", credit: ["Mars 2002", "https://commons.wikimedia.org/wiki/File:Amanita-phalloides-2106.jpg", "CC BY-SA 3.0"] },
             ].map((r) => (
               <Link key={r.href} href={r.href} className="group rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
                 <img src={r.img} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" loading="lazy" />
                 <p className="mt-2 text-sm font-medium text-foreground group-hover:text-primary">{r.title}</p>
+                <p className="mt-1 text-[11px] text-muted-foreground">Photo: {r.credit[0]} / Wikimedia Commons ({r.credit[2]})</p>
               </Link>
             ))}
           </div>

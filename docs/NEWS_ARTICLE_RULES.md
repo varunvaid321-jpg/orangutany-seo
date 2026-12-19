@@ -11,7 +11,7 @@ Every news article must follow these before a preview goes to Varun.
 6. **Top-model visual review** of every photo on the page (and on articles it links to) before the preview, plus my own look at each.
 
 ## Look-alike pairs
-7. Label each photo: red **☠ Deadly** (or Toxic) and green **✓ Edible** for the species sold in shops ("Edible (the kind sold in shops)"). Labels under the photo.
+7. Label each photo: a red **☠** skull alone (no "Deadly" word) and green **✓ Edible** for the species sold in shops ("Edible (the kind sold in shops)"). Labels under the photo.
 
 ## Safety and facts
 8. Never say or imply a wild mushroom is safe to eat. End the scan block with "Never eat a wild mushroom based on an app, a photo or an article."
@@ -21,3 +21,5 @@ Every news article must follow these before a preview goes to Varun.
 ## Process
 11. Preview link on a phone first; merge and deploy only after Varun says yes.
 12. Byline: one of the guide's authors (e.g. Sofia Andersson). Never Varun, never Orangutany Team.
+13. Label colours must stand out against whatever is behind them (no red skull on a red background, no green tick on green). Small labels, never over any part of the mushroom or the text.
+14. Image selection is expert level and slow: shortlist several candidates per spot, look at each at full size, top-model review, then my own check. Never rush photos.
