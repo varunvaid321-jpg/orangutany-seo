@@ -1,0 +1,23 @@
+# News article rules (Varun, Dec 19 2026)
+
+Every news article must follow these before a preview goes to Varun.
+
+## Photos
+1. **Natural, National Geographic level.** Real field photos in the mushroom's habitat, sharp, well lit, the mushroom clearly the subject. Reject anything that looks staged or fake: dug-up specimens covered in dirt, cultivation beds, food or cooked mushrooms, trees or people, drawings, collages, watermarks.
+2. **Show the species as people meet it.** The hero shows a fully grown adult with the typical size and shape (a death cap: cap opened wide). Young stages only where the story is about them.
+3. **Whole, never cropped or covered.** Labels sit below the photo, never over the mushroom.
+4. **Never the same photo twice on a page**, related cards included. The test compares the image files themselves.
+5. **Rights:** our own, Wikimedia Commons, or iNaturalist CC0 / CC BY / CC BY-SA only; credited in the caption; never copied from news sites.
+6. **Top-model visual review** of every photo on the page (and on articles it links to) before the preview, plus my own look at each.
+
+## Look-alike pairs
+7. Label each photo: red **☠ Deadly** (or Toxic) and green **✓ Edible** for the species sold in shops ("Edible (the kind sold in shops)"). Labels under the photo.
+
+## Safety and facts
+8. Never say or imply a wild mushroom is safe to eat. End the scan block with "Never eat a wild mushroom based on an app, a photo or an article."
+9. Every figure from the official agency's own current page; poison numbers checked on each agency's site the same day.
+10. Top-model fact-check of every claim and quote before the preview.
+
+## Process
+11. Preview link on a phone first; merge and deploy only after Varun says yes.
+12. Byline: one of the guide's authors (e.g. Sofia Andersson). Never Varun, never Orangutany Team.

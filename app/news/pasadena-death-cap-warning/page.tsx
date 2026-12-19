@@ -261,7 +261,11 @@ export default function PasadenaDeathCapWarningPage() {
                 loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
-                <strong className="text-red-400">Deadly:</strong> death cap, with skirt and cup.
+                <span className="mb-1 inline-flex items-center gap-1.5 rounded-md bg-red-600 px-2.5 py-1 text-sm font-bold text-white">
+                  <span aria-hidden="true">☠</span> Deadly
+                </span>
+                <br />
+                Death cap (<em>Amanita phalloides</em>), with skirt and cup.
                 <Credit by="George Chernilevsky" href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_2025_G1.jpg" license="CC BY 4.0" />
               </figcaption>
             </figure>
@@ -273,7 +277,11 @@ export default function PasadenaDeathCapWarningPage() {
                 loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
-                <strong>Often confused:</strong> cultivated paddy straw mushrooms (<em>Volvariella volvacea</em>), many still at the egg stage.
+                <span className="mb-1 inline-flex items-center gap-1.5 rounded-md bg-green-600 px-2.5 py-1 text-sm font-bold text-white">
+                  <span aria-hidden="true">✓</span> Edible (the kind sold in shops)
+                </span>
+                <br />
+                Paddy straw mushroom (<em>Volvariella volvacea</em>), at the egg stage that gets confused with young death caps.
                 <Credit by="Kembangraps" href="https://commons.wikimedia.org/wiki/File:Volv_volvacea_yogya_DSC_0969.jpg" license="CC BY-SA 4.0" />
               </figcaption>
             </figure>
