@@ -118,29 +118,29 @@ export default function CaliforniaDeathCapOutbreakPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              California&apos;s 2025 mushroom season was primed by an
-              atmospheric river event in late September that dumped 4&ndash;8
-              inches of rain across the Bay Area in 48 hours. After two years
-              of below-average rainfall, the sudden moisture triggered an
-              explosive fungal fruiting season. Mycological societies across
-              the state reported the most prolific mushroom year since
-              2016&ndash;2017.
+              Death caps, like many mycorrhizal fungi, fruit most heavily when
+              soaking rain is followed by days of mild temperatures, the
+              pattern of a wet California autumn and winter. In those
+              conditions they can appear in large numbers wherever their host
+              trees grow, including oaks in parks, campuses, gardens and along
+              residential streets, which is why so many people find them close
+              to home.
             </p>
             <p>
-              Death caps, like many mycorrhizal fungi, fruit most prolifically
-              when a dry period is broken by heavy, sustained rain followed by
-              mild temperatures. October 2025 delivered exactly that pattern.
-              Nighttime lows stayed above 50&deg;F, daytime highs hovered in
-              the low 70s, and rain returned every 5&ndash;7 days. The
-              conditions were textbook.
-            </p>
-            <p>
-              By mid-October, Bay Area mycologists were posting warnings on
-              social media. Death caps were appearing in Golden Gate Park, on
-              the Stanford University campus, in residential yards in Palo Alto
-              and Berkeley, and along oak-lined streets in Sacramento. The
-              mushrooms were unusually large &mdash; some caps exceeded 15
-              centimeters &mdash; and they were everywhere.
+              The{" "}
+              <a
+                href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx"
+                className="text-primary underline hover:text-primary/80 transition"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                California Department of Public Health
+              </a>{" "}
+              recorded the first poisoning of the 2025&ndash;26 season on
+              November 18, 2025, and the last on May 19, 2026. Cases came from
+              twelve counties, from Humboldt and Sonoma in the north to
+              Monterey and San Luis Obispo on the Central Coast, plus the
+              Sacramento area and Yuba County.
             </p>
           </div>
 
@@ -152,7 +152,7 @@ export default function CaliforniaDeathCapOutbreakPage() {
               loading="lazy"
             />
             <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              A mature death cap (<em>Amanita phalloides</em>) in its natural habitat under oak trees — Photo: George Chernilevsky / <a href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_2011_G3.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (Public domain)
+              A mature death cap (<em>Amanita phalloides</em>) in leaf and needle litter — Photo: George Chernilevsky / <a href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_2011_G3.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (Public domain)
             </figcaption>
           </figure>
         </section>
@@ -667,8 +667,8 @@ export default function CaliforniaDeathCapOutbreakPage() {
             were poisoned, 3 died and 3 needed liver transplants between October and December 2025. The
             California Department of Public Health&apos;s current count for the season (November 18, 2025 to
             May 19, 2026) is 50 people poisoned, all hospitalized, at least 4 liver transplants and 4 deaths.
-            We updated the figures and timeline to match, removed case details we could not confirm, and
-            replaced the main photo. Source:{" "}
+            We updated the figures and timeline to match, removed case and weather details we could not
+            confirm, and replaced the main photo. Source:{" "}
             <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
               CDPH, Poisonous Wild Mushrooms
             </a>
