@@ -27,7 +27,7 @@ export function Header() {
       {/* Row 1: logo + back to app */}
       <div className="mx-auto flex max-w-5xl items-center justify-between py-3">
         <Link href="/" className="font-[family-name:var(--font-heading)] text-lg sm:text-2xl font-bold text-foreground whitespace-nowrap">
-          Orangutany <span className="text-primary">Guide</span>
+          Orangutany <span className="text-primary">Mushroom ID</span>{" "}<span className="align-middle text-xs sm:text-sm font-medium text-muted-foreground">Guide</span>
         </Link>
         <a
           href="https://orangutany.com"

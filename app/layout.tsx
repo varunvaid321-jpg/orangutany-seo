@@ -10,8 +10,8 @@ const sora = Sora({ subsets: ["latin"], variable: "--font-sora" });
 
 export const metadata: Metadata = {
   title: {
-    default: "Orangutany Guide — Real Mushroom Knowledge for Real Foragers",
-    template: "%s | Orangutany",
+    default: "Orangutany Mushroom ID Guide — Real Mushroom Knowledge for Real Foragers",
+    template: "%s | Orangutany Mushroom ID",
   },
   description:
     "We love mushrooms as much as you do. 100+ species with real photos, safety data, look-alikes, distribution maps, and honest foraging guides. Precision-engineered in Canada.",
