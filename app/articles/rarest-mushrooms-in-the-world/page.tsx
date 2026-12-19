@@ -3,12 +3,12 @@ import Link from "next/link";
 import { CtaBlock } from "@/components/shared/cta-block";
 
 export const metadata: Metadata = {
-  title: "What Is the Rarest Mushroom in the World? 10 Rare Fungi (Photos)",
+  title: "10 Rarest Mushrooms in the World (Photos + Where They Grow)",
   description:
-    "The devil's cigar, found only in Texas and Japan, and the critically endangered Ferla mushroom of Sicily are among the rarest mushrooms on Earth. See all 10, with photos and where they grow.",
+    "The rarest mushroom in the world? The devil's cigar, found wild only in Texas and Japan. See 10 rare mushrooms with photos, including the rarest edible one, Sicily's endangered Ferla mushroom.",
   alternates: { canonical: "/articles/rarest-mushrooms-in-the-world" },
   openGraph: {
-    title: "What Is the Rarest Mushroom in the World? 10 Rare Fungi (Photos)",
+    title: "10 Rarest Mushrooms in the World (Photos + Where They Grow)",
     description:
       "From a fungus that exists only in Texas and Japan to a glowing mushroom used in ancient spirit lore. Meet the ten rarest mushrooms on Earth.",
     images: [
