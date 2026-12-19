@@ -54,7 +54,7 @@ const species: SpeciesRecord = {
   edibility: "deadly",
   edibilityNote:
     "Contains satratoxin H and other trichothecene mycotoxins at extremely high concentrations. Ingestion causes severe multi-organ failure, beginning with gastrointestinal hemorrhage and progressing to bone marrow suppression, brain damage, liver failure, and kidney failure. Death can occur within days. Remarkably, toxins can also be absorbed through intact skin, causing chemical burns, skin peeling, and systemic poisoning with prolonged contact. Do not touch this fungus with bare hands under any circumstances.",
-  gbifKey: 5260627,
+  gbifKey: 9698565,
   stories: [
     {
       title: "The 1999 Japanese Group Poisoning",

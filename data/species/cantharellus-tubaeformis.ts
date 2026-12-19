@@ -53,7 +53,7 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "An excellent edible mushroom with a delicate, slightly smoky flavor. Dries better than almost any other wild mushroom, concentrating the flavor beautifully. Best sauteed in butter or added to soups and risottos. Cook before eating. The thin flesh means they cook quickly and can overcook easily.",
-  gbifKey: 5249510,
+  gbifKey: 2554536,
   stories: [
     {
       title: "The December Carpet in Olympic National Forest",

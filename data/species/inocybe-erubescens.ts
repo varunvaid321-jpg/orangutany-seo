@@ -58,7 +58,7 @@ const species: SpeciesRecord = {
   edibility: "deadly",
   edibilityNote:
     "Contains muscarine in concentrations far exceeding those of any other European mushroom — up to 100x more than Amanita muscaria. Symptoms appear within 15–30 minutes: extreme sweating (SLUDGE syndrome), salivation, lacrimation, nausea, vomiting, diarrhea, blurred vision, slow heartbeat, and potentially fatal cardiovascular collapse. The antidote is atropine, but hospital treatment is critical. Multiple confirmed fatalities exist in European medical literature. Do not eat this mushroom under any circumstances.",
-  gbifKey: 2527939,
+  gbifKey: 10776858,
   stories: [
     {
       title: "Fatal Poisoning in Southern England",

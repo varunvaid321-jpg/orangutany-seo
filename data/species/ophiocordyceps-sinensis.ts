@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
   edibility: "edible-with-caution",
   edibilityNote:
     "Consumed as a traditional medicine in Chinese and Tibetan practice for centuries, typically in soups, stews, or steeped in hot water or alcohol. Not eaten as a food in the Western sense. The wild product is astronomically expensive and increasingly scarce. Cultured mycelium (grown in fermentation tanks) is sold as a cheaper supplement alternative but differs in composition from the wild product. Quality control is a significant issue; adulteration and counterfeiting are widespread in the market. Arsenic contamination has been detected in some wild-harvested specimens from certain regions.",
-  gbifKey: 5260107,
+  gbifKey: 2560562,
   stories: [
     {
       title: "The Gold Rush on the Roof of the World",

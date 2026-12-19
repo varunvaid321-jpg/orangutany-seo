@@ -59,7 +59,7 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "An excellent edible truffle, widely used in European cuisine. Milder than Perigord black or white truffles, making it more versatile and affordable. Best used fresh, shaved or sliced over finished dishes. Aroma diminishes with cooking, so add at the last moment. Pairs well with pasta, eggs, risotto, potatoes, and mild cheeses. Store wrapped in paper towels in a sealed container in the refrigerator; use within a week for best flavor.",
-  gbifKey: 5259404,
+  gbifKey: 7364443,
   stories: [
     {
       title: "The English Truffle Renaissance",

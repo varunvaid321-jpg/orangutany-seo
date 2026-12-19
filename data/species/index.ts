@@ -143,6 +143,10 @@ import xerocomellusChrysenteron from "./xerocomellus-chrysenteron";
 import xeromphalinaCampanella from "./xeromphalina-campanella";
 import xylariaPolymorpha from "./xylaria-polymorpha";
 import type { SpeciesRecord } from "@/lib/types";
+import agrocybePediades from "./agrocybe-pediades";
+import psathyrellaCandolleana from "./psathyrella-candolleana";
+import macrolepiotaDolichaula from "./macrolepiota-dolichaula";
+import trichaptumBiforme from "./trichaptum-biforme";
 
 export const allSpecies: SpeciesRecord[] = [
   chlorociboriaAeruginascens,
@@ -288,6 +292,10 @@ export const allSpecies: SpeciesRecord[] = [
   xerocomellusChrysenteron,
   xeromphalinaCampanella,
   xylariaPolymorpha,
+  agrocybePediades,
+  psathyrellaCandolleana,
+  macrolepiotaDolichaula,
+  trichaptumBiforme,
 ];
 
 export function getSpeciesBySlug(slug: string): SpeciesRecord | undefined {

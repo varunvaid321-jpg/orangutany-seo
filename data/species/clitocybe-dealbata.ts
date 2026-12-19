@@ -53,7 +53,7 @@ const species: SpeciesRecord = {
   edibility: "toxic",
   edibilityNote:
     "Contains high concentrations of muscarine. Symptoms begin 15 to 30 minutes after ingestion and include profuse sweating, salivation, lacrimation (tears), nausea, vomiting, diarrhea, blurred vision, and bradycardia (slow heart rate). Severe cases can cause respiratory distress. The antidote is atropine, which is highly effective when administered promptly. Deaths are rare in adults with access to medical care but have occurred.",
-  gbifKey: 2531056,
+  gbifKey: 2531052,
   stories: [
     {
       title: "The Fairy Ring Mix-Up in Kent",

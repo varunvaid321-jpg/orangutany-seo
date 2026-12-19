@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
   edibility: "inedible",
   edibilityNote:
     "Not considered toxic but generally regarded as inedible due to its small size, slimy texture, and thin flesh. There is no tradition of eating this species in any culture. As with all waxcaps, there is limited toxicological data, so consumption is not recommended.",
-  gbifKey: 2538850,
+  gbifKey: 2538851,
   stories: [
     {
       title: "A Featured Photograph from Sydney's Suburbs",
