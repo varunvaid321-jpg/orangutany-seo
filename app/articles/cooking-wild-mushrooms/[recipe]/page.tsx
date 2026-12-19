@@ -111,7 +111,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         <img
           src={heroSrc}
           alt={`${species.commonName} (${species.scientificName})`}
-          className="aspect-[2/1] w-full object-cover"
+          className="aspect-[2/1] w-full object-contain bg-black/40"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6">

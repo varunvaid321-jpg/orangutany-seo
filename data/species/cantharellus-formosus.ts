@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       slug: "hygrophoropsis-aurantiaca",
       image: "lookalike-hygrophoropsis.jpg",
       distinction:
-        "Thinner-fleshed and more orange than golden. Has TRUE gills that are thin, crowded, and forking — not the blunt waxy ridges of real chanterelles. Cap surface is often finely fuzzy or velvety. Lacks the fruity apricot scent. Grows on decaying wood and woody debris, not mycorrhizally from soil. Generally considered non-toxic but unpalatable.",
+        "Thinner-fleshed and more orange than golden. Has TRUE gills that are thin, crowded, and forking — not the blunt waxy ridges of real chanterelles. Cap surface is often finely fuzzy or velvety. Lacks the fruity apricot scent. Grows on decaying wood and woody debris, not mycorrhizally from soil. Do not eat: sources disagree on its safety and it causes GI upset in some people.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Hygrophoropsis_aurantiaca",
       externalSource: "Wikipedia",

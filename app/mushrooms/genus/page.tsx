@@ -22,7 +22,7 @@ export default function GeneraIndex() {
           return (
             <li key={g.genus} className="overflow-hidden rounded-xl border border-border bg-card">
               <Link href={`/mushrooms/genus/${genusSlug(g.genus)}`} className="block hover:opacity-90">
-                {img && <img src={img.src} alt={img.alt} className="aspect-[3/2] w-full object-cover" loading="lazy" />}
+                {img && <img src={img.src} alt={img.alt} className="aspect-[3/2] w-full object-contain bg-black/40" loading="lazy" />}
                 <div className="p-3"><p className="font-semibold italic text-foreground">{g.genus}</p><p className="text-sm text-muted-foreground">{g.species.length} species</p></div>
               </Link>
             </li>

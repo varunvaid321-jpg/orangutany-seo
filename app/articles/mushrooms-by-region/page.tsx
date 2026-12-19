@@ -94,7 +94,7 @@ export default function MushroomsByRegionPage() {
                         <img
                           src={getCardImage(s)?.src ?? ""}
                           alt={getCardImage(s)?.alt ?? ""}
-                          className="aspect-[3/2] w-full object-cover object-top transition group-hover:scale-105"
+                          className="aspect-[3/2] w-full object-contain bg-black/40 object-top transition group-hover:scale-105"
                           loading="lazy"
                         />
                       )}

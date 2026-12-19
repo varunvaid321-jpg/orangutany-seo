@@ -699,26 +699,26 @@ export default function LogoPage() {
                   <div className="text-[10px] font-bold uppercase tracking-[2px] text-[#c8956c] mb-3">{opt.label}</div>
                   {/* Large icon */}
                   <div className="mx-auto h-32 w-32 overflow-hidden rounded-[28px] shadow-xl ring-1 ring-[rgba(100,140,100,0.2)]">
-                    <img src={opt.src} alt={opt.desc} className="h-full w-full object-cover" />
+                    <img src={opt.src} alt={opt.desc} className="h-full w-full object-contain bg-black/40" />
                   </div>
                   <div className="mt-2 text-[10px] text-[#c4b49a]">{opt.desc}</div>
                   {/* Size variants */}
                   <div className="mt-4 flex items-end justify-center gap-3">
                     <div className="flex flex-col items-center">
                       <div className="h-16 w-16 overflow-hidden rounded-[14px] shadow-lg ring-1 ring-[rgba(100,140,100,0.2)]">
-                        <img src={opt.src} alt={opt.desc} className="h-full w-full object-cover" />
+                        <img src={opt.src} alt={opt.desc} className="h-full w-full object-contain bg-black/40" />
                       </div>
                       <span className="mt-1 text-[8px] text-[#555]">180px</span>
                     </div>
                     <div className="flex flex-col items-center">
                       <div className="h-10 w-10 overflow-hidden rounded-[9px] shadow ring-1 ring-[rgba(100,140,100,0.2)]">
-                        <img src={opt.src} alt={opt.desc} className="h-full w-full object-cover" />
+                        <img src={opt.src} alt={opt.desc} className="h-full w-full object-contain bg-black/40" />
                       </div>
                       <span className="mt-1 text-[8px] text-[#555]">120px</span>
                     </div>
                     <div className="flex flex-col items-center">
                       <div className="h-6 w-6 overflow-hidden rounded-[4px] ring-1 ring-[rgba(100,140,100,0.2)]">
-                        <img src={opt.src} alt={opt.desc} className="h-full w-full object-cover" />
+                        <img src={opt.src} alt={opt.desc} className="h-full w-full object-contain bg-black/40" />
                       </div>
                       <span className="mt-1 text-[8px] text-[#555]">32px</span>
                     </div>
@@ -893,7 +893,7 @@ export default function LogoPage() {
                       style={app.isPhoto ? {} : { background: app.bg }}
                     >
                       {app.isPhoto ? (
-                        <img src="/images/species/amanita-caesarea/cap-detail.jpg" alt="Orangutany" className="h-full w-full object-cover" />
+                        <img src="/images/species/amanita-caesarea/cap-detail.jpg" alt="Orangutany" className="h-full w-full object-contain bg-black/40" />
                       ) : (
                         <span className="text-xl text-[#666]">{app.name === "Camera" ? "📸" : app.name === "Maps" ? "🗺️" : "☁️"}</span>
                       )}

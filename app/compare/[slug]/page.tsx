@@ -46,7 +46,7 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
           <img
             src={img.src}
             alt={img.alt}
-            className="aspect-[3/2] w-full object-cover object-center transition group-hover:scale-105"
+            className="aspect-[3/2] w-full object-contain bg-black/40 object-center transition group-hover:scale-105"
             loading="eager"
           />
         )}

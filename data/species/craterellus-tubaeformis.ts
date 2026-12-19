@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Hygrophoropsis aurantiaca (False Chanterelle)",
       slug: "hygrophoropsis-aurantiaca",
       distinction:
-        "Has true, thin, blade-like gills rather than blunt ridges. Cap is more uniformly orange and often slightly fuzzy. Grows directly on decaying wood. Can cause mild stomach upset.",
+        "Has true, thin, blade-like gills rather than blunt ridges. Cap is more uniformly orange and often slightly fuzzy. Grows directly on decaying wood. Do not eat: sources disagree on its safety and it causes GI upset in some people.",
       externalUrl: "https://en.wikipedia.org/wiki/Hygrophoropsis_aurantiaca",
       externalSource: "Wikipedia",
     },

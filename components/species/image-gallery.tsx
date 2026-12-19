@@ -43,7 +43,7 @@ export function ImageGallery({ images, slug }: { images: SpeciesImage[]; slug: s
               <img
                 src={`${basePath}/${img.filename}`}
                 alt={img.alt}
-                className="h-16 w-20 object-cover object-top"
+                className="h-16 w-20 object-contain bg-black/40 object-top"
                 loading="lazy"
               />
             </button>

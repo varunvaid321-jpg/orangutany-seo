@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
       slug: "hygrophoropsis-aurantiaca",
       image: "",
       distinction:
-        "Smaller and thinner than the Jack O'Lantern, with a more brownish-orange cap that often has a suede-like texture. Has true forked gills (not ridges like real chanterelles). Grows on soil or decaying conifer wood, not hardwood stumps. Mildly toxic — causes GI upset in some people but not as severe as Jack O'Lanterns.",
+        "Smaller and thinner than the Jack O'Lantern, with a more brownish-orange cap that often has a suede-like texture. Has true forked gills (not ridges like real chanterelles). Grows on soil or decaying conifer wood, not hardwood stumps. Do not eat: sources disagree on its safety and it causes GI upset in some people, though milder than Jack O'Lanterns.",
       externalUrl: "https://www.inaturalist.org/taxa/63538-Hygrophoropsis-aurantiaca",
       externalSource: "iNaturalist",
     },
