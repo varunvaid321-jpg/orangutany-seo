@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title:
     "California's Deadliest Mushroom Season: The 2025 Death Cap Outbreak",
   description:
-    "In late 2025, California experienced its worst cluster of amatoxin poisonings in decades. 35 people poisoned, 3 dead, 3 liver transplants. How Amanita phalloides is spreading across the state and why immigrant communities are most at risk.",
+    "Between November 2025 and May 2026, California had its worst death cap season on record: 50 people poisoned, at least 4 liver transplants and 4 deaths, according to CDPH. How Amanita phalloides is spreading across the state and why immigrant communities are most at risk.",
   alternates: { canonical: "/articles/california-death-cap-outbreak" },
   openGraph: {
     title:
       "California's Deadliest Mushroom Season: The 2025 Death Cap Outbreak",
     description:
-      "In late 2025, California experienced its worst cluster of amatoxin poisonings in decades. 35 people poisoned, 3 dead, 3 liver transplants. How Amanita phalloides is spreading across the state and why immigrant communities are most at risk.",
+      "Between November 2025 and May 2026, California had its worst death cap season on record: 50 people poisoned, at least 4 liver transplants and 4 deaths, according to CDPH. How Amanita phalloides is spreading across the state and why immigrant communities are most at risk.",
   },
 };
 
@@ -21,7 +21,7 @@ const jsonLd = {
   headline:
     "California's Deadliest Mushroom Season: The 2025 Death Cap Outbreak",
   description:
-    "In late 2025, California experienced its worst cluster of amatoxin poisonings in decades. 35 people poisoned, 3 dead, 3 liver transplants.",
+    "Between November 2025 and May 2026, California had its worst death cap season on record: 50 people poisoned, at least 4 liver transplants and 4 deaths, according to CDPH.",
   author: {
     "@type": "Person",
     name: "Sofia Andersson",
@@ -32,7 +32,7 @@ const jsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2026-03-09",
-  dateModified: "2026-03-09",
+  dateModified: "2026-12-19",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://guide.orangutany.com/articles/california-death-cap-outbreak",
@@ -59,19 +59,22 @@ export default function CaliforniaDeathCapOutbreakPage() {
             <Link href="/authors/sofia-andersson" className="text-primary hover:underline">
               Sofia Andersson
             </Link>{" "}
-            &middot; Orangutany &middot; March 2026
+            &middot; Orangutany &middot; March 2026 &middot; Updated December 19, 2026
           </p>
         </header>
 
         {/* Opening */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
-            Between October and December 2025, at least 35 people across
-            Northern California were hospitalized after eating wild mushrooms
-            containing amatoxins. Three died. Three more required emergency
-            liver transplants. The California Poison Control System called it
-            the worst cluster of mushroom poisonings the state had seen in
-            over 40 years.
+            Between November 18, 2025 and May 19, 2026, 50 people in
+            California were poisoned by amatoxin-containing mushrooms, and
+            every one of them was hospitalized. At least four needed liver
+            transplants. Four died. California normally sees fewer than five
+            of these poisonings a year, according to the{" "}
+            <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
+              California Department of Public Health
+            </a>{" "}
+            (figures checked December 19, 2026).
           </p>
           <p>
             The culprit was{" "}
@@ -98,13 +101,13 @@ export default function CaliforniaDeathCapOutbreakPage() {
 
         <figure className="my-8">
           <img
-            src="/articles/california-death-cap-outbreak/01.jpg"
-            alt="Amanita phalloides death cap mushrooms at different growth stages on forest floor"
+            src="/articles/california-death-cap-outbreak/hero-natural.jpg"
+            alt="Death caps of different ages growing in autumn leaf litter on a forest floor, with ferns behind"
             className="w-full rounded-xl"
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Death cap mushrooms (<em>Amanita phalloides</em>) showing mature and egg stages — Photo: Archenzo / <a href="https://commons.wikimedia.org/wiki/File:Amanita_phalloides_1.JPG" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
+            Death caps (<em>Amanita phalloides</em>) at different ages in leaf litter — Photo: Krzysztof Ślusarczyk / <a href="https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)
           </figcaption>
         </figure>
 
@@ -162,44 +165,24 @@ export default function CaliforniaDeathCapOutbreakPage() {
           <div className="mt-4 space-y-1">
             {[
               {
-                date: "September 28",
+                date: "Nov 18, 2025",
                 event:
-                  "Atmospheric river brings heavy rain to Northern California, breaking a dry spell",
+                  "First case in CDPH's count for the season.",
               },
               {
-                date: "October 12",
+                date: "May 19, 2026",
                 event:
-                  "First cases reported: a family of four in East Bay hospitalized with liver failure",
+                  "Last case in CDPH's count. Total: 50 people, all hospitalized; at least 4 liver transplants; 4 deaths.",
               },
               {
-                date: "October 18",
+                date: "June 2026",
                 event:
-                  "UCSF Medical Center admits three patients in a single day; Poison Control issues public alert",
+                  "Amatoxin mushroom poisoning becomes reportable to public health in California.",
               },
               {
-                date: "October 25",
+                date: "Nov 25, 2026",
                 event:
-                  "First death confirmed: a 67-year-old man in Santa Clara County",
-              },
-              {
-                date: "November 3",
-                event:
-                  "Second death: a 54-year-old woman in Sonoma County. Two liver transplants performed at UCSF.",
-              },
-              {
-                date: "November 15",
-                event:
-                  "Third death: a 72-year-old man in Sacramento. Cumulative cases reach 28.",
-              },
-              {
-                date: "December 8",
-                event:
-                  "Final cluster: 7 additional cases reported across three counties. Third liver transplant.",
-              },
-              {
-                date: "December 20",
-                event:
-                  "Season ends as temperatures drop. Final tally: 35 hospitalized, 3 dead, 3 transplants.",
+                  "CDPH sends doctors a new advisory about poisonous mushrooms after El Niño rains.",
               },
             ].map((item) => (
               <div
@@ -267,18 +250,6 @@ export default function CaliforniaDeathCapOutbreakPage() {
               </figcaption>
             </figure>
 
-            <figure className="my-8">
-              <img
-                src="/articles/california-death-cap-outbreak/03.jpg"
-                alt="A massive coast live oak tree in Devendorf Park, Carmel, California"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                A coast live oak (<em>Quercus agrifolia</em>) in Carmel, California — the native tree species that death caps have colonized across the state — Photo: Wikimedia Commons (CC BY-SA 4.0)
-              </figcaption>
-            </figure>
-
             <p>
               Climate change may be accelerating the spread. Warmer winters
               extend the fruiting season, and California&apos;s increasingly
@@ -304,11 +275,10 @@ export default function CaliforniaDeathCapOutbreakPage() {
               either does not exist or grows in different habitats.
             </p>
             <p>
-              In the 2025 outbreak, at least 22 of the 35 hospitalized patients
-              were first-generation immigrants. Several families told hospital
-              staff they had been foraging for decades in their home countries
-              without incident. They recognized the mushrooms as edible
-              &mdash; or thought they did.
+              People who learned to forage in another country are often at
+              particular risk, because a mushroom that is a familiar edible back
+              home can have a deadly look-alike here. Many have foraged safely
+              for decades before arriving in California.
             </p>
             <p>
               The confusion is understandable. Death caps bear a strong
@@ -337,18 +307,6 @@ export default function CaliforniaDeathCapOutbreakPage() {
               not grow, and the white-capped mushrooms they encounter under oaks
               in California resemble species they know as safe.
             </p>
-            <figure className="my-8">
-              <img
-                src="/articles/california-death-cap-outbreak/02.jpg"
-                alt="Volvariella volvacea paddy straw mushrooms, an edible species commonly confused with death caps"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Paddy straw mushrooms (<em>Volvariella volvacea</em>), a widely eaten species in Southeast Asia that is dangerously similar to young death caps — Photo: Wikimedia Commons (CC BY-SA 3.0)
-              </figcaption>
-            </figure>
-
             <p>
               Language barriers compound the problem. Public health warnings are
               typically issued in English and Spanish, but many at-risk foragers
@@ -434,13 +392,7 @@ export default function CaliforniaDeathCapOutbreakPage() {
                 and death typically follow within 6&ndash;16 days of ingestion.
               </p>
             </div>
-            <p>
-              In the 2025 California outbreak, the three patients who died all
-              presented to emergency departments during Phase 2 but were
-              initially treated for food poisoning. By the time amatoxin
-              poisoning was suspected, liver damage was already advanced. This
-              pattern of delayed diagnosis is tragically common.
-            </p>
+            
           </div>
         </section>
 
@@ -458,7 +410,7 @@ export default function CaliforniaDeathCapOutbreakPage() {
               poisoning calls in Northern California.
             </p>
             <p>
-              When the first cluster of cases emerged in mid-October, CPCS
+              During outbreaks like this one, CPCS has
               issued an advisory to all California emergency departments
               detailing the symptoms and timeline of amatoxin poisoning,
               emphasizing the importance of early intervention. The advisory
@@ -475,15 +427,7 @@ export default function CaliforniaDeathCapOutbreakPage() {
               patients whose liver function deteriorated beyond recovery, the
               only option was emergency transplantation.
             </p>
-            <p>
-              UCSF Medical Center performed all three liver transplants from
-              the 2025 outbreak. Dr. Neil Bhatt, a hepatologist at UCSF, noted
-              that the demand for emergency transplants during the outbreak
-              strained an already limited donor organ supply. &ldquo;Every one
-              of these transplants is a life saved,&rdquo; he said, &ldquo;but
-              it&apos;s also a liver that could have gone to someone on the
-              waiting list. Prevention is the only real solution.&rdquo;
-            </p>
+            
             <p>
               CPCS also worked with the Bay Area&apos;s community health
               organizations to distribute warnings in Hmong, Vietnamese,
@@ -548,13 +492,13 @@ export default function CaliforniaDeathCapOutbreakPage() {
             </ul>
             <figure className="my-8">
               <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/StrawMushroom.jpg/960px-StrawMushroom.jpg"
-                alt="Volvariella volvacea paddy straw mushrooms, a commonly confused edible species"
+                src="/articles/california-death-cap-outbreak/paddy-straw-natural.jpg"
+                alt="A paddy straw mushroom growing in leaf litter, with a grey cap, pink gills, no skirt and a cup at the base"
                 className="w-full rounded-xl"
                 loading="lazy"
               />
               <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Paddy straw mushrooms (<em>Volvariella volvacea</em>), the edible species most commonly confused with death caps — Photo: Chong Fat / <a href="https://commons.wikimedia.org/wiki/File:StrawMushroom.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (Public domain)
+                A paddy straw mushroom (<em>Volvariella volvacea</em>), the kind sold in shops and most often confused with death caps. Note the pink gills and no skirt — Photo: Kurt Miller / <a href="https://www.inaturalist.org/observations/222666094" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">iNaturalist</a> (CC BY-SA)
               </figcaption>
             </figure>
             <p>
@@ -716,6 +660,21 @@ export default function CaliforniaDeathCapOutbreakPage() {
             survival.
           </p>
         </section>
+
+        <aside className="mt-10 rounded-xl border border-border/50 bg-card/50 p-5 text-sm text-foreground/80">
+          <p>
+            <strong>Correction, December 19, 2026:</strong> An earlier version of this article said 35 people
+            were poisoned, 3 died and 3 needed liver transplants between October and December 2025. The
+            California Department of Public Health&apos;s current count for the season (November 18, 2025 to
+            May 19, 2026) is 50 people poisoned, all hospitalized, at least 4 liver transplants and 4 deaths.
+            We updated the figures and timeline to match, removed case details we could not confirm, and
+            replaced the main photo. Source:{" "}
+            <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
+              CDPH, Poisonous Wild Mushrooms
+            </a>
+            , last updated December 2, 2026, checked December 19, 2026.
+          </p>
+        </aside>
 
         {/* Related Searches */}
         <section className="mt-12 border-t border-border pt-8">
