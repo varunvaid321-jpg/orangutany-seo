@@ -23,8 +23,8 @@ const jsonLd = {
   description:
     "After wildfires, morels fruit prolifically in burn scars the following spring. The biology, the hunt, the dangers, and the ethics of post-fire morel foraging.",
   author: {
-    "@type": "Person",
-    name: "James Whitfield",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -57,10 +57,10 @@ export default function PostFireMorelHuntingPage() {
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
             <Link
-              href="/authors/james-whitfield"
+              href="/authors/orangutany-team"
               className="text-primary hover:underline"
             >
-              James Whitfield
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany &middot; March 2026
           </p>

@@ -20,8 +20,8 @@ const jsonLd = {
   description:
     "Scientific evidence for shifting mushroom seasons, declining truffles, and disrupted mycorrhizal partnerships as the climate warms.",
   author: {
-    "@type": "Person",
-    name: "Priya Sharma",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -53,8 +53,8 @@ export default function ClimateChangeMushrooomSeasonPage() {
           </h1>
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
-            <Link href="/authors/priya-sharma" className="text-primary hover:underline">
-              Priya Sharma
+            <Link href="/authors/orangutany-team" className="text-primary hover:underline">
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany &middot; March 2026
           </p>

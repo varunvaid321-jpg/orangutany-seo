@@ -20,8 +20,8 @@ const jsonLd = {
   description:
     "The Armillaria ostoyae in Oregon's Blue Mountains is the largest known living organism on Earth, covering 2,385 acres. The science behind this massive fungus and what it reveals about mycelial networks.",
   author: {
-    "@type": "Person",
-    name: "Priya Sharma",
+    "@type": "Organization",
+    name: "Orangutany Team",
   },
   publisher: {
     "@type": "Organization",
@@ -54,10 +54,10 @@ export default function LargestLivingOrganismFungusPage() {
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
             <Link
-              href="/authors/priya-sharma"
+              href="/authors/orangutany-team"
               className="text-primary hover:underline"
             >
-              Priya Sharma
+              Orangutany Team
             </Link>{" "}
             &middot; Orangutany &middot; March 2026
           </p>

@@ -47,8 +47,8 @@ export default function MushroomsByRegionPage() {
       </h1>
       <p className="mt-2 text-xs text-muted-foreground">
         By{" "}
-        <Link href="/authors/priya-sharma" className="text-primary hover:underline">
-          Priya Sharma
+        <Link href="/authors/orangutany-team" className="text-primary hover:underline">
+          Orangutany Team
         </Link>{" "}
         &middot; Orangutany
       </p>
