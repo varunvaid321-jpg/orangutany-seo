@@ -29,7 +29,7 @@ const jsonLd = {
   image: [`https://guide.orangutany.com${HERO}`],
   datePublished: "2026-12-19T09:00:00-08:00",
   dateModified: "2026-12-19T09:00:00-08:00",
-  author: { "@type": "Person", name: "Sofia Andersson", url: "https://guide.orangutany.com/authors/sofia-andersson" },
+  author: { "@type": "Person", name: "Puja Vaid", url: "https://guide.orangutany.com/authors/puja-vaid" },
   publisher: {
     "@type": "Organization",
     name: "Orangutany",
@@ -73,6 +73,16 @@ export default function PasadenaDeathCapWarningPage() {
             {TITLE}
           </h1>
           <p className="mt-3 text-base leading-relaxed text-foreground/85 sm:text-lg">{DEK}</p>
+          {/* 3. Byline and date */}
+          <p className="mt-4 text-sm text-foreground/80 sm:text-base">
+            By{" "}
+            <Link href="/authors/puja-vaid" className="font-semibold text-primary hover:underline">
+              Puja Vaid
+            </Link>
+            <span className="text-muted-foreground">
+              {" "}· <time dateTime="2026-12-19">December 19, 2026</time> · Sources checked December 19, 2026
+            </span>
+          </p>
         </header>
 
         {/* 2. Hero (whole photo, never cropped) */}
@@ -89,14 +99,6 @@ export default function PasadenaDeathCapWarningPage() {
           </figcaption>
         </figure>
 
-        {/* 3. Byline and date */}
-        <p className="text-xs text-muted-foreground">
-          By{" "}
-          <Link href="/authors/sofia-andersson" className="text-primary hover:underline">
-            Sofia Andersson
-          </Link>{" "}
-          · <time dateTime="2026-12-19">December 19, 2026</time> · Sources checked December 19, 2026
-        </p>
 
         {/* 4. Hook */}
         <section className={`mt-8 ${body}`}>

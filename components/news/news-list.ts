@@ -7,6 +7,8 @@ export interface NewsItem {
   image: string;
   imageAlt: string;
   region: string;
+  /** Byline shown on the article and the /news card. Required for every news item. */
+  author: string;
 }
 
 export const newsItems: NewsItem[] = [
@@ -19,5 +21,6 @@ export const newsItems: NewsItem[] = [
     image: "/images/species/amanita-phalloides/04-mature.jpg",
     imageAlt: "Two death cap mushrooms (Amanita phalloides) standing whole on a leafy forest floor",
     region: "Southern California",
+    author: "Puja Vaid",
   },
 ];
