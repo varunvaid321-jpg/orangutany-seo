@@ -7,6 +7,14 @@ export const metadata: Metadata = {
   description:
     "The deadly Funeral Bell (Galerina marginata) feeds on rotting wood, but that wood can be buried, mossed over or broken down to crumbs. Why 'it was growing in the ground' is not a safe clue.",
   alternates: { canonical: "/articles/funeral-bell-buried-wood" },
+  openGraph: {
+    title: "Where Funeral Bells Grow: Why a Wood Mushroom Can Look Like It Grows in Soil",
+    description: "The deadly Funeral Bell (Galerina marginata) feeds on rotting wood, but that wood can be buried, mossed over or broken down to crumbs. Why 'it was growing in the ground' is not a safe clue.",
+    type: "article",
+    url: "/articles/funeral-bell-buried-wood",
+    images: [{ url: "/articles/funeral-bell-buried-wood/hero-funeral-bell.jpg" }],
+  },
+  twitter: { card: "summary_large_image", title: "Where Funeral Bells Grow: Why a Wood Mushroom Can Look Like It Grows in Soil", description: "The deadly Funeral Bell (Galerina marginata) feeds on rotting wood, but that wood can be buried, mossed over or broken down to crumbs. Why 'it was growing in the ground' is not a safe clue.", images: ["/articles/funeral-bell-buried-wood/hero-funeral-bell.jpg"] },
 };
 
 const DIR = "/articles/funeral-bell-buried-wood";
