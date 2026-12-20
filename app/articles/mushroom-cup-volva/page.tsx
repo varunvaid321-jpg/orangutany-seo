@@ -7,6 +7,14 @@ export const metadata: Metadata = {
   description:
     "The cup at the base of a mushroom (the volva) is one of the most important features to see, and the easiest to miss. What it is, where it hides, and why a picked stem can't rule out a deadly Amanita.",
   alternates: { canonical: "/articles/mushroom-cup-volva" },
+  openGraph: {
+    title: "What Is the Cup at the Base of a Mushroom? The Volva, Explained",
+    description: "The cup at the base of a mushroom (the volva) is one of the most important features to see, and the easiest to miss. What it is, where it hides, and why a picked stem can't rule out a deadly Amanita.",
+    type: "article",
+    url: "/articles/mushroom-cup-volva",
+    images: [{ url: "/articles/mushroom-cup-volva/destroying-angels-cups-indiana.jpg" }],
+  },
+  twitter: { card: "summary_large_image", title: "What Is the Cup at the Base of a Mushroom? The Volva, Explained", description: "The cup at the base of a mushroom (the volva) is one of the most important features to see, and the easiest to miss. What it is, where it hides, and why a picked stem can't rule out a deadly Amanita.", images: ["/articles/mushroom-cup-volva/destroying-angels-cups-indiana.jpg"] },
 };
 
 const DIR = "/articles/mushroom-cup-volva";
