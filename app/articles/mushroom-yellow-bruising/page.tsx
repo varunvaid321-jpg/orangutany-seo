@@ -29,10 +29,10 @@ const L = {
 } as const;
 type Lic = keyof typeof L;
 
-function Photo({ src, alt, caption, author, file, license, priority, edit }: { src: string; alt: string; caption: React.ReactNode; author: string; file: string; license: Lic; priority?: boolean; edit?: string }) {
+function Photo({ src, w, h, alt, caption, author, file, license, priority, edit }: { src: string; w: number; h: number; alt: string; caption: React.ReactNode; author: string; file: string; license: Lic; priority?: boolean; edit?: string }) {
   return (
     <figure className="my-8">
-      <img src={`${DIR}/${src}`} alt={alt} className="w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
+      <img src={`${DIR}/${src}`} width={w} height={h} alt={alt} className="h-auto w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
       <figcaption className="mt-2 text-sm leading-relaxed text-muted-foreground">
         {caption}{" "}
         <span className="text-xs">
@@ -89,7 +89,7 @@ export default function YellowBruisingPage() {
 
       <Photo
         priority
-        src="field-mushroom-eye-level.jpg"
+        src="field-mushroom-eye-level.jpg" w={1400} h={933}
         alt="A plump white Agaricus mushroom at eye level in leaf litter, with a ring on its stem and green plants behind"
         caption={<>A field mushroom (<em>Agaricus campestris</em>). Its yellow-staining look-alike can look almost identical from this angle.</>}
         author="Beko" file="Agaricus_campestris_1.jpg" license="CC BY-SA 4.0"
@@ -105,7 +105,7 @@ export default function YellowBruisingPage() {
         </p>
 
         <Photo
-          src="cut-stem-base-yellow.jpg"
+          src="cut-stem-base-yellow.jpg" w={1400} h={1373}
           alt="Two white mushrooms cut in half lengthwise on dark wood chips, with bright yellow colour at the base of each stem, next to an uncut button"
           caption={<>A warning clue: yellow stainers sliced in half, with yellow flesh at the stem base. Los Angeles, iNaturalist observation 198250415 (research grade).</>}
           author="Kat" file="Agaricus_xanthodermus_349377743.jpg" license="CC0"
@@ -121,13 +121,13 @@ export default function YellowBruisingPage() {
 
         <div className="grid gap-4 sm:grid-cols-2">
           <Photo
-            src="yellow-flash-in-place.jpg"
+            src="yellow-flash-in-place.jpg" w={882} h={1400}
             alt="A young white yellow stainer in wood chips with a band of yellow at the edge of the cap where it was handled"
             caption={<>Yellow at the cap edge, where it was touched (same observation).</>}
             author="Kat" file="Agaricus_xanthodermus_349377756.jpg" license="CC0"
           />
           <Photo
-            src="bruised-cap-in-hand.jpg"
+            src="bruised-cap-in-hand.jpg" w={1400} h={1050}
             alt="A white mushroom cap held in a hand, with smudges of yellow where fingers pressed it"
             caption={<>Rubbed cap turning yellow. San Francisco, iNaturalist observation 139397529 (research grade).</>}
             author="Cricket Raspet" file="Agaricus_xanthodermus_238413815.jpg" license="CC BY 4.0"
@@ -147,7 +147,7 @@ export default function YellowBruisingPage() {
         </ul>
 
         <Photo
-          src="yellow-base-pink-gills.jpg"
+          src="yellow-base-pink-gills.jpg" w={1313} h={1400}
           alt="An upturned yellow stainer showing pink gills, a white ring and a stem with a yellow base"
           caption={<>Pink gills and a ring, like a field mushroom, but a yellow stem base.</>}
           author="reago" file="Agaricus_xanthoderma_ground.jpg" license="CC BY 4.0"
@@ -166,13 +166,13 @@ export default function YellowBruisingPage() {
 
         <div className="grid gap-4 sm:grid-cols-2">
           <Photo
-            src="horse-mushroom.jpg"
+            src="horse-mushroom.jpg" w={1400} h={1050}
             alt="Large creamy horse mushrooms among fallen oak leaves"
             caption={<>Horse mushrooms (<em>Agaricus arvensis</em>) in California.</>}
             author="Sarah Stierch" file="Agaricus_arvensis_-_December_2024_-_Sarah_Stierch_02.jpg" license="CC0"
           />
           <Photo
-            src="horse-mushroom-cogwheel.jpg"
+            src="horse-mushroom-cogwheel.jpg" w={462} h={489}
             alt="The underside of a horse mushroom ring showing a cogwheel pattern"
             caption={<>Horse mushroom from below: the ring&apos;s underside carries a cogwheel pattern of patches (cropped to one specimen).</>}
             author="Frank Gardiner (Luridiformis)" file="A._arvensis_showing_cogwheel.jpg" license="CC BY 3.0" edit="cropped and resized"
