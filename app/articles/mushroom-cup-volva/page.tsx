@@ -161,13 +161,19 @@ export default function MushroomCupVolvaPage() {
           credit={{ author: "APictche", source: "https://commons.wikimedia.org/wiki/File:Forest-Montiers,_Volvaire_gluante.jpg", license: "CC BY-SA 4.0", licenseUrl: BY_SA_4 }}
         />
 
-        <h2 className="pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground">The photos that actually help</h2>
-        <p>Whether you are asking an app, a mycologist or a poison centre, these photos make the difference:</p>
+        <h2 className="pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground">The photos that help you learn</h2>
+        <p className="rounded-lg border border-red-800/40 bg-red-950/25 p-4 text-[15px]">
+          <strong className="text-red-300">If anyone may have eaten it, stop here.</strong> Do not go looking for the mushroom
+          or take photos first: call the poison centre now (<a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a> in
+          Ontario, <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a> in the US) and follow their
+          directions on whether to keep the mushroom or send photos.
+        </p>
+        <p>For learning and identification only, when nobody has eaten anything, these photos make the difference:</p>
         <ol className="list-decimal space-y-2 pl-6">
           <li><strong>The whole mushroom where it grows</strong>, before anyone touches it.</li>
           <li><strong>The base.</strong> Gently clear the leaves or soil around the stem with a stick and photograph what is there. Wear gloves or wash your hands afterwards.</li>
           <li><strong>The underside</strong>: gills and any ring on the stem.</li>
-          <li><strong>If it was already picked</strong>, go back to the spot and look for a cup left in the ground.</li>
+          <li><strong>If it was already picked</strong> (and nobody has eaten it), go back to the spot and look for a cup left in the ground.</li>
         </ol>
         <p>
           The <Link href="/compare/agaricus-campestris-vs-amanita-phalloides" className={link}>field mushroom vs death cap comparison</Link>{" "}
