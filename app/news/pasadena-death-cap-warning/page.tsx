@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { AdSlot } from "@/components/news/ad-slot";
+import { NewsImg } from "@/components/news/news-img";
 
 const TITLE = "Death Caps Are Back: Why Pasadena Is Telling People Not to Pick Mushrooms";
 const DEK =
@@ -87,8 +88,8 @@ export default function PasadenaDeathCapWarningPage() {
 
         {/* 2. Hero (whole photo, never cropped) */}
         <figure className="my-6">
-          <img
-            src={HERO}
+          <NewsImg
+            src={HERO} priority
             alt="A fully grown death cap (Amanita phalloides) with a wide, open yellow-green cap, standing in beech leaf litter with a young one beside it"
             className="w-full rounded-xl bg-black/40 object-contain"
           />
@@ -183,11 +184,10 @@ export default function PasadenaDeathCapWarningPage() {
         {/* 7. Species card */}
         <section className="mt-10 grid gap-5 rounded-xl border border-red-500/30 bg-red-500/5 p-5 sm:grid-cols-[minmax(0,240px)_1fr]">
           <figure>
-            <img
+            <NewsImg
               src="/news/pasadena-death-cap-warning/species-card-death-cap-young.jpg"
               alt="A young death cap growing in leaf litter, its olive cap still rounded and its white cup (volva) visible at the base"
               className="w-full rounded-lg bg-black/40 object-contain"
-              loading="lazy"
             />
             <figcaption className="mt-2 text-xs text-muted-foreground">
               A young death cap in place, with the white cup at its base showing.
@@ -244,11 +244,10 @@ export default function PasadenaDeathCapWarningPage() {
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <figure>
-              <img
+              <NewsImg
                 src="/news/pasadena-death-cap-warning/pair-death-cap.jpg"
                 alt="A fully grown death cap from Sacramento, California, with its cap open, white gills and a skirt hanging on the stem"
                 className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain"
-                loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
                 <span role="img" aria-label="Deadly" title="Deadly" className="mb-1.5 inline-flex h-8 w-8 items-center justify-center rounded-full bg-red-600 text-xl leading-none text-white">
@@ -260,11 +259,10 @@ export default function PasadenaDeathCapWarningPage() {
               </figcaption>
             </figure>
             <figure>
-              <img
+              <NewsImg
                 src="/news/pasadena-death-cap-warning/pair-paddy-straw.jpg"
                 alt="A paddy straw mushroom growing in leaf litter: grey cap, pink gills, no skirt on the stem, and a brownish cup at the base"
                 className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain"
-                loading="lazy"
               />
               <figcaption className="mt-2 text-xs text-muted-foreground">
                 <span role="img" aria-label="Edible (the kind sold in shops)" title="Edible (the kind sold in shops)" className="mb-1.5 inline-flex h-8 w-8 items-center justify-center rounded-full bg-green-600 text-xl font-bold leading-none text-white">
@@ -361,11 +359,10 @@ export default function PasadenaDeathCapWarningPage() {
             </p>
           </div>
           <figure className="mt-6">
-            <img
+            <NewsImg
               src="/news/pasadena-death-cap-warning/destroying-angel.jpg"
               alt="A tall, pure white destroying angel with a skirt on its stem, growing on a forest floor with green woodland behind"
               className="w-full rounded-xl bg-black/40 object-contain"
-              loading="lazy"
             />
             <figcaption className="mt-2 text-center text-xs text-muted-foreground">
               A destroying angel photographed in Quebec, a close relative of California&apos;s Western destroying angel (<em>Amanita ocreata</em>). All destroying angels are deadly.
@@ -454,7 +451,7 @@ export default function PasadenaDeathCapWarningPage() {
               { href: "/mushrooms/amanita-phalloides", title: "Death cap: full identification guide", img: "/news/pasadena-death-cap-warning/related-death-cap-oak-litter.jpg", alt: "A greenish death cap and a small young one in oak leaf litter", credit: ["Mars 2002", "https://commons.wikimedia.org/wiki/File:Amanita-phalloides-2120.jpg", "CC BY-SA 3.0"] },
             ].map((r) => (
               <Link key={r.href} href={r.href} className="group rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
-                <img src={r.img} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" loading="lazy" />
+                <NewsImg src={r.img} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" />
                 <p className="mt-2 text-sm font-medium text-foreground group-hover:text-primary">{r.title}</p>
                 <p className="mt-1 text-[11px] text-muted-foreground">Photo: {r.credit[0]} / Wikimedia Commons ({r.credit[2]})</p>
               </Link>
