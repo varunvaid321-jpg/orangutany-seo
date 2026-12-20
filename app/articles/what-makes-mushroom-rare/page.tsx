@@ -23,6 +23,7 @@ const CC_BY = "https://creativecommons.org/licenses/by/4.0/";
 const h2 = "pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground";
 const IUCN_2025 = "https://www.iucn.org/press-release/202503/first-1000-fungi-iucn-red-list-reveal-growing-threats-iucn-red-list";
 const WCA_SCHED8 = "https://www.legislation.gov.uk/ukpga/1981/69/schedule/8";
+const WCA_S13 = "https://www.legislation.gov.uk/ukpga/1981/69/section/13";
 const FN_HERICIUM = "https://www.first-nature.com/fungi/hericium-erinaceus.php";
 
 /** iNaturalist photos under CC BY 4.0; credit links the exact photo, its observation and the licence deed. */
@@ -101,8 +102,9 @@ export default function WhatMakesMushroomRarePage() {
           The hedgehog fungus in the photo above is a clear example. In Britain, First Nature describes it as a
           very rare sight, found mainly in southern England and eastern Wales, and it is listed in{" "}
           <a href={WCA_SCHED8} {...ext} className={link}>Schedule 8 of the Wildlife and Countryside Act 1981</a>, the
-          protected-plants list for England, Wales and Scotland, which includes a few fungi. First Nature notes that this makes
-          picking it illegal there. Yet the same site describes it as particularly widespread and abundant in central
+          protected-plants list for England, Wales and Scotland, which includes a few fungi.{" "}
+          <a href={WCA_S13} {...ext} className={link}>Section 13 of the Act</a> sets out the protection for species on
+          that list, so if you find one, leave it where it is. Yet the same site describes it as particularly widespread and abundant in central
           and southern France.
         </p>
 
@@ -131,7 +133,7 @@ export default function WhatMakesMushroomRarePage() {
         <Photo
           src="fibrous-waxcap-stirling.jpg" w={1400} h={1049}
           alt="A bright orange waxcap with a fibrous cap and pale gills, half hidden in long grass"
-          caption={<>Fibrous waxcap (<em>Hygrocybe intermedia</em>) in grassland near Stirling, Scotland, July 2024. IUCN listed this species as Vulnerable in its 2025 update. Two identifiers agree.</>}
+          caption={<>Fibrous waxcap (<em>Hygrocybe intermedia</em>) in grassland near Stirling, Scotland, July 2024. Two identifiers agree.</>}
           author="james_ferns_etc" photo={410254625} obs={231018750}
         />
 
@@ -154,7 +156,7 @@ export default function WhatMakesMushroomRarePage() {
 
         <h2 className={h2}>If you think you have found one</h2>
         <ol className="list-decimal space-y-2 pl-6">
-          <li>Leave it where it is. In Britain, picking a Schedule 8 species is against the law.</li>
+          <li>Leave protected fungi where you find them. In Britain, check Schedule 8 and Section 13 of the Wildlife and Countryside Act.</li>
           <li>Photograph it from several sides, with the tree or ground it grows on, and note the date and place.</li>
           <li>Share the record with a recording scheme or iNaturalist so it counts.</li>
         </ol>
@@ -175,6 +177,7 @@ export default function WhatMakesMushroomRarePage() {
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
           <li>IUCN (27 March 2025). <a href={IUCN_2025} {...ext} className={link}>First 1,000 fungi on IUCN Red List reveal growing threats</a>, press release, checked December 20, 2026.</li>
+          <li>UK legislation. <a href={WCA_S13} {...ext} className={link}>Wildlife and Countryside Act 1981, Section 13</a> (protection of wild plants), checked December 20, 2026.</li>
           <li>UK legislation. <a href={WCA_SCHED8} {...ext} className={link}>Wildlife and Countryside Act 1981, Schedule 8</a> (Fungus, Hedgehog, <em>Hericium erinaceum</em>), checked December 20, 2026.</li>
           <li>First Nature. <a href={FN_HERICIUM} {...ext} className={link}>Hericium erinaceus, Bearded Tooth</a>, checked December 20, 2026.</li>
         </ul>
