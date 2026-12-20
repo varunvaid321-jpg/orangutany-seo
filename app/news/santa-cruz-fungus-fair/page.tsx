@@ -14,7 +14,6 @@ export const metadata: Metadata = {
   description:
     "Santa Cruz Fungus Fair, January 8–10, 2027 at London Nelson Community Center: how talks and tickets work, and which photos to take so the fair's mushroom experts can help identify what you found.",
   alternates: { canonical: SLUG },
-  robots: { index: false, follow: false }, // private draft until Doof passes it
   openGraph: {
     title: TITLE,
     description: DEK,
@@ -91,7 +90,8 @@ function Figure({ p, priority = false, sizes, aspect }: { p: Photo; priority?: b
   );
 }
 
-const HALF = "(max-width: 640px) 92vw, 340px";
+const HALF = "(max-width: 640px) 92vw, 416px";
+const FULL = "(max-width: 640px) 92vw, 848px";
 
 export default function SantaCruzFungusFairPage() {
   return (
@@ -119,7 +119,7 @@ export default function SantaCruzFungusFairPage() {
         </header>
 
         <div className="my-6">
-          <Figure p={PHOTOS.hero} priority />
+          <Figure p={PHOTOS.hero} priority sizes={FULL} />
         </div>
 
         {/* Hook */}
@@ -159,7 +159,7 @@ export default function SantaCruzFungusFairPage() {
             fair falls in January because the winter rains are when Santa Cruz County&apos;s redwood, oak and tanoak
             forests are at their busiest with mushrooms.
           </p>
-          <Figure p={PHOTOS.forest} />
+          <Figure p={PHOTOS.forest} sizes={FULL} />
           <p>
             The Fungus Federation&apos;s own advice for identification photos starts here, before you touch anything.
             Photograph what the mushroom is growing on and around: the log, the leaves, the soil, the nearby trees,
@@ -175,7 +175,7 @@ export default function SantaCruzFungusFairPage() {
             Here is the death cap the way most phone photos show it: from above. Smooth, olive-green, nothing
             alarming. Now look at the same species from two other angles.
           </p>
-          <Figure p={PHOTOS.deathCap} />
+          <Figure p={PHOTOS.deathCap} sizes={FULL} />
           <div className="grid gap-4 sm:grid-cols-2">
             <Figure p={PHOTOS.deathCapGills} sizes={HALF} aspect="aspect-[3/4]" />
             <Figure p={PHOTOS.deathCapBase} sizes={HALF} aspect="aspect-[3/4]" />
@@ -193,10 +193,11 @@ export default function SantaCruzFungusFairPage() {
             </p>
             <p className="mt-2">
               Never eat a wild mushroom because of a photo, an app or an article, and never because of a
-              cap alone. If someone may have swallowed a wild mushroom, call Poison Help at{" "}
+              cap alone. If someone may have swallowed a wild mushroom: call{" "}
+              <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> immediately if they have collapsed, had a
+              seizure, have trouble breathing or cannot be woken. Otherwise call Poison Help at{" "}
               <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a> right away, even if they
-              have no symptoms. Call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> immediately if they
-              have collapsed, had a seizure, have trouble breathing or cannot be woken.
+              have no symptoms.
             </p>
           </div>
         </section>
@@ -221,7 +222,7 @@ export default function SantaCruzFungusFairPage() {
             Your photos do not need to be beautiful. They need to show the details.
           </p>
           <div className="mx-auto max-w-md"><Figure p={PHOTOS.chanterelle} sizes="(max-width: 640px) 92vw, 448px" /></div>
-          <Figure p={PHOTOS.blewits} />
+          <Figure p={PHOTOS.blewits} sizes={FULL} />
           <p>
             Photos come first. For any question about bringing a specimen, including whether and how to carry one,
             ask the Fungus Federation before you go.

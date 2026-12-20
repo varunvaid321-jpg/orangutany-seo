@@ -56,6 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     staticPage("/mushrooms", "weekly", 0.9),
     staticPage("/articles", "weekly", 0.9),
     staticPage("/news", "weekly", 0.8),
+    staticPage("/news/santa-cruz-fungus-fair", "weekly", 0.8),
     staticPage("/news/toronto-winter-fungi", "weekly", 0.8),
     staticPage("/news/pasadena-death-cap-warning", "weekly", 0.8),
     staticPage("/guides", "weekly", 0.9),

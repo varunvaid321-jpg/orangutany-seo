@@ -13,6 +13,17 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    slug: "/news/santa-cruz-fungus-fair",
+    title: "Santa Cruz Fungus Fair 2027: Can a Phone Photo Tell the Experts Enough?",
+    dek: "The fair returns January 8–10, 2027, with hundreds of local wild mushrooms on display and experts who will look at what you found. Here is how to get there with the right photos, and why the cap alone is rarely enough.",
+    date: "2026-12-21",
+    dateLabel: "December 21, 2026",
+    image: "/news/santa-cruz-fungus-fair/fair-woodland-display.jpg",
+    imageAlt: "A recreated woodland floor at the Santa Cruz Fungus Fair, covered in labelled wild mushrooms including red-and-white fly agarics, beside a green sign reading Oaks",
+    region: "Santa Cruz, California",
+    author: "Puja Vaid",
+  },
+  {
     slug: "/news/toronto-winter-fungi",
     title: "Toronto’s Winter Mushrooms: What a December Ravine Walk Reveals",
     dek: "Fresh mushrooms are rare in a Toronto winter, but the city’s logs and stumps are still busy with fungi. How to read them, how to check a turkey tail, and why a mushroom that still fruits in the cold has a deadly look-alike.",

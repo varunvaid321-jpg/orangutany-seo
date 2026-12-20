@@ -31,7 +31,7 @@ export const PHOTOS = {
   forest: {
     src: `${DIR}/forest-nisene-marks.jpg`,
     alt: "A shaded redwood and tanoak forest with ferns and a fallen log along a trail in the Forest of Nisene Marks",
-    caption: "Typical winter mushroom habitat in the county: redwood and tanoak forest in the Forest of Nisene Marks State Park (illustrative; not a fair collection site).",
+    caption: "Typical winter mushroom habitat in the county: redwood and tanoak forest in the Forest of Nisene Marks State Park (illustrative only).",
     author: "young shanahan",
     site: "Wikimedia Commons",
     sourcePage: "https://commons.wikimedia.org/wiki/File:Forest_of_Nisene_Marks_State_Park,_2018.jpg",
