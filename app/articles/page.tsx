@@ -41,6 +41,7 @@ const categories: { label: string; slugs: string[] }[] = [
     label: "Science",
     slugs: [
       "/articles/psychoactive-mushrooms-science",
+      "/articles/green-elfcup-stain",
       "/articles/psilocybin-therapy-fda-approval",
       "/articles/medicinal-mushrooms",
       "/articles/why-mushrooms-grow-in-circles",
