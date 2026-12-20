@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t d">
+  <title id="t">Parts of an Amanita mushroom</title>
+  <desc id="d">Drawing of a mushroom showing the cap, gills, ring, stem and the cup at the base below ground level. A dashed line above the cup shows where picking often snaps the stem, leaving the cup in the soil.</desc>
+  <rect width="720" height="560" fill="#14190f"/>
+  <!-- soil -->
+  <rect x="0" y="400" width="720" height="160" fill="#3a2a1c"/>
+  <path d="M0 400 Q90 392 180 400 T360 400 T540 400 T720 400" fill="none" stroke="#6b8a3a" stroke-width="5"/>
+  <text x="702" y="392" fill="#8fae5b" font-family="system-ui,sans-serif" font-size="22" text-anchor="end">ground level</text>
+  <!-- cap -->
+  <path d="M190 190 Q200 90 330 80 Q460 90 470 190 Z" fill="#c9cf9a"/>
+  <!-- gills -->
+  <path d="M190 190 Q330 206 470 190 Q330 236 190 190 Z" fill="#f4f1e6"/>
+  <g stroke="#d8d3c0" stroke-width="2">
+    <line x1="210" y1="194" x2="320" y2="214"/><line x1="250" y1="200" x2="322" y2="214"/><line x1="290" y1="206" x2="326" y2="214"/>
+    <line x1="450" y1="194" x2="340" y2="214"/><line x1="410" y1="200" x2="338" y2="214"/><line x1="370" y1="206" x2="334" y2="214"/>
+  </g>
+  <!-- stem -->
+  <path d="M314 214 L306 470 Q330 478 354 470 L346 214 Z" fill="#f4f1e6"/>
+  <!-- ring -->
+  <path d="M312 244 Q330 240 348 244 Q366 262 372 284 Q330 274 288 284 Q294 262 312 244 Z" fill="#e8e3d0" stroke="#cfc8b0" stroke-width="2"/>
+  <!-- bulb + cup (below ground) -->
+  <ellipse cx="330" cy="480" rx="44" ry="34" fill="#f4f1e6"/>
+  <path d="M278 456 Q276 520 330 524 Q384 520 382 456 Q372 470 360 462 Q346 476 330 466 Q314 476 300 462 Q288 470 278 456 Z" fill="#fbfaf4" stroke="#bdb59a" stroke-width="2"/>
+  <!-- snap line -->
+  <line x1="250" y1="388" x2="410" y2="388" stroke="#ff5a4a" stroke-width="4" stroke-dasharray="12 8"/>
+  <!-- labels -->
+  <g font-family="system-ui,sans-serif" font-size="30" fill="#f1ede2">
+    <line x1="470" y1="120" x2="560" y2="100" stroke="#9aa28a" stroke-width="2"/><text x="566" y="106">Cap</text>
+    <line x1="460" y1="204" x2="560" y2="200" stroke="#9aa28a" stroke-width="2"/><text x="566" y="206">Gills</text>
+    <line x1="366" y1="266" x2="560" y2="280" stroke="#9aa28a" stroke-width="2"/><text x="566" y="286">Ring (skirt)</text>
+    <line x1="350" y1="340" x2="560" y2="340" stroke="#9aa28a" stroke-width="2"/><text x="566" y="346">Stem</text>
+    <line x1="384" y1="500" x2="500" y2="500" stroke="#9aa28a" stroke-width="2"/><text x="506" y="496" font-weight="700">Cup (volva)</text>
+    <text x="506" y="528" font-size="22" fill="#c9c2ad">often hidden in soil</text>
+  </g>
+  <g font-family="system-ui,sans-serif" fill="#ff8a7d">
+    <line x1="250" y1="388" x2="150" y2="378" stroke="#ff8a7d" stroke-width="2"/>
+    <text x="24" y="310" font-size="26" font-weight="700">Picked here?</text>
+    <text x="24" y="342" font-size="22">The cup stays</text>
+    <text x="24" y="368" font-size="22">in the ground.</text>
+  </g>
+</svg>
