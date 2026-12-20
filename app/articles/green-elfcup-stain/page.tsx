@@ -5,16 +5,16 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Green Wood or Green Cups? How the Green Elfcup Leaves Its Mark",
   description:
-    "Blue-green stained wood is the most common sign of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.",
+    "Blue-green stained wood is the most common hint of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.",
   alternates: { canonical: "/articles/green-elfcup-stain" },
   openGraph: {
     title: "Green Wood or Green Cups? How the Green Elfcup Leaves Its Mark",
-    description: "Blue-green stained wood is the most common sign of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.",
+    description: "Blue-green stained wood is the most common hint of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.",
     type: "article",
     url: "/articles/green-elfcup-stain",
     images: [{ url: "/articles/green-elfcup-stain/elfcups-eye-level.jpg" }],
   },
-  twitter: { card: "summary_large_image", title: "Green Wood or Green Cups? How the Green Elfcup Leaves Its Mark", description: "Blue-green stained wood is the most common sign of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.", images: ["/articles/green-elfcup-stain/elfcups-eye-level.jpg"] },
+  twitter: { card: "summary_large_image", title: "Green Wood or Green Cups? How the Green Elfcup Leaves Its Mark", description: "Blue-green stained wood is the most common hint of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.", images: ["/articles/green-elfcup-stain/elfcups-eye-level.jpg"] },
 };
 
 const DIR = "/articles/green-elfcup-stain";
@@ -59,7 +59,7 @@ export default function GreenElfcupStainPage() {
         </h1>
         <p className="mt-3 text-lg leading-relaxed text-foreground/85">
           You snap open a rotten branch and the inside is a startling blue-green, as if someone painted it. No mushroom
-          in sight. What you are looking at is a fungus, and most of it lives inside the wood.
+          in sight. Most likely you are looking at the work of a fungus that lives inside the wood.
         </p>
         <p className="mt-3 text-xs text-muted-foreground">
           By <Link href="/authors/orangutany-team" className={link}>Orangutany Team</Link> · December 2026
@@ -80,13 +80,17 @@ export default function GreenElfcupStainPage() {
           relatives in the genus <em>Chlorociboria</em> produce a blue-green pigment called xylindein as they grow
           through dead wood. The wood takes on the colour. The fungus only sometimes produces its tiny cups on the
           surface, so the stained wood is by far the more common sight. First Nature puts it plainly: both common
-          species are more often seen as green-stained wood than as fruitbodies.
+          species are more often seen as green-stained wood than as fruitbodies. A blue-green stain is a strong
+          hint that an elfcup fungus is or was in the wood, not proof: it cannot be confirmed without the fungus
+          itself, and it never names the species.
         </p>
 
         <h2 className={h2}>The stain: wood with no cups</h2>
         <p>
           Stained wood turns up on fallen, rotting branches and logs, usually once the bark has come off. Break a
           soft branch open on a woodland walk and you may find patches, streaks or whole sections of blue-green.
+         The kind of wood matters too: in laboratory tests by Robinson and Laks (2010), how quickly
+          <em> Chlorociboria</em> colonized wood depended on the wood species.
         </p>
 
         <Photo
@@ -128,7 +132,7 @@ export default function GreenElfcupStainPage() {
 
         <h2 className={h2}>Why the stain cannot name the species</h2>
         <p>
-          The stain tells you a <em>Chlorociboria</em> fungus has been at work. It does not tell you which one.
+          The stain suggests a <em>Chlorociboria</em> fungus has been at work, but it is not proof, and it does not tell you which one.
           Wikipedia&apos;s genus article notes that most of the genus make xylindein. In North America and Europe, two
           common species, <em>C. aeruginascens</em> and <em>C. aeruginosa</em>, both stain wood the same colour.
         </p>
@@ -148,7 +152,7 @@ export default function GreenElfcupStainPage() {
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
           <p className="font-semibold text-foreground">What you can say from what you see</p>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[15px] text-foreground/85">
-            <li><strong>Blue-green wood, no cups:</strong> a sign of a <em>Chlorociboria</em> fungus. Genus level at most.</li>
+            <li><strong>Blue-green wood, no cups:</strong> suggests a <em>Chlorociboria</em> fungus, but is not proof. Genus level at most.</li>
             <li><strong>Tiny turquoise cups on that wood:</strong> an elfcup. Still genus level from photos alone.</li>
             <li><strong>Species name:</strong> needs spore measurements under a microscope.</li>
           </ul>
@@ -181,6 +185,7 @@ export default function GreenElfcupStainPage() {
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
           <li>Kuo, M. <a href="https://www.mushroomexpert.com/chlorociboria_aeruginascens.html" {...ext} className={link}>Chlorociboria aeruginascens</a>, MushroomExpert.com, checked December 20, 2026.</li>
+          <li>Robinson, S. C. and Laks, P. E. (2010). <a href="https://doi.org/10.1016/j.ibiod.2010.03.003" {...ext} className={link}>Wood species affects laboratory colonization rates of Chlorociboria sp.</a> International Biodeterioration &amp; Biodegradation 64: 305–308.</li>
           <li>First Nature. <a href="https://www.first-nature.com/fungi/chlorociboria-aeruginascens.php" {...ext} className={link}>Chlorociboria aeruginascens, Green Elfcup</a>, checked December 20, 2026.</li>
           <li>Wikipedia. <a href="https://en.wikipedia.org/wiki/Chlorociboria" {...ext} className={link}>Chlorociboria</a> and <a href="https://en.wikipedia.org/wiki/Chlorociboria_aeruginascens" {...ext} className={link}>Chlorociboria aeruginascens</a>, checked December 20, 2026.</li>
         </ul>
