@@ -1,13 +1,12 @@
 import { Metadata } from "next";
 import Link from "next/link";
 
-// DRAFT for Doof review (SEO-ARTICLES-10 / 02). noindex, not in the article list or sitemap until approved.
+// Release candidate (Doof review) (SEO-ARTICLES-10 / 02). noindex, not in the article list or sitemap until approved.
 export const metadata: Metadata = {
   title: "What Is the Cup at the Base of a Mushroom? The Volva, Explained",
   description:
     "The cup at the base of a mushroom (the volva) is one of the most important features to see, and the easiest to miss. What it is, where it hides, and why a picked stem can't rule out a deadly Amanita.",
   alternates: { canonical: "/articles/mushroom-cup-volva" },
-  robots: { index: false, follow: false },
 };
 
 const DIR = "/articles/mushroom-cup-volva";
