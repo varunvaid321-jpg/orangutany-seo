@@ -105,10 +105,10 @@ export default function AteLawnMushroomPage() {
         <h2 className={h2}>After the call: which lawn mushrooms cause trouble?</h2>
         <p>The rest of this page is background, not a way to decide whether to call.</p>
         <p>
-          The green-spored parasol (<em>Chlorophyllum molybdites</em>) is, according to Wikipedia, the most commonly
-          eaten poisonous mushroom in North America. MushroomExpert describes it growing in lawns and meadows, often in
-          large fairy rings. Wikipedia lists vomiting, diarrhea and abdominal pain, often severe, starting 1 to 3 hours
-          after eating it.
+          The green-spored parasol (<em>Chlorophyllum molybdites</em>) is a poisonous mushroom that commonly grows in
+          lawns. University of Florida Extension describes it forming full or partial fairy rings in lawns and grassy
+          areas, and says it causes severe stomach upset, including vomiting and diarrhea. Not seeing this mushroom
+          does not mean a lawn mushroom was safe.
         </p>
 
         <Photo
@@ -167,6 +167,7 @@ export default function AteLawnMushroomPage() {
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
+          <li>Smith, M. E. University of Florida IFAS Extension. <a href="https://edis.ifas.ufl.edu/publication/PP324" {...ext} className={link}>PP324: The Green-Spore Poison Parasol Mushroom, Chlorophyllum molybdites</a>, checked December 20, 2026.</li>
           <li>Ontario Poison Centre. <a href="https://www.ontariopoisoncentre.ca/for-families/common-poisons/mushrooms/" {...ext} className={link}>Mushrooms</a>, checked December 20, 2026.</li>
           <li>Wikipedia. <a href="https://en.wikipedia.org/wiki/Chlorophyllum_molybdites" {...ext} className={link}>Chlorophyllum molybdites</a> and <a href="https://en.wikipedia.org/wiki/Conocybe_rugosa" {...ext} className={link}>Conocybe rugosa</a>, checked December 20, 2026.</li>
           <li>Kuo, M. MushroomExpert.com: <a href="https://www.mushroomexpert.com/chlorophyllum_molybdites.html" {...ext} className={link}>Chlorophyllum molybdites</a> and <a href="https://www.mushroomexpert.com/panaeolus_foenisecii.html" {...ext} className={link}>Panaeolus foenisecii</a>, checked December 20, 2026.</li>
