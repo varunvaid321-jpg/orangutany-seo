@@ -1,7 +1,22 @@
 /** Helpers for page-specific meta descriptions (Google skips templated boilerplate). */
 
-const sentences = (text: string) =>
-  text.replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(?=\s|$)/g)?.map((s) => s.trim()) ?? [];
+/** Split into sentences without breaking after a genus initial or common abbreviation ("A. phalloides", "e.g.", "approx."). */
+const sentences = (text: string) => {
+  const t = text.replace(/\s+/g, " ").trim();
+  const out: string[] = [];
+  let start = 0;
+  const re = /[.!?]+(?=\s|$)/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(t))) {
+    const end = m.index + m[0].length;
+    const word = t.slice(start, end).split(" ").pop() ?? "";
+    if (/^\(?([A-Z]|e\.g|i\.e|approx|var|ssp|subsp|sp|spp|cf|vs|St|Mt|Dr|etc)\.$/.test(word) && end < t.length) continue;
+    out.push(t.slice(start, end).trim());
+    start = end;
+  }
+  if (start < t.length) out.push(t.slice(start).trim());
+  return out.filter(Boolean);
+};
 
 /**
  * The first informative sentence of a text: skips short lead-ins ("The critical confusion.")
