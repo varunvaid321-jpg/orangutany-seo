@@ -304,7 +304,7 @@ export default function TorontoWinterFungiPage() {
           <div className="mt-4 grid gap-x-6 gap-y-1.5 text-sm text-foreground/90 sm:grid-cols-2">
             <p><strong>Ontario:</strong> Ontario Poison Centre <a href="tel:18002689017" className={link}>1-800-268-9017</a>; other provinces: <a href="https://www.ontariopoisoncentre.ca/get-help/canadian-poison-centres/" {...ext} className={link}>list of Canadian poison centres</a></p>
             <p><strong>United States:</strong> Poison Help <a href="tel:18002221222" className={link}>1-800-222-1222</a></p>
-            <p><strong>United Kingdom:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={link}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={link}>111</a></p>
+            <p><strong>England:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={link}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={link}>111</a>. Elsewhere in the UK, follow local NHS advice; in an emergency call 999.</p>
             <p><strong>Ireland:</strong> Public Poisons Line <a href="tel:+35318092166" className={link}>01 809 2166</a> (8am to 10pm); emergency 999 or 112</p>
             <p><strong>Australia:</strong> Poisons Information <a href="tel:131126" className={link}>13 11 26</a>; emergency 000</p>
             <p><strong>New Zealand:</strong> National Poisons Centre <a href="tel:0800764766" className={link}>0800 764 766</a>; emergency 111</p>
