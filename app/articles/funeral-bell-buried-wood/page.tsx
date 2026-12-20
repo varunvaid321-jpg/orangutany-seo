@@ -29,7 +29,7 @@ function Photo({ src, alt, caption, author, file, license, priority }: { src: st
         {caption}{" "}
         <span className="text-xs">
           Photo: {author} / <a href={`https://commons.wikimedia.org/wiki/File:${file}`} {...ext} className={link}>Wikimedia Commons</a>{" "}
-          (<a href={L[license]} {...ext} className={link}>{license}</a>)
+          (<a href={L[license]} {...ext} className={link}>{license}</a>; resized)
         </span>
       </figcaption>
     </figure>
@@ -80,8 +80,8 @@ export default function FuneralBellBuriedWoodPage() {
       <Photo
         priority
         src="hero-funeral-bell.jpg"
-        alt="Two honey-brown Funeral Bell mushrooms with a thin brown ring on the stem, rising from moss in front of tree bark"
-        caption={<>Funeral Bells (<em>Galerina marginata</em>). Note the thin ring on the stem. The moss they rise from is covering wood.</>}
+        alt="Two honey-brown Funeral Bell mushrooms with a thin brown ring on the stem and a third small young cap below them, in moss in front of tree bark"
+        caption={<>Funeral Bells (<em>Galerina marginata</em>): two caps and a small young one below. Note the thin ring on the stem. The photo shows moss and bark; it does not show what lies under the moss.</>}
         author="Claude Page" file="Galerina_marginata_(2005-09-28).jpg" license="CC BY-SA 4.0"
       />
 
@@ -108,8 +108,9 @@ export default function FuneralBellBuriedWoodPage() {
 
         <h2 className={h2}>When the wood disappears</h2>
         <p>
-          But the wood is not always visible. Field guides note that Funeral Bells sometimes grow on <strong>buried wood</strong>,
-          and so appear to be growing from soil. Wood can also be hidden under a carpet of moss, under needles and
+          But the wood is not always visible. Michigan State University Extension notes that <em>Galerina</em> grows on wood, not soil or lawns,
+          though there are <strong>rare reports of it growing on buried wood</strong> in grass{" "}
+          (<a href="https://sanweb.lib.msu.edu/DMC/extension_publications/e2777/E2777-2002.PDF#page=34" {...ext} className={link}>MSU Extension E2777</a>), where it can appear to grow from soil. Wood can also be hidden under a carpet of moss, under needles and
           leaves, or rotted down until it looks like earth.
         </p>
 
@@ -124,7 +125,7 @@ export default function FuneralBellBuriedWoodPage() {
           <Photo
             src="funeral-bell-mossy-log-wide.jpg"
             alt="Small brown mushrooms scattered over a moss-covered fallen log in a forest"
-            caption={<>Step back, and the &quot;mossy ground&quot; is a fallen log.</>}
+            caption={<>A separate example, from another photographer and place: small brown mushrooms on a moss-covered fallen log. Under enough moss, a log can be hard to see.</>}
             author="Dan Molter" file="2008-11-04_Galerina_marginata_(Batsch)_K%C3%BChner_27991.jpg" license="CC BY-SA 3.0"
           />
           <Photo
@@ -138,7 +139,7 @@ export default function FuneralBellBuriedWoodPage() {
         <h2 className={h2}>What that means for identification</h2>
         <p>
           &quot;Growing on wood&quot; is a useful clue when you can see the wood. &quot;Growing on the ground&quot; is weaker
-          than it sounds, because the wood may simply be out of sight. So the habitat can never rule a Funeral Bell out.
+          than it sounds, because the wood may simply be out of sight. Apparent soil alone cannot rule out buried wood, so it cannot rule a Funeral Bell out.
           The features to look at instead:
         </p>
         <ul className="list-disc space-y-2 pl-6">
@@ -177,6 +178,7 @@ export default function FuneralBellBuriedWoodPage() {
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
           <li>Ammirati, J. F., McKenny, M. &amp; Stuntz, D. E. (1987). <em>The New Savory Wild Mushroom</em>. University of Washington Press, pp. 122, 128–9 (buried wood), as cited in <a href="https://en.wikipedia.org/wiki/Galerina_marginata" {...ext} className={link}>Wikipedia: Galerina marginata</a>.</li>
+          <li>Hallen, H. &amp; Adams, G. (2002). <em>Don&apos;t Pick Poison! When Gathering Mushrooms</em>. Michigan State University Extension bulletin E2777, PDF page 34 (archive copy): <a href="https://sanweb.lib.msu.edu/DMC/extension_publications/e2777/E2777-2002.PDF#page=34" {...ext} className={link}>Galerina on wood; rare reports on buried wood in grass</a>.</li>
           <li>Enjalbert, F. et al. (2004). Amatoxins in wood-rotting <em>Galerina marginata</em>. <em>Mycologia</em> 96(4): 720–9.</li>
           <li>Kuo, M. <a href="https://www.mushroomexpert.com/galerina_marginata.html" {...ext} className={link}>Galerina marginata</a>, MushroomExpert.com.</li>
           <li>First Nature. <a href="https://www.first-nature.com/fungi/galerina-marginata.php" {...ext} className={link}>Galerina marginata, Funeral Bell</a>.</li>
