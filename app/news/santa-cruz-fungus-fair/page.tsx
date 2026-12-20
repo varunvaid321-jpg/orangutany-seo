@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { NewsImg } from "@/components/news/news-img";
-import { PHOTOS, type Photo } from "./photos";
+import { PHOTOS, LICENSE_URL, type Photo } from "./photos";
 
 const TITLE = "Santa Cruz Fungus Fair 2027: Can a Phone Photo Tell the Experts Enough?";
 const DEK =
@@ -67,7 +67,8 @@ function Credit({ p }: { p: Photo }) {
       <a href={p.sourcePage} {...ext} className="text-primary hover:underline">
         {p.site}
       </a>{" "}
-      ({p.license})
+      (<a href={LICENSE_URL[p.license]} {...ext} className="text-primary hover:underline">{p.license}</a>
+      ; resized for the web)
     </>
   );
 }
@@ -145,7 +146,7 @@ export default function SantaCruzFungusFairPage() {
             <li><strong>Where:</strong> London Nelson Community Center, 301 Center Street, Santa Cruz, CA 95060.</li>
             <li><strong>Organisers:</strong> the Fungus Federation of Santa Cruz and the Santa Cruz Museum of Natural History.</li>
             <li><strong>Tickets:</strong> sold online through the organisers&apos; <a href={TICKETS} {...ext} className={link}>Ticket Tailor box office</a>. Check it for prices and daily opening times, which we have not listed here because the organisers had not published them in one place when we checked.</li>
-            <li><strong>Bring:</strong> photos of anything you found (see below), and the mushroom itself if you have it.</li>
+            <li><strong>Bring:</strong> clear photos of anything you found (see below). If you want to bring a specimen, ask the Fungus Federation first.</li>
           </ul>
         </section>
 
@@ -153,12 +154,12 @@ export default function SantaCruzFungusFairPage() {
         <section className={`mt-10 ${body}`}>
           <h2 className={h2}>Step one happens in the forest</h2>
           <p>
-            Every mushroom you will see on the display tables was growing somewhere in the region a few days earlier.
-            The organisers say volunteers collect hundreds of species of local fungi in the days before the fair, then
-            identify and label each one. That is why the fair falls in January: the winter rains are when Santa Cruz
-            County&apos;s redwood, oak and tanoak forests are at their busiest with mushrooms.
+            The mushrooms on the display tables were growing in the region only days earlier: the organisers say
+            volunteers collect hundreds of species of local fungi before the fair, then identify and label them. The
+            fair falls in January because the winter rains are when Santa Cruz County&apos;s redwood, oak and tanoak
+            forests are at their busiest with mushrooms.
           </p>
-          <Figure p={PHOTOS.forest} sizes={HALF} />
+          <Figure p={PHOTOS.forest} />
           <p>
             The Fungus Federation&apos;s own advice for identification photos starts here, before you touch anything.
             Photograph what the mushroom is growing on and around: the log, the leaves, the soil, the nearby trees,
@@ -174,7 +175,7 @@ export default function SantaCruzFungusFairPage() {
             Here is the death cap the way most phone photos show it: from above. Smooth, olive-green, nothing
             alarming. Now look at the same species from two other angles.
           </p>
-          <Figure p={PHOTOS.deathCap} sizes={HALF} aspect="aspect-[4/3]" />
+          <Figure p={PHOTOS.deathCap} />
           <div className="grid gap-4 sm:grid-cols-2">
             <Figure p={PHOTOS.deathCapGills} sizes={HALF} aspect="aspect-[3/4]" />
             <Figure p={PHOTOS.deathCapBase} sizes={HALF} aspect="aspect-[3/4]" />
@@ -192,8 +193,10 @@ export default function SantaCruzFungusFairPage() {
             </p>
             <p className="mt-2">
               Never eat a wild mushroom because of a photo, an app or an article, and never because of a
-              cap alone. If you think someone has swallowed a wild mushroom, call Poison Control at{" "}
-              <a href="tel:18002221222" className={link}>1-800-222-1222</a> now, or 911 if they are seriously unwell.
+              cap alone. If someone may have swallowed a wild mushroom, call Poison Help at{" "}
+              <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a> right away, even if they
+              have no symptoms. Call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> immediately if they
+              have collapsed, had a seizure, have trouble breathing or cannot be woken.
             </p>
           </div>
         </section>
@@ -217,13 +220,11 @@ export default function SantaCruzFungusFairPage() {
             ridges are one of its key features; the blewits show what a whole mushroom looks like, bases included.
             Your photos do not need to be beautiful. They need to show the details.
           </p>
-          <div className="grid gap-4 sm:grid-cols-2">
-            <Figure p={PHOTOS.chanterelle} sizes={HALF} aspect="aspect-[3/4]" />
-            <Figure p={PHOTOS.blewits} sizes={HALF} aspect="aspect-[3/4]" />
-          </div>
+          <div className="mx-auto max-w-md"><Figure p={PHOTOS.chanterelle} sizes="(max-width: 640px) 92vw, 448px" /></div>
+          <Figure p={PHOTOS.blewits} />
           <p>
-            One more thing the organisers do not give advice on, so neither do we: how to carry specimens to the fair.
-            If you plan to bring one, check with the Fungus Federation first.
+            Photos come first. For any question about bringing a specimen, including whether and how to carry one,
+            ask the Fungus Federation before you go.
           </p>
         </section>
 
@@ -233,8 +234,8 @@ export default function SantaCruzFungusFairPage() {
           <p>
             The fair&apos;s centrepiece is the Great Hall, where the collected mushrooms are laid out in a recreated
             woodland, grouped by habitat and labelled. It is the closest most people will get to seeing a whole
-            season of fungi side by side: fly agarics with their red caps and white patches, jelly fungi, boletes,
-            and the deadly species too, safely behind a label.
+            season of fungi side by side: fly agarics with their red caps and white patches, jelly fungi, boletes
+            and many more.
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
             <Figure p={PHOTOS.flyAgaric} sizes={HALF} aspect="aspect-square" />
@@ -306,7 +307,7 @@ export default function SantaCruzFungusFairPage() {
             <li>Fungus Federation of Santa Cruz, <a href={PHOTO_ID} {...ext} className={link}>Photography for ID purposes</a>.</li>
             <li>Fungus Federation of Santa Cruz box office, <a href={TICKETS} {...ext} className={link}>Ticket Tailor event page</a>.</li>
             <li>City of Santa Cruz, <a href={VENUE} {...ext} className={link}>London Nelson Community Center</a> (address).</li>
-            <li>America&apos;s Poison Centers, <a href="https://poisonhelp.hrsa.gov/" {...ext} className={link}>Poison Help line</a>.</li>
+            <li>America&apos;s Poison Centers, <a href="https://www.poisonhelp.org/" {...ext} className={link}>Poison Help</a> (when to call 911).</li>
           </ol>
           <p className="mt-3 text-xs text-muted-foreground">All sources checked December 20, 2026.</p>
         </section>

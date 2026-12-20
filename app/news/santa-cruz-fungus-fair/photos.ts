@@ -10,11 +10,19 @@ export type Photo = {
 
 const DIR = "/news/santa-cruz-fungus-fair";
 
+/** Licence deeds (Doof #227). iNaturalist licences are version 4.0 (CC BY) and 1.0 (CC0). */
+export const LICENSE_URL: Record<string, string> = {
+  "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/",
+  "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+};
+
 export const PHOTOS = {
   hero: {
     src: `${DIR}/fair-woodland-display.jpg`,
     alt: "A recreated woodland floor at the Santa Cruz Fungus Fair, covered in labelled wild mushrooms including red-and-white fly agarics, beside a green sign reading Oaks",
-    caption: "Inside the fair: a recreated forest floor, every mushroom collected locally and labelled by volunteers. Santa Cruz Fungus Fair, January 2017.",
+    caption: "Inside the fair: a recreated forest floor of labelled wild mushrooms. Santa Cruz Fungus Fair, January 2017.",
     author: "Grendelkhan",
     site: "Wikimedia Commons",
     sourcePage: "https://commons.wikimedia.org/wiki/File:Display_at_the_Santa_Cruz_Fungus_Fair.gk.jpg",
@@ -23,7 +31,7 @@ export const PHOTOS = {
   forest: {
     src: `${DIR}/forest-nisene-marks.jpg`,
     alt: "A shaded redwood and tanoak forest with ferns and a fallen log along a trail in the Forest of Nisene Marks",
-    caption: "Where the specimens come from: redwood and tanoak forest in the Forest of Nisene Marks State Park, Santa Cruz County.",
+    caption: "Typical winter mushroom habitat in the county: redwood and tanoak forest in the Forest of Nisene Marks State Park (illustrative; not a fair collection site).",
     author: "young shanahan",
     site: "Wikimedia Commons",
     sourcePage: "https://commons.wikimedia.org/wiki/File:Forest_of_Nisene_Marks_State_Park,_2018.jpg",
