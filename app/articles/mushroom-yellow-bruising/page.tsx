@@ -39,6 +39,28 @@ function Photo({ src, alt, caption, author, file, license, priority }: { src: st
 
 const h2 = "pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground";
 
+/** Emergency guidance first (Doof #243): 911 triggers, then poison help without waiting. Sources: Ontario Poison Centre first aid; poison.org. */
+function EmergencyBox({ compact = false }: { compact?: boolean }) {
+  const tel = "text-primary underline-offset-2 hover:underline whitespace-nowrap font-semibold";
+  return (
+    <section className={`rounded-xl border border-red-800/50 bg-red-950/30 ${compact ? "p-4" : "p-5"} text-[15px] leading-relaxed text-foreground/90`}>
+      <p className="font-semibold text-red-300">If someone may have eaten a wild mushroom</p>
+      <p className="mt-2">
+        <strong>Call <a href="tel:911" className={tel}>911</a> now</strong> if they have collapsed, have trouble breathing, have had a
+        seizure or cannot be woken.
+      </p>
+      <p className="mt-2">
+        Otherwise <strong>call a poison centre right away</strong>, even if they feel fine. Do not wait for symptoms, and do not
+        stop to find the mushroom or take photos first: follow the poison centre&apos;s directions.
+      </p>
+      <p className="mt-2">
+        Ontario Poison Centre <a href="tel:18002689017" className={tel}>1-800-268-9017</a> · US Poison Help{" "}
+        <a href="tel:18002221222" className={tel}>1-800-222-1222</a>
+      </p>
+    </section>
+  );
+}
+
 export default function YellowBruisingPage() {
   return (
     <article className="mx-auto max-w-3xl px-5 py-10 sm:px-6">
@@ -55,6 +77,8 @@ export default function YellowBruisingPage() {
           By <Link href="/authors/orangutany-team" className={link}>Orangutany Team</Link> · December 2026
         </p>
       </header>
+
+      <div className="mb-6"><EmergencyBox /></div>
 
       <Photo
         priority
@@ -171,23 +195,13 @@ export default function YellowBruisingPage() {
           and <Link href="/compare/agaricus-arvensis-vs-agaricus-xanthodermus" className={link}>horse mushroom vs yellow stainer</Link> comparisons.
         </p>
 
-        <section className="rounded-xl border border-red-800/40 bg-red-950/25 p-5">
-          <p className="font-semibold text-red-300">If someone has already eaten a wild mushroom</p>
-          <p className="mt-2 text-[15px] text-foreground/90">
-            Do not wait to test it or take photos: call a poison centre now. Ontario Poison Centre{" "}
-            <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>; US Poison Help{" "}
-            <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a>. Call{" "}
-            <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they stop breathing, collapse or have a seizure.
-          </p>
-        </section>
-
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
           <p className="font-semibold text-foreground">Check your photos with Orangutany</p>
           <p className="mt-1 text-[15px] text-foreground/85">
             Add the cut stem base and the gills to your photos: it gives the identification far more to go on. Orangutany
             helps you learn and compare. It cannot tell you a wild mushroom is safe to eat.
           </p>
-          <a href="https://orangutany.com" className="mt-3 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Try a photo</a>
+          <a href="https://orangutany.com" className="mt-3 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-background">Try a photo</a>
         </section>
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
