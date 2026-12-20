@@ -25,15 +25,15 @@ const h2 = "pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-
 
 /** Every photo is an iNaturalist observation photo under CC BY 4.0; credit links the exact photo, its observation and the licence deed. */
 function Photo({
-  src, alt, caption, author, photo, obs, edit = "resized", priority, narrow,
+  src, w, h, alt, caption, author, photo, obs, edit = "resized", priority, narrow,
 }: {
-  src: string; alt: string; caption: React.ReactNode; author: string; photo: number; obs: number;
+  src: string; w: number; h: number; alt: string; caption: React.ReactNode; author: string; photo: number; obs: number;
   edit?: string; priority?: boolean; narrow?: boolean;
 }) {
   return (
     <figure className="my-8 mx-auto" style={narrow ? { maxWidth: 460 } : undefined}>
       <img
-        src={`${DIR}/${src}`} alt={alt} className="w-full rounded-xl bg-black/40"
+        src={`${DIR}/${src}`} width={w} height={h} alt={alt} className="h-auto w-full rounded-xl bg-black/40"
         loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})}
       />
       <figcaption className="mt-2 text-sm leading-relaxed text-muted-foreground">
@@ -68,7 +68,7 @@ export default function GreenElfcupStainPage() {
 
       <Photo
         priority
-        src="elfcups-eye-level.jpg"
+        src="elfcups-eye-level.jpg" w={1400} h={1044}
         alt="Tiny turquoise cup fungi on short stalks at eye level on a rotting log, some cups tilted to show their paler insides"
         caption={<>Green elfcups (<em>Chlorociboria aeruginascens</em>) on well-rotted hardwood, West Virginia, October 2022. Six iNaturalist identifiers agree, and the observer measured the spores.</>}
         author="Alan Rockefeller" photo={235423584} obs={137807557}
@@ -90,7 +90,7 @@ export default function GreenElfcupStainPage() {
         </p>
 
         <Photo
-          src="stained-wood-no-cups.jpg"
+          src="stained-wood-no-cups.jpg" w={1400} h={1050}
           alt="A broken, pale rotting branch lying on wet dark soil, its split inside stained bright blue-green, with moss on one end"
           caption={<>Stain only. The observer saw no cups on this fallen wood, probably elder, in County Durham, England, March 2024. Identifiers placed it in the genus <em>Chlorociboria</em>, not a species.</>}
           author="Marney Harris" photo={358267953} obs={202827024}
@@ -98,10 +98,10 @@ export default function GreenElfcupStainPage() {
 
         <Photo
           narrow
-          src="stained-beech-new-zealand.jpg"
+          src="stained-beech-new-zealand.jpg" w={720} h={960}
           alt="A hand holding a piece of rotten wood stained deep blue-green all the way through"
           caption={<>A piece of mountain beech wood stained blue-green in Arthur&apos;s Pass National Park, New Zealand. The observer checked it with a 10x hand lens and saw no cups, only blue wood. Three identifiers agreed on the genus only.</>}
-          author="Jon Sullivan" photo={1205669} obs={953517} edit="shown at original size"
+          author="Jon Sullivan" photo={1205669} obs={953517} edit="original file, displayed smaller"
         />
 
         <h2 className={h2}>The cups: the fungus fruiting</h2>
@@ -113,14 +113,14 @@ export default function GreenElfcupStainPage() {
         </p>
 
         <Photo
-          src="elfcups-on-log.jpg"
+          src="elfcups-on-log.jpg" w={1400} h={933}
           alt="Dozens of small turquoise cups scattered along a dark, wet, rotting log"
           caption={<>The same West Virginia find from further back: cups along a well-rotted log, likely beech according to the observer.</>}
           author="Alan Rockefeller" photo={235423587} obs={137807557}
         />
 
         <Photo
-          src="elfcups-close-scotland.jpg"
+          src="elfcups-close-scotland.jpg" w={1400} h={933}
           alt="Close view of several turquoise cups, wavy at the edges, crowded together on pale willow wood"
           caption={<>Elfcups on willow near Oban, Scotland, September 2026. Recorded as <em>C. aeruginascens</em>, with spore measurements by the observer; two identifiers agree.</>}
           author="Fraser Higgins" photo={741026706} obs={403599723}
@@ -139,7 +139,7 @@ export default function GreenElfcupStainPage() {
         </p>
 
         <Photo
-          src="elfcups-aeruginosa-record.jpg"
+          src="elfcups-aeruginosa-record.jpg" w={1400} h={1050}
           alt="Five round turquoise cups with pale centres, close together on dark rotting wood"
           caption={<>Recorded on iNaturalist as <em>Chlorociboria aeruginosa</em> (Humboldt County, California, July 2025), and four identifiers agree. No spore measurements are recorded, so by the guides&apos; standard it is safest to read this as <em>Chlorociboria</em> sp.: you cannot see the difference from the green elfcup in a photo.</>}
           author="Mandy Hackney" photo={545153223} obs={302492427}
