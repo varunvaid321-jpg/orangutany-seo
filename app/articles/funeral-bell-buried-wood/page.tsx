@@ -1,13 +1,12 @@
 import { Metadata } from "next";
 import Link from "next/link";
 
-// DRAFT for Doof review (SEO-ARTICLES-10 / 03). noindex, not in the article list or sitemap until approved.
+// Release candidate (Doof review) (SEO-ARTICLES-10 / 03). noindex, not in the article list or sitemap until approved.
 export const metadata: Metadata = {
   title: "Where Funeral Bells Grow: Why a Wood Mushroom Can Look Like It Grows in Soil",
   description:
     "The deadly Funeral Bell (Galerina marginata) feeds on rotting wood, but that wood can be buried, mossed over or broken down to crumbs. Why 'it was growing in the ground' is not a safe clue.",
   alternates: { canonical: "/articles/funeral-bell-buried-wood" },
-  robots: { index: false, follow: false },
 };
 
 const DIR = "/articles/funeral-bell-buried-wood";
