@@ -27,15 +27,15 @@ const FN_HERICIUM = "https://www.first-nature.com/fungi/hericium-erinaceus.php";
 
 /** iNaturalist photos under CC BY 4.0; credit links the exact photo, its observation and the licence deed. */
 function Photo({
-  src, alt, caption, author, photo, obs, edit = "resized", priority, narrow,
+  src, w, h, alt, caption, author, photo, obs, edit = "resized", priority, narrow,
 }: {
-  src: string; alt: string; caption: React.ReactNode; author: string; photo: number; obs: number;
+  src: string; w: number; h: number; alt: string; caption: React.ReactNode; author: string; photo: number; obs: number;
   edit?: string; priority?: boolean; narrow?: boolean;
 }) {
   return (
     <figure className="my-8 mx-auto" style={narrow ? { maxWidth: 460 } : undefined}>
       <img
-        src={`${DIR}/${src}`} alt={alt} className="w-full rounded-xl bg-black/40"
+        src={`${DIR}/${src}`} width={w} height={h} alt={alt} className="h-auto w-full rounded-xl bg-black/40"
         loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})}
       />
       <figcaption className="mt-2 text-sm leading-relaxed text-muted-foreground">
@@ -70,7 +70,7 @@ export default function WhatMakesMushroomRarePage() {
 
       <Photo
         priority narrow
-        src="hedgehog-fungus-hampshire.jpg"
+        src="hedgehog-fungus-hampshire.jpg" w={1050} h={1400}
         alt="A shaggy white fungus made of hanging icicle-like spines, growing from the underside of a dark fallen tree, photographed from below"
         caption={<>Hedgehog fungus (<em>Hericium erinaceus</em>) on a fallen tree in Hampshire, England, November 2026. Two iNaturalist identifiers agree. The small brown caps at the top are a different fungus.</>}
         author="Simon Colenutt" photo={758345631} obs={412161700}
@@ -108,7 +108,7 @@ export default function WhatMakesMushroomRarePage() {
 
         <Photo
           narrow
-          src="hedgehog-fungus-england.jpg"
+          src="hedgehog-fungus-england.jpg" w={1050} h={1400}
           alt="A rounded white spiny fungus growing low on the side of a dark tree trunk"
           caption={<>Another protected British record: hedgehog fungus on a tree in England, November 2025. Four identifiers agree.</>}
           author="ionafraser" photo={595634371} obs={328676346}
@@ -129,7 +129,7 @@ export default function WhatMakesMushroomRarePage() {
         </p>
 
         <Photo
-          src="fibrous-waxcap-stirling.jpg"
+          src="fibrous-waxcap-stirling.jpg" w={1400} h={1049}
           alt="A bright orange waxcap with a fibrous cap and pale gills, half hidden in long grass"
           caption={<>Fibrous waxcap (<em>Hygrocybe intermedia</em>) in grassland near Stirling, Scotland, July 2024. IUCN listed this species as Vulnerable in its 2025 update. Two identifiers agree.</>}
           author="james_ferns_etc" photo={410254625} obs={231018750}
