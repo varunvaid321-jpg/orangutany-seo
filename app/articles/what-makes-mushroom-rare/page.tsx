@@ -136,9 +136,11 @@ export default function WhatMakesMushroomRarePage() {
         />
 
         <p>
-          A Red List category is the strongest kind of &quot;rare&quot;, because it is assessed against published
-          criteria across the species&apos; whole range. Even so, the uncertainty from section 1 never goes away:
-          assessors work from records, and fungi are under-recorded.
+          A Red List category measures risk of extinction, not how rare a mushroom is. A species can be threatened
+          while still being locally common, because its numbers or habitat are shrinking, and a species can be
+          scarce without being assessed at all. What a Red List category adds is a global assessment against
+          published criteria across the species&apos; whole range. Even so, the uncertainty from section 1 never
+          goes away: assessors work from records, and fungi are under-recorded.
         </p>
 
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
