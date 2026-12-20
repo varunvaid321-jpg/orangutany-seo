@@ -50,24 +50,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${manrope.variable} ${sora.variable}`}>
       <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025"
-          crossOrigin="anonymous"
-        />
         {/* Google Analytics (same property and consent defaults as orangutany.com). Browsers of the owner,
             family and test accounts carry the orangutany_internal cookie (set by orangutany.com) and are sent
             as traffic_type=internal so GA's Internal Traffic filter drops them. Page changes are
-            counted by GA4's enhanced measurement (browser history events). */}
+            counted by GA4's enhanced measurement (browser history events).
+            The Analytics and AdSense tags are loaded BY this script, after the consent defaults, never as
+            <script async> tags: React hoists those above inline scripts (Doof finding, Dec 20 2026). */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
-gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/.test(document.cookie)?{traffic_type:'internal'}:{});`,
+gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/.test(document.cookie)?{traffic_type:'internal'}:{});
+[['https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4',0],['https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025',1]].forEach(function(t){var e=document.createElement('script');e.async=true;e.src=t[0];if(t[1])e.crossOrigin='anonymous';document.head.appendChild(e);});`,
           }}
         />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4" />
       </head>
       <body className="min-h-screen font-sans antialiased">
         <script
