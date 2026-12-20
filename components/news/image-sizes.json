@@ -4,7 +4,8 @@
   "h": 1067,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/pasadena-death-cap-warning/hero-death-cap-mature.jpg": {
@@ -12,7 +13,8 @@
   "h": 1198,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/pasadena-death-cap-warning/pair-death-cap.jpg": {
@@ -20,7 +22,8 @@
   "h": 1280,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/pasadena-death-cap-warning/pair-paddy-straw.jpg": {
@@ -28,7 +31,8 @@
   "h": 1201,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/pasadena-death-cap-warning/related-death-cap-oak-litter.jpg": {
@@ -36,7 +40,8 @@
   "h": 1200,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/pasadena-death-cap-warning/related-death-cap-open.jpg": {
@@ -44,7 +49,8 @@
   "h": 1204,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/pasadena-death-cap-warning/species-card-death-cap-young.jpg": {
@@ -52,7 +58,8 @@
   "h": 1198,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/false-turkey-tail-smooth-underside.jpg": {
@@ -60,7 +67,8 @@
   "h": 1200,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/galerina-marginata-thunder-bay-log.jpg": {
@@ -68,7 +76,8 @@
   "h": 1200,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/related-artists-conk-renfrew.jpg": {
@@ -76,7 +85,8 @@
   "h": 1200,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/related-galerina-quebec-log.jpg": {
@@ -92,7 +102,8 @@
   "h": 1600,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/turkey-tail-banded-cluster-montreal.jpg": {
@@ -100,7 +111,8 @@
   "h": 1600,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/turkey-tail-hero-vaughan-log.jpg": {
@@ -108,7 +120,8 @@
   "h": 1600,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/turkey-tail-pored-underside-london.jpg": {
@@ -116,7 +129,8 @@
   "h": 1200,
   "variants": [
    480,
-   800
+   800,
+   960
   ]
  },
  "/news/toronto-winter-fungi/turkey-tail-pores-closeup-london.jpg": {
@@ -131,7 +145,17 @@
   "h": 1600,
   "variants": [
    480,
-   800
+   800,
+   960
+  ]
+ },
+ "/images/species/amanita-phalloides/04-mature.jpg": {
+  "w": 1280,
+  "h": 853,
+  "variants": [
+   480,
+   800,
+   960
   ]
  }
 }

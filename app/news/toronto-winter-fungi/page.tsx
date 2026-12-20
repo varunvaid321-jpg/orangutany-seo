@@ -185,7 +185,7 @@ export default function TorontoWinterFungiPage() {
 
         {/* 6. Species card */}
         <section className="mt-10 grid gap-5 rounded-xl border border-border/50 bg-card/50 p-5 sm:grid-cols-[minmax(0,260px)_1fr]">
-          <Figure p={PHOTOS.card} caption={PHOTOS.card.caption} center={false} />
+          <Figure p={PHOTOS.card} caption={PHOTOS.card.caption} center={false} sizes="(max-width: 640px) 78vw, 260px" />
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-primary">Species card</p>
             <h2 className="mt-1 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground sm:text-xl">
@@ -236,8 +236,8 @@ export default function TorontoWinterFungiPage() {
             </p>
           </div>
           <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4">
-            <Figure p={PHOTOS.pairLeft} caption={PHOTOS.pairLeft.caption} center={false} aspect="aspect-[4/3]" sizes="(max-width: 640px) 46vw, 340px" />
-            <Figure p={PHOTOS.pairRight} caption={PHOTOS.pairRight.caption} center={false} aspect="aspect-[4/3]" sizes="(max-width: 640px) 46vw, 340px" />
+            <Figure p={PHOTOS.pairLeft} caption={PHOTOS.pairLeft.caption} center={false} aspect="aspect-[4/3]" sizes="(max-width: 640px) 42vw, 340px" />
+            <Figure p={PHOTOS.pairRight} caption={PHOTOS.pairRight.caption} center={false} aspect="aspect-[4/3]" sizes="(max-width: 640px) 42vw, 340px" />
           </div>
           {/* Labelled pore detail, readable on a phone without zooming (Doof #119; Varun liked the close-up). */}
           <div className="mx-auto mt-4 max-w-md">
