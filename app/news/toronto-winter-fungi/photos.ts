@@ -15,7 +15,17 @@ export type RelatedPhoto = {
   alt: string;
   author: string;
   site: string;
+  sourcePage: string;
   license: string;
+};
+
+/** Licence deed links shown next to every credit (Doof NEWS-002-POSTPUB). */
+export const LICENSE_URL: Record<string, string> = {
+  "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/",
 };
 
 const DIR = "/news/toronto-winter-fungi";
@@ -101,6 +111,7 @@ export const PHOTOS: {
       alt: "A cluster of orange velvet foot mushrooms on the trunk of a large tree",
       author: "Alexis Williams",
       site: "iNaturalist",
+      sourcePage: "https://www.inaturalist.org/observations/138047995",
       license: "CC BY 4.0",
     },
     {
@@ -110,6 +121,7 @@ export const PHOTOS: {
       alt: "Brown Galerina marginata caps scattered along a decaying log among fallen leaves",
       author: "Camille Boucher",
       site: "iNaturalist",
+      sourcePage: "https://www.inaturalist.org/observations/254801320",
       license: "CC0 1.0",
     },
     {
@@ -119,6 +131,7 @@ export const PHOTOS: {
       alt: "A broad brown artist's conk bracket with a white rim on a mossy fallen log",
       author: "Tyler Jean",
       site: "iNaturalist",
+      sourcePage: "https://www.inaturalist.org/observations/244600336",
       license: "CC BY 4.0",
     },
   ],
