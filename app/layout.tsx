@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Manrope, Sora } from "next/font/google";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { ConsentBanner } from "@/components/layout/consent-banner";
 import { GuideTracker } from "@/components/analytics/guide-tracker";
 import { websiteSchema } from "@/lib/schema";
 import "./globals.css";
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+try{var c=localStorage.getItem('orangutany_consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
 gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/.test(document.cookie)?{traffic_type:'internal'}:{});
 [['https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4',0],['https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025',1]].forEach(function(t){if(t[1]&&/OrangutanyApp\\//.test(navigator.userAgent))return;var e=document.createElement('script');e.async=true;e.src=t[0];if(t[1])e.crossOrigin='anonymous';document.head.appendChild(e);});`,
           }}
@@ -75,6 +77,7 @@ gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/
         <Header />
         <main>{children}</main>
         <Footer />
+        <ConsentBanner />
         <GuideTracker />
       </body>
     </html>

@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { CookieChoicesLink } from "@/components/layout/consent-banner";
 
 export function Footer() {
   return (
@@ -14,6 +15,8 @@ export function Footer() {
         </p>
         <div className="flex gap-3 text-[10px] text-muted-foreground/60">
           <a href="/privacy" className="hover:text-primary transition">Privacy Policy</a>
+          <span>&middot;</span>
+          <CookieChoicesLink className="hover:text-primary transition" />
           <span>&middot;</span>
           <a href="https://orangutany.com/terms" className="hover:text-primary transition">Terms</a>
         </div>
