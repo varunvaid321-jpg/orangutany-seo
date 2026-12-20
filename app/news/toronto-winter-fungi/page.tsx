@@ -3,16 +3,16 @@ import Link from "next/link";
 import { AdSlot } from "@/components/news/ad-slot";
 import { PHOTOS, type Photo } from "./photos";
 
-const TITLE = "What a Winter Walk Reveals About Toronto’s Mushrooms";
+const TITLE = "Toronto’s Winter Mushrooms: What a December Ravine Walk Reveals";
 const DEK =
-  "Fresh mushrooms are rare in a Toronto winter, but fallen logs and stumps still show what the forest’s fungi have been doing. Here is what to look for, and the one winter look-alike that can kill.";
+  "Fresh mushrooms are rare in a Toronto winter, but the city’s logs and stumps are still busy with fungi. How to read them, how to check a turkey tail, and why the one mushroom that fruits in the cold has a deadly look-alike.";
 const SLUG = "/news/toronto-winter-fungi";
 const URL = `https://guide.orangutany.com${SLUG}`;
 
 export const metadata: Metadata = {
-  title: "Winter Mushrooms in Toronto: What to Look For (Dec 2026)",
+  title: "Toronto Winter Mushrooms: What to Look For in December (2026)",
   description:
-    "Turkey tail, velvet foot and the old shelves on Toronto’s logs in winter: how to read them, how false turkey tail differs, and why deadly Galerina matters to winter foragers.",
+    "What you can still find on Toronto’s logs and stumps in winter: turkey tail and its smooth-bottomed look-alike, the cold-loving velvet foot, and the deadly Galerina that grows on the same wood.",
   alternates: { canonical: SLUG },
   // Private preview until Varun approves; remove before merge.
   robots: { index: false, follow: false },
@@ -124,16 +124,16 @@ export default function TorontoWinterFungiPage() {
         {/* 3. Hook */}
         <section className={`mt-8 ${body}`}>
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
-            A fallen log beside a winter trail can look bare until you get close enough to see its edge. What looked
-            like a flake of bark turns out to be a little fan banded in brown and grey. Then you notice three more,
-            stacked like shingles. In December, one log looked at carefully can show you more than the whole forest
-            floor.
+            From the trail, the fallen maple looks bare: grey bark, a crust of snow, nothing else. Crouch, and a flake
+            of bark becomes a fan no bigger than a coin, ringed in brown, grey and cream. Then there are three more,
+            stacked like roof shingles. In December, one log looked at closely can show you more than the whole
+            frozen forest floor.
           </p>
           <p>
-            Toronto&apos;s ravines and parks don&apos;t stop being fungal country when the snow comes. Most of what
-            you&apos;ll see is left over from warmer months, but a few species do grow in the cold, and one of the
-            mushrooms that turns up on winter wood is deadly. Knowing the difference matters more than knowing the
-            names.
+            Toronto&apos;s fungi do not vanish when the snow comes. They retreat into the wood. Most of what a winter
+            walker sees is left over from warmer months, but a few species keep going in the cold, and one small brown
+            mushroom that grows on rotting logs carries the toxins behind most fatal mushroom poisonings in Canada.
+            On a winter walk, knowing what to check matters more than knowing names.
           </p>
         </section>
 
@@ -143,37 +143,42 @@ export default function TorontoWinterFungiPage() {
             The 30-second version
           </h2>
           <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/85 sm:text-base">
-            <li>Fresh mushrooms are rare in a Toronto winter; most of what you see are old, woody shelves on logs and stumps (City of Toronto).</li>
-            <li>Turkey tail has tiny pores underneath. Its look-alike, false turkey tail, is smooth underneath (Ontario Parks).</li>
-            <li>Velvet foot can appear after the first snow or in a thaw. Deadly <em>Galerina</em> also grows on wood and has been mistaken for it.</li>
-            <li>In Rouge National Urban Park, stay on designated trails and leave mushrooms where they are. Trails are not maintained in winter.</li>
+            <li>Fresh mushrooms are rare in a Toronto winter. Most of what you see is old, woody shelf fungi on trees and stumps (City of Toronto).</li>
+            <li>Turkey tail has tiny pores underneath, 3 to 5 per millimetre. Its look-alike, false turkey tail, is smooth underneath (Ontario Parks).</li>
+            <li>Velvet foot can appear after the first snow or in a winter thaw. Deadly <em>Galerina marginata</em> also grows in clusters on rotting wood.</li>
+            <li>In Rouge National Urban Park, trails are not maintained in winter. Stay on designated trails and leave mushrooms undisturbed (Parks Canada).</li>
             <li>If anyone eats a wild mushroom, call the Ontario Poison Centre at 1-800-268-9017 right away. Don&apos;t wait for symptoms.</li>
           </ul>
         </aside>
 
         {/* 5. What is out there */}
         <section className="mt-10">
-          <h2 className={h2}>Look on the wood, not just at your feet</h2>
+          <h2 className={h2}>Look at the wood, not at your feet</h2>
           <div className={`mt-4 ${body}`}>
             <p>
               The City of Toronto&apos;s{" "}
-              <a href={TORONTO_GUIDE} {...ext} className={link}>Mushrooms of Toronto</a> guide puts it plainly: it is
-              rare to find fresh mushrooms here in winter. What you&apos;re more likely to see are old polypores, the
-              tough, shelf-like fungi, left over from the previous season on trees and stumps. Only a few of them are
-              perennial and keep growing year after year, so a shelf you see in December most likely did not grow in
-              December.
+              <a href={TORONTO_GUIDE} {...ext} className={link}>Mushrooms of Toronto</a> guide is blunt about the
+              season. Fresh mushrooms are rare in winter. Old polypores, the tough shelf fungi, hang on from the
+              previous season on trees and stumps, &ldquo;but only a few perennial polypores actually over-winter.&rdquo;
+              The shelf you see in December most likely grew months ago.
             </p>
             <p>
-              Start with the end of a fallen trunk or the side of a stump you can see from the trail. Check the
-              shadow line where the wood meets the leaf litter, where a row of shelves stands out against the snow.
-              What you&apos;re seeing is only the fruiting part. Most of each fungus is a network of threads inside the
-              wood, slowly breaking it down and returning it to the soil.
+              The guide says most of the city&apos;s natural areas lie in its network of valleys and ravines, along the
+              Lake Ontario shoreline and in Rouge Park. That is where the dead wood is. Start with the cut end of a
+              fallen trunk or the side of a stump you can see from the path. Scan the line where wood meets leaf
+              litter; brackets stand out there against the snow.
             </p>
             <p>
-              The same guide names a few that last into the cold. Turkey tail can be found all year. Birch polypore,
-              the pale, rounded bracket on dead birch, may last through the winter. Tinder polypore and artist&apos;s
-              conk are perennial, adding a new layer each year. And one true mushroom with a cap and stem, the velvet
-              foot, is a cool-weather species that can appear after the first snow or during a thaw.
+              What you see is only the fruiting body. The fungus itself is a network of threads, called hyphae, inside
+              the wood, slowly taking it apart. In a thaw, look low too: the guide notes that the remains of small
+              puffballs and the black fingers of dead man&apos;s fingers (<em>Xylaria polymorpha</em>) can turn up on
+              rotting logs, and old earthstars where the ground is bare.
+            </p>
+            <p>
+              A few shelf fungi are built for the cold. Turkey tail can be found year round. Birch polypore, a
+              kidney-shaped bracket that grows only on birch, may last through the winter. Tinder polypore, hoof-shaped
+              and woody, overwinters and keeps growing from year to year, and artist&apos;s conk is perennial too. One
+              true mushroom, with a cap, gills and a stem, actually prefers the cold: velvet foot.
             </p>
           </div>
         </section>
@@ -188,10 +193,10 @@ export default function TorontoWinterFungiPage() {
             </h2>
             <dl className="mt-3 grid gap-2 text-sm text-foreground/85">
               <div><dt className="inline font-semibold">Shape: </dt><dd className="inline">thin, leathery fans, often in overlapping tiers or rosettes.</dd></div>
-              <div><dt className="inline font-semibold">Top: </dt><dd className="inline">concentric bands that vary a lot in colour: browns, greys, tans, sometimes blue or green.</dd></div>
-              <div><dt className="inline font-semibold">Underside: </dt><dd className="inline">white to pale, covered in tiny pores, about 3 to 5 per millimetre.</dd></div>
+              <div><dt className="inline font-semibold">Top: </dt><dd className="inline">always banded in concentric zones; colours vary from white, buff and brown to orange, blue, green and grey.</dd></div>
+              <div><dt className="inline font-semibold">Underside: </dt><dd className="inline">whitish, with pores almost too tiny to see without a lens (3 to 5 per millimetre).</dd></div>
               <div><dt className="inline font-semibold">Where: </dt><dd className="inline">dead hardwood logs, stumps and branches.</dd></div>
-              <div><dt className="inline font-semibold">When: </dt><dd className="inline">all year; old fans stay visible through winter.</dd></div>
+              <div><dt className="inline font-semibold">When: </dt><dd className="inline">year round in Toronto.</dd></div>
             </dl>
             <p className="mt-3 text-sm">
               <Link href="/mushrooms/trametes-versicolor" className={link}>Full turkey tail guide</Link>
@@ -207,7 +212,8 @@ export default function TorontoWinterFungiPage() {
           <ul className="mt-3 space-y-1.5 text-sm text-foreground/85 sm:text-base">
             <li><strong>Ontario Poison Centre:</strong> <a href="tel:18002689017" className={link}>1-800-268-9017</a>, 24 hours a day.</li>
             <li><strong>Emergency:</strong> call <a href="tel:911" className={link}>911</a> if someone is very unwell.</li>
-            <li><strong>Rouge National Urban Park:</strong> trails are <a href={ROUGE_WINTER} {...ext} className={link}>not maintained in winter</a>; check conditions first, stay on designated trails and leave mushrooms undisturbed (<a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>).</li>
+            <li><strong>Rouge National Urban Park:</strong> trails are <a href={ROUGE_WINTER} {...ext} className={link}>not maintained in winter</a>, so check weather conditions and parking before you go. Parks Canada points cross-country skiers to Bob Hunter Memorial Park. Stay on designated trails and leave mushrooms undisturbed (<a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>).</li>
+            <li><strong>City ravines:</strong> Toronto&apos;s Ravine and Natural Feature Protection Bylaw protects forests and valley slopes; keep to the path.</li>
             <li><strong>Ontario Parks:</strong> foraging for mushrooms is prohibited in provincial parks (<a href={ONTARIO_PARKS} {...ext} className={link}>Ontario Parks</a>).</li>
           </ul>
         </aside>
@@ -217,15 +223,16 @@ export default function TorontoWinterFungiPage() {
           <h2 className={h2}>Turn it over: turkey tail or false turkey tail?</h2>
           <div className={`mt-4 ${body}`}>
             <p>
-              The banded top is what everyone notices, and it is the least reliable clue. Ontario Parks points out that
-              turkey tail&apos;s colour zones vary a great deal, and that a common look-alike, false turkey tail
-              (a <em>Stereum</em> species), has an underside that is completely smooth, like parchment, with no pores at
-              all. Turkey tail&apos;s underside is covered in pores so small you may need a hand lens to see them.
+              The stripes are what everyone notices, and they are the weakest clue. Ontario Parks lists turkey
+              tail&apos;s colour zones as anything from white and cinnamon to green, blue and grey. It names a common
+              look-alike, false turkey tail (<em>Stereum ostrea</em>), and says the best way to tell them apart is the
+              underside.
             </p>
             <p>
-              The useful lesson isn&apos;t to name a fungus from its stripes. It&apos;s to notice when the underside
-              tells a different story from the top. If you can&apos;t see the underside from where you stand without
-              breaking anything off, leave the identification open.
+              Turkey tail&apos;s underside has small pores, 3 to 5 per millimetre, that may need a magnifier. False
+              turkey tail&apos;s is &ldquo;completely smooth like parchment.&rdquo; If you can&apos;t see the underside
+              without breaking anything off, leave the question open. A good observer notices when the bottom tells a
+              different story from the top.
             </p>
           </div>
           <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4">
@@ -236,23 +243,31 @@ export default function TorontoWinterFungiPage() {
 
         {/* 9. Winter fruiter vs deadly look-alike */}
         <section className="mt-10">
-          <h2 className={h2}>The winter mushroom with a deadly twin</h2>
+          <h2 className={h2}>The winter mushroom with a deadly neighbour</h2>
           <div className={`mt-4 ${body}`}>
             <p>
-              Velvet foot (<em>Flammulina velutipes</em>) is one of the few mushrooms that actually grows in the cold.
-              It comes up in clusters on dead hardwood in late fall and winter, with sticky orange-brown caps and
-              stems that turn dark and velvety toward the base. The long, thin white enoki sold in shops is a
-              cultivated form grown in the dark, and looks nothing like the wild one.
+              Velvet foot (<em>Flammulina velutipes</em>) is the City guide&apos;s cool-weather mushroom. It usually
+              appears in late fall, but it can still be seen after the first snow or come up during a warm winter thaw.
+              It grows in clusters on decaying hardwood trees, stumps and logs. The caps are red-brown and slimy when
+              wet, 2 to 6 cm across; the stalks are dark brown and velvety, which gives the mushroom its name.
             </p>
             <p>
-              The danger is <em>Galerina marginata</em>, a small brown mushroom that also grows on wood and can be
-              found at almost any time of year, according to{" "}
-              <a href={MX_GALERINA} {...ext} className={link}>MushroomExpert.com</a>. It contains the same liver-destroying
-              toxins as the death cap. To an untrained eye, a cluster of small brown mushrooms on a winter log can be
-              either one. Experts separate them using several features together, including spore print colour (white
-              for velvet foot, rusty brown for <em>Galerina</em>, per{" "}
-              <a href={MX_FLAMMULINA} {...ext} className={link}>MushroomExpert.com</a>), but no single feature makes a
-              wild mushroom safe to eat.
+              <a href={MX_FLAMMULINA} {...ext} className={link}>MushroomExpert.com</a> adds that the velvet coating
+              darkens from the base upward, and that the long white enoki sold in grocery stores is a cultivated form
+              that &ldquo;looks nothing like the wild mushroom.&rdquo;
+            </p>
+            <p>
+              The trouble is the neighbour. <em>Galerina marginata</em>, which the City guide says is often called
+              the Deadly Galerina, is a little brown mushroom that also grows in clusters on rotting wood. It contains
+              the same potentially fatal toxins as the destroying angel. The guide lists it as very common in fall,
+              and <a href={MX_GALERINA} {...ext} className={link}>MushroomExpert.com</a> says it is &ldquo;found
+              year-round.&rdquo; Its caps are tan to dark brown, usually under 5 cm, on slender stalks with a tiny,
+              fragile ring.
+            </p>
+            <p>
+              On a grey winter log, a cluster of small brownish caps can be either one. Experts weigh several features
+              together, among them spore print colour, which is white for velvet foot and rusty brown for{" "}
+              <em>Galerina</em>. No single feature makes a wild mushroom safe to eat.
             </p>
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -277,8 +292,8 @@ export default function TorontoWinterFungiPage() {
             If someone may have eaten a wild mushroom: the first hour
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/90 sm:text-base">
-            <li>Call your poison centre now. Do not wait for symptoms; with amatoxin mushrooms like <em>Galerina</em> they can take hours to start.</li>
-            <li>Keep any leftover mushroom, cooked or raw, in a paper bag or waxed paper (not plastic) in the fridge, for the doctors.</li>
+            <li>Call your poison centre now. Do not wait for symptoms: with these liver-damaging toxins, the City of Toronto guide says, they typically start more than 8 hours after eating, and can ease before liver and kidney failure set in days later.</li>
+            <li>Keep any leftover mushroom, cooked or raw, to show the doctors.</li>
             <li>Note what was eaten, how much and when.</li>
             <li>If the person is very unwell, call your emergency number.</li>
           </ol>
@@ -301,17 +316,18 @@ export default function TorontoWinterFungiPage() {
           <h2 className={h2}>What the guides say</h2>
           <div className={`mt-4 ${body}`}>
             <blockquote className="border-l-4 border-primary/50 pl-4 italic text-foreground/90">
-              &ldquo;Rare to find any fresh mushrooms in Toronto in the winter.&rdquo;
+              &ldquo;It is rare to find any fresh mushrooms in Toronto in the winter.&rdquo;
               <footer className="mt-1 text-xs not-italic text-muted-foreground">City of Toronto, <em>Mushrooms of Toronto</em> (Biodiversity Series)</footer>
             </blockquote>
             <blockquote className="border-l-4 border-primary/50 pl-4 italic text-foreground/90">
-              &ldquo;Completely smooth like parchment.&rdquo;
-              <footer className="mt-1 text-xs not-italic text-muted-foreground">Ontario Parks, on the underside of false turkey tail</footer>
+              &ldquo;How could something so beautiful be so deadly?&rdquo;
+              <footer className="mt-1 text-xs not-italic text-muted-foreground">A Toronto man, from his hospital bed, after eating destroying angels he found in a local park, as recounted in <em>Mushrooms of Toronto</em></footer>
             </blockquote>
             <p>
-              Both point to the same habit: slow down and look closely, rather than hunting for something to take home.
-              Ontario Parks reminds visitors that picking mushrooms is not allowed in provincial parks, and Parks
-              Canada asks people in Rouge to leave natural objects, mushrooms included, where they find them.
+              He survived, the guide says, with significant liver and kidney damage. The lesson for winter is the same
+              as for summer: look closely and take photos, not mushrooms. Ontario Parks asks visitors to &ldquo;only
+              take photos of your fungal finds,&rdquo; since foraging is prohibited in provincial parks, and Parks
+              Canada asks that mushrooms in Rouge stay undisturbed for others to discover and enjoy.
             </p>
           </div>
         </section>
@@ -323,15 +339,15 @@ export default function TorontoWinterFungiPage() {
           <h2 className={h2}>Bring back a photo set, not a specimen</h2>
           <div className={`mt-4 ${body}`}>
             <p>
-              Take a wide shot showing the whole log or stump, then a closer one of how the shelves attach. If you can
-              see the underside without moving the fungus or leaving the trail, photograph that too. Note the date and
-              what it was growing on: a birch, a maple, a conifer.
+              Take a wide shot of the whole log or stump, then a closer one of how the fungus attaches. If you can see
+              the underside without moving it or leaving the trail, photograph that too. Note the date and the wood:
+              birch, maple, a conifer.
             </p>
             <p>
-              Then come back. Photographing the same log on a second walk, weeks later, gives you something a single
-              close-up can&apos;t: a record of what changed. Velvet foot that appears in a January thaw may be gone a
-              week later; a perennial conk will have barely moved. If a log is out of reach or the path is icy, move on
-              to the next one.
+              Then come back. The same log, photographed again a few weeks later, gives you what one close-up
+              can&apos;t: a record of change. Velvet foot that rises in a January thaw may be gone within days. A
+              tinder polypore will look almost the same in March as it did at Christmas. If a log is out of reach or
+              the path is icy, walk on to the next one.
             </p>
           </div>
         </section>
@@ -340,9 +356,9 @@ export default function TorontoWinterFungiPage() {
         <aside className="my-10 rounded-xl border border-amber-400/30 bg-amber-400/5 p-5">
           <h2 className="font-[family-name:var(--font-heading)] text-base font-semibold text-foreground sm:text-lg">Did you know?</h2>
           <p className="mt-2 text-sm leading-relaxed text-foreground/85 sm:text-base">
-            Artist&apos;s conk gets its name from its pale underside: scratch it and the mark turns dark brown and stays,
-            so people have drawn pictures on it. It is perennial, so the same bracket can sit on a Toronto stump for
-            years, adding a new layer each season.
+            Artist&apos;s conk earns its name from its pale pore surface, which the City of Toronto guide calls
+            &ldquo;a natural sketch pad for artwork and writing.&rdquo; And tinder polypore was once used to start
+            fires; part of it can be pounded into a felt-like material called amadou.
           </p>
         </aside>
 
@@ -376,7 +392,7 @@ export default function TorontoWinterFungiPage() {
             <li>Ontario Parks, <a href={ONTARIO_PARKS} {...ext} className={link}>Fascinating fall fungi at Frontenac</a>, September 5, 2026.</li>
             <li>Parks Canada, Rouge National Urban Park: <a href={ROUGE_WINTER} {...ext} className={link}>winter activities</a> and <a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>.</li>
             <li>MushroomExpert.com: <a href={MX_FLAMMULINA} {...ext} className={link}><em>Flammulina velutipes</em></a> and <a href={MX_GALERINA} {...ext} className={link}><em>Galerina marginata</em></a>.</li>
-            <li>Ontario Poison Centre, <a href="https://ontariopoisoncentre.ca/" {...ext} className={link}>ontariopoisoncentre.ca</a>.</li>
+            <li>Ontario Poison Centre, <a href="https://www.ontariopoisoncentre.ca/" {...ext} className={link}>ontariopoisoncentre.ca</a>; poisoncenters.org; nhs.uk; poisons.ie; austin.org.au; poisons.co.nz.</li>
           </ol>
           <p className="mt-3 text-xs text-muted-foreground">All sources checked December 19, 2026.</p>
         </section>
