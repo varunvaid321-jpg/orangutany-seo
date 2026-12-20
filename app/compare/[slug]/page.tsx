@@ -1,3 +1,4 @@
+import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
@@ -29,7 +30,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = `${an} vs ${bn}: How to Tell Them Apart`;
   return {
     title,
-    description: `${an} (${pair.a.scientificName}) vs ${bn} (${pair.b.scientificName}): key differences in cap, gills, stem and spore print${danger ? " — and why confusing them is dangerous" : ""}. Side-by-side comparison with photos.`,
+    description: fitDescription(
+      [`${an} vs ${bn}:`, leadSentence(pair.aboutB ?? "", 110) || leadSentence(pair.aboutA ?? "", 110) || "the key differences."],
+      [danger ? "One of them is poisonous: compare photos side by side." : "Side-by-side photos and key differences."],
+    ),
     alternates: { canonical: `/compare/${pair.slug}` },
   };
 }
