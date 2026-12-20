@@ -147,7 +147,7 @@ export default function TorontoWinterFungiPage() {
             <li>Turkey tail has tiny pores underneath, 3 to 5 per millimetre. Its look-alike, false turkey tail, is smooth underneath (Ontario Parks).</li>
             <li>Velvet foot can appear after the first snow or in a winter thaw. Deadly <em>Galerina marginata</em> also grows in clusters on rotting wood.</li>
             <li>In Rouge National Urban Park, trails are not maintained in winter. Stay on designated trails and leave mushrooms undisturbed (Parks Canada).</li>
-            <li>If anyone eats a wild mushroom, call the Ontario Poison Centre at 1-800-268-9017 right away. Don&apos;t wait for symptoms.</li>
+            <li>If anyone may have eaten a wild mushroom: call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they collapse, have trouble breathing, have a seizure or cannot be woken. Otherwise call the Ontario Poison Centre at <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a> right away. Don&apos;t wait for symptoms.</li>
           </ul>
         </aside>
 
@@ -210,8 +210,8 @@ export default function TorontoWinterFungiPage() {
             In Toronto and Ontario
           </h2>
           <ul className="mt-3 space-y-1.5 text-sm text-foreground/85 sm:text-base">
-            <li><strong>Ontario Poison Centre:</strong> <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, 24 hours a day.</li>
-            <li><strong>Emergency:</strong> call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> right away if someone stops breathing, collapses or has a seizure, then call the poison centre.</li>
+            <li><strong>Emergency:</strong> call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> right away if someone collapses, has trouble breathing, has a seizure or cannot be woken.</li>
+            <li><strong>Ontario Poison Centre:</strong> <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, 24 hours a day. Call right away if anyone may have eaten a wild mushroom, even without symptoms.</li>
             <li><strong>Rouge National Urban Park:</strong> trails are <a href={ROUGE_WINTER} {...ext} className={link}>not maintained in winter</a>, so check weather conditions and parking before you go. Parks Canada points cross-country skiers to Bob Hunter Memorial Park. Stay on designated trails and leave mushrooms undisturbed (<a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>).</li>
             <li><strong>City ravines:</strong> Toronto&apos;s Ravine and Natural Feature Protection Bylaw protects forests and valley slopes; keep to the path.</li>
             <li><strong>Ontario Parks:</strong> foraging for mushrooms is prohibited in provincial parks (<a href={ONTARIO_PARKS} {...ext} className={link}>Ontario Parks</a>).</li>
@@ -225,7 +225,7 @@ export default function TorontoWinterFungiPage() {
             <p>
               The stripes are what everyone notices, and they are the weakest clue. Ontario Parks lists turkey
               tail&apos;s colour zones as anything from white and cinnamon to green, blue and grey. It names a common
-              look-alike, false turkey tail (<em>Stereum</em> species, such as <em>S. ostrea</em>), and says the best way to tell them apart is the
+              look-alike, false turkey tail (<em>Stereum</em> spp.), and says the best way to tell them apart is the
               underside.
             </p>
             <p>
@@ -298,18 +298,17 @@ export default function TorontoWinterFungiPage() {
             If someone may have eaten a wild mushroom: the first hour
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/90 sm:text-base">
-            <li>Call your poison centre now. Do not wait for symptoms: with these liver-damaging toxins, the City of Toronto guide says, they typically start more than 8 hours after eating, and can ease before liver and kidney failure set in days later.</li>
-            <li>Keep any leftover mushroom, cooked or raw, to show the doctors.</li>
-            <li>Note what was eaten, how much and when.</li>
-            <li>Call your emergency number (911 in Canada and the US) right away if the person stops breathing, collapses or has a seizure.</li>
+            <li>Call your emergency number (<a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> in Canada and the US) right away if the person collapses, has trouble breathing, has a seizure or cannot be woken.</li>
+            <li>Otherwise call your poison centre now, and follow its directions. Do not wait for symptoms: with these liver-damaging toxins, the City of Toronto guide says, they typically start more than 8 hours after eating, and can ease before liver and kidney failure set in days later.</li>
+            <li>Only after calling: keep any leftover mushroom, cooked or raw, to show the doctors, and note what was eaten, how much and when.</li>
           </ol>
           <div className="mt-4 grid gap-x-6 gap-y-1.5 text-sm text-foreground/90 sm:grid-cols-2">
             <p><strong>Ontario:</strong> Ontario Poison Centre <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>; other provinces: <a href="https://www.ontariopoisoncentre.ca/get-help/canadian-poison-centres/" {...ext} className={link}>list of Canadian poison centres</a></p>
-            <p><strong>United States:</strong> Poison Help <a href="tel:18002221222" className={link}>1-800-222-1222</a></p>
-            <p><strong>England:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={link}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={link}>111</a>. Elsewhere in the UK, follow local NHS advice; in an emergency call 999.</p>
-            <p><strong>Ireland:</strong> Public Poisons Line <a href="tel:+35318092166" className={link}>01 809 2166</a> (8am to 10pm); emergency 999 or 112</p>
-            <p><strong>Australia:</strong> Poisons Information <a href="tel:131126" className={link}>13 11 26</a>; emergency 000</p>
-            <p><strong>New Zealand:</strong> National Poisons Centre <a href="tel:0800764766" className={link}>0800 764 766</a>; emergency 111</p>
+            <p><strong>United States:</strong> Poison Help <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a></p>
+            <p><strong>England:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={`${link} whitespace-nowrap`}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={`${link} whitespace-nowrap`}>111</a>. Elsewhere in the UK, follow local NHS advice; in an emergency call 999.</p>
+            <p><strong>Ireland:</strong> Public Poisons Line <a href="tel:+35318092166" className={`${link} whitespace-nowrap`}>01 809 2166</a> (8am to 10pm); emergency 999 or 112</p>
+            <p><strong>Australia:</strong> Poisons Information <a href="tel:131126" className={`${link} whitespace-nowrap`}>13 11 26</a>; emergency 000</p>
+            <p><strong>New Zealand:</strong> National Poisons Centre <a href="tel:0800764766" className={`${link} whitespace-nowrap`}>0800 764 766</a>; emergency 111</p>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
             Numbers as listed by each agency: ontariopoisoncentre.ca (checked December 19, 2026), poisoncenters.org,
