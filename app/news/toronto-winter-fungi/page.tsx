@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { AdSlot } from "@/components/news/ad-slot";
+import { NewsImg } from "@/components/news/news-img";
 import { PHOTOS, type Photo } from "./photos";
 
 const TITLE = "Toronto’s Winter Mushrooms: What a December Ravine Walk Reveals";
@@ -71,14 +72,15 @@ function Credit({ p }: { p: Photo }) {
   );
 }
 
-function Figure({ p, caption, center = true, aspect }: { p: Photo; caption: React.ReactNode; center?: boolean; aspect?: string }) {
+function Figure({ p, caption, center = true, aspect, priority = false, sizes }: { p: Photo; caption: React.ReactNode; center?: boolean; aspect?: string; priority?: boolean; sizes?: string }) {
   return (
     <figure>
-      <img
+      <NewsImg
         src={p.src}
         alt={p.alt}
         className={`${aspect ?? ""} w-full rounded-xl bg-black/40 object-contain`}
-        loading="lazy"
+        priority={priority}
+        sizes={sizes}
       />
       <figcaption className={`mt-2 text-xs text-muted-foreground ${center ? "text-center" : ""}`}>
         {caption}
@@ -116,7 +118,7 @@ export default function TorontoWinterFungiPage() {
 
         {/* 2. Hero */}
         <div className="my-6">
-          <Figure p={PHOTOS.hero} caption={PHOTOS.hero.caption} />
+          <Figure p={PHOTOS.hero} caption={PHOTOS.hero.caption} priority />
         </div>
 
         {/* 3. Hook */}
@@ -183,7 +185,7 @@ export default function TorontoWinterFungiPage() {
 
         {/* 6. Species card */}
         <section className="mt-10 grid gap-5 rounded-xl border border-border/50 bg-card/50 p-5 sm:grid-cols-[minmax(0,260px)_1fr]">
-          <Figure p={PHOTOS.card} caption={PHOTOS.card.caption} center={false} />
+          <Figure p={PHOTOS.card} caption={PHOTOS.card.caption} center={false} sizes="(max-width: 640px) 78vw, 260px" />
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-primary">Species card</p>
             <h2 className="mt-1 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground sm:text-xl">
@@ -234,8 +236,8 @@ export default function TorontoWinterFungiPage() {
             </p>
           </div>
           <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4">
-            <Figure p={PHOTOS.pairLeft} caption={PHOTOS.pairLeft.caption} center={false} aspect="aspect-[4/3]" />
-            <Figure p={PHOTOS.pairRight} caption={PHOTOS.pairRight.caption} center={false} aspect="aspect-[4/3]" />
+            <Figure p={PHOTOS.pairLeft} caption={PHOTOS.pairLeft.caption} center={false} aspect="aspect-[4/3]" sizes="(max-width: 640px) 42vw, 340px" />
+            <Figure p={PHOTOS.pairRight} caption={PHOTOS.pairRight.caption} center={false} aspect="aspect-[4/3]" sizes="(max-width: 640px) 42vw, 340px" />
           </div>
           {/* Labelled pore detail, readable on a phone without zooming (Doof #119; Varun liked the close-up). */}
           <div className="mx-auto mt-4 max-w-md">
@@ -275,7 +277,7 @@ export default function TorontoWinterFungiPage() {
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <Figure p={PHOTOS.velvet} caption={PHOTOS.velvet.caption} center={false} aspect="aspect-[4/3]" />
             <figure>
-              <img src={PHOTOS.galerina.src} alt={PHOTOS.galerina.alt} className="aspect-[4/3] w-full rounded-xl bg-black/40 object-contain" loading="lazy" />
+              <NewsImg src={PHOTOS.galerina.src} alt={PHOTOS.galerina.alt} className="aspect-[4/3] w-full rounded-xl bg-black/40 object-contain" />
               <figcaption className="mt-2 text-xs text-muted-foreground">
                 {/* Monochrome glyph (text presentation) in white on dark red, so it reads on every phone (Doof #119). */}
                 <span className="mb-1.5 inline-flex items-center gap-1.5 rounded-full bg-red-800 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
@@ -407,7 +409,7 @@ export default function TorontoWinterFungiPage() {
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             {PHOTOS.related.map((r) => (
               <Link key={r.href} href={r.href} className="group rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
-                <img src={r.src} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" loading="lazy" />
+                <NewsImg src={r.src} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" />
                 <p className="mt-2 text-sm font-medium text-foreground group-hover:text-primary">{r.title}</p>
                 <p className="mt-1 text-[11px] text-muted-foreground">Photo: {r.author} / {r.site} ({r.license})</p>
               </Link>
