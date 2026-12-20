@@ -55,14 +55,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             as traffic_type=internal so GA's Internal Traffic filter drops them. Page changes are
             counted by GA4's enhanced measurement (browser history events).
             The Analytics and AdSense tags are loaded BY this script, after the consent defaults, never as
-            <script async> tags: React hoists those above inline scripts (Doof finding, Dec 20 2026). */}
+            <script async> tags: React hoists those above inline scripts (Doof finding, Dec 20 2026). AdSense is skipped inside the
+            Orangutany iOS/Android apps (user-agent tag OrangutanyApp/): AdSense is not allowed in app web views. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
 gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/.test(document.cookie)?{traffic_type:'internal'}:{});
-[['https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4',0],['https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025',1]].forEach(function(t){var e=document.createElement('script');e.async=true;e.src=t[0];if(t[1])e.crossOrigin='anonymous';document.head.appendChild(e);});`,
+[['https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4',0],['https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025',1]].forEach(function(t){if(t[1]&&/OrangutanyApp\\//.test(navigator.userAgent))return;var e=document.createElement('script');e.async=true;e.src=t[0];if(t[1])e.crossOrigin='anonymous';document.head.appendChild(e);});`,
           }}
         />
       </head>
