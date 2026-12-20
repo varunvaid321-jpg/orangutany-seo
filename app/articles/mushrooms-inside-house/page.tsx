@@ -88,7 +88,9 @@ export default function MushroomsInsideHousePage() {
         <p>
           Wikipedia describes <em>Serpula lacrymans</em>, the cause of dry rot, as the most damaging destroyer of
           indoor wood construction materials in temperate regions. It causes brown rot in timber and develops in
-          poorly ventilated spaces. A flat, rust-brown growth with a white edge on floorboards, skirting or
+          poorly ventilated spaces. A 2018 study in <em>The ISME Journal</em> found it decays construction wood
+          much faster than its wild relatives can, but competes poorly with other wood-decay fungi, which may help
+          explain why it thrives in sheltered buildings rather than in the wild. A flat, rust-brown growth with a white edge on floorboards, skirting or
           joists is a reason to call a building professional, not something to scrape off and forget.
         </p>
 
@@ -96,7 +98,9 @@ export default function MushroomsInsideHousePage() {
         <p>
           The domicile cup fungus (<em>Peziza domiciliana</em>) is, according to Wikipedia, found on rotten wood,
           drywall and plaster in homes, damp cellars and basements. It looks like a brown cup or wavy saucer
-          growing straight out of a wall or floor.
+          growing straight out of a wall or floor. The E-Flora BC species account describes it as whitish to tan
+          or brown, often turning golden yellow where the flesh is broken, with little or no stem, and growing on
+          many household materials, especially alkaline surfaces.
         </p>
 
         <Photo
@@ -131,6 +135,8 @@ export default function MushroomsInsideHousePage() {
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
           <li>US Environmental Protection Agency. <a href="https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home" {...ext} className={link}>A Brief Guide to Mold, Moisture, and Your Home</a>, checked December 20, 2026.</li>
+          <li>Balasundaram, S. V. et al. (2018). <a href="https://www.nature.com/articles/s41396-017-0006-8" {...ext} className={link}>The fungus that came in from the cold: dry rot&apos;s pre-adapted ability to invade buildings</a>. The ISME Journal 12: 791–801.</li>
+          <li>Gibson, I. <a href="https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=1&amp;sciname=Peziza+domiciliana" {...ext} className={link}>Peziza domiciliana</a>, E-Flora BC (Matchmaker: Mushrooms of the Pacific Northwest), University of British Columbia, checked December 20, 2026.</li>
           <li>Wikipedia. <a href="https://en.wikipedia.org/wiki/Serpula_lacrymans" {...ext} className={link}>Serpula lacrymans</a> and <a href="https://en.wikipedia.org/wiki/Peziza_domiciliana" {...ext} className={link}>Peziza domiciliana</a>, checked December 20, 2026.</li>
         </ul>
       </div>
