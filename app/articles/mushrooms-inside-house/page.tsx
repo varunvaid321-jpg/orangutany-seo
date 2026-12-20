@@ -119,7 +119,7 @@ export default function MushroomsInsideHousePage() {
           <li><strong>Find and fix the water.</strong> EPA advises fixing the water problem, and drying water-damaged areas and items within 24 to 48 hours.</li>
           <li><strong>Get help for rot or hidden damage.</strong> A fungus growing out of wood, or out of a wall, can mean damage you cannot see. EPA suggests a professional when damage is from sewage or contaminated water, or when mould may be hidden.</li>
           <li><strong>Do not judge it from a photo.</strong> A picture cannot tell you how far damp or decay has spread, or whether there is mould. This page does not diagnose mould.</li>
-          <li><strong>Keep children and pets away.</strong> Remove the mushroom with gloves or a bag. If anyone eats one, call a poison centre right away: Ontario <a href="tel:18002689017" className={link}>1-800-268-9017</a>, US <a href="tel:18002221222" className={link}>1-800-222-1222</a>, or <a href="tel:911" className={link}>911</a> if they collapse, have trouble breathing, have a seizure or cannot be woken.</li>
+          <li><strong>Keep children and pets away.</strong> Remove the mushroom with gloves or a bag. If anyone eats one, call a poison centre right away: Ontario <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, US <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a>, or <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they collapse, have trouble breathing, have a seizure or cannot be woken.</li>
         </ul>
 
         <p>
