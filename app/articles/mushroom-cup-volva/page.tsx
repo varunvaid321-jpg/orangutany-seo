@@ -27,10 +27,10 @@ const BY_SA_3 = "https://creativecommons.org/licenses/by-sa/3.0/";
 const BY_3 = "https://creativecommons.org/licenses/by/3.0/";
 const BY_4 = "https://creativecommons.org/licenses/by/4.0/";
 
-function Photo({ src, alt, caption, credit, priority }: { src: string; alt: string; caption: React.ReactNode; credit: Credit; priority?: boolean }) {
+function Photo({ src, w, h, alt, caption, credit, priority }: { src: string; w: number; h: number; alt: string; caption: React.ReactNode; credit: Credit; priority?: boolean }) {
   return (
     <figure className="my-8">
-      <img src={`${DIR}/${src}`} alt={alt} className="w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
+      <img src={`${DIR}/${src}`} width={w} height={h} alt={alt} className="h-auto w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
       <figcaption className="mt-2 text-sm leading-relaxed text-muted-foreground">
         {caption}{" "}
         <span className="text-xs">
@@ -85,7 +85,7 @@ export default function MushroomCupVolvaPage() {
       <div className="mb-6"><EmergencyBox /></div>
 
       <figure className="my-8">
-        <img src={`${DIR}/destroying-angels-cups-indiana.jpg`} alt="Two pure white destroying angel mushrooms standing in leaf litter, each stem rising from a white sac-like cup at soil level" className="mx-auto w-full rounded-xl bg-black/40" style={{ maxWidth: 460 }} loading="eager" fetchPriority="high" />
+        <img src={`${DIR}/destroying-angels-cups-indiana.jpg`} width={1050} height={1400} alt="Two pure white destroying angel mushrooms standing in leaf litter, each stem rising from a white sac-like cup at soil level" className="h-auto mx-auto w-full rounded-xl bg-black/40" style={{ maxWidth: 460 }} loading="eager" fetchPriority="high" />
         <figcaption style={{ maxWidth: 460 }} className="mx-auto mt-2 text-sm leading-relaxed text-muted-foreground">
           Destroying angels (<em>Amanita bisporigera</em>) in Orange County, Indiana, June 2019, identified by three iNaturalist
           identifiers (research grade). Look at the very bottom: each stem rises from a white, sac-like cup.{" "}
@@ -111,14 +111,14 @@ export default function MushroomCupVolvaPage() {
         </p>
 
         <Photo
-          src="amanita-egg-hatching.jpg"
+          src="amanita-egg-hatching.jpg" w={1400} h={932}
           alt="Two bright orange Amanita caps bursting out of white egg-like sacs in leaf litter"
           caption={<>Where the cup comes from: young <em>Amanita jacksonii</em> breaking out of their white &quot;eggs&quot;. The torn white sac left at the bottom becomes the cup.</>}
           credit={{ author: "Cephas", source: "https://commons.wikimedia.org/wiki/File:Amanita_jacksonii_UL_07.jpg", license: "CC BY-SA 4.0", licenseUrl: BY_SA_4 }}
         />
 
         <figure className="my-8">
-          <img src={`${DIR}/amanita-parts-diagram.svg`} alt="Labelled drawing of a mushroom: cap, gills, ring, stem and the cup below ground level, with a dashed red line at ground level marked: picked here? The cup stays in the ground." className="w-full rounded-xl" loading="lazy" />
+          <img src={`${DIR}/amanita-parts-diagram.svg`} width={720} height={560} alt="Labelled drawing of a mushroom: cap, gills, ring, stem and the cup below ground level, with a dashed red line at ground level marked: picked here? The cup stays in the ground." className="h-auto w-full rounded-xl" loading="lazy" />
           <figcaption className="mt-2 text-sm text-muted-foreground">The parts to check, top to bottom. The cup is often below ground level. Drawing: Orangutany.</figcaption>
         </figure>
 
@@ -132,7 +132,7 @@ export default function MushroomCupVolvaPage() {
         </p>
 
         <Photo
-          src="death-cap-lifted-base.jpg"
+          src="death-cap-lifted-base.jpg" w={1400} h={897}
           alt="Two death cap mushrooms on a forest floor: one standing with a greenish-yellow cap, one lifted and lying down to show the white bulb and cup at the base of the stem"
           caption={<>Death caps (<em>Amanita phalloides</em>). The one lying down was carefully lifted with its base: you can see the swollen bulb and the cup. The standing one hides the same features under the leaves.</>}
           credit={{ author: "Holger Krisp", source: "https://commons.wikimedia.org/wiki/File:Gr%C3%BCner_Knollenbl%C3%A4tterpilz_Amanita_phalloides.jpg", license: "CC BY 3.0", licenseUrl: BY_3 }}
@@ -147,7 +147,7 @@ export default function MushroomCupVolvaPage() {
         </ul>
 
         <Photo
-          src="death-cap-hidden-base.jpg"
+          src="death-cap-hidden-base.jpg" w={932} h={1400}
           alt="A death cap with a yellow-green cap whose white stem disappears straight into the forest soil, with no cup visible"
           caption={<>The same species with its base hidden. Nothing in this photo shows a cup, but a death cap always grows from one. A photo like this cannot rule it out.</>}
           credit={{ author: "George Chernilevsky", source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_2025_G3.jpg", license: "CC BY 4.0", licenseUrl: BY_4 }}
@@ -155,13 +155,13 @@ export default function MushroomCupVolvaPage() {
 
         <div className="grid gap-4 sm:grid-cols-2">
           <Photo
-            src="grisette-sac-cup.jpg"
+            src="grisette-sac-cup.jpg" w={1108} h={1400}
             alt="A tall grey grisette mushroom in autumn leaves with a long loose white sac at the base of the stem"
             caption={<>A tall, loose sac: grisette (<em>Amanita vaginata</em>).</>}
             credit={{ author: "Stu's Images", source: "https://commons.wikimedia.org/wiki/File:Amanita_vaginata,_Grisette,_UK.jpg", license: "CC BY-SA 3.0", licenseUrl: BY_SA_3 }}
           />
           <Photo
-            src="tawny-grisette-cup-in-soil.jpg"
+            src="tawny-grisette-cup-in-soil.jpg" w={1400} h={1020}
             alt="An orange-brown tawny grisette with a white cup half-buried in dark soil at the base"
             caption={<>Half buried: tawny grisette (<em>Amanita fulva</em>).</>}
             credit={{ author: "Holger Krisp", source: "https://commons.wikimedia.org/wiki/File:Fuchsige_Streifling_(Amanita_fulva.JPG", license: "CC BY 3.0", licenseUrl: BY_3 }}
@@ -179,7 +179,7 @@ export default function MushroomCupVolvaPage() {
         </p>
 
         <Photo
-          src="stubble-rosegill-cup.jpg"
+          src="stubble-rosegill-cup.jpg" w={1168} h={1400}
           alt="Two pale stubble rosegill mushrooms in green leaves, one lifted to show a clear white cup at the base"
           caption={<>Stubble rosegill (<em>Volvopluteus gloiocephalus</em>): a cup, but not an Amanita. Its pink spore print and gills are what separate it.</>}
           credit={{ author: "APictche", source: "https://commons.wikimedia.org/wiki/File:Forest-Montiers,_Volvaire_gluante.jpg", license: "CC BY-SA 4.0", licenseUrl: BY_SA_4 }}

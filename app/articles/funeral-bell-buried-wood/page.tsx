@@ -28,10 +28,10 @@ const L = {
 type Lic = keyof typeof L;
 const h2 = "pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground";
 
-function Photo({ src, alt, caption, author, file, license, priority }: { src: string; alt: string; caption: React.ReactNode; author: string; file: string; license: Lic; priority?: boolean }) {
+function Photo({ src, w, h, alt, caption, author, file, license, priority }: { src: string; w: number; h: number; alt: string; caption: React.ReactNode; author: string; file: string; license: Lic; priority?: boolean }) {
   return (
     <figure className="my-8">
-      <img src={`${DIR}/${src}`} alt={alt} className="w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
+      <img src={`${DIR}/${src}`} width={w} height={h} alt={alt} className="h-auto w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
       <figcaption className="mt-2 text-sm leading-relaxed text-muted-foreground">
         {caption}{" "}
         <span className="text-xs">
@@ -86,7 +86,7 @@ export default function FuneralBellBuriedWoodPage() {
 
       <Photo
         priority
-        src="hero-funeral-bell.jpg"
+        src="hero-funeral-bell.jpg" w={1400} h={1050}
         alt="Two honey-brown Funeral Bell mushrooms with a thin brown ring on the stem and a third small young cap below them, in moss in front of tree bark"
         caption={<>Funeral Bells (<em>Galerina marginata</em>): two caps and a small young one below. Note the thin ring on the stem. The photo shows moss and bark; it does not show what lies under the moss.</>}
         author="Claude Page" file="Galerina_marginata_(2005-09-28).jpg" license="CC BY-SA 4.0"
@@ -107,7 +107,7 @@ export default function FuneralBellBuriedWoodPage() {
         </p>
 
         <Photo
-          src="funeral-bell-rotting-log.jpg"
+          src="funeral-bell-rotting-log.jpg" w={1400} h={1050}
           alt="A cluster of orange-brown Funeral Bell mushrooms growing along a dark rotting log"
           caption={<>The easy case: a cluster on a rotting log in the Italian Alps.</>}
           author="Syrio" file="Galerina_marginata_01.jpg" license="CC BY-SA 4.0"
@@ -122,7 +122,7 @@ export default function FuneralBellBuriedWoodPage() {
         </p>
 
         <Photo
-          src="funeral-bell-in-moss.jpg"
+          src="funeral-bell-in-moss.jpg" w={1400} h={787}
           alt="Two small orange-brown Funeral Bell caps rising from a thick carpet of green moss, with no wood visible"
           caption={<>Funeral Bells in Gatineau Park, Quebec. From this angle you cannot see what they are growing on, and that is exactly the trap.</>}
           author="Ryan Hodnett" file="Funeral_Bell_(Galerina_marginata)_-_Gatineau_Park_03.jpg" license="CC BY-SA 4.0"
@@ -130,13 +130,13 @@ export default function FuneralBellBuriedWoodPage() {
 
         <div className="grid gap-4 sm:grid-cols-2">
           <Photo
-            src="funeral-bell-mossy-log-wide.jpg"
+            src="funeral-bell-mossy-log-wide.jpg" w={1400} h={1050}
             alt="Small brown mushrooms scattered over a moss-covered fallen log in a forest"
             caption={<>A separate example, from another photographer and place: small brown mushrooms on a moss-covered fallen log. Under enough moss, a log can be hard to see.</>}
             author="Dan Molter" file="2008-11-04_Galerina_marginata_(Batsch)_K%C3%BChner_27991.jpg" license="CC BY-SA 3.0"
           />
           <Photo
-            src="funeral-bell-needles.jpg"
+            src="funeral-bell-needles.jpg" w={1400} h={1050}
             alt="A single Funeral Bell among moss and fallen pine needles on the forest floor"
             caption={<>A single cap among moss and pine needles in a conifer forest.</>}
             author="jacilluch" file="Galerina_marginata_-_en_bosques_de_con%C3%ADferas_(6427149815).jpg" license="CC BY-SA 2.0"
@@ -157,7 +157,7 @@ export default function FuneralBellBuriedWoodPage() {
         </ul>
 
         <Photo
-          src="funeral-bell-gills-ring.jpg"
+          src="funeral-bell-gills-ring.jpg" w={1400} h={1400}
           alt="Close view of a Funeral Bell showing brownish gills and the ring zone on the stem"
           caption={<>Gills and ring zone, Gatineau Park.</>}
           author="Ryan Hodnett" file="Funeral_Bell_(Galerina_marginata)_-_Gatineau_Park_04.jpg" license="CC BY-SA 4.0"
