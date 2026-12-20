@@ -7,6 +7,14 @@ export const metadata: Metadata = {
   description:
     "Blue-green stained wood is the most common sign of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.",
   alternates: { canonical: "/articles/green-elfcup-stain" },
+  openGraph: {
+    title: "Green Wood or Green Cups? How the Green Elfcup Leaves Its Mark",
+    description: "Blue-green stained wood is the most common sign of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.",
+    type: "article",
+    url: "/articles/green-elfcup-stain",
+    images: [{ url: "/articles/green-elfcup-stain/elfcups-eye-level.jpg" }],
+  },
+  twitter: { card: "summary_large_image", title: "Green Wood or Green Cups? How the Green Elfcup Leaves Its Mark", description: "Blue-green stained wood is the most common sign of elfcup fungi, and the tiny turquoise cups are the rarer sight. What each tells you, and why the stain alone cannot name the species.", images: ["/articles/green-elfcup-stain/elfcups-eye-level.jpg"] },
 };
 
 const DIR = "/articles/green-elfcup-stain";
