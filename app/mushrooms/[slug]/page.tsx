@@ -1,3 +1,5 @@
+import type { SpeciesRecord } from "@/lib/types";
+import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { existsSync } from "fs";
@@ -35,6 +37,18 @@ function edibilityWord(edibility: string): string {
   }
 }
 
+/** Page-specific description: the species' own lead sentence, its rating and its main look-alikes. */
+function speciesDescription(species: SpeciesRecord, short: string, edibilityIntro: string): string {
+  const lead = leadSentence(species.summary, 110) || `How to identify ${short} (${species.scientificName}).`;
+  const names = (species.lookAlikes ?? []).map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
+  return fitDescription(
+    [lead, edibilityIntro],
+    [names.length >= 2 ? `Look-alikes: ${names[0]} and ${names[1]}.` : "", names.length ? `Look-alike: ${names[0]}.` : ""].filter(
+      (x, i, arr) => x && !(i === 1 && arr[0]),
+    ),
+  );
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const species = getSpeciesBySlug(slug);
@@ -49,7 +63,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     : "Not edible.";
   return {
     title,
-    description: `How to identify ${short} (${species.scientificName}). ${edibilityIntro} Habitat, season, look-alikes, and field photos.`,
+    description: speciesDescription(species, short, edibilityIntro),
     alternates: { canonical: `/mushrooms/${species.slug}` },
     openGraph: {
       title,
