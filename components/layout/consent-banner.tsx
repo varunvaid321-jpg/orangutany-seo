@@ -8,7 +8,7 @@ type Gtag = (...args: unknown[]) => void;
 
 // Every zone covering a country in the consent-denied list (EEA, UK, CH), incl. Cyprus
 // (Asia/Nicosia, Asia/Famagusta), the Azores, Canaries, Madeira, Faroe, Svalbard and Iceland.
-const EXTRA = ["Atlantic/Reykjavik", "Atlantic/Canary", "Atlantic/Madeira", "Atlantic/Azores", "Atlantic/Faroe", "Asia/Nicosia", "Asia/Famagusta", "Arctic/Longyearbyen"];
+const EXTRA = ["Atlantic/Reykjavik", "Atlantic/Canary", "Atlantic/Madeira", "Atlantic/Azores", "Atlantic/Faroe", "Atlantic/Faeroe", "Asia/Nicosia", "Asia/Famagusta", "Arctic/Longyearbyen"];
 
 /** Opens the cookie choice from anywhere (footer "Cookie choices" link). */
 export function openCookieChoices() {
