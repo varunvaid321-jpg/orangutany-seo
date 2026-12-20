@@ -31,7 +31,7 @@ export function LocalList({ scope, limit }: { scope: Scope; limit: number }) {
             <li key={r.slug} className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
               <Link href={`/mushrooms/${s.slug}`} className="relative block">
                 {img && <img src={img.src} alt={img.alt} className="aspect-[3/2] w-full object-contain bg-black/40" loading="lazy" />}
-                <SafetyMark edibility={s.edibility} />
+                <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
               </Link>
               <div className="flex flex-1 flex-col gap-2 p-4">
                 <div>

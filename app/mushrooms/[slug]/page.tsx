@@ -54,9 +54,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const species = getSpeciesBySlug(slug);
   if (!species) return {};
   const short = titleName(species.commonName);
-  const suffix = `Identification, ${edibilityWord(species.edibility)} & Look-alikes`;
+  const suffix = `Identification, ${species.lookalikeWarning ? "Safety" : edibilityWord(species.edibility)} & Look-alikes`;
   const title = `${short} (${species.scientificName}) – ${suffix}`;
-  const edibilityIntro = species.edibility === "deadly" ? "Deadly."
+  const edibilityIntro = species.lookalikeWarning ? "Has a deadly look-alike."
+    : species.edibility === "deadly" ? "Deadly."
     : species.edibility === "toxic" ? "Toxic — not safe to eat."
     : species.edibility === "edible-with-caution" ? "Edible with caution."
     : species.edibility === "edible" ? "Edible."
@@ -91,8 +92,12 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
         </h1>
         <p className="text-base italic text-muted-foreground">{species.scientificName}</p>
         <div className="mt-3 flex flex-wrap items-center gap-3">
+          {species.lookalikeWarning ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500 px-3 py-1 text-sm font-semibold text-black">! Deadly look-alike</span>
+          ) : (
           <EdibilityBadge edibility={species.edibility} psychoactive={species.psychoactive} />
-          {species.edibility !== "edible" && (
+          )}
+          {!species.lookalikeWarning && species.edibility !== "edible" && (
             <span className="text-xs text-muted-foreground">
               {species.edibility === "deadly" && "fatal if ingested"}
               {species.edibility === "toxic" && "causes poisoning"}
@@ -105,6 +110,11 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           By {getAuthor(species.slug)} &middot;{" "}
           <a href="https://orangutany.com" className="text-primary hover:underline">Orangutany</a>
         </p>
+        {species.lookalikeWarning && (
+          <p className="mt-3 rounded-xl border border-amber-500/40 bg-amber-950/30 p-3 text-sm leading-relaxed text-foreground/90">
+            {species.lookalikeWarning}
+          </p>
+        )}
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {species.lookAlikes.length > 0 && (
             <a href="#look-alikes" className="inline-flex min-h-[44px] items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-foreground hover:border-primary">
@@ -246,12 +256,13 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                             src={species.images[0] ? `${imgBase}/${species.images[0].filename}` : undefined}
                             alt={species.commonName}
                             edibility={species.edibility}
+                            label={species.lookalikeWarning ? "Deadly look-alike" : undefined}
                             className="aspect-square"
                           />
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">{titleName(species.commonName)}</figcaption>
                         </figure>
                         <figure className="m-0">
-                          <MarkedPhoto src={laImage} alt={la.name} edibility={linkedSpecies?.edibility} className="aspect-square" />
+                          <MarkedPhoto src={laImage} alt={la.name} edibility={linkedSpecies?.edibility} label={linkedSpecies?.lookalikeWarning ? "Deadly look-alike" : undefined} className="aspect-square" />
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
                         </figure>
                       </div>
@@ -297,6 +308,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
               {species.edibility === "deadly" ? `Why ${titleName(species.commonName)} Is Deadly`
                 : species.edibility === "toxic" ? `Is ${titleName(species.commonName)} Safe to Eat?`
                 : species.edibility === "inedible" ? `${titleName(species.commonName)} Edibility`
+                : species.lookalikeWarning ? `Is It Safe to Eat a Wild ${titleName(species.commonName)}?`
                 : `Is ${titleName(species.commonName)} Edible?`}
             </h2>
             <p className="text-sm text-foreground/80">{species.edibilityNote}</p>

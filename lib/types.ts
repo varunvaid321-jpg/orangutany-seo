@@ -34,6 +34,8 @@ export type SpeciesRecord = {
   edibility: "edible" | "edible-with-caution" | "inedible" | "toxic" | "deadly";
   psychoactive?: boolean;
   edibilityNote: string;
+  /** Shown at the top instead of an edibility badge when a deadly look-alike makes any eating signal unsafe (Doof DOOF-127-ENOKI-1602). */
+  lookalikeWarning?: string;
   gbifKey: number;
   funFacts: string[];
   seoQueries: string[];

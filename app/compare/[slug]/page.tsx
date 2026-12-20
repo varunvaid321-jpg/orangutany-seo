@@ -54,7 +54,7 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
             loading="eager"
           />
         )}
-        <SafetyMark edibility={s.edibility} />
+        <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
       </div>
       <div className="p-4">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
@@ -62,7 +62,7 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
         </h2>
         <p className="text-sm italic text-muted-foreground">{s.scientificName}</p>
         <div className="mt-2">
-          <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+          <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
         </div>
       </div>
     </Link>

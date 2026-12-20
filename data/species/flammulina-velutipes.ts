@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "The wild version of this mushroom looks nothing like the skinny white strands you buy at the Asian grocery store. Wild Flammulina has a tawny-orange, slimy cap on a velvety dark stem, and it fruits in the dead of winter when almost nothing else is growing. The pale grocery-store enoki is now treated as a separate East Asian species, Flammulina filiformis.",
   description:
-    "If you have ever bought a package of enoki mushrooms at a grocery store, the pale, thread-like clusters with tiny white caps, you would never recognize the wild form. Wild Flammulina velutipes is a completely different-looking organism: a small to medium mushroom with a slimy, honey-orange to tawny cap perched on a stem that is covered in dark brown to black velvet from the base upward. The common name 'Velvet Foot' describes this stem perfectly. The disconnect between wild and cultivated forms is one of the greatest visual transformations in the mushroom world.\n\nThe two are not just two looks of one mushroom. A 2018 DNA study (Wang and colleagues, Mycological Progress) found that the East Asian winter mushroom, which includes the cultivated enoki, is a separate species, Flammulina filiformis. The name Flammulina velutipes stays with the wild European and North American mushroom described on this page.\n\nWild Velvet Foot is a cold-weather specialist. It fruits from late autumn through early spring, happily growing through snow and surviving hard freezes. It grows on dead and dying hardwoods, often elm, willow and poplar. Its slimy orange-brown cap and dark velvety stem make it easy to confuse with the deadly Galerina marginata, which can grow on the same kind of wood in the same season.",
+    "If you have ever bought a package of enoki mushrooms at a grocery store, the pale, thread-like clusters with tiny white caps, you would never recognize the wild form. Wild Flammulina velutipes is a completely different-looking organism: a small to medium mushroom with a slimy, honey-orange to tawny cap perched on a stem that is covered in dark brown to black velvet from the base upward. The common name 'Velvet Foot' describes this stem perfectly.\n\nThe two are not just two looks of one mushroom. A 2018 DNA study (Wang and colleagues, Mycological Progress) found that the East Asian winter mushroom, which includes the cultivated enoki, is a separate species, Flammulina filiformis. \n\nWild Velvet Foot is a cold-weather specialist. It fruits from late autumn through early spring, happily growing through snow and surviving hard freezes. It grows on dead and dying hardwoods, often elm, willow and poplar. Its slimy orange-brown cap and dark velvety stem make it easy to confuse with the deadly Galerina marginata, which can grow on the same kind of wood in the same season.",
   identification: {
     cap: "2-7 cm across. Convex to flat. Color ranges from honey-yellow to tawny-orange to deep reddish-brown, darkest in the center. Surface is distinctly slimy/viscid when wet, smooth and shiny when dry. Margin is sometimes faintly striate (showing faint lines from the gills below).",
     gills: "Adnate to slightly adnexed (broadly attached to the stem). White to pale yellowish. Moderately spaced. Relatively broad for the size of the mushroom.",
@@ -45,6 +45,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "Do not eat a wild mushroom based on this page or any photo ID. The deadly Galerina marginata grows on the same kind of wood in the same season and can look similar. Shop-bought enoki is a cultivated food; a wild look-alike is not.",
   edibilityNote:
     "Cultivated enoki sold in shops is a food. A wild mushroom that looks like it is a different matter: the deadly Galerina marginata grows on the same kind of wood in the same season and can look similar. Spore print colour, stem texture and a ring are clues, not proof. Do not eat a wild mushroom based on this page or any photo ID.",
   gbifKey: 3341441,
@@ -65,8 +67,8 @@ const species: SpeciesRecord = {
     "mushroom that grows in winter",
   ],
   funFacts: [
-    "A 2018 DNA study (Wang et al., Mycological Progress 17) separated the East Asian winter mushroom, including cultivated enoki, as Flammulina filiformis (NCBI Taxonomy 2060913). Flammulina velutipes is the European and North American species.",
-    "In 2020, the FDA issued a recall of enoki mushrooms from a South Korean producer after a Listeria monocytogenes outbreak linked to the product killed four people in the United States. The contamination was traced to processing conditions, not the mushroom itself.",
+    "A 2018 DNA study (Wang et al., Mycological Progress 17, doi:10.1007/s11557-018-1409-2) treats the cultivated East Asian enoki as a separate species, Flammulina filiformis (NCBI Taxonomy 2060913).",
+    "In 2020, the FDA issued a recall of enoki mushrooms from a South Korean producer after a Listeria monocytogenes outbreak linked to the product killed four people in the United States.",
   ],
   images: [
     {

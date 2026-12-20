@@ -319,7 +319,7 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
                         Never eat based on a search
                       </span>
                     ) : (
-                      <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+                      <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
                     )}
                   </div>
                   <h3 className="font-semibold text-foreground">{s.commonName}</h3>
