@@ -36,6 +36,28 @@ function Photo({ src, alt, caption, author, file, license, priority }: { src: st
   );
 }
 
+/** Emergency guidance first (Doof #243): 911 triggers, then poison help without waiting. Sources: Ontario Poison Centre first aid; poison.org. */
+function EmergencyBox({ compact = false }: { compact?: boolean }) {
+  const tel = "text-primary underline-offset-2 hover:underline whitespace-nowrap font-semibold";
+  return (
+    <section className={`rounded-xl border border-red-800/50 bg-red-950/30 ${compact ? "p-4" : "p-5"} text-[15px] leading-relaxed text-foreground/90`}>
+      <p className="font-semibold text-red-300">If someone may have eaten a wild mushroom</p>
+      <p className="mt-2">
+        <strong>Call <a href="tel:911" className={tel}>911</a> now</strong> if they have collapsed, have trouble breathing, have had a
+        seizure or cannot be woken.
+      </p>
+      <p className="mt-2">
+        Otherwise <strong>call a poison centre right away</strong>, even if they feel fine. Do not wait for symptoms, and do not
+        stop to find the mushroom or take photos first: follow the poison centre&apos;s directions.
+      </p>
+      <p className="mt-2">
+        Ontario Poison Centre <a href="tel:18002689017" className={tel}>1-800-268-9017</a> · US Poison Help{" "}
+        <a href="tel:18002221222" className={tel}>1-800-222-1222</a>
+      </p>
+    </section>
+  );
+}
+
 export default function FuneralBellBuriedWoodPage() {
   return (
     <article className="mx-auto max-w-3xl px-5 py-10 sm:px-6">
@@ -53,6 +75,8 @@ export default function FuneralBellBuriedWoodPage() {
         </p>
       </header>
 
+      <div className="mb-6"><EmergencyBox /></div>
+
       <Photo
         priority
         src="hero-funeral-bell.jpg"
@@ -68,16 +92,6 @@ export default function FuneralBellBuriedWoodPage() {
           <Link href="/mushrooms/amanita-phalloides" className={link}>death cap</Link>; one study found some specimens
           carrying more amanitin than some death caps.
         </p>
-
-        <section className="rounded-xl border border-red-800/40 bg-red-950/25 p-5">
-          <p className="font-semibold text-red-300">If someone may have eaten one</p>
-          <p className="mt-2 text-[15px] text-foreground/90">
-            Do not wait for symptoms, and do not go looking for the mushroom first: call a poison centre now. Ontario Poison
-            Centre <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>; US Poison Help{" "}
-            <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a>. Call{" "}
-            <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they stop breathing, collapse or have a seizure.
-          </p>
-        </section>
 
         <h2 className={h2}>It feeds on wood</h2>
         <p>
@@ -157,7 +171,7 @@ export default function FuneralBellBuriedWoodPage() {
             Include the gills, the stem and what is at the base. Orangutany helps you learn and compare. It cannot tell you
             a wild mushroom is safe to eat.
           </p>
-          <a href="https://orangutany.com" className="mt-3 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Try a photo</a>
+          <a href="https://orangutany.com" className="mt-3 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-background">Try a photo</a>
         </section>
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
