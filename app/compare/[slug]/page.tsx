@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
@@ -170,29 +171,29 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             <table className="w-full text-left text-sm">
               <thead>
                 <tr className="border-b border-border bg-card">
-                  <th className="p-3 font-semibold text-muted-foreground">Trait</th>
+                  <th className="hidden sm:table-cell p-3 font-semibold text-muted-foreground">Trait</th>
                   <th className="p-3 font-semibold text-foreground">{an}</th>
                   <th className="p-3 font-semibold text-foreground">{bn}</th>
                 </tr>
               </thead>
               <tbody>
-                {traitRows.map((r) => (
-                  <tr key={r.key} className="border-b border-border last:border-0">
-                    <td className="p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">{r.label}</td>
-                    <td className="p-3 align-top text-foreground/80">{a.identification[r.key] || "—"}</td>
-                    <td className="p-3 align-top text-foreground/80">{b.identification[r.key] || "—"}</td>
-                  </tr>
+                {[
+                  ...traitRows.map((r) => ({ key: r.key, label: r.label, a: a.identification[r.key], b: b.identification[r.key] })),
+                  { key: "habitat", label: "Habitat", a: a.habitat, b: b.habitat },
+                  { key: "season", label: "Season", a: a.season, b: b.season },
+                ].map((r) => (
+                  <Fragment key={r.key}>
+                    {/* COMPARE-CELLS-001: on phones the trait name gets its own full-width row so it never wraps letter by letter */}
+                    <tr className="sm:hidden bg-card/60">
+                      <th scope="colgroup" colSpan={2} className="px-3 pt-3 pb-1 font-semibold uppercase tracking-wider text-primary text-xs">{r.label}</th>
+                    </tr>
+                    <tr className="border-b border-border last:border-0">
+                      <th scope="row" className="hidden sm:table-cell w-32 whitespace-nowrap p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">{r.label}</th>
+                      <td className="w-1/2 p-3 align-top text-foreground/80 sm:w-auto">{r.a || "—"}</td>
+                      <td className="w-1/2 p-3 align-top text-foreground/80 sm:w-auto">{r.b || "—"}</td>
+                    </tr>
+                  </Fragment>
                 ))}
-                <tr className="border-b border-border">
-                  <td className="p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">Habitat</td>
-                  <td className="p-3 align-top text-foreground/80">{a.habitat}</td>
-                  <td className="p-3 align-top text-foreground/80">{b.habitat}</td>
-                </tr>
-                <tr>
-                  <td className="p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">Season</td>
-                  <td className="p-3 align-top text-foreground/80">{a.season}</td>
-                  <td className="p-3 align-top text-foreground/80">{b.season}</td>
-                </tr>
               </tbody>
             </table>
           </div>
