@@ -122,7 +122,7 @@ export default function CookingPoisonousMushroomPage() {
         <h2 className={h2}>If someone already ate a cooked wild mushroom</h2>
         <p>
           Call a poison centre right away, even if they feel well. The Ontario Poison Centre says not to wait until
-          the person feels sick. Keep any leftovers, but do not delay the call to find them.
+          the person feels sick. Do not delay the call to look for the mushroom.
         </p>
 
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
