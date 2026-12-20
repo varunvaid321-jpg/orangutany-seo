@@ -1,13 +1,12 @@
 import { Metadata } from "next";
 import Link from "next/link";
 
-// DRAFT for Doof review (SEO-ARTICLES-10 / 01). noindex, not in the article list or sitemap until approved.
+// Release candidate (Doof review) (SEO-ARTICLES-10 / 01). noindex, not in the article list or sitemap until approved.
 export const metadata: Metadata = {
   title: "Why Do Mushrooms Turn Yellow When Bruised? The Yellow Stainer Test",
   description:
-    "A white lawn mushroom that flashes chrome yellow when you cut the stem base is a classic warning sign. Why it happens, where to look, and why colour and smell alone can still mislead you.",
+    "A white mushroom whose cut stem base turns bright yellow is a warning clue, not an identification. Why some mushrooms yellow, where to look, and why colour and smell can never decide whether a mushroom is safe.",
   alternates: { canonical: "/articles/mushroom-yellow-bruising" },
-  robots: { index: false, follow: false },
 };
 
 const DIR = "/articles/mushroom-yellow-bruising";
@@ -22,7 +21,7 @@ const L = {
 } as const;
 type Lic = keyof typeof L;
 
-function Photo({ src, alt, caption, author, file, license, priority }: { src: string; alt: string; caption: React.ReactNode; author: string; file: string; license: Lic; priority?: boolean }) {
+function Photo({ src, alt, caption, author, file, license, priority, edit }: { src: string; alt: string; caption: React.ReactNode; author: string; file: string; license: Lic; priority?: boolean; edit?: string }) {
   return (
     <figure className="my-8">
       <img src={`${DIR}/${src}`} alt={alt} className="w-full rounded-xl bg-black/40" loading={priority ? "eager" : "lazy"} {...(priority ? { fetchPriority: "high" as const } : {})} />
@@ -30,7 +29,7 @@ function Photo({ src, alt, caption, author, file, license, priority }: { src: st
         {caption}{" "}
         <span className="text-xs">
           Photo: {author} / <a href={`https://commons.wikimedia.org/wiki/File:${file}`} {...ext} className={link}>Wikimedia Commons</a>{" "}
-          (<a href={L[license]} {...ext} className={link}>{license}</a>)
+          (<a href={L[license]} {...ext} className={link}>{license}</a>; {edit ?? "resized"})
         </span>
       </figcaption>
     </figure>
@@ -70,8 +69,8 @@ export default function YellowBruisingPage() {
           Why Do Mushrooms Turn Yellow When Bruised?
         </h1>
         <p className="mt-3 text-lg leading-relaxed text-foreground/85">
-          A white mushroom on the lawn, pink gills underneath, smells like nothing much. Field mushroom, or its
-          look-alike that sends people to the bathroom for a day? From here, you cannot tell.
+          A white mushroom on the lawn, pink gills underneath, smells like nothing much. Field mushroom, or the
+          yellow stainer, a look-alike that can make people ill? From here, you cannot tell.
         </p>
         <p className="mt-3 text-xs text-muted-foreground">
           By <Link href="/authors/orangutany-team" className={link}>Orangutany Team</Link> · December 2026
@@ -90,16 +89,17 @@ export default function YellowBruisingPage() {
 
       <div className="space-y-6 text-[17px] leading-relaxed text-foreground/90">
         <p>
-          The answer often shows up in a few seconds, at the very bottom of the stem. Cut it, and one of these
-          mushrooms flashes bright chrome yellow. That mushroom is the <Link href="/mushrooms/agaricus-xanthodermus" className={link}>yellow stainer</Link>{" "}
-          (<em>Agaricus xanthodermus</em>), and First Nature describes it as one of the most commonly eaten poisonous
-          mushrooms: it can cause stomach cramps, nausea, vomiting, sweating and diarrhoea.
+          One warning clue often shows up in a few seconds, at the very bottom of the stem: in the{" "}
+          <Link href="/mushrooms/agaricus-xanthodermus" className={link}>yellow stainer</Link> (<em>Agaricus xanthodermus</em>),
+          cut flesh there turns bright chrome yellow. It is a clue, not an identification: dozens of other <em>Agaricus</em>{" "}
+          species also bruise yellow. First Nature describes the yellow stainer as one of the most commonly eaten poisonous
+          mushrooms, and lists stomach cramps, nausea, vomiting, sweating and diarrhoea among the effects it can cause.
         </p>
 
         <Photo
           src="cut-stem-base-yellow.jpg"
           alt="Two white mushrooms cut in half lengthwise on dark wood chips, with bright yellow colour at the base of each stem, next to an uncut button"
-          caption={<>The test that matters: yellow stainers sliced in half. The flesh at the base of the stem has turned yellow.</>}
+          caption={<>A warning clue: yellow stainers sliced in half, with yellow flesh at the stem base. Los Angeles, iNaturalist observation 198250415 (research grade).</>}
           author="Kat" file="Agaricus_xanthodermus_349377743.jpg" license="CC0"
         />
 
@@ -115,16 +115,21 @@ export default function YellowBruisingPage() {
           <Photo
             src="yellow-flash-in-place.jpg"
             alt="A young white yellow stainer in wood chips with a band of yellow at the edge of the cap where it was handled"
-            caption={<>Yellow at the cap edge, where it was touched.</>}
+            caption={<>Yellow at the cap edge, where it was touched (same observation).</>}
             author="Kat" file="Agaricus_xanthodermus_349377756.jpg" license="CC0"
           />
           <Photo
             src="bruised-cap-in-hand.jpg"
             alt="A white mushroom cap held in a hand, with smudges of yellow where fingers pressed it"
-            caption={<>Rubbed cap turning yellow.</>}
+            caption={<>Rubbed cap turning yellow. San Francisco, iNaturalist observation 139397529 (research grade).</>}
             author="Cricket Raspet" file="Agaricus_xanthodermus_238413815.jpg" license="CC BY 4.0"
           />
         </div>
+
+        <p className="rounded-lg border border-amber-700/40 bg-amber-950/20 p-4 text-[15px]">
+          <strong className="text-amber-200">Colour and smell are learning clues only.</strong> Never use yellowing, the
+          lack of it, or a smell to decide that a mushroom is safe to eat.
+        </p>
 
         <h2 className={h2}>Where to look</h2>
         <ul className="list-disc space-y-2 pl-6">
@@ -161,8 +166,8 @@ export default function YellowBruisingPage() {
           <Photo
             src="horse-mushroom-cogwheel.jpg"
             alt="The underside of a horse mushroom ring showing a cogwheel pattern"
-            caption={<>The horse mushroom&apos;s &quot;cogwheel&quot; ring.</>}
-            author="Frank Gardiner (Luridiformis)" file="A._arvensis_showing_cogwheel.jpg" license="CC BY 3.0"
+            caption={<>Horse mushroom from below: the ring&apos;s underside carries a cogwheel pattern of patches (cropped to one specimen).</>}
+            author="Frank Gardiner (Luridiformis)" file="A._arvensis_showing_cogwheel.jpg" license="CC BY 3.0" edit="cropped and resized"
           />
         </div>
 
