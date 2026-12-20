@@ -7,6 +7,14 @@ export const metadata: Metadata = {
   description:
     "A white mushroom whose cut stem base turns bright yellow is a warning clue, not an identification. Why some mushrooms yellow, where to look, and why colour and smell can never decide whether a mushroom is safe.",
   alternates: { canonical: "/articles/mushroom-yellow-bruising" },
+  openGraph: {
+    title: "Why Do Mushrooms Turn Yellow When Bruised? The Yellow Stainer Test",
+    description: "A white mushroom whose cut stem base turns bright yellow is a warning clue, not an identification. Why some mushrooms yellow, where to look, and why colour and smell can never decide whether a mushroom is safe.",
+    type: "article",
+    url: "/articles/mushroom-yellow-bruising",
+    images: [{ url: "/articles/mushroom-yellow-bruising/field-mushroom-eye-level.jpg" }],
+  },
+  twitter: { card: "summary_large_image", title: "Why Do Mushrooms Turn Yellow When Bruised? The Yellow Stainer Test", description: "A white mushroom whose cut stem base turns bright yellow is a warning clue, not an identification. Why some mushrooms yellow, where to look, and why colour and smell can never decide whether a mushroom is safe.", images: ["/articles/mushroom-yellow-bruising/field-mushroom-eye-level.jpg"] },
 };
 
 const DIR = "/articles/mushroom-yellow-bruising";
