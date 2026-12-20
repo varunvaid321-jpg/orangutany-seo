@@ -50,7 +50,7 @@ export const PHOTOS: {
   pairLeft: {
     src: `${DIR}/turkey-tail-pore-surface-detail.jpg`,
     alt: "Close-up of the white underside of a turkey tail bracket, covered in tiny round pores",
-    caption: "Turkey tail from below, close up: a white surface of tiny round pores. Santa Cruz, California (cropped).",
+    caption: "Turkey tail from below, close up: a white surface of tiny round pores. Santa Cruz, California (cropped detail of the pore surface).",
     author: "reagan peschke",
     site: "iNaturalist",
     sourcePage: "https://www.inaturalist.org/observations/190463751",
