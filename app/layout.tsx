@@ -55,6 +55,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025"
           crossOrigin="anonymous"
         />
+        {/* Google Analytics (same property and consent defaults as orangutany.com). Page changes are
+            counted by GA4's enhanced measurement (browser history events). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('js',new Date());gtag('config','G-380PQVW3Q4');`,
+          }}
+        />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4" />
       </head>
       <body className="min-h-screen font-sans antialiased">
         <script
