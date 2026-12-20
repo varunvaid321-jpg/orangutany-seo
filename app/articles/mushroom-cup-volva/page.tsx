@@ -53,13 +53,17 @@ export default function MushroomCupVolvaPage() {
         </p>
       </header>
 
-      <Photo
-        priority
-        src="destroying-angel-forest.jpg"
-        alt="A pure white destroying angel mushroom standing in a green forest, with a white sac-like cup visible where the stem meets the soil and two young buttons beside it"
-        caption={<>A destroying angel in a Quebec forest (identified by the photographer as <em>Amanita virosa</em>). Look at the very bottom of the stem: the ragged white sac is the cup. Two young ones are pushing up beside it.</>}
-        credit={{ author: "Cephas", source: "https://commons.wikimedia.org/wiki/File:Amanita_virosa_UL_01.jpg", license: "CC BY-SA 4.0", licenseUrl: BY_SA_4 }}
-      />
+      <figure className="my-8">
+        <img src={`${DIR}/destroying-angels-cups-indiana.jpg`} alt="Two pure white destroying angel mushrooms standing in leaf litter, each stem rising from a white sac-like cup at soil level" className="mx-auto w-full rounded-xl bg-black/40" style={{ maxWidth: 460 }} loading="eager" fetchPriority="high" />
+        <figcaption style={{ maxWidth: 460 }} className="mx-auto mt-2 text-sm leading-relaxed text-muted-foreground">
+          Destroying angels (<em>Amanita bisporigera</em>) in Orange County, Indiana, June 2019, identified by three iNaturalist
+          identifiers (research grade). Look at the very bottom: each stem rises from a white, sac-like cup.{" "}
+          <span className="text-xs">
+            Photo: Robert Simcox / <a href="https://www.inaturalist.org/observations/27476899" {...ext} className={link}>iNaturalist</a>{" "}
+            (<a href="https://creativecommons.org/publicdomain/zero/1.0/" {...ext} className={link}>CC0 1.0</a>; resized)
+          </span>
+        </figcaption>
+      </figure>
 
       <div className="space-y-6 text-[17px] leading-relaxed text-foreground/90">
         <p>
@@ -102,7 +106,7 @@ export default function MushroomCupVolvaPage() {
         <p>
           A cup is a classic feature of <strong>Amanita</strong>, the group that includes the{" "}
           <Link href="/mushrooms/amanita-phalloides" className={link}>death cap</Link> and the{" "}
-          <Link href="/mushrooms/amanita-virosa" className={link}>destroying angels</Link>, which cause most
+          <Link href="/mushrooms/amanita-virosa" className={link}>destroying angels</Link> (<em>Amanita bisporigera</em> and relatives in eastern North America), which cause most
           fatal mushroom poisonings. From above, a young death cap can look plain and friendly. The cup and the bulb
           underneath are among the features that give it away.
         </p>
