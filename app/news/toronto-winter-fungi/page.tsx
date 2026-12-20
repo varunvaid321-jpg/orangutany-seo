@@ -5,7 +5,7 @@ import { PHOTOS, type Photo } from "./photos";
 
 const TITLE = "Toronto’s Winter Mushrooms: What a December Ravine Walk Reveals";
 const DEK =
-  "Fresh mushrooms are rare in a Toronto winter, but the city’s logs and stumps are still busy with fungi. How to read them, how to check a turkey tail, and why the one mushroom that fruits in the cold has a deadly look-alike.";
+  "Fresh mushrooms are rare in a Toronto winter, but the city’s logs and stumps are still busy with fungi. How to read them, how to check a turkey tail, and why a mushroom that still fruits in the cold has a deadly look-alike.";
 const SLUG = "/news/toronto-winter-fungi";
 const URL = `https://guide.orangutany.com${SLUG}`;
 
@@ -237,6 +237,10 @@ export default function TorontoWinterFungiPage() {
             <Figure p={PHOTOS.pairLeft} caption={PHOTOS.pairLeft.caption} center={false} aspect="aspect-[4/3]" />
             <Figure p={PHOTOS.pairRight} caption={PHOTOS.pairRight.caption} center={false} aspect="aspect-[4/3]" />
           </div>
+          {/* Labelled pore detail, readable on a phone without zooming (Doof #119; Varun liked the close-up). */}
+          <div className="mx-auto mt-4 max-w-md">
+            <Figure p={PHOTOS.poreDetail} caption={PHOTOS.poreDetail.caption} aspect="aspect-[4/3]" />
+          </div>
         </section>
 
         {/* 9. Winter fruiter vs deadly look-alike */}
@@ -273,8 +277,10 @@ export default function TorontoWinterFungiPage() {
             <figure>
               <img src={PHOTOS.galerina.src} alt={PHOTOS.galerina.alt} className="aspect-[4/3] w-full rounded-xl bg-black/40 object-contain" loading="lazy" />
               <figcaption className="mt-2 text-xs text-muted-foreground">
-                <span role="img" aria-label="Deadly" title="Deadly" className="mb-1.5 inline-flex h-8 w-8 items-center justify-center rounded-full bg-red-600 text-xl leading-none text-white">
-                  ☠
+                {/* Monochrome glyph (text presentation) in white on dark red, so it reads on every phone (Doof #119). */}
+                <span className="mb-1.5 inline-flex items-center gap-1.5 rounded-full bg-red-800 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
+                  <span aria-hidden="true" className="text-sm leading-none">{"\u2620\uFE0E"}</span>
+                  Deadly
                 </span>
                 <br />
                 {PHOTOS.galerina.caption}
@@ -298,7 +304,7 @@ export default function TorontoWinterFungiPage() {
           <div className="mt-4 grid gap-x-6 gap-y-1.5 text-sm text-foreground/90 sm:grid-cols-2">
             <p><strong>Ontario:</strong> Ontario Poison Centre <a href="tel:18002689017" className={link}>1-800-268-9017</a>; other provinces: <a href="https://www.ontariopoisoncentre.ca/get-help/canadian-poison-centres/" {...ext} className={link}>list of Canadian poison centres</a></p>
             <p><strong>United States:</strong> Poison Help <a href="tel:18002221222" className={link}>1-800-222-1222</a></p>
-            <p><strong>United Kingdom:</strong> NHS <a href="tel:111" className={link}>111</a>; emergency <a href="tel:999" className={link}>999</a></p>
+            <p><strong>United Kingdom:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={link}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={link}>111</a></p>
             <p><strong>Ireland:</strong> Public Poisons Line <a href="tel:+35318092166" className={link}>01 809 2166</a> (8am to 10pm); emergency 999 or 112</p>
             <p><strong>Australia:</strong> Poisons Information <a href="tel:131126" className={link}>13 11 26</a>; emergency 000</p>
             <p><strong>New Zealand:</strong> National Poisons Centre <a href="tel:0800764766" className={link}>0800 764 766</a>; emergency 111</p>

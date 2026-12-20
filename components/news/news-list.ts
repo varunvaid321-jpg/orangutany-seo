@@ -15,7 +15,7 @@ export const newsItems: NewsItem[] = [
   {
     slug: "/news/toronto-winter-fungi",
     title: "Toronto’s Winter Mushrooms: What a December Ravine Walk Reveals",
-    dek: "Fresh mushrooms are rare in a Toronto winter, but the city’s logs and stumps are still busy with fungi. How to read them, how to check a turkey tail, and why the one mushroom that fruits in the cold has a deadly look-alike.",
+    dek: "Fresh mushrooms are rare in a Toronto winter, but the city’s logs and stumps are still busy with fungi. How to read them, how to check a turkey tail, and why a mushroom that still fruits in the cold has a deadly look-alike.",
     date: "2026-12-20",
     dateLabel: "December 20, 2026",
     image: "/news/toronto-winter-fungi/turkey-tail-hero-vaughan-log.jpg",

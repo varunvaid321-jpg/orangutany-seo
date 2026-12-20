@@ -24,6 +24,7 @@ export const PHOTOS: {
   hero: Photo;
   card: Photo;
   pairLeft: Photo;
+  poreDetail: Photo;
   pairRight: Photo;
   velvet: Photo;
   galerina: Photo;
@@ -51,6 +52,15 @@ export const PHOTOS: {
     src: `${DIR}/turkey-tail-pored-underside-london.jpg`,
     alt: "A turkey tail bracket turned to show its pale underside, covered in tiny pores, next to banded turkey tail caps on a log",
     caption: "Turkey tail from below: a pale surface of tiny pores, with the banded tops of its neighbours beside it. London, England, in February.",
+    author: "Piermario Maculan",
+    site: "iNaturalist",
+    sourcePage: "https://www.inaturalist.org/observations/106345235",
+    license: "CC0 1.0",
+  },
+  poreDetail: {
+    src: `${DIR}/turkey-tail-pores-closeup-london.jpg`,
+    alt: "Close-up of the turkey tail's underside: a creamy surface packed with tiny round pores",
+    caption: "Close-up of the same turkey tail's underside: the tiny pores that false turkey tail never has (cropped detail of the photo above).",
     author: "Piermario Maculan",
     site: "iNaturalist",
     sourcePage: "https://www.inaturalist.org/observations/106345235",
