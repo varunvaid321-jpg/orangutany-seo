@@ -36,6 +36,28 @@ function Photo({ src, alt, caption, credit, priority }: { src: string; alt: stri
   );
 }
 
+/** Emergency guidance first (Doof #243): 911 triggers, then poison help without waiting. Sources: Ontario Poison Centre first aid; poison.org. */
+function EmergencyBox({ compact = false }: { compact?: boolean }) {
+  const tel = "text-primary underline-offset-2 hover:underline whitespace-nowrap font-semibold";
+  return (
+    <section className={`rounded-xl border border-red-800/50 bg-red-950/30 ${compact ? "p-4" : "p-5"} text-[15px] leading-relaxed text-foreground/90`}>
+      <p className="font-semibold text-red-300">If someone may have eaten a wild mushroom</p>
+      <p className="mt-2">
+        <strong>Call <a href="tel:911" className={tel}>911</a> now</strong> if they have collapsed, have trouble breathing, have had a
+        seizure or cannot be woken.
+      </p>
+      <p className="mt-2">
+        Otherwise <strong>call a poison centre right away</strong>, even if they feel fine. Do not wait for symptoms, and do not
+        stop to find the mushroom or take photos first: follow the poison centre&apos;s directions.
+      </p>
+      <p className="mt-2">
+        Ontario Poison Centre <a href="tel:18002689017" className={tel}>1-800-268-9017</a> · US Poison Help{" "}
+        <a href="tel:18002221222" className={tel}>1-800-222-1222</a>
+      </p>
+    </section>
+  );
+}
+
 export default function MushroomCupVolvaPage() {
   return (
     <article className="mx-auto max-w-3xl px-5 py-10 sm:px-6">
@@ -45,13 +67,15 @@ export default function MushroomCupVolvaPage() {
           What Is the Cup at the Base of a Mushroom?
         </h1>
         <p className="mt-3 text-lg leading-relaxed text-foreground/85">
-          It is the one feature that most often separates a deadly mushroom from a harmless one, and it usually sits
-          below the leaves, where nobody looks.
+          The cup, or <strong>volva</strong>, is the sac-like base some mushrooms grow from, including deadly Amanitas.
+          It often hides below the leaves, and neither finding one nor failing to find one can tell you a mushroom is safe.
         </p>
         <p className="mt-3 text-xs text-muted-foreground">
           By <Link href="/authors/orangutany-team" className={link}>Orangutany Team</Link> · December 2026
         </p>
       </header>
+
+      <div className="mb-6"><EmergencyBox /></div>
 
       <figure className="my-8">
         <img src={`${DIR}/destroying-angels-cups-indiana.jpg`} alt="Two pure white destroying angel mushrooms standing in leaf litter, each stem rising from a white sac-like cup at soil level" className="mx-auto w-full rounded-xl bg-black/40" style={{ maxWidth: 460 }} loading="eager" fetchPriority="high" />
@@ -71,17 +95,6 @@ export default function MushroomCupVolvaPage() {
           It looks like something from the grocery store. What the photo cannot show is the part still in the soil, and
           that part may be the most important clue of all.
         </p>
-
-        <section className="rounded-xl border border-red-800/40 bg-red-950/25 p-5">
-          <p className="font-semibold text-red-300">If someone has already eaten a wild mushroom</p>
-          <p className="mt-2 text-[15px] text-foreground/90">
-            Call a poison centre now, even if they feel fine. In Ontario: Ontario Poison Centre{" "}
-            <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>. In the US: Poison Help{" "}
-            <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a>. Call{" "}
-            <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they stop breathing, collapse or have a seizure.
-            Symptoms from the deadliest mushrooms often start many hours later.
-          </p>
-        </section>
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground">The cup, in one sentence</h2>
         <p>
@@ -166,12 +179,7 @@ export default function MushroomCupVolvaPage() {
         />
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground">The photos that help you learn</h2>
-        <p className="rounded-lg border border-red-800/40 bg-red-950/25 p-4 text-[15px]">
-          <strong className="text-red-300">If anyone may have eaten it, stop here.</strong> Do not go looking for the mushroom
-          or take photos first: call the poison centre now (<a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a> in
-          Ontario, <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a> in the US) and follow their
-          directions on whether to keep the mushroom or send photos.
-        </p>
+        <EmergencyBox compact />
         <p>For learning and identification only, when nobody has eaten anything, these photos make the difference:</p>
         <ol className="list-decimal space-y-2 pl-6">
           <li><strong>The whole mushroom where it grows</strong>, before anyone touches it.</li>
@@ -190,7 +198,7 @@ export default function MushroomCupVolvaPage() {
             Add a photo of the base along with the cap and gills: it gives the identification far more to go on. Orangutany
             helps you learn and compare. It cannot tell you a wild mushroom is safe to eat.
           </p>
-          <a href="https://orangutany.com" className="mt-3 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Try a photo</a>
+          <a href="https://orangutany.com" className="mt-3 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-background">Try a photo</a>
         </section>
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
