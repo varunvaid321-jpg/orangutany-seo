@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function NewsIndexPage() {
   return (
-    <main className="mx-auto max-w-4xl px-6 py-10">
+    <div className="mx-auto max-w-4xl px-6 py-10">
       <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl md:text-4xl">
         Mushroom News
       </h1>
@@ -33,6 +33,6 @@ export default function NewsIndexPage() {
           </li>
         ))}
       </ul>
-    </main>
+    </div>
   );
 }
