@@ -34,12 +34,12 @@ const species: SpeciesRecord = {
       name: "Galerina marginata (Deadly Galerina)",
       slug: "galerina-marginata",
       distinction:
-        "A critically dangerous look-alike that also grows on wood and has a similar tawny-brown cap. Key differences: Galerina has a ring on the stem (Flammulina does not), Galerina has a brown spore print (Flammulina is white), and Galerina lacks the distinctive dark velvety stem base. Galerina contains amatoxins and is potentially lethal. Always check for the velvety stem and take a spore print.",
+        "A deadly look-alike that also grows on wood, often in clusters, with a similar tawny-brown cap. Galerina often has a ring on the stem, but the ring can be faint or disappear, so a missing ring cannot rule Galerina out. Galerina usually gives a rusty-brown spore print and Flammulina a white one, yet no stem feature or spore print can show a mushroom is safe to eat. Galerina contains amatoxins and can kill.",
     },
     {
       name: "Xeromphalina campanella",
       distinction:
-        "A small orange-brown mushroom that grows in dense clusters on conifer wood. Smaller than Flammulina (cap under 2 cm), with decurrent gills and a thin, wiry, dark stem. Grows on conifers rather than hardwoods. Not toxic but too small and tough to be worth eating.",
+        "A small orange-brown mushroom that grows in dense clusters on conifer wood. Smaller than Flammulina (cap under 2 cm), with decurrent gills and a thin, wiry, dark stem. Grows on conifers rather than hardwoods.",
       externalUrl: "https://en.wikipedia.org/wiki/Xeromphalina_campanella",
       externalSource: "Wikipedia",
     },
