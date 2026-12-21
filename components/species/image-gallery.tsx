@@ -3,7 +3,8 @@
 import { useState } from "react";
 import type { SpeciesImage } from "@/lib/types";
 
-export function ImageGallery({ images, slug }: { images: SpeciesImage[]; slug: string }) {
+export function ImageGallery({ images: all, slug }: { images: SpeciesImage[]; slug: string }) {
+  const images = all.filter((i) => !i.hideInGallery); // kept for articles that cite them, not shown in the gallery
   const [selected, setSelected] = useState(0);
 
   if (images.length === 0) {

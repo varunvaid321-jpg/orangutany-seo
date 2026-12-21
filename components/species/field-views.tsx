@@ -34,6 +34,11 @@ export function FieldViews({ images, slug }: { images: SpeciesImage[]; slug: str
             <figcaption className="space-y-1 p-3">
               <p className="text-sm font-semibold text-foreground">{LABEL[v]}</p>
               {img!.note && <p className="text-sm leading-relaxed text-foreground/80">{img!.note}</p>}
+              {img!.compare && (
+                <p className="text-sm">
+                  <a href={img!.compare.href} className="text-primary underline hover:no-underline">{img!.compare.label}</a>
+                </p>
+              )}
               <p className="text-xs text-muted-foreground">
                 Photo: {img!.author} &middot;{" "}
                 {img!.licenseUrl ? (
