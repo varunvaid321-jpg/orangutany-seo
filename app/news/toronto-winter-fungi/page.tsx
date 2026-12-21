@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { AdSlot } from "@/components/news/ad-slot";
 import { NewsImg } from "@/components/news/news-img";
-import { PHOTOS, type Photo } from "./photos";
+import { PHOTOS, LICENSE_URL, type Photo } from "./photos";
 
 const TITLE = "Toronto’s Winter Mushrooms: What a December Ravine Walk Reveals";
 const DEK =
@@ -58,6 +58,7 @@ const ROUGE_WINTER = "https://parks.canada.ca/pn-np/on/rouge/activ/hiver-winter"
 const ROUGE_LNT = "https://parks.canada.ca/pn-np/on/rouge/securite-safety/trace";
 const MX_FLAMMULINA = "https://www.mushroomexpert.com/flammulina_velutipes.html";
 const MX_GALERINA = "https://www.mushroomexpert.com/galerina_marginata.html";
+const WANG_2018 = "https://doi.org/10.1007/s11557-018-1409-2";
 
 function Credit({ p }: { p: Photo }) {
   return (
@@ -67,7 +68,7 @@ function Credit({ p }: { p: Photo }) {
       <a href={p.sourcePage} {...ext} className="text-primary hover:underline">
         {p.site}
       </a>{" "}
-      ({p.license})
+      (<a href={LICENSE_URL[p.license]} {...ext} className="text-primary hover:underline">{p.license}</a>)
     </>
   );
 }
@@ -111,7 +112,7 @@ export default function TorontoWinterFungiPage() {
               Puja Vaid
             </Link>
             <span className="text-muted-foreground">
-              {" "}· <time dateTime="2026-12-20">December 20, 2026</time> · Sources checked December 19, 2026
+              {" "}· <time dateTime="2026-12-20">December 20, 2026</time> · Sources checked December 19, 2026; emergency guidance rechecked December 20, 2026
             </span>
           </p>
         </header>
@@ -147,7 +148,7 @@ export default function TorontoWinterFungiPage() {
             <li>Turkey tail has tiny pores underneath, 3 to 5 per millimetre. Its look-alike, false turkey tail, is smooth underneath (Ontario Parks).</li>
             <li>Velvet foot can appear after the first snow or in a winter thaw. Deadly <em>Galerina marginata</em> also grows in clusters on rotting wood.</li>
             <li>In Rouge National Urban Park, trails are not maintained in winter. Stay on designated trails and leave mushrooms undisturbed (Parks Canada).</li>
-            <li>If anyone eats a wild mushroom, call the Ontario Poison Centre at 1-800-268-9017 right away. Don&apos;t wait for symptoms.</li>
+            <li>If anyone may have eaten a wild mushroom: call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they stop breathing, collapse or have a seizure. Otherwise call the Ontario Poison Centre at <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a> right away. Don&apos;t wait for symptoms.</li>
           </ul>
         </aside>
 
@@ -210,8 +211,8 @@ export default function TorontoWinterFungiPage() {
             In Toronto and Ontario
           </h2>
           <ul className="mt-3 space-y-1.5 text-sm text-foreground/85 sm:text-base">
-            <li><strong>Ontario Poison Centre:</strong> <a href="tel:18002689017" className={link}>1-800-268-9017</a>, 24 hours a day.</li>
-            <li><strong>Emergency:</strong> call <a href="tel:911" className={link}>911</a> if someone is very unwell.</li>
+            <li><strong>Emergency:</strong> call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> right away if someone stops breathing, collapses or has a seizure.</li>
+            <li><strong>Ontario Poison Centre:</strong> <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, 24 hours a day. Call right away if anyone may have eaten a wild mushroom, even without symptoms.</li>
             <li><strong>Rouge National Urban Park:</strong> trails are <a href={ROUGE_WINTER} {...ext} className={link}>not maintained in winter</a>, so check weather conditions and parking before you go. Parks Canada points cross-country skiers to Bob Hunter Memorial Park. Stay on designated trails and leave mushrooms undisturbed (<a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>).</li>
             <li><strong>City ravines:</strong> Toronto&apos;s Ravine and Natural Feature Protection Bylaw protects forests and valley slopes; keep to the path.</li>
             <li><strong>Ontario Parks:</strong> foraging for mushrooms is prohibited in provincial parks (<a href={ONTARIO_PARKS} {...ext} className={link}>Ontario Parks</a>).</li>
@@ -225,7 +226,7 @@ export default function TorontoWinterFungiPage() {
             <p>
               The stripes are what everyone notices, and they are the weakest clue. Ontario Parks lists turkey
               tail&apos;s colour zones as anything from white and cinnamon to green, blue and grey. It names a common
-              look-alike, false turkey tail (<em>Stereum ostrea</em>), and says the best way to tell them apart is the
+              look-alike, false turkey tail (<em>Stereum</em> spp.), and says the best way to tell them apart is the
               underside.
             </p>
             <p>
@@ -257,16 +258,19 @@ export default function TorontoWinterFungiPage() {
             </p>
             <p>
               <a href={MX_FLAMMULINA} {...ext} className={link}>MushroomExpert.com</a> adds that the velvet coating
-              darkens from the base upward, and that the long white enoki sold in grocery stores is a cultivated form
-              that &ldquo;looks nothing like the wild mushroom.&rdquo;
+              darkens from the base upward, and that the long white enoki sold in grocery stores
+              &ldquo;looks nothing like the wild mushroom.&rdquo; A 2018 study (<a href={WANG_2018} {...ext} className={link}>Wang
+              and colleagues</a>) found that cultivated East Asian enoki is a separate species, <em>Flammulina
+              filiformis</em>, rather than a cultivated form of the wild velvet foot.
             </p>
             <p>
               The trouble is the neighbour. <em>Galerina marginata</em>, which the City guide says is often called
               the Deadly Galerina, is a little brown mushroom that also grows in clusters on rotting wood. It contains
               the same potentially fatal toxins as the destroying angel. The guide lists it as very common in fall,
               and <a href={MX_GALERINA} {...ext} className={link}>MushroomExpert.com</a> says it is &ldquo;found
-              year-round.&rdquo; Its caps are tan to dark brown, usually under 5 cm, on slender stalks with a tiny,
-              fragile ring.
+              year-round.&rdquo; Its caps are tan to dark brown, usually under 5 cm, on slender stalks. It often has
+              a small, fragile ring, but MushroomExpert.com notes the ring can disappear, so a missing ring cannot
+              rule it out.
             </p>
             <p>
               On a grey winter log, a cluster of small brownish caps can be either one. Experts weigh several features
@@ -298,18 +302,17 @@ export default function TorontoWinterFungiPage() {
             If someone may have eaten a wild mushroom: the first hour
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/90 sm:text-base">
-            <li>Call your poison centre now. Do not wait for symptoms: with these liver-damaging toxins, the City of Toronto guide says, they typically start more than 8 hours after eating, and can ease before liver and kidney failure set in days later.</li>
-            <li>Keep any leftover mushroom, cooked or raw, to show the doctors.</li>
-            <li>Note what was eaten, how much and when.</li>
-            <li>If the person is very unwell, call your emergency number.</li>
+            <li>Call your emergency number (<a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> in Canada and the US) right away if the person stops breathing, collapses or has a seizure.</li>
+            <li>Otherwise call your poison centre now, and follow its directions. Do not wait for symptoms: with these liver-damaging toxins, the City of Toronto guide says, they typically start more than 8 hours after eating, and can ease before liver and kidney failure set in days later.</li>
+            <li>Only after calling: keep any leftover mushroom, cooked or raw, to show the doctors, and note what was eaten, how much and when.</li>
           </ol>
           <div className="mt-4 grid gap-x-6 gap-y-1.5 text-sm text-foreground/90 sm:grid-cols-2">
-            <p><strong>Ontario:</strong> Ontario Poison Centre <a href="tel:18002689017" className={link}>1-800-268-9017</a>; other provinces: <a href="https://www.ontariopoisoncentre.ca/get-help/canadian-poison-centres/" {...ext} className={link}>list of Canadian poison centres</a></p>
-            <p><strong>United States:</strong> Poison Help <a href="tel:18002221222" className={link}>1-800-222-1222</a></p>
-            <p><strong>England:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={link}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={link}>111</a>. Elsewhere in the UK, follow local NHS advice; in an emergency call 999.</p>
-            <p><strong>Ireland:</strong> Public Poisons Line <a href="tel:+35318092166" className={link}>01 809 2166</a> (8am to 10pm); emergency 999 or 112</p>
-            <p><strong>Australia:</strong> Poisons Information <a href="tel:131126" className={link}>13 11 26</a>; emergency 000</p>
-            <p><strong>New Zealand:</strong> National Poisons Centre <a href="tel:0800764766" className={link}>0800 764 766</a>; emergency 111</p>
+            <p><strong>Ontario:</strong> Ontario Poison Centre <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>; other provinces: <a href="https://www.ontariopoisoncentre.ca/get-help/canadian-poison-centres/" {...ext} className={link}>list of Canadian poison centres</a></p>
+            <p><strong>United States:</strong> Poison Help <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a></p>
+            <p><strong>England:</strong> if you think someone has swallowed a poisonous mushroom, call <a href="tel:999" className={`${link} whitespace-nowrap`}>999</a> or go to A&amp;E now; if you are not sure, NHS <a href="tel:111" className={`${link} whitespace-nowrap`}>111</a>. Elsewhere in the UK, follow local NHS advice; in an emergency call <a href="tel:999" className={`${link} whitespace-nowrap`}>999</a>.</p>
+            <p><strong>Ireland:</strong> Public Poisons Line <a href="tel:+35318092166" className={`${link} whitespace-nowrap`}>01 809 2166</a> (8am to 10pm); emergency <a href="tel:999" className={`${link} whitespace-nowrap`}>999</a> or <a href="tel:112" className={`${link} whitespace-nowrap`}>112</a></p>
+            <p><strong>Australia:</strong> Poisons Information <a href="tel:131126" className={`${link} whitespace-nowrap`}>13 11 26</a>; emergency <a href="tel:000" className={`${link} whitespace-nowrap`}>000</a></p>
+            <p><strong>New Zealand:</strong> National Poisons Centre <a href="tel:0800764766" className={`${link} whitespace-nowrap`}>0800 764 766</a>; emergency <a href="tel:111" className={`${link} whitespace-nowrap`}>111</a></p>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
             Numbers as listed by each agency: ontariopoisoncentre.ca (checked December 19, 2026), poisoncenters.org,
@@ -399,6 +402,7 @@ export default function TorontoWinterFungiPage() {
             <li>Parks Canada, Rouge National Urban Park: <a href={ROUGE_WINTER} {...ext} className={link}>winter activities</a> and <a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>.</li>
             <li>MushroomExpert.com: <a href={MX_FLAMMULINA} {...ext} className={link}><em>Flammulina velutipes</em></a> and <a href={MX_GALERINA} {...ext} className={link}><em>Galerina marginata</em></a>.</li>
             <li>Ontario Poison Centre, <a href="https://www.ontariopoisoncentre.ca/" {...ext} className={link}>ontariopoisoncentre.ca</a>; poisoncenters.org; nhs.uk; poisons.ie; austin.org.au; poisons.co.nz.</li>
+            <li>Wang, P.-M., Liu, X.-B. et al. (2018). <a href={WANG_2018} {...ext} className={link}>Phylogeny and species delimitation of Flammulina: taxonomic status of winter mushroom in East Asia</a>. Mycological Progress 17: 1013–1030.</li>
           </ol>
           <p className="mt-3 text-xs text-muted-foreground">All sources checked December 19, 2026.</p>
         </section>
@@ -408,11 +412,13 @@ export default function TorontoWinterFungiPage() {
           <h2 className={h2}>Related</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             {PHOTOS.related.map((r) => (
-              <Link key={r.href} href={r.href} className="group rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
-                <NewsImg src={r.src} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" />
-                <p className="mt-2 text-sm font-medium text-foreground group-hover:text-primary">{r.title}</p>
-                <p className="mt-1 text-[11px] text-muted-foreground">Photo: {r.author} / {r.site} ({r.license})</p>
-              </Link>
+              <div key={r.href} className="rounded-xl border border-border/40 bg-card/40 p-3 transition hover:border-primary/40">
+                <Link href={r.href} className="group block">
+                  <NewsImg src={r.src} alt={r.alt} className="aspect-[4/3] w-full rounded-lg bg-black/40 object-contain" />
+                  <p className="mt-2 text-sm font-medium text-foreground group-hover:text-primary">{r.title}</p>
+                </Link>
+                <p className="mt-1 text-[11px] text-muted-foreground">Photo: {r.author} / <a href={r.sourcePage} {...ext} className="text-primary hover:underline">{r.site}</a> (<a href={LICENSE_URL[r.license]} {...ext} className="text-primary hover:underline">{r.license}</a>)</p>
+              </div>
             ))}
           </div>
         </section>
