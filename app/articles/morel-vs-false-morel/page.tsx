@@ -125,8 +125,7 @@ export default function MorelVsFalseMorelPage() {
               className="text-primary hover:underline"
             >
               Orangutany Team
-            </Link>{" "}
-            &middot; Veterinary Technician, Portland, OR
+            </Link>
           </p>
         </header>
 
@@ -139,11 +138,19 @@ export default function MorelVsFalseMorelPage() {
               </p>
               <p className="mt-2 text-sm leading-relaxed text-foreground/85">
                 Every feature below has exceptions. Illness has been reported after eating false morels, Verpa and
-                true morels. If someone may have eaten one,{" "}
-                <a href="#suspected-poisoning" className="text-primary underline hover:text-primary/80">
-                  contact a poison centre right away
+                true morels.
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-foreground/85">
+                <strong>If someone may have eaten one, contact a poison centre now. Don&apos;t wait for symptoms.</strong>{" "}
+                In Ontario, call the Ontario Poison Centre at{" "}
+                <a href="tel:18002689017" className="whitespace-nowrap text-primary underline hover:text-primary/80">1-800-268-9017</a>{" "}
+                (<a href="https://www.ontariopoisoncentre.ca/for-families/first-aid/" className="text-primary underline hover:text-primary/80" target="_blank" rel="noopener noreferrer">first-aid guidance</a>).
+                Elsewhere, call your local poison centre or emergency number.
+              </p>
+              <p className="mt-2 text-xs text-muted-foreground">
+                <a href="#suspected-poisoning" className="inline-flex min-h-11 items-center text-primary underline hover:text-primary/80">
+                  Jump to the full steps below
                 </a>
-                . Don&apos;t wait for symptoms.
               </p>
             </div>
           </section>
@@ -239,7 +246,7 @@ export default function MorelVsFalseMorelPage() {
           {/* Gyromitra esculenta */}
           <section>
             <h2 className={H2}>
-              <em>Gyromitra esculenta</em>: The Most Dangerous False Morel
+              <em>Gyromitra esculenta</em>: A Toxic False Morel
             </h2>
             <p className={P}>
               The species name &ldquo;esculenta&rdquo; means &ldquo;edible&rdquo;, and that name is misleading.{" "}
