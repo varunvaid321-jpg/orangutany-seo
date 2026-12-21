@@ -141,6 +141,14 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <span className="italic">{a.scientificName}</span> compared with{" "}
         <span className="italic">{b.scientificName}</span> — how to tell them apart in the field.
       </p>
+      {COMPARISON_UNDERSIDES[pair.slug] && (
+        <a
+          href="#photo-pair"
+          className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-2 text-sm font-semibold text-primary hover:bg-primary/20"
+        >
+          See the difference in photos <span aria-hidden="true">↓</span>
+        </a>
+      )}
 
       {dangerousMixup && (
         <div className="mt-4 rounded-xl border border-red-500/40 bg-red-500/10 p-4">
@@ -161,13 +169,11 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
       </div>
 
       {COMPARISON_UNDERSIDES[pair.slug] && (
-        <section className="mt-8">
+        <section id="photo-pair" className="mt-8 scroll-mt-20">
           <h2 className="mb-1 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-            Look underneath
+            {COMPARISON_UNDERSIDES[pair.slug].heading ?? "Look underneath"}
           </h2>
-          <p className="mb-3 text-sm text-muted-foreground">
-            The underside is the clearest difference. Both can fork, so look at shape and spacing, not forking.
-          </p>
+          <p className="mb-3 text-sm text-muted-foreground">{COMPARISON_UNDERSIDES[pair.slug].intro}</p>
           <div className="grid gap-4 sm:grid-cols-2">
             <UndersideFigure name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
             <UndersideFigure name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
