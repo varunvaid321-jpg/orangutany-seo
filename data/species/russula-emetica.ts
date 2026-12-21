@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Russula",
   },
   summary:
-    "The Sickener earns its blunt name honestly. This bright scarlet mushroom with snow-white gills will make you violently ill if eaten raw, delivering a miserable bout of vomiting and diarrhea. It is not going to kill you, but you will wish it had.",
+    "The Sickener earns its blunt name honestly. This bright scarlet mushroom with snow-white gills will make you violently ill if eaten, delivering a miserable bout of vomiting and diarrhea. It is not going to kill you, but you will wish it had.",
   description:
-    "Russula emetica is the mushroom kingdom's most straightforward warning label. Its common name, The Sickener, tells you exactly what happens if you eat it. The species name 'emetica' literally means 'causing vomiting.' There is no ambiguity here. This mushroom will wreck your stomach.\n\nThe Sickener is a classic Russula: a medium-sized mushroom with a bright cherry-red to scarlet cap, pure white gills, a white stem, and the characteristic brittle flesh that snaps cleanly when you break it (unlike the fibrous flesh of most other gilled mushrooms). It grows in damp coniferous forests across the Northern Hemisphere, particularly in mossy areas under pines and spruces. The cap is often slightly sticky when wet and peels easily from the margin.\n\nThe toxin responsible for the gastric assault is thought to be sesquiterpene compounds that irritate the stomach lining. Interestingly, cooking apparently destroys or reduces these compounds, and in some Eastern European traditions, The Sickener was eaten after prolonged boiling with multiple water changes. Modern mycologists universally advise against this. With hundreds of genuinely good edible Russula species available, there is no rational reason to gamble on the one whose name is literally 'The Sickener.'",
+    "Russula emetica is the mushroom kingdom's most straightforward warning label. Its common name, The Sickener, tells you exactly what happens if you eat it. The species name 'emetica' literally means 'causing vomiting.' There is no ambiguity here. This mushroom will wreck your stomach.\n\nThe Sickener is a classic Russula: a medium-sized mushroom with a bright cherry-red to scarlet cap, pure white gills, a white stem, and the characteristic brittle flesh that snaps cleanly when you break it (unlike the fibrous flesh of most other gilled mushrooms). It grows in damp coniferous forests across the Northern Hemisphere, particularly in mossy areas under pines and spruces. The cap is often slightly sticky when wet and peels easily from the margin.\n\nThe toxin responsible for the gastric assault is thought to be sesquiterpene compounds that irritate the stomach lining. With hundreds of genuinely good edible Russula species available, there is no rational reason to gamble on the one whose name is literally 'The Sickener.'",
   identification: {
     cap: "4-10 cm across. Convex, becoming flat to slightly depressed in the center. Bright cherry-red to scarlet, occasionally fading to pinkish. Surface smooth, slightly sticky when wet. Skin peels easily from the margin inward, revealing white flesh beneath.",
     gills: "White, brittle, fairly widely spaced. Attached to the stem or slightly free. Snap cleanly when pressed, a classic Russula feature.",
@@ -53,7 +53,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   edibilityNote:
-    "Causes acute gastrointestinal distress when eaten raw or undercooked. Symptoms include severe nausea, projectile vomiting, abdominal cramps, and diarrhea, typically beginning 30 minutes to 2 hours after ingestion. Symptoms usually resolve within 24 hours. Not considered life-threatening in healthy adults, but dehydration can be dangerous for children, the elderly, or those with underlying conditions.",
+    "Causes acute gastrointestinal distress when eaten. Symptoms include severe nausea, projectile vomiting, abdominal cramps, and diarrhea, typically beginning 30 minutes to 2 hours after ingestion. Symptoms usually resolve within 24 hours. Not considered life-threatening in healthy adults, but dehydration can be dangerous for children, the elderly, or those with underlying conditions.",
   gbifKey: 2551213,
   stories: [
     {
@@ -77,7 +77,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Russula flesh is uniquely brittle because of spherical cells called sphaerocysts in the tissue. This gives all Russulas a texture that snaps cleanly like chalk, unlike the stringy, fibrous flesh of most other gilled mushrooms.",
-    "Despite its toxicity when raw, The Sickener plays an important ecological role, forming mycorrhizal partnerships with conifers that help trees absorb water and nutrients from poor, acidic soils.",
+    "Despite its toxicity, The Sickener plays an important ecological role, forming mycorrhizal partnerships with conifers that help trees absorb water and nutrients from poor, acidic soils.",
   ],
   images: [
     {
