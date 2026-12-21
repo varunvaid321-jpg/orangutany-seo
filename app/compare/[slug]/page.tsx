@@ -8,6 +8,7 @@ import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getCardImage } from "@/lib/card-image";
+import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
 import type { SpeciesRecord } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -67,6 +68,23 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
         </div>
       </div>
     </Link>
+  );
+}
+
+function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
+  return (
+    <figure className="overflow-hidden rounded-xl border border-border bg-card">
+      {/* Unmodified source photo, shown whole (object-contain) so no detail is cropped away */}
+      <img src={p.src} width={p.width} height={p.height} alt={p.alt} loading="lazy" className="aspect-[4/3] w-full bg-black/40 object-contain" />
+      <figcaption className="p-4">
+        <p className="text-base font-semibold text-foreground">{name}: {p.caption}</p>
+        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+          Photo: {p.author},{" "}
+          <a href={p.source} className="underline hover:text-primary" rel="noopener">Wikimedia Commons</a>,{" "}
+          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. Not modified.
+        </p>
+      </figcaption>
+    </figure>
   );
 }
 
@@ -141,6 +159,21 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <SpeciesCard s={a} />
         <SpeciesCard s={b} />
       </div>
+
+      {COMPARISON_UNDERSIDES[pair.slug] && (
+        <section className="mt-8">
+          <h2 className="mb-1 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
+            Look underneath
+          </h2>
+          <p className="mb-3 text-sm text-muted-foreground">
+            The underside is the clearest difference. Both can fork, so look at shape and spacing, not forking.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <UndersideFigure name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
+            <UndersideFigure name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
+          </div>
+        </section>
+      )}
 
       {(pair.aboutB || pair.aboutA) && (
         <section className="mt-8">
