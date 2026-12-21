@@ -81,7 +81,7 @@ function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           Photo: {p.author},{" "}
           <a href={p.source} className="underline hover:text-primary" rel="noopener">Wikimedia Commons</a>,{" "}
-          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. Not modified.
+          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.resized ? "Resized, otherwise not modified." : "Not modified."}
         </p>
       </figcaption>
     </figure>

@@ -11,6 +11,8 @@ export interface UndersidePhoto {
   source: string;
   license: string;
   licenseUrl: string;
+  /** Served at a smaller size than the original (Wikimedia rescale); the credit line says so. */
+  resized?: boolean;
 }
 
 export interface UndersidePair {
@@ -73,6 +75,35 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_collection.jpg",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+  },
+  // Batch: Funeral Bell (Doof DOOF-COMPARE-IMAGES-211). Stems compared directly.
+  "flammulina-velutipes-vs-galerina-marginata": {
+    heading: "Look at the stem",
+    intro: "Check the stem just under the cap and down to the base. A ring can wear away, so a missing ring proves nothing on its own.",
+    a: {
+      src: "/compare/undersides/flammulina-velutipes-stems.jpg",
+      width: 1920,
+      height: 1397,
+      alt: "Velvet Shank cluster on wood: orange caps, pale gills and dark, velvety stems with no ring",
+      caption: "Dark, velvety stem with no ring",
+      author: "Lukas from London",
+      source: "https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_(31018025743).jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      resized: true,
+    },
+    b: {
+      src: "/compare/undersides/galerina-marginata-ring.jpg",
+      width: 1920,
+      height: 1920,
+      alt: "Funeral Bell held upside down: pale brown gills and a thin ring on the stem dusted with rust-brown spores",
+      caption: "A thin ring on the stem, dusted rust-brown",
+      author: "Ryan Hodnett",
+      source: "https://commons.wikimedia.org/wiki/File:Funeral_Bell_(Galerina_marginata)_-_Gatineau_Park_04.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      resized: true,
     },
   },
 };
