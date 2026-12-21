@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Orange Grisette (Amanita crocea)",
       image: "lookalike-crocea.jpg",
       distinction:
-        "Very similar to A. fulva but brighter orange, with a more vivid orange stem coloring and often a more robust build. Also edible when cooked. Some mycologists consider it a color variant rather than a fully distinct species. Same ringless stem and striate cap margin — the grisette features are the same.",
+        "Very similar to A. fulva but brighter orange, with a more vivid orange stem coloring and often a more robust build. Also edible when cooked. Some mycologists consider it a color variant rather than a fully distinct species. Usually the same ringless stem and striate cap margin — the grisette features are the same.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Amanita_crocea",
       externalSource: "Wikipedia",
@@ -67,7 +67,7 @@ const species: SpeciesRecord = {
   stories: [
     {
       title: "The Scandinavian Grisette Tradition",
-      text: "In Sweden and Finland, grisettes (including A. fulva) have been collected and eaten for generations. Swedish foraging guides call it 'brun kamskivling' and it appears in traditional mushroom collections alongside chanterelles and hedgehog mushrooms. The comfort level with eating an Amanita reflects centuries of accumulated folk knowledge about the ringless-stem distinction.",
+      text: "In Sweden and Finland, grisettes (including A. fulva) have been collected and eaten for generations. Swedish foraging guides call it 'brun kamskivling' and it appears in traditional mushroom collections alongside chanterelles and hedgehog mushrooms. Experienced local foragers learn the whole mushroom (cap, striate margin, volva and habitat) and still treat every Amanita with caution.",
       location: "Sweden and Finland",
       source: "Scandinavian foraging traditions",
     },
@@ -119,7 +119,6 @@ const species: SpeciesRecord = {
     "The name 'grisette' comes from the French word for gray — originally applied to Amanita vaginata (the gray species). Amanita fulva got lumped in as 'tawny grisette' even though it's decidedly orange-brown, not gray.",
     "Young Amanita fulva emerges from a white egg-like universal veil. At this stage it is virtually impossible to distinguish from a young Death Cap, which is why experienced foragers never collect Amanitas at the button stage.",
     "The striate (lined) cap margin is a grisette hallmark. The lines correspond to the positions of the gills underneath and are caused by the thin cap flesh — in grisettes, the cap is so thin at the margin that the gill pattern shows through.",
-    "In Finland, Amanita fulva is listed as an approved edible mushroom by the Finnish Food Authority, appearing in official foraging guides alongside chanterelles and porcini — a level of institutional trust unusual for any Amanita species.",
   ],
   images: [
     {
