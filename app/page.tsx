@@ -39,6 +39,12 @@ export default function Home() {
             Browse {allSpecies.length} Species
           </Link>
         </div>
+        <p className="mt-4 text-sm text-muted-foreground">
+          Two mushrooms look alike?{" "}
+          <Link href="/compare" className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4 hover:text-primary/80">
+            Compare mushrooms
+          </Link>
+        </p>
       </div>
 
       {/* Hub Links */}

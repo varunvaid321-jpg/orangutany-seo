@@ -101,6 +101,12 @@ export default function ArticlesPage() {
       <p className="mt-2 text-base text-muted-foreground">
         {articles.length} articles on safety, foraging, science, and real-world cases.
       </p>
+      <p className="mt-2 text-sm text-muted-foreground">
+        Telling two species apart?{" "}
+        <Link href="/compare" className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4 hover:text-primary/80">
+          Compare mushrooms
+        </Link>
+      </p>
 
       {categories.map((cat) => (
           <section key={cat.label} className="mt-10">
