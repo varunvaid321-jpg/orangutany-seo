@@ -21,6 +21,7 @@ const categories: { label: string; slugs: string[] }[] = [
       "/articles/dog-ate-mushroom",
       "/articles/mushrooms-in-your-yard",
       "/articles/morel-vs-false-morel",
+      "/articles/mushrooms-inside-house",
       "/articles/ate-lawn-mushroom",
       "/articles/frost-fresh-or-old",
       "/articles/spore-print-limits",
