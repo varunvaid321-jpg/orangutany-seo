@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "amanita-phalloides",
       image: "lookalike-phalloides.jpg",
       distinction:
-        "THE critical look-alike. The Death Cap usually has a ring on its stem and grisettes do not, but a ring can wear away, so its absence proves nothing. Death Cap also tends to have a greenish-yellow to olive cap (though it can be pale or white), non-striate cap margin, and a more bulbous base. Contains amatoxins and causes most fatal mushroom poisonings. If in doubt, DO NOT EAT.",
+        "THE critical look-alike. The Death Cap usually has a ring on its stem and grisettes do not, but a ring can wear away, so its absence proves nothing. Death Cap also tends to have a greenish-yellow to olive cap (though it can be pale or white), non-striate cap margin, and a more bulbous base. Contains deadly amatoxins. If in doubt, DO NOT EAT.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Amanita_phalloides",
       externalSource: "Wikipedia",
