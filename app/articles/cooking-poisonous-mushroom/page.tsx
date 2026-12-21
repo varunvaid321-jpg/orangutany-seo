@@ -114,15 +114,18 @@ export default function CookingPoisonousMushroomPage() {
           fine after a cooked meal does not mean the mushroom was safe.
         </p>
         <p>
-          The real question is never how a mushroom was prepared. It is whether it was correctly identified. US Poison
-          Control puts it simply: it is never safe to eat a wild mushroom unless a mushroom identification expert
+          US Poison Control puts it simply: it is never safe to eat a wild mushroom unless a mushroom identification expert
           says so. Look-alikes can fool people, and knowledge from one region does not carry over to another.
         </p>
 
         <h2 className={h2}>If someone already ate a cooked wild mushroom</h2>
         <p>
-          Call a poison centre right away, even if they feel well. The Ontario Poison Centre says not to wait until
-          the person feels sick. Do not delay the call to look for the mushroom.
+          Call <a href="tel:911" className={tel}>911</a> first if they have collapsed, have trouble breathing, have had a
+          seizure or cannot be woken. Otherwise call a poison centre right away, even if they feel well: Ontario{" "}
+          <a href="tel:18002689017" className={tel}>1-800-268-9017</a>, US <a href="tel:18002221222" className={tel}>1-800-222-1222</a>.
+          The Ontario Poison Centre says not to wait until the person feels sick. Do not delay the call to look for the
+          mushroom. Poison Control&apos;s <a href="https://www.poison.org/first-aid-for-poisonings" {...ext} className={link}>first aid steps</a>{" "}
+          explain what to do while you get help.
         </p>
 
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
@@ -136,6 +139,7 @@ export default function CookingPoisonousMushroomPage() {
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
+          <li>Poison Control (National Capital Poison Center). <a href="https://www.poison.org/first-aid-for-poisonings" {...ext} className={link}>First aid: Act fast!</a>, checked December 20, 2026.</li>
           <li>Ontario Poison Centre. <a href="https://www.ontariopoisoncentre.ca/for-families/common-poisons/mushrooms/" {...ext} className={link}>Mushrooms</a>, checked December 20, 2026.</li>
           <li>Soloway, R. A. G. National Capital Poison Center. <a href="https://www.poison.org/articles/wild-mushroom-warning" {...ext} className={link}>Mushroom poisoning: Don&apos;t invite &quot;the death angel&quot; to dinner</a>, checked December 20, 2026.</li>
         </ul>
