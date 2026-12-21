@@ -51,7 +51,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 2 (Doof DOOF-COMPARE-IMAGES-211): both photos show whole collections with gills, stems and bases.
   "agaricus-campestris-vs-amanita-phalloides": {
     heading: "Look at the gills and the base",
-    intro: "Compare gill colour and the very bottom of the stem. Dig up the whole base: the cup can stay hidden in the soil.",
+    intro: "Look at the gills and the base in these photos. A cup can be hidden in soil, so not seeing one proves nothing.",
     a: {
       src: "/compare/undersides/agaricus-campestris-collection.jpg",
       width: 1024,
