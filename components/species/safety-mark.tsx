@@ -16,19 +16,19 @@ const MARK: Record<string, { icon: string; label: string; cls: string }> = {
  * stays visible. Comes only from our species records; a look-alike we have not
  * rated shows no label at all rather than a guess.
  */
-export function SafetyMark({ edibility, className = "" }: { edibility: Edibility; className?: string }) {
+export function SafetyMark({ edibility, label, className = "" }: { edibility: Edibility; label?: string; className?: string }) {
   const m = edibility ? MARK[edibility] : undefined;
   if (!m) return null;
   return (
     <p className={`m-0 flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold ${m.cls} ${className}`}>
       {m.icon && <span aria-hidden="true" className="text-sm leading-none">{m.icon}</span>}
-      {m.label}
+      {label ?? m.label}
     </p>
   );
 }
 
 /** A comparison photo (full frame) with its label underneath. */
-export function MarkedPhoto({ src, alt, edibility, className = "" }: { src?: string; alt: string; edibility: Edibility; className?: string }) {
+export function MarkedPhoto({ src, alt, edibility, label, className = "" }: { src?: string; alt: string; edibility: Edibility; label?: string; className?: string }) {
   return (
     <div className="overflow-hidden bg-[#1a1a1a]">
       <div className={`relative ${className}`}>
@@ -40,7 +40,7 @@ export function MarkedPhoto({ src, alt, edibility, className = "" }: { src?: str
           </div>
         )}
       </div>
-      <SafetyMark edibility={edibility} />
+      <SafetyMark edibility={label ? "edible-with-caution" : edibility} label={label} />
     </div>
   );
 }

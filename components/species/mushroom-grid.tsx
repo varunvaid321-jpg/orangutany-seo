@@ -142,6 +142,19 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
       (!season || seasonsOf(s).includes(season)),
   );
 
+  // An eating question must not be narrowed to Edible or Caution: switch the chip to All, visibly,
+  // so hazard and look-alike cards are not hidden (Doof #379).
+  useEffect(() => {
+    if (eatingQuestion && (filter === "edible" || filter === "edible-with-caution")) setFilter("all");
+  }, [eatingQuestion, filter]);
+  const eatingName = eatingQuestion
+    ? q
+        .replace(/\b(eat\w*|edib\w*|inedib\w*|uneat\w*|safe\w*|unsafe\w*|raw|cook\w*|consum\w*|tast\w*|delicious|food\w*|forag\w*|harvest\w*|pick(ing)?|meal\w*|dinner|recipe\w*|fry|fried|boil\w*|swallow\w*|ingest\w*|can|could|you|i|we|is|are|it|be|to|a|an|the|of|do|does|how|what|which|when|mushrooms?|fungus|fungi|wild|ok|okay)\b/g, " ")
+        .replace(/[^a-z\s-]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+    : "";
+  const eatingName3 = eatingName.length >= 3 ? eatingName : "";
   const filtered = q
     ? byTraits
         .map((s) => {
@@ -159,6 +172,9 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
           else if (s.habitat?.toLowerCase().includes(q)) score = 22;
           else if (s.summary.toLowerCase().includes(q)) score = 20;
           else if (s.description.toLowerCase().includes(q)) score = 10;
+          // Eating question about a named mushroom ("can you eat enoki"): still find it by name, with
+          // the warning and neutral badge above. Only names are matched, never eating text.
+          if (score === 0 && eatingName3 && (cn.includes(eatingName3) || sn.includes(eatingName3))) score = 15;
 
           if (intent) {
             if (intent.edibility && s.edibility === intent.edibility) score = Math.max(score, 90);
@@ -313,13 +329,13 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
                 )}
                 <div className="p-4">
                   <div className="mb-2">
-                    {eatingQuestion && (s.edibility === "edible" || s.edibility === "edible-with-caution") ? (
+                    {eatingQuestion && !s.lookalikeWarning && (s.edibility === "edible" || s.edibility === "edible-with-caution") ? (
                       // Eating question: no affirmative eating badge on any card (Doof #336). Hazard badges stay.
                       <span data-testid="eating-neutral-badge" className="inline-flex items-center rounded-full border border-red-700/50 bg-red-950/40 px-2.5 py-0.5 text-xs font-semibold text-red-200">
                         Never eat based on a search
                       </span>
                     ) : (
-                      <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+                      <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
                     )}
                   </div>
                   <h3 className="font-semibold text-foreground">{s.commonName}</h3>

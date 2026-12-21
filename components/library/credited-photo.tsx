@@ -11,7 +11,7 @@ export function CreditedPhoto({ slug, file, caption, mark = true }: { slug: stri
     <figure className="min-w-0">
       <div className="relative overflow-hidden rounded-xl border border-border/40">
         <img src={`/images/species/${s.slug}/${img.filename}`} alt={img.alt} className="aspect-[4/3] w-full object-contain bg-black/40" loading="lazy" />
-        {mark && <SafetyMark edibility={s.edibility} />}
+        {mark && <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />}
       </div>
       <figcaption className="mt-1.5 text-xs text-muted-foreground">
         {caption && <span className="block text-sm text-foreground/85">{caption}</span>}

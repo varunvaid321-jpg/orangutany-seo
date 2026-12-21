@@ -7,8 +7,8 @@ const styles: Record<string, { bg: string; text: string; label: string }> = {
   psychoactive: { bg: "bg-purple-900/50", text: "text-purple-300", label: "Psychoactive" },
 };
 
-export function EdibilityBadge({ edibility, psychoactive }: { edibility: string; psychoactive?: boolean }) {
-  const s = styles[edibility] ?? { bg: "bg-gray-800/50", text: "text-gray-300", label: "Edibility Unknown" };
+export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string }) {
+  const s = lookalikeWarning ? { bg: "bg-amber-500", text: "text-black", label: "Deadly look-alike" } : styles[edibility] ?? { bg: "bg-gray-800/50", text: "text-gray-300", label: "Edibility Unknown" };
   const p = psychoactive ? styles.psychoactive : null;
   return (
     <span className="inline-flex items-center gap-2">

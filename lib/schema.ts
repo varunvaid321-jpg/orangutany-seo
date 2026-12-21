@@ -150,6 +150,11 @@ export function speciesFaqSchema(species: SpeciesRecord) {
       name: `Is ${name} safe to eat?`,
       text: `No — ${name} (${species.scientificName}) is toxic. ${truncate(species.edibilityNote, 280)}`,
     });
+  } else if (species.lookalikeWarning) {
+    questions.push({
+      name: `Is it safe to eat a wild ${name}?`,
+      text: truncate(species.lookalikeWarning, 300),
+    });
   } else {
     questions.push({
       name: `Is ${name} edible?`,

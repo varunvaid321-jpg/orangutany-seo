@@ -204,7 +204,7 @@ export default function Home() {
             )}
             <div className="p-4">
               <div className="mb-2">
-                <EdibilityBadge edibility={s.edibility} />
+                <EdibilityBadge edibility={s.edibility} lookalikeWarning={s.lookalikeWarning} />
               </div>
               <h3 className="font-semibold text-foreground">{s.commonName}</h3>
               <p className="text-sm italic text-muted-foreground">{s.scientificName}</p>
