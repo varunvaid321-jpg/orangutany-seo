@@ -174,6 +174,11 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             {COMPARISON_UNDERSIDES[pair.slug].heading ?? "Look underneath"}
           </h2>
           <p className="mb-3 text-sm text-muted-foreground">{COMPARISON_UNDERSIDES[pair.slug].intro}</p>
+          {/* The in-page jump lands here, past the page's warning cards, so the section carries its own warning
+              (Doof DOOF-LATEST-HANDOFF-0703). */}
+          <p role="note" className="mb-3 rounded-lg border border-red-500/40 bg-red-500/10 px-3 py-2 text-sm font-semibold text-red-400">
+            Don&apos;t use photos to decide what to eat.
+          </p>
           <div className="grid gap-4 sm:grid-cols-2">
             <UndersideFigure name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
             <UndersideFigure name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
