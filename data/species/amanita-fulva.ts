@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Amanita",
   },
   summary:
-    "An edible Amanita that gives experienced foragers confidence and beginners nightmares. The Tawny Grisette is a graceful, tawny-orange mushroom with a distinctive striate cap margin and a prominent white sac at the base of its stem — but critically, NO ring. That missing ring is what separates the grisette group from their deadly cousins, the Death Cap and Destroying Angel.",
+    "An edible Amanita that gives experienced foragers confidence and beginners nightmares. The Tawny Grisette is a graceful, tawny-orange mushroom with a distinctive striate cap margin and a prominent white sac at the base of its stem — and usually no ring on the stem. A missing ring does not make an Amanita safe: the deadly Death Cap and Destroying Angel can lose theirs. Never eat a mushroom identified from photos.",
   description:
-    "The genus Amanita contains both the most prized and most lethal mushrooms on Earth, and Amanita fulva sits on the friendly side of that spectrum — but you'd better know exactly why before you eat one. The Tawny Grisette belongs to the ringless grisette group (section Vaginatae), a cluster of Amanita species that lack the partial veil (and therefore the ring or annulus) found on the deadly species. This single feature — no ring on the stem — is the most important field character separating edible grisettes from potentially fatal Amanitas.\n\nThe mushroom itself is elegant. A smooth, tawny-orange to fulvous-brown cap with a strongly lined (striate) margin sits atop a tall, slender stem that rises from a conspicuous white volval sac — the remains of the universal veil that once enclosed the entire mushroom. The stem is covered in a fine snakeskin-like pattern of tiny scales and has no ring whatsoever. The gills are white and free from the stem.\n\nAmanita fulva is common across Europe, found in mixed woodlands from Scandinavia to the Mediterranean. It forms mycorrhizal associations with birch, oak, beech, and various conifers. It appears from early summer through autumn, often in mossy, damp spots. In many European countries it is collected and eaten, especially in Scandinavia and Eastern Europe, but it must always be cooked — raw Amanitas of any species can cause gastrointestinal upset.\n\nThe critical safety point cannot be overstated: you must be 100% certain there is no ring on the stem, and you must see the volval sac at the base. A young Death Cap can superficially resemble a grisette, and that mistake can be fatal. Many field guides recommend that beginners simply avoid all Amanitas until they have significant experience.",
+    "The genus Amanita contains both the most prized and most lethal mushrooms on Earth, and Amanita fulva sits on the friendly side of that spectrum — but you'd better know exactly why before you eat one. The Tawny Grisette belongs to the ringless grisette group (section Vaginatae), a cluster of Amanita species that lack the partial veil (and therefore the ring or annulus) found on the deadly species. Grisettes usually have no ring, but that is a description, not a safety test: a Death Cap's ring is fragile and can tear away, fall off or wash off in rain, leaving a ringless deadly mushroom.\n\nThe mushroom itself is elegant. A smooth, tawny-orange to fulvous-brown cap with a strongly lined (striate) margin sits atop a tall, slender stem that rises from a conspicuous white volval sac — the remains of the universal veil that once enclosed the entire mushroom. The stem is covered in a fine snakeskin-like pattern of tiny scales and has no ring whatsoever. The gills are white and free from the stem.\n\nAmanita fulva is common across Europe, found in mixed woodlands from Scandinavia to the Mediterranean. It forms mycorrhizal associations with birch, oak, beech, and various conifers. It appears from early summer through autumn, often in mossy, damp spots. In many European countries it is collected and eaten, especially in Scandinavia and Eastern Europe, but it must always be cooked — raw Amanitas of any species can cause gastrointestinal upset.\n\nThe critical safety point cannot be overstated: no single feature, including a missing ring, rules out a Death Cap. A Death Cap can look like a grisette, and that mistake can be fatal. Never eat a mushroom identified from photos. Many field guides recommend that beginners simply avoid all Amanitas until they have significant experience.",
   identification: {
     cap: "4–10 cm across. Initially egg-shaped within the universal veil, expanding to convex then flat. Smooth, slightly sticky when wet. Color is a warm tawny-orange to fulvous-brown, sometimes with a darker center. The margin is distinctly striate (lined) for 1–2 cm — this is a key grisette feature. Usually no remnants of the universal veil on the cap surface.",
     gills:
@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Edible when thoroughly cooked — NEVER eat raw. Must be positively distinguished from the deadly Amanita phalloides (Death Cap), which has a ring on the stem. The grisette's lack of a ring is the critical safety feature. Only experienced foragers should collect this species. In Scandinavia and Eastern Europe, it is a well-known edible, but many Western field guides discourage beginners from eating any Amanita species due to the genus's lethal members.",
+    "Edible when thoroughly cooked — NEVER eat raw. Can be mistaken for the deadly Amanita phalloides (Death Cap). A Death Cap usually has a ring, but it can be lost, so a missing ring is not a safety test. Never eat a mushroom identified from photos. Only experienced foragers should collect this species. In Scandinavia and Eastern Europe, it is a well-known edible, but many Western field guides discourage beginners from eating any Amanita species due to the genus's lethal members.",
   gbifKey: 7765582,
   stories: [
     {
@@ -72,10 +72,10 @@ const species: SpeciesRecord = {
       source: "Scandinavian foraging traditions",
     },
     {
-      title: "The No-Ring Rule",
-      text: "Mycologist David Arora popularized a simple mnemonic in 'Mushrooms Demystified': if an Amanita has no ring, it's a grisette and potentially edible; if it has a ring, stay away unless you're an expert. This oversimplification has its critics (not all ringed Amanitas are deadly), but as a safety rule for beginners, it has probably prevented poisonings.",
-      location: "California, USA",
-      source: "Mushrooms Demystified, David Arora",
+      title: "Why the No-Ring Shortcut Fails",
+      text: "A popular beginner shortcut says a ringless Amanita is a harmless grisette. It is unsafe: the ring on a Death Cap or Destroying Angel is a thin, fragile skirt that can tear, fall off or be washed away, so a deadly Amanita can be found with no ring at all. That is why the ring is described here as a feature, never as a test for eating.",
+      location: "Worldwide",
+      source: "Amanita identification guidance (ring loss in Amanita phalloides)",
     },
     {
       title: "Emerging from the Egg",
@@ -115,7 +115,7 @@ const species: SpeciesRecord = {
     "edible amanita species",
   ],
   funFacts: [
-    "The Tawny Grisette's most important feature is something it DOESN'T have: a ring on the stem. This absence is what separates the edible grisette group from the deadly ring-bearing Amanitas like the Death Cap.",
+    "The Tawny Grisette usually has no ring on its stem, but a Death Cap can lose its ring too, so a ringless stem proves nothing about safety.",
     "The name 'grisette' comes from the French word for gray — originally applied to Amanita vaginata (the gray species). Amanita fulva got lumped in as 'tawny grisette' even though it's decidedly orange-brown, not gray.",
     "Young Amanita fulva emerges from a white egg-like universal veil. At this stage it is virtually impossible to distinguish from a young Death Cap, which is why experienced foragers never collect Amanitas at the button stage.",
     "The striate (lined) cap margin is a grisette hallmark. The lines correspond to the positions of the gills underneath and are caused by the thin cap flesh — in grisettes, the cap is so thin at the margin that the gill pattern shows through.",
