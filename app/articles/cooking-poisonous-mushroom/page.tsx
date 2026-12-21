@@ -52,9 +52,9 @@ function Photo({
   );
 }
 
+const tel = "text-primary underline-offset-2 hover:underline whitespace-nowrap font-semibold";
 /** Emergency guidance first (Doof #243): 911 triggers, then poison help without waiting. Sources: Ontario Poison Centre first aid; poison.org. */
 function EmergencyBox({ compact = false }: { compact?: boolean }) {
-  const tel = "text-primary underline-offset-2 hover:underline whitespace-nowrap font-semibold";
   return (
     <section className={`rounded-xl border border-red-800/50 bg-red-950/30 ${compact ? "p-4" : "p-5"} text-[15px] leading-relaxed text-foreground/90`}>
       <p className="font-semibold text-red-300">If someone may have eaten a wild mushroom</p>
