@@ -68,7 +68,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "A 2018 DNA study (Wang et al., Mycological Progress 17, doi:10.1007/s11557-018-1409-2) treats the cultivated East Asian enoki as a separate species, Flammulina filiformis (NCBI Taxonomy 2060913).",
-    "In 2020, the FDA issued a recall of enoki mushrooms from a South Korean producer after a Listeria monocytogenes outbreak linked to the product killed four people in the United States.",
+    "In 2020, the US FDA, with the CDC and state partners, investigated a Listeria monocytogenes outbreak linked to packaged enoki mushrooms from a producer in the Republic of Korea; four people died. The companies that distributed the product, Sun Hong Foods, Guan's Mushroom Co. and H&C Food, recalled it.",
   ],
   images: [
     {
