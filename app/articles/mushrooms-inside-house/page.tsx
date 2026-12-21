@@ -123,7 +123,14 @@ export default function MushroomsInsideHousePage() {
           <li><strong>Find and fix the water.</strong> EPA advises fixing the water problem, and drying water-damaged areas and items within 24 to 48 hours.</li>
           <li><strong>Get help for rot or hidden damage.</strong> A fungus growing out of wood, or out of a wall, can mean damage you cannot see. EPA suggests a professional when damage is from sewage or contaminated water, or when mould may be hidden.</li>
           <li><strong>Do not judge it from a photo.</strong> A picture cannot tell you how far damp or decay has spread, or whether there is mould. This page does not diagnose mould.</li>
-          <li><strong>Keep children and pets away.</strong> Remove the mushroom with gloves or a bag. If anyone eats one, call a poison centre right away: Ontario <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, US <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a>, or <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they collapse, have trouble breathing, have a seizure or cannot be woken.</li>
+          <li><strong>Keep children and pets away from it.</strong> Leave removal and any hidden damage to the professional assessment above.</li>
+          <li>
+            <strong>If anyone eats one:</strong> call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> first if they
+            collapse, have trouble breathing, have a seizure or cannot be woken. Otherwise call a poison centre right away, even if they
+            feel fine: Ontario <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, US{" "}
+            <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a>. In the US, Poison Control&apos;s{" "}
+            <a href="https://www.poison.org/first-aid-for-poisonings" {...ext} className={link}>first aid steps</a> explain what to do while you get help.
+          </li>
         </ul>
 
         <p>
@@ -134,6 +141,8 @@ export default function MushroomsInsideHousePage() {
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
+          <li>Poison Control (National Capital Poison Center). <a href="https://www.poison.org/first-aid-for-poisonings" {...ext} className={link}>First aid: Act fast!</a>, checked December 20, 2026.</li>
+          <li>Ontario Poison Centre. <a href="https://www.ontariopoisoncentre.ca/about-us/contact-us" {...ext} className={link}>Contact us</a>, checked December 20, 2026.</li>
           <li>US Environmental Protection Agency. <a href="https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home" {...ext} className={link}>A Brief Guide to Mold, Moisture, and Your Home</a>, checked December 20, 2026.</li>
           <li>Balasundaram, S. V. et al. (2018). <a href="https://www.nature.com/articles/s41396-017-0006-8" {...ext} className={link}>The fungus that came in from the cold: dry rot&apos;s pre-adapted ability to invade buildings</a>. The ISME Journal 12: 791–801.</li>
           <li>Gibson, I. <a href="https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=1&amp;sciname=Peziza+domiciliana" {...ext} className={link}>Peziza domiciliana</a>, E-Flora BC (Matchmaker: Mushrooms of the Pacific Northwest), University of British Columbia, checked December 20, 2026.</li>
