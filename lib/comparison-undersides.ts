@@ -13,8 +13,18 @@ export interface UndersidePhoto {
   licenseUrl: string;
 }
 
-export const COMPARISON_UNDERSIDES: Record<string, { a: UndersidePhoto; b: UndersidePhoto }> = {
+export interface UndersidePair {
+  /** Section heading; defaults to "Look underneath". */
+  heading?: string;
+  /** One line above the photos saying which features to compare. */
+  intro: string;
+  a: UndersidePhoto;
+  b: UndersidePhoto;
+}
+
+export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   "cantharellus-cibarius-vs-hygrophoropsis-aurantiaca": {
+    intro: "The underside is the clearest difference. Both can fork, so look at shape and spacing, not forking.",
     a: {
       src: "/compare/undersides/cantharellus-cibarius-underside.jpg",
       width: 554,
@@ -36,6 +46,33 @@ export const COMPARISON_UNDERSIDES: Record<string, { a: UndersidePhoto; b: Under
       source: "https://commons.wikimedia.org/wiki/File:Hygrophoropsis_aurantiaca_Lamellen_2009-10-23.jpg",
       license: "CC BY 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
+  },
+  // Batch 2 (Doof DOOF-COMPARE-IMAGES-211): both photos show whole collections with gills, stems and bases.
+  "agaricus-campestris-vs-amanita-phalloides": {
+    heading: "Look at the gills and the base",
+    intro: "Look at the gills and the base in these photos. A cup can be hidden in soil, so not seeing one proves nothing.",
+    a: {
+      src: "/compare/undersides/agaricus-campestris-collection.jpg",
+      width: 1024,
+      height: 683,
+      alt: "Field Mushroom collection in grass: white caps, pink gills, plain stems with no cup at the base",
+      caption: "Pink to brown gills, no cup at the base",
+      author: "Konrad Schultz",
+      source: "https://commons.wikimedia.org/wiki/File:Agaricus_campestris_collection_2.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+    b: {
+      src: "/compare/undersides/amanita-phalloides-collection.jpg",
+      width: 1754,
+      height: 1169,
+      alt: "Death Cap collection on leaf litter: greenish caps, white gills, a ring on the stem and a white sac-like cup at the base",
+      caption: "White gills, a ring and a cup at the base",
+      author: "Davide Puddu",
+      source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_collection.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
   },
 };
