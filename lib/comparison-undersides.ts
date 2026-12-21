@@ -106,4 +106,32 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       resized: true,
     },
   },
+  // Batch 3 (CMP-211): Horse Mushroom beside the Death Cap collection used in batch 2.
+  "agaricus-arvensis-vs-amanita-phalloides": {
+    heading: "Look at the gills and the base",
+    intro: "Look at the gills and the base in these photos. A cup can be hidden in soil, so not seeing one proves nothing.",
+    a: {
+      src: "/compare/undersides/agaricus-arvensis-collection.jpg",
+      width: 1280,
+      height: 960,
+      alt: "Horse Mushroom collection on a wooden table, young to mature: white caps, gills from pale to dark brown, a ring on the stem and no cup at the base",
+      caption: "Gills darken to brown with age; a ring, no cup at the base",
+      author: "Salix",
+      source: "https://commons.wikimedia.org/wiki/File:2008-08-Agaricus-Stuttgartx8-side.JPG",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      resized: true,
+    },
+    b: {
+      src: "/compare/undersides/amanita-phalloides-collection.jpg",
+      width: 1754,
+      height: 1169,
+      alt: "Death Cap collection on leaf litter: greenish caps, white gills, a ring on the stem and a white sac-like cup at the base",
+      caption: "White gills, a ring and a cup at the base",
+      author: "Davide Puddu",
+      source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_collection.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+  },
 };
