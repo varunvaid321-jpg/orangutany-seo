@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Caesar's Mushroom (Amanita caesarea)",
       slug: "amanita-caesarea",
       distinction:
-        "The prized edible. Caesar's Mushroom has an orange (not yellow) cap, yellow gills and stem, and a prominent white sack-like volva. Jewelled Amanita has white gills, white stem, and a less conspicuous volva. Range overlap occurs in southern Europe.",
+        "Caesar's Mushroom has an orange (not yellow) cap, yellow gills and stem, and a prominent white sack-like volva. Jewelled Amanita has white gills, white stem, and a less conspicuous volva. Range overlap occurs in southern Europe.",
     },
     {
       name: "Fly Agaric (Amanita muscaria)",

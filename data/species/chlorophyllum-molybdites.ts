@@ -34,19 +34,19 @@ const species: SpeciesRecord = {
       name: "Parasol Mushroom (Macrolepiota procera)",
       slug: "macrolepiota-procera",
       distinction:
-        "Excellent edible. Very similar in size and appearance, but has a WHITE spore print (never green). The stem of M. procera typically has a snakeskin-like pattern of brown scales below the ring, which C. molybdites lacks. Always take a spore print to distinguish them.",
+        "Very similar in size and appearance, but has a WHITE spore print (never green). The stem of M. procera typically has a snakeskin-like pattern of brown scales below the ring, which C. molybdites lacks. Always take a spore print to distinguish them.",
     },
     {
       name: "Shaggy Parasol (Chlorophyllum rhacodes)",
       slug: "chlorophyllum-rhacodes",
       distinction:
-        "Edible with caution (causes GI upset in some). Very similar shape, but has a WHITE spore print and the flesh stains orange-red when cut. C. molybdites flesh does not turn reddish. Spore print color remains the definitive test.",
+        "Can cause stomach upset in some people. Very similar shape, but has a WHITE spore print and the flesh stains orange-red when cut. C. molybdites flesh does not turn reddish. Spore print color remains the definitive test.",
     },
     {
       name: "Agaricus campestris (Meadow Mushroom)",
       slug: "agaricus-campestris",
       distinction:
-        "Edible. Also grows in lawns. Much smaller (5-10 cm cap), with pink to chocolate-brown gills (never green), and a dark brown spore print. Lacks the scaly cap pattern of Chlorophyllum.",
+        "Also grows in lawns. Much smaller (5-10 cm cap), with pink to chocolate-brown gills (never green), and a dark brown spore print. Lacks the scaly cap pattern of Chlorophyllum.",
     },
   ],
   edibility: "toxic",

@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       name: "Honey Mushroom (Armillaria mellea)",
       slug: "armillaria-mellea",
       distinction:
-        "Edible when cooked. Also grows in clusters on wood. Honey Mushrooms have a white spore print (not rusty orange), lighter tan to honey-colored caps, and lack the intense bitterness of Gymnopilus. The white spore print is definitive.",
+        "Also grows in clusters on wood. Honey Mushrooms have a white spore print (not rusty orange), lighter tan to honey-colored caps, and lack the intense bitterness of Gymnopilus. The white spore print is definitive.",
     },
     {
       name: "Jack O'Lantern (Omphalotus olearius)",

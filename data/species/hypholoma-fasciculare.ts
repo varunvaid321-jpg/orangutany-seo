@@ -33,13 +33,13 @@ const species: SpeciesRecord = {
       name: "Sheathed Woodtuft (Kuehneromyces mutabilis)",
       slug: "kuehneromyces-mutabilis",
       distinction:
-        "An edible species that also grows in clusters on dead wood. Sheathed Woodtuft has a distinctive ring on the stem, a two-toned cap (dark when wet, pale when dry), and brown (not purple-brown) spore print. Gills never have the greenish tinge. The ring is the key feature.",
+        "Also grows in clusters on dead wood. Sheathed Woodtuft has a distinctive ring on the stem, a two-toned cap (dark when wet, pale when dry), and brown (not purple-brown) spore print. Gills never have the greenish tinge. The ring is the key feature.",
     },
     {
       name: "Brick Cap (Hypholoma lateritium)",
       slug: "hypholoma-lateritium",
       distinction:
-        "A related species considered edible in some regions. Brick Cap has a brick-red to reddish-brown cap center (not orange-brown), lacks the greenish gill tinge, and has a milder (not intensely bitter) taste. Also grows in clusters on dead wood.",
+        "A related species. Brick Cap has a brick-red to reddish-brown cap center (not orange-brown), lacks the greenish gill tinge, and has a milder (not intensely bitter) taste. Also grows in clusters on dead wood.",
     },
     {
       name: "Honey Fungus (Armillaria mellea)",

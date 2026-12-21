@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
     {
       name: "Russula integra",
       distinction:
-        "A brown-red to dark red Russula that is actually edible. Mild taste (not peppery), cream to ochre spore print, and typically grows with spruce. The taste test is key: edible Russulas taste mild, while The Sickener burns like raw chili on the tongue.",
+        "A brown-red to dark red Russula. Mild taste (not peppery), cream to ochre spore print, and typically grows with spruce. The taste test is key: edible Russulas taste mild, while The Sickener burns like raw chili on the tongue.",
       externalUrl: "https://www.inaturalist.org/taxa/62735-Russula-integra",
       externalSource: "iNaturalist",
     },

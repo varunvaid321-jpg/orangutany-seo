@@ -32,7 +32,7 @@ const species: SpeciesRecord = {
     {
       name: "Clavulinopsis coral fungi",
       distinction:
-        "Various edible or harmless coral fungi can be yellow, orange, or pinkish. They tend to be more delicate, more branched, and less intensely red than Poison Fire Coral. However, color overlap exists, and in East Asian forests, any red coral-like fungus should be treated with extreme caution.",
+        "Various coral fungi can be yellow, orange, or pinkish. They tend to be more delicate, more branched, and less intensely red than Poison Fire Coral. However, color overlap exists, and in East Asian forests, any red coral-like fungus should be treated with extreme caution.",
       externalUrl:
         "https://www.inaturalist.org/taxa/55244-Clavulinopsis",
       externalSource: "iNaturalist",
