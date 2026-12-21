@@ -310,7 +310,14 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
                 )}
                 <div className="p-4">
                   <div className="mb-2">
-                    <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+                    {eatingQuestion && (s.edibility === "edible" || s.edibility === "edible-with-caution") ? (
+                      // Eating question: no affirmative eating badge on any card (Doof #336). Hazard badges stay.
+                      <span data-testid="eating-neutral-badge" className="inline-flex items-center rounded-full border border-red-700/50 bg-red-950/40 px-2.5 py-0.5 text-xs font-semibold text-red-200">
+                        Never eat based on a search
+                      </span>
+                    ) : (
+                      <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+                    )}
                   </div>
                   <h3 className="font-semibold text-foreground">{s.commonName}</h3>
                   <p className="text-sm italic text-muted-foreground">
