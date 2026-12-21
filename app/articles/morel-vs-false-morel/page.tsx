@@ -170,10 +170,12 @@ export default function MorelVsFalseMorelPage() {
               <figure>
                 <div className="relative"><img src="/images/species/morchella-esculenta/01-solo.jpg" alt="True morel (Morchella esculenta) showing its pitted, honeycomb-like cap" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-[4/3]" loading="lazy" /><SafetyMark edibility="edible-with-caution" label="True morel: illness also reported" /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">True morel (<em>Morchella</em>)</figcaption>
+                <p className="mt-1 text-center text-[11px] leading-snug text-muted-foreground">Photo: <a href="https://commons.wikimedia.org/wiki/File:Morchella_esculenta_solo.jpg" className="underline" target="_blank" rel="noopener noreferrer">regenpfeifer, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className="underline" target="_blank" rel="license noopener noreferrer">CC BY-SA 4.0</a>.</p>
               </figure>
               <figure>
                 <div className="relative"><img src="/images/species/gyromitra-esculenta/01-brain-cap.jpg" alt="False morel (Gyromitra esculenta) showing its brain-like, lobed cap" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-[4/3]" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("gyromitra-esculenta")?.edibility} /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-red-400">False morel (<em>Gyromitra</em>, toxic)</figcaption>
+                <p className="mt-1 text-center text-[11px] leading-snug text-muted-foreground">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gyromitra_esculenta_2011-04-17.JPG" className="underline" target="_blank" rel="noopener noreferrer">Toffel, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" className="underline" target="_blank" rel="license noopener noreferrer">CC BY-SA 3.0</a>. Resized.</p>
               </figure>
             </div>
             <p className="mt-2 text-xs text-center text-muted-foreground">Pits and ridges (left) vs lobes and folds (right). Young, old, dried or damaged mushrooms can look much less distinct than these.</p>
@@ -235,10 +237,12 @@ export default function MorelVsFalseMorelPage() {
               <figure>
                 <div className="relative"><img src="/images/species/morchella-esculenta/cap-detail.jpg" alt="True morel cap close-up showing pits and ridges" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-square" loading="lazy" /><SafetyMark edibility="edible-with-caution" label="True morel: illness also reported" /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">Pits and ridges (true morel)</figcaption>
+                <p className="mt-1 text-center text-[11px] leading-snug text-muted-foreground">Photo: <a href="https://commons.wikimedia.org/wiki/File:Morchella_esculenta_7.jpg" className="underline" target="_blank" rel="noopener noreferrer">rudolphous, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" className="underline" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a>.</p>
               </figure>
               <figure>
                 <div className="relative"><img src="/images/species/gyromitra-esculenta/cap-detail.jpg" alt="False morel cap close-up showing irregular brain-like folds" className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-square" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("gyromitra-esculenta")?.edibility} /></div>
                 <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">Brain-like folds (false morel)</figcaption>
+                <p className="mt-1 text-center text-[11px] leading-snug text-muted-foreground">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gyromitra_esculenta_(26718899947).jpg" className="underline" target="_blank" rel="noopener noreferrer">Lukas from London, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" className="underline" target="_blank" rel="license noopener noreferrer">CC BY-SA 2.0</a>.</p>
               </figure>
             </div>
           </section>
@@ -261,6 +265,7 @@ export default function MorelVsFalseMorelPage() {
             <figure className="mt-4">
               <div className="relative"><img src="/images/species/gyromitra-esculenta/03-conifer.jpg" width={1024} height={992} alt="Gyromitra esculenta growing on the forest floor among leaf litter" className="h-auto w-full rounded-xl border border-border/30 object-contain bg-black/40" loading="lazy" /><SafetyMark edibility={getSpeciesBySlug("gyromitra-esculenta")?.edibility} /></div>
               <figcaption className="mt-2 text-center text-xs text-muted-foreground italic">Gyromitra esculenta on the forest floor. Despite its name, it is toxic.</figcaption>
+                <p className="mt-1 text-center text-[11px] leading-snug text-muted-foreground">Photo: <a href="https://commons.wikimedia.org/wiki/File:Conifer_false_morel-_Gyromitra_esculenta_(7320510562).jpg" className="underline" target="_blank" rel="noopener noreferrer">Scott Darbey, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" className="underline" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a>.</p>
             </figure>
             <p className={`mt-3 ${P}`}>
               Toxin levels vary between mushrooms, and cooking or parboiling does not reliably make it safe.
@@ -284,6 +289,7 @@ export default function MorelVsFalseMorelPage() {
             <figure className="mt-4">
               <div className="relative"><img src="/images/species/verpa-bohemica/01-field.jpg" width={1318} height={1642} alt="Verpa bohemica, a morel look-alike with a wrinkled cap" className="h-auto w-full rounded-xl border border-border/30 object-contain bg-black/40" loading="lazy" /><SafetyMark edibility="edible-with-caution" label="Illness reported: not an eating guide" /></div>
               <figcaption className="mt-2 text-center text-xs text-muted-foreground italic">Verpa bohemica. The cap is attached only at the top of the stem.</figcaption>
+                <p className="mt-1 text-center text-[11px] leading-snug text-muted-foreground">Photo: <a href="https://commons.wikimedia.org/wiki/File:Verpa_bohemica1.jpg" className="underline" target="_blank" rel="noopener noreferrer">Jason Hollinger, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" className="underline" target="_blank" rel="license noopener noreferrer">CC BY-SA 3.0</a>.</p>
             </figure>
             <p className={`mt-3 ${P}`}>
               Gastrointestinal illness and other reactions have been reported after eating <em>Verpa</em>. This guide
@@ -333,106 +339,6 @@ export default function MorelVsFalseMorelPage() {
               </li>
               <li>Keep any leftover mushroom, or a photo of it, to show the poison centre or doctor.</li>
             </ul>
-          </section>
-
-          {/* Comparison Table */}
-          <section>
-            <h2 className="mb-4 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-              Side-by-Side Comparison
-            </h2>
-            <p className="mb-3 text-xs text-muted-foreground">Typical features only. Every row has exceptions.</p>
-            <div className="overflow-x-auto rounded-lg border border-border">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-border bg-muted/50">
-                    <th className="px-4 py-3 text-left font-semibold text-foreground">
-                      Feature
-                    </th>
-                    <th className="px-4 py-3 text-left font-semibold text-foreground">
-                      True Morel (<em>Morchella</em>)
-                    </th>
-                    <th className="px-4 py-3 text-left font-semibold text-foreground">
-                      <em>Gyromitra</em> (False Morel)
-                    </th>
-                    <th className="px-4 py-3 text-left font-semibold text-foreground">
-                      <em>Verpa bohemica</em>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-border">
-                  <tr>
-                    <td className="px-4 py-3 font-medium text-foreground/90">
-                      Inside
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Usually one hollow space
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Usually chambered or cottony
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Stem often holds cottony fibres
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3 font-medium text-foreground/90">
-                      Cap attachment
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Usually joined at the bottom edge (half-free morel: about halfway)
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Irregular, lobed
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Attached at the top only
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3 font-medium text-foreground/90">
-                      Cap surface
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Pits and ridges
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Brain-like folds or lobes
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Wrinkled ridges
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3 font-medium text-foreground/90">
-                      Reported harm
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Illness documented in some outbreaks
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Contains gyromitrin. Deaths reported
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Illness reported
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3 font-medium text-foreground/90">
-                      Season
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Spring
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Spring, overlapping with morels
-                    </td>
-                    <td className="px-4 py-3 text-foreground/80">
-                      Early spring, often before morels
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
           </section>
 
           {/* Closing */}
