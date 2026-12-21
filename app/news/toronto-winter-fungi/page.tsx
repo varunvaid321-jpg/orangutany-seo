@@ -58,6 +58,7 @@ const ROUGE_WINTER = "https://parks.canada.ca/pn-np/on/rouge/activ/hiver-winter"
 const ROUGE_LNT = "https://parks.canada.ca/pn-np/on/rouge/securite-safety/trace";
 const MX_FLAMMULINA = "https://www.mushroomexpert.com/flammulina_velutipes.html";
 const MX_GALERINA = "https://www.mushroomexpert.com/galerina_marginata.html";
+const WANG_2018 = "https://doi.org/10.1007/s11557-018-1409-2";
 
 function Credit({ p }: { p: Photo }) {
   return (
@@ -257,16 +258,19 @@ export default function TorontoWinterFungiPage() {
             </p>
             <p>
               <a href={MX_FLAMMULINA} {...ext} className={link}>MushroomExpert.com</a> adds that the velvet coating
-              darkens from the base upward, and that the long white enoki sold in grocery stores is a cultivated form
-              that &ldquo;looks nothing like the wild mushroom.&rdquo;
+              darkens from the base upward, and that the long white enoki sold in grocery stores
+              &ldquo;looks nothing like the wild mushroom.&rdquo; A 2018 study (<a href={WANG_2018} {...ext} className={link}>Wang
+              and colleagues</a>) found that cultivated East Asian enoki is a separate species, <em>Flammulina
+              filiformis</em>, rather than a cultivated form of the wild velvet foot.
             </p>
             <p>
               The trouble is the neighbour. <em>Galerina marginata</em>, which the City guide says is often called
               the Deadly Galerina, is a little brown mushroom that also grows in clusters on rotting wood. It contains
               the same potentially fatal toxins as the destroying angel. The guide lists it as very common in fall,
               and <a href={MX_GALERINA} {...ext} className={link}>MushroomExpert.com</a> says it is &ldquo;found
-              year-round.&rdquo; Its caps are tan to dark brown, usually under 5 cm, on slender stalks with a tiny,
-              fragile ring.
+              year-round.&rdquo; Its caps are tan to dark brown, usually under 5 cm, on slender stalks. It often has
+              a small, fragile ring, but MushroomExpert.com notes the ring can disappear, so a missing ring cannot
+              rule it out.
             </p>
             <p>
               On a grey winter log, a cluster of small brownish caps can be either one. Experts weigh several features
@@ -398,6 +402,7 @@ export default function TorontoWinterFungiPage() {
             <li>Parks Canada, Rouge National Urban Park: <a href={ROUGE_WINTER} {...ext} className={link}>winter activities</a> and <a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>.</li>
             <li>MushroomExpert.com: <a href={MX_FLAMMULINA} {...ext} className={link}><em>Flammulina velutipes</em></a> and <a href={MX_GALERINA} {...ext} className={link}><em>Galerina marginata</em></a>.</li>
             <li>Ontario Poison Centre, <a href="https://www.ontariopoisoncentre.ca/" {...ext} className={link}>ontariopoisoncentre.ca</a>; poisoncenters.org; nhs.uk; poisons.ie; austin.org.au; poisons.co.nz.</li>
+            <li>Wang, P.-M., Liu, X.-B. et al. (2018). <a href={WANG_2018} {...ext} className={link}>Phylogeny and species delimitation of Flammulina: taxonomic status of winter mushroom in East Asia</a>. Mycological Progress 17: 1013–1030.</li>
           </ol>
           <p className="mt-3 text-xs text-muted-foreground">All sources checked December 19, 2026.</p>
         </section>
