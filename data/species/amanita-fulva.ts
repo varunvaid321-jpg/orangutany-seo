@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "4–10 cm across. Initially egg-shaped within the universal veil, expanding to convex then flat. Smooth, slightly sticky when wet. Color is a warm tawny-orange to fulvous-brown, sometimes with a darker center. The margin is distinctly striate (lined) for 1–2 cm — this is a key grisette feature. Usually no remnants of the universal veil on the cap surface.",
     gills:
       "Free (not attached to the stem). White to pale cream. Crowded. Soft and fragile.",
-    stem: "8–15 cm tall, 1–1.5 cm thick. Tall and slender, slightly tapering upward. White to pale tawny, covered with a fine granular or snakeskin-like pattern. NO RING (annulus) — this is the most critical identification feature. Base enclosed in a prominent, persistent, white to slightly brownish volval sac (bag-like structure).",
+    stem: "8–15 cm tall, 1–1.5 cm thick. Tall and slender, slightly tapering upward. White to pale tawny, covered with a fine granular or snakeskin-like pattern. No ring (annulus). A missing ring proves nothing on its own: the Death Cap's ring can tear away or be lost. Base enclosed in a prominent, persistent, white to slightly brownish volval sac (bag-like structure).",
     sporePrint: "White.",
     odor: "Faint, not distinctive.",
   },
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "amanita-phalloides",
       image: "lookalike-phalloides.jpg",
       distinction:
-        "THE critical look-alike. The Death Cap HAS A RING on its stem — grisettes do not. Death Cap also tends to have a greenish-yellow to olive cap (though it can be pale or white), non-striate cap margin, and a more bulbous base. Contains amatoxins and is responsible for over 90% of mushroom fatality deaths worldwide. If in doubt, DO NOT EAT.",
+        "THE critical look-alike. The Death Cap usually has a ring on its stem and grisettes do not, but a ring can wear away, so its absence proves nothing. Death Cap also tends to have a greenish-yellow to olive cap (though it can be pale or white), non-striate cap margin, and a more bulbous base. Contains amatoxins and causes most fatal mushroom poisonings. If in doubt, DO NOT EAT.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Amanita_phalloides",
       externalSource: "Wikipedia",
