@@ -126,7 +126,10 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
 
   const q = search.trim().toLowerCase();
   const intent = Object.entries(INTENT_MAP).find(([key]) => q.includes(key))?.[1];
-  const eatingQuestion = /\b(edible|inedible|eat|eating|eatable|safe)\b/.test(q);
+  // Any word about eating, cooking, tasting or foraging, in any form ("eaten", "eats", "cooked",
+  // "raw", "foraging"...), counts as an eating question (Doof #346: "can be eaten raw" was missed).
+  const eatingQuestion =
+    /\b(eat\w*|edib\w*|inedib\w*|uneat\w*|safe\w*|unsafe\w*|raw|cook\w*|consum\w*|tast\w*|delicious|food\w*|forag\w*|harvest\w*|pick(ing)?|meal\w*|dinner|recipe\w*|fry|fried|boil\w*|swallow\w*|ingest\w*)\b/.test(q);
 
   const byFilter =
     filter === "all" ? species :
