@@ -61,11 +61,6 @@ const species: SpeciesRecord = {
       text: "In 2016, two teenage campers at a summer camp near Stowe, Vermont, ate raw red mushrooms on a dare. Both were vomiting within an hour. Camp staff called poison control, and a mycologist identified the species from photos as Russula emetica. Both teens recovered by the next morning.",
       location: "Stowe, Vermont, USA",
     },
-    {
-      title: "Russian Grandmother's Boiling Method",
-      text: "In the Novgorod region of Russia, an elderly forager described her lifelong practice of collecting Sickeners, boiling them three times with water changes, and pickling them in vinegar and salt. She claimed she had never been sick. A visiting Finnish mycologist documented the conversation in 2014, noting that while the method may reduce toxins, no scientific study has confirmed its safety.",
-      location: "Novgorod, Russia",
-    },
   ],
   seoQueries: [
     "the sickener mushroom",
