@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
@@ -170,29 +171,27 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             <table className="w-full text-left text-sm">
               <thead>
                 <tr className="border-b border-border bg-card">
-                  <th className="p-3 font-semibold text-muted-foreground">Trait</th>
-                  <th className="p-3 font-semibold text-foreground">{an}</th>
-                  <th className="p-3 font-semibold text-foreground">{bn}</th>
+                  <th id="cmp-a" className="p-3 font-semibold text-foreground">{an}</th>
+                  <th id="cmp-b" className="p-3 font-semibold text-foreground">{bn}</th>
                 </tr>
               </thead>
               <tbody>
-                {traitRows.map((r) => (
-                  <tr key={r.key} className="border-b border-border last:border-0">
-                    <td className="p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">{r.label}</td>
-                    <td className="p-3 align-top text-foreground/80">{a.identification[r.key] || "—"}</td>
-                    <td className="p-3 align-top text-foreground/80">{b.identification[r.key] || "—"}</td>
-                  </tr>
+                {[
+                  ...traitRows.map((r) => ({ key: r.key, label: r.label, a: a.identification[r.key], b: b.identification[r.key] })),
+                  { key: "habitat", label: "Habitat", a: a.habitat, b: b.habitat },
+                  { key: "season", label: "Season", a: a.season, b: b.season },
+                ].map((r) => (
+                  <Fragment key={r.key}>
+                    {/* COMPARE-CELLS-001: one trait header per row at every width (full-width band), so each value has exactly one species and one trait */}
+                    <tr className="bg-card/60">
+                      <th id={`cmp-t-${r.key}`} colSpan={2} className="px-3 pt-3 pb-1 font-semibold uppercase tracking-wider text-primary text-xs">{r.label}</th>
+                    </tr>
+                    <tr className="border-b border-border last:border-0">
+                      <td headers={`cmp-a cmp-t-${r.key}`} className="w-1/2 p-3 align-top text-foreground/80 sm:w-auto">{r.a || "—"}</td>
+                      <td headers={`cmp-b cmp-t-${r.key}`} className="w-1/2 p-3 align-top text-foreground/80 sm:w-auto">{r.b || "—"}</td>
+                    </tr>
+                  </Fragment>
                 ))}
-                <tr className="border-b border-border">
-                  <td className="p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">Habitat</td>
-                  <td className="p-3 align-top text-foreground/80">{a.habitat}</td>
-                  <td className="p-3 align-top text-foreground/80">{b.habitat}</td>
-                </tr>
-                <tr>
-                  <td className="p-3 align-top font-semibold uppercase tracking-wider text-primary text-xs">Season</td>
-                  <td className="p-3 align-top text-foreground/80">{a.season}</td>
-                  <td className="p-3 align-top text-foreground/80">{b.season}</td>
-                </tr>
               </tbody>
             </table>
           </div>
