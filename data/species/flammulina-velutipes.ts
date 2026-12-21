@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
       externalSource: "Wikipedia",
     },
   ],
-  edibility: "edible",
+  edibility: "edible-with-caution",
   lookalikeWarning:
     "Do not eat a wild mushroom based on this page or any photo ID. The deadly Galerina marginata grows on the same kind of wood in the same season and can look similar. Shop-bought enoki is a cultivated food; a wild look-alike is not.",
   edibilityNote:

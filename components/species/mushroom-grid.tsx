@@ -142,6 +142,11 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
       (!season || seasonsOf(s).includes(season)),
   );
 
+  // An eating question must not be narrowed to Edible or Caution: switch the chip to All, visibly,
+  // so hazard and look-alike cards are not hidden (Doof #379).
+  useEffect(() => {
+    if (eatingQuestion && (filter === "edible" || filter === "edible-with-caution")) setFilter("all");
+  }, [eatingQuestion, filter]);
   const eatingName = eatingQuestion
     ? q
         .replace(/\b(eat\w*|edib\w*|inedib\w*|uneat\w*|safe\w*|unsafe\w*|raw|cook\w*|consum\w*|tast\w*|delicious|food\w*|forag\w*|harvest\w*|pick(ing)?|meal\w*|dinner|recipe\w*|fry|fried|boil\w*|swallow\w*|ingest\w*|can|could|you|i|we|is|are|it|be|to|a|an|the|of|do|does|how|what|which|when|mushrooms?|fungus|fungi|wild|ok|okay)\b/g, " ")
