@@ -4,7 +4,7 @@ import Link from "next/link";
 // Release candidate (Doof review) (SEO-ARTICLES-10 / 10).
 const TITLE = "Someone Ate a Mushroom From the Lawn: What to Do Now";
 const DESC =
-  "A child or adult ate a mushroom growing in the grass. Call first, then learn which lawn mushrooms cause most poisonings in North America, with dated photos.";
+  "Someone ate a lawn mushroom? When to call 911, how to reach poison help and why you should not wait for symptoms.";
 const SLUG = "/articles/ate-lawn-mushroom";
 const HERO = `${SLUG}/green-spored-ring.jpg`;
 
@@ -70,6 +70,11 @@ function EmergencyBox({ compact = false }: { compact?: boolean }) {
         Ontario Poison Centre <a href="tel:18002689017" className={tel}>1-800-268-9017</a> · US Poison Help{" "}
         <a href="tel:18002221222" className={tel}>1-800-222-1222</a>
       </p>
+      <p className="mt-2 text-sm">
+        In the US, Poison Control&apos;s{" "}
+        <a href="https://www.poison.org/first-aid-for-poisonings" target="_blank" rel="noopener noreferrer" className="font-semibold underline">first aid steps</a>{" "}
+        explain what to do while you get help.
+      </p>
     </section>
   );
 }
@@ -120,8 +125,8 @@ export default function AteLawnMushroomPage() {
         />
 
         <p>
-          Its spore print is a dull greyish green, and Wikipedia says it is the only large mushroom with a green spore
-          print. A spore print takes hours, so it is never a reason to delay the call.
+          Its spore print is greyish green, which University of Florida Extension calls a rare feature among
+          mushrooms. A spore print takes hours and is not a safety test, so it is never a reason to delay the call.
         </p>
 
         <Photo
@@ -146,10 +151,8 @@ export default function AteLawnMushroomPage() {
         />
 
         <p>
-          Some deadly species grow where lawns meet garden beds. Wikipedia describes <em>Conocybe rugosa</em>, a small
-          brown mushroom of woodchips, flowerbeds and compost piles, as deadly poisonous: it contains alpha-amanitin, a
-          toxin that damages the liver. That is why the poison centre, not a guess about the mushroom, should decide
-          what happens next.
+          A lawn can hold more than one kind of mushroom, and some are hard to tell apart even for experts. That is
+          why the poison centre, not a guess about the mushroom, should decide what happens next.
         </p>
 
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
@@ -167,9 +170,9 @@ export default function AteLawnMushroomPage() {
 
         <h2 className="pt-4 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">Sources</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm text-muted-foreground">
-          <li>Smith, M. E. University of Florida IFAS Extension. <a href="https://edis.ifas.ufl.edu/publication/PP324" {...ext} className={link}>PP324: The Green-Spore Poison Parasol Mushroom, Chlorophyllum molybdites</a>, checked December 20, 2026.</li>
+          <li>Espinoza, L. and Smith, M. E. University of Florida IFAS Extension. <a href="https://edis.ifas.ufl.edu/publication/PP324" {...ext} className={link}>PP324: The Green-Spore Poison Parasol Mushroom, Chlorophyllum molybdites</a>, checked December 20, 2026.</li>
           <li>Ontario Poison Centre. <a href="https://www.ontariopoisoncentre.ca/for-families/common-poisons/mushrooms/" {...ext} className={link}>Mushrooms</a>, checked December 20, 2026.</li>
-          <li>Wikipedia. <a href="https://en.wikipedia.org/wiki/Chlorophyllum_molybdites" {...ext} className={link}>Chlorophyllum molybdites</a> and <a href="https://en.wikipedia.org/wiki/Conocybe_rugosa" {...ext} className={link}>Conocybe rugosa</a>, checked December 20, 2026.</li>
+          <li>Poison Control (National Capital Poison Center). <a href="https://www.poison.org/first-aid-for-poisonings" {...ext} className={link}>First aid: Act fast!</a>, checked December 20, 2026.</li>
           <li>Kuo, M. MushroomExpert.com: <a href="https://www.mushroomexpert.com/chlorophyllum_molybdites.html" {...ext} className={link}>Chlorophyllum molybdites</a> and <a href="https://www.mushroomexpert.com/panaeolus_foenisecii.html" {...ext} className={link}>Panaeolus foenisecii</a>, checked December 20, 2026.</li>
         </ul>
       </div>
