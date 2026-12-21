@@ -148,7 +148,7 @@ export default function TorontoWinterFungiPage() {
             <li>Turkey tail has tiny pores underneath, 3 to 5 per millimetre. Its look-alike, false turkey tail, is smooth underneath (Ontario Parks).</li>
             <li>Velvet foot can appear after the first snow or in a winter thaw. Deadly <em>Galerina marginata</em> also grows in clusters on rotting wood.</li>
             <li>In Rouge National Urban Park, trails are not maintained in winter. Stay on designated trails and leave mushrooms undisturbed (Parks Canada).</li>
-            <li>If anyone may have eaten a wild mushroom: call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they collapse, have trouble breathing, have a seizure or cannot be woken. Otherwise call the Ontario Poison Centre at <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a> right away. Don&apos;t wait for symptoms.</li>
+            <li>If anyone may have eaten a wild mushroom: call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> if they stop breathing, collapse or have a seizure. Otherwise call the Ontario Poison Centre at <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a> right away. Don&apos;t wait for symptoms.</li>
           </ul>
         </aside>
 
@@ -211,7 +211,7 @@ export default function TorontoWinterFungiPage() {
             In Toronto and Ontario
           </h2>
           <ul className="mt-3 space-y-1.5 text-sm text-foreground/85 sm:text-base">
-            <li><strong>Emergency:</strong> call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> right away if someone collapses, has trouble breathing, has a seizure or cannot be woken.</li>
+            <li><strong>Emergency:</strong> call <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> right away if someone stops breathing, collapses or has a seizure.</li>
             <li><strong>Ontario Poison Centre:</strong> <a href="tel:18002689017" className={`${link} whitespace-nowrap`}>1-800-268-9017</a>, 24 hours a day. Call right away if anyone may have eaten a wild mushroom, even without symptoms.</li>
             <li><strong>Rouge National Urban Park:</strong> trails are <a href={ROUGE_WINTER} {...ext} className={link}>not maintained in winter</a>, so check weather conditions and parking before you go. Parks Canada points cross-country skiers to Bob Hunter Memorial Park. Stay on designated trails and leave mushrooms undisturbed (<a href={ROUGE_LNT} {...ext} className={link}>Leave No Trace</a>).</li>
             <li><strong>City ravines:</strong> Toronto&apos;s Ravine and Natural Feature Protection Bylaw protects forests and valley slopes; keep to the path.</li>
@@ -302,7 +302,7 @@ export default function TorontoWinterFungiPage() {
             If someone may have eaten a wild mushroom: the first hour
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/90 sm:text-base">
-            <li>Call your emergency number (<a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> in Canada and the US) right away if the person collapses, has trouble breathing, has a seizure or cannot be woken.</li>
+            <li>Call your emergency number (<a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> in Canada and the US) right away if the person stops breathing, collapses or has a seizure.</li>
             <li>Otherwise call your poison centre now, and follow its directions. Do not wait for symptoms: with these liver-damaging toxins, the City of Toronto guide says, they typically start more than 8 hours after eating, and can ease before liver and kidney failure set in days later.</li>
             <li>Only after calling: keep any leftover mushroom, cooked or raw, to show the doctors, and note what was eaten, how much and when.</li>
           </ol>
