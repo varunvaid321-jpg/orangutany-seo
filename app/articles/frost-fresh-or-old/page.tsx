@@ -154,7 +154,7 @@ export default function FrostFreshOrOldPage() {
           <p className="font-semibold text-foreground">Fresh or left over? Five clues</p>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[15px] text-foreground/85">
             <li><strong>Feel:</strong> soft, rubbery or sticky suggests fresh. Hard and woody suggests a long-lived bracket.</li>
-            <li><strong>Shape:</strong> a cap on a stem with gills is a mushroom that grew recently. A hoof or shelf stuck to wood may be years old.</li>
+            <li><strong>Shape:</strong> a soft cap on a stem with gills suggests recent growth. A hoof or shelf stuck to wood may be years old.</li>
             <li><strong>Layers:</strong> perennial brackets add a new tube layer each year, so a cut or broken one can show stacked layers.</li>
             <li><strong>Pore colour:</strong> MushroomExpert notes the artist&apos;s conk underside turns dirty brown with age.</li>
             <li><strong>Date it yourself:</strong> photograph it now and again in a week or two. A soft mushroom is likely to change or decay; a woody bracket will look much the same.</li>
@@ -162,7 +162,7 @@ export default function FrostFreshOrOldPage() {
         </section>
 
         <p>
-          None of these clues says whether a fungus is safe to eat. They only tell you how old it is.
+          These are clues, not proof: together they suggest whether a fungus is new or left over, but none gives its exact age. None of them says whether a fungus is safe to eat.
         </p>
 
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-5">
