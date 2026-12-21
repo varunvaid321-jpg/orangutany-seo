@@ -40,6 +40,7 @@ const categories: { label: string; slugs: string[] }[] = [
       "/articles/post-fire-morel-hunting",
       "/articles/mushrooms-by-region",
       "/articles/ai-mushroom-identification-apps",
+      "/articles/better-mushroom-photos",
     ],
   },
   {
