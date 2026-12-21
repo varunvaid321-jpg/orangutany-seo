@@ -401,7 +401,7 @@ export const articles: ContentEntry[] = [
     title: "Morel vs False Morel: How to Tell the Difference",
     slug: "/articles/morel-vs-false-morel",
     type: "article",
-    summary: "The cut test, the cap test, and the poisoning cases that show why it matters.",
+    summary: "How true and false morels usually differ, why no single feature is proof, and what to do after a suspected poisoning.",
     keyword: "morel vs false morel",
     ctaType: "identify",
     hub: "/articles",
