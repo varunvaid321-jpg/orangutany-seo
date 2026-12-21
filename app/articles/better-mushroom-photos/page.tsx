@@ -12,7 +12,6 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
   alternates: { canonical: SLUG },
-  robots: { index: false, follow: false },
   openGraph: { title: TITLE, description: DESC, type: "article", url: SLUG, images: [{ url: HERO }] },
   twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: [HERO] },
 };
@@ -88,9 +87,8 @@ export default function BetterMushroomPhotosPage() {
         <h2 className={h2}>Why one photo is not enough</h2>
         <p>
           Many features that separate look-alikes are underneath or low down: gills or ridges, a ring on the stem, the
-          stem&apos;s texture. A photo from above shows none of them. Our look at{" "}
-          <Link href="/articles/ai-mushroom-identification-apps" className={link}>how identification apps are tested</Link>{" "}
-          found that they do worse when photos show only the cap.
+          stem&apos;s texture. A photo from above shows none of them. More on{" "}
+          <Link href="/articles/ai-mushroom-identification-apps" className={link}>how identification apps are tested</Link>.
         </p>
 
         <h2 className={h2}>Up to four useful views</h2>
@@ -108,8 +106,8 @@ export default function BetterMushroomPhotosPage() {
         <Photo
           narrow
           src="underside-chanterelle.jpg" w={554} h={548} edit="not modified"
-          alt="Underside of a chanterelle growing in moss, photographed from low down: blunt ridges run down onto the stem"
-          caption={<>An underside view taken from low down, without picking: the blunt ridges of a chanterelle (<em>Cantharellus cibarius</em>), as named by the photographer.</>}
+          alt="Underside of a chanterelle growing in moss, photographed from a low angle: ridges run down onto the stem"
+          caption={<>Low-angle photo shows ridges of a chanterelle (<em>Cantharellus cibarius</em>), as named by the photographer.</>}
           author="Japonica" file="Cantharellus_cibarius_-hyménium_fausses_lamelles.jpg" license="CC BY-SA 4.0"
         />
 
