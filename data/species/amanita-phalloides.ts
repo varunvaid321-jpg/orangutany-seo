@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "volvariella-volvacea",
       image: "lookalike-volvacea.jpg",
       distinction:
-        "A popular edible mushroom in Southeast Asian cuisine. Both have a volva at the base, but the Straw Mushroom has pinkish-brown spores (not white), a darker grayish-brown cap, and gills that turn pink with age. This confusion has killed Southeast Asian immigrants foraging in the US and Australia.",
+        "Both have a volva at the base, but the Straw Mushroom has pinkish-brown spores (not white), a darker grayish-brown cap, and gills that turn pink with age. This confusion has killed Southeast Asian immigrants foraging in the US and Australia.",
       externalUrl: "https://www.inaturalist.org/taxa/179054-Volvariella-volvacea",
       externalSource: "iNaturalist",
     },
@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
       slug: "agaricus-campestris",
       image: "lookalike-campestris.jpg",
       distinction:
-        "A common edible mushroom. Key differences: Field Mushrooms have pink-to-brown gills (never white), a chocolate-brown spore print, and no volva at the base. If the gills are white and there's a sac at the base, you may be holding a Death Cap.",
+        "Key differences: Field Mushrooms have pink-to-brown gills (never white), a chocolate-brown spore print, and no volva at the base. If the gills are white and there's a sac at the base, you may be holding a Death Cap.",
       externalUrl: "https://www.mushroomexpert.com/agaricus_campestris.html",
       externalSource: "MushroomExpert",
     },
