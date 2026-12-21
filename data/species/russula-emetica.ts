@@ -39,28 +39,23 @@ const species: SpeciesRecord = {
     {
       name: "Russula silvicola (Woodland Sickener)",
       distinction:
-        "Another red-capped emetic Russula found in mixed and coniferous forests. Extremely difficult to distinguish from R. emetica without microscopy. Also causes vomiting. The practical advice is the same: avoid red Russulas with a peppery taste.",
+        "Another red-capped emetic Russula found in mixed and coniferous forests. Extremely difficult to distinguish from R. emetica without microscopy. Also causes vomiting.",
       externalUrl: "https://www.inaturalist.org/taxa/203672-Russula-silvicola",
       externalSource: "iNaturalist",
     },
     {
       name: "Russula integra",
       distinction:
-        "A brown-red to dark red Russula. Mild taste (not peppery), cream to ochre spore print, and typically grows with spruce. The taste test is key: edible Russulas taste mild, while The Sickener burns like raw chili on the tongue.",
+        "A brown-red to dark red Russula. Cream to ochre spore print, and typically grows with spruce.",
       externalUrl: "https://www.inaturalist.org/taxa/62735-Russula-integra",
       externalSource: "iNaturalist",
     },
   ],
   edibility: "toxic",
   edibilityNote:
-    "Causes acute gastrointestinal distress when eaten raw or undercooked. Symptoms include severe nausea, projectile vomiting, abdominal cramps, and diarrhea, typically beginning 30 minutes to 2 hours after ingestion. Symptoms usually resolve within 24 hours. Not considered life-threatening in healthy adults, but dehydration can be dangerous for children, the elderly, or those with underlying conditions. The raw flesh has a distinctly acrid, peppery taste that should serve as a warning.",
+    "Causes acute gastrointestinal distress when eaten raw or undercooked. Symptoms include severe nausea, projectile vomiting, abdominal cramps, and diarrhea, typically beginning 30 minutes to 2 hours after ingestion. Symptoms usually resolve within 24 hours. Not considered life-threatening in healthy adults, but dehydration can be dangerous for children, the elderly, or those with underlying conditions.",
   gbifKey: 2551213,
   stories: [
-    {
-      title: "The Taste Test That Worked",
-      text: "During a guided foray in the Cairngorms, Scotland, in 2018, a participant picked a bright red Russula and was about to place it in her basket. The foray leader asked her to nibble a tiny piece of cap and spit it out. The burning, peppery taste hit within seconds. She dropped the mushroom immediately, an object lesson in why the Russula taste test exists.",
-      location: "Cairngorms, Scottish Highlands, Scotland",
-    },
     {
       title: "Summer Camp Incident in Vermont",
       text: "In 2016, two teenage campers at a summer camp near Stowe, Vermont, ate raw red mushrooms on a dare. Both were vomiting within an hour. Camp staff called poison control, and a mycologist identified the species from photos as Russula emetica. Both teens recovered by the next morning.",
@@ -82,13 +77,10 @@ const species: SpeciesRecord = {
     "the sickener vs edible russula",
     "russula emetica look alikes",
     "red russula mushroom identification",
-    "russula taste test",
     "how to identify the sickener",
     "russula emetica habitat",
   ],
   funFacts: [
-    "The classic Russula taste test is one of the most practical identification tools in mycology. A tiny nibble (always spat out, never swallowed) of Russula emetica produces an intensely peppery, burning sensation on the tongue within seconds.",
-    "The genus Russula contains over 750 species, many of which are excellent edibles. The general rule of thumb: if a Russula tastes mild, it is likely safe. If it burns your tongue, leave it alone.",
     "Russula flesh is uniquely brittle because of spherical cells called sphaerocysts in the tissue. This gives all Russulas a texture that snaps cleanly like chalk, unlike the stringy, fibrous flesh of most other gilled mushrooms.",
     "Despite its toxicity when raw, The Sickener plays an important ecological role, forming mycorrhizal partnerships with conifers that help trees absorb water and nutrients from poor, acidic soils.",
   ],
