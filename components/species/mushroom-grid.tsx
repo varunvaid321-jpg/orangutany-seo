@@ -97,11 +97,11 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
     if (q) setSearch(q);
   }, []);
 
-  // Semantic search: map natural queries to edibility/trait filters
+  // Semantic search: map natural queries to hazard/trait filters.
+  // Safety (Varun + Doof #326, Dec 20 2026): eating questions are never mapped to the
+  // Edible filter. Substring matching turned "inedible", "not edible" and "unsafe to eat"
+  // into an Edible list. Only hazard words narrow the list; the Edible chip stays an explicit choice.
   const INTENT_MAP: Record<string, { edibility?: string; trait?: string }> = {
-    edible: { edibility: "edible" },
-    "safe to eat": { edibility: "edible" },
-    "can you eat": { edibility: "edible" },
     poisonous: { edibility: "toxic" },
     poison: { edibility: "toxic" },
     toxic: { edibility: "toxic" },
@@ -126,6 +126,7 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
 
   const q = search.trim().toLowerCase();
   const intent = Object.entries(INTENT_MAP).find(([key]) => q.includes(key))?.[1];
+  const eatingQuestion = /\b(edible|inedible|eat|eating|eatable|safe)\b/.test(q);
 
   const byFilter =
     filter === "all" ? species :
@@ -201,6 +202,12 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
             </button>
           )}
         </div>
+        {eatingQuestion && (
+          <p role="note" data-testid="eating-note" className="mt-2 rounded-lg border border-red-700/50 bg-red-950/40 px-3 py-2 text-sm text-foreground/90">
+            Search cannot tell you whether a mushroom is safe to eat. Never eat a wild mushroom based on a search, photo or app.
+            Many edible species have deadly look-alikes.
+          </p>
+        )}
       </div>
 
 
@@ -303,7 +310,14 @@ export function MushroomGrid({ species }: { species: SpeciesRecord[] }) {
                 )}
                 <div className="p-4">
                   <div className="mb-2">
-                    <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+                    {eatingQuestion && (s.edibility === "edible" || s.edibility === "edible-with-caution") ? (
+                      // Eating question: no affirmative eating badge on any card (Doof #336). Hazard badges stay.
+                      <span data-testid="eating-neutral-badge" className="inline-flex items-center rounded-full border border-red-700/50 bg-red-950/40 px-2.5 py-0.5 text-xs font-semibold text-red-200">
+                        Never eat based on a search
+                      </span>
+                    ) : (
+                      <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} />
+                    )}
                   </div>
                   <h3 className="font-semibold text-foreground">{s.commonName}</h3>
                   <p className="text-sm italic text-muted-foreground">
