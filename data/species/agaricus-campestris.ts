@@ -67,6 +67,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "Deadly Destroying Angels and Death Caps can look like this mushroom, above all when young. Pink gills, a photo or an app cannot show that one is safe.",
   edibilityNote:
     "Widely eaten once an expert has identified it, but deadly Amanita species and the poisonous Yellow Stainer can look like it. Never eat a wild mushroom because of a photo, an app or one feature such as pink gills. Mushrooms from busy roadsides or sprayed lawns can also carry pollution. If someone has eaten a wild mushroom and may be ill, call your poison centre now. Do not wait for symptoms.",
   gbifKey: 5243458,

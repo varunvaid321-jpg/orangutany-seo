@@ -101,25 +101,15 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Agaricus xanthodermus causes most poisonings from eating wild fungi in the Australian state of Victoria, according to the state health department.",
-    "Its smell is often compared to ink, iodine or disinfectant, and it gets stronger when the mushroom is cooked. Not everyone can smell it.",
-    "Some field guides say a few people can eat it without getting ill. Nobody can know that in advance, so it is still a poisonous mushroom.",
+    "Its smell is often compared to ink, iodine or disinfectant. Not everyone can smell it, so no smell does not mean safe.",
     "The species name 'xanthodermus' literally means 'yellow skin' in Greek (xanthos = yellow, derma = skin).",
   ],
   images: [
     {
-      filename: "inat-144785717.jpg",
-      alt: "Yellow Stainer in the field",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/photos/144785717",
-      author: "Anisha Kumra",
-      license: "CC BY 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
-    },
-    {
       filename: "inat-29713843.jpg",
-      alt: "Yellow Stainer in the field",
+      alt: "Five Yellow Stainers on wood chips, with white caps, dark gills, a wide ring and small yellow stains",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/photos/29713843",
+      sourceUrl: "https://www.inaturalist.org/observations/19325942",
       author: "Cindy Trubovitz",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
