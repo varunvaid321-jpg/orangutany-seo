@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
     {
       name: "Russula emetica (The Sickener)",
       distinction:
-        "Bright red cap (not the variable purple-green-gray of charcoal burner). Gills are brittle, not flexible. Taste is extremely peppery and hot (charcoal burner is mild). Causes vomiting if eaten. The taste test alone separates them instantly.",
+        "Bright red cap (not the variable purple-green-gray of charcoal burner). Gills are brittle, not flexible. Taste is extremely peppery and hot (charcoal burner is mild). Causes vomiting if eaten.",
       externalUrl: "https://en.wikipedia.org/wiki/Russula_emetica",
       externalSource: "Wikipedia",
     },

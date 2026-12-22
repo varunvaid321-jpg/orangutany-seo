@@ -98,7 +98,7 @@ const species: SpeciesRecord = {
     "russula virescens habitat",
   ],
   funFacts: [
-    "Russula virescens is one of the few Russula species that even the most cautious foragers will collect, because its cracked green cap pattern has no dangerous look-alikes. Most other Russulas require spore prints, taste tests, and chemical reagents to identify to species.",
+    "Russula virescens is one of the few Russula species that even the most cautious foragers will collect, because its cracked green cap pattern has no dangerous look-alikes. Most other Russulas require spore prints and chemical reagents to identify to species.",
     "The genus Russula contains over 750 described species worldwide, making it one of the largest genera of mushroom-forming fungi. Despite this diversity, R. virescens remains one of only a handful that are widely recognized as choice edibles.",
     "The cracking pattern on the cap of R. virescens is caused by the colored cuticle (skin) splitting as the underlying flesh expands during growth. The white flesh pushes through the green skin, creating the characteristic mosaic.",
     "In some parts of China, R. virescens is considered a 'gateway mushroom' for new foragers because it is so easy to identify, builds confidence, and tastes excellent. Experienced hunters say if someone cannot recognize verdone, they should not be picking wild mushrooms at all.",

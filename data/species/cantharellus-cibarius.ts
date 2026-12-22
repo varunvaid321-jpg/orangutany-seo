@@ -59,7 +59,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the most prized edible wild mushrooms worldwide. Excellent flavor and texture when sauteed, and very safe once you learn to distinguish the false gills from true gills. Cook before eating — raw chanterelles can cause mild stomach upset in some people. Pairs beautifully with butter, cream, eggs, and white wine.",
+    "One of the most prized edible wild mushrooms worldwide. Toxic look-alikes exist, including the Jack O'Lantern, so expert identification is required. Cook before eating — raw chanterelles can cause mild stomach upset in some people. Pairs beautifully with butter, cream, eggs, and white wine.",
   gbifKey: 5249504,
   stories: [
     {

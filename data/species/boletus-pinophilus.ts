@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
     {
       name: "Tylopilus felleus (Bitter Bolete)",
       distinction:
-        "Can superficially resemble a porcini-type bolete with a brown cap and reticulated stem. Key differences: the pore surface is pinkish (not white or olive-yellow), the stem reticulation is dark brown and coarse (vs. fine and pale in Boletus), and the flesh is intensely bitter. A tiny taste of the pore surface instantly reveals the bitterness. One Tylopilus can ruin an entire pot of porcini.",
+        "Can superficially resemble a porcini-type bolete with a brown cap and reticulated stem. Key differences: the pore surface is pinkish (not white or olive-yellow), the stem reticulation is dark brown and coarse (vs. fine and pale in Boletus), and the flesh is intensely bitter.",
       externalUrl: "https://en.wikipedia.org/wiki/Tylopilus_felleus",
       externalSource: "Wikipedia",
     },

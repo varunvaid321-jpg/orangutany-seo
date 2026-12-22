@@ -38,7 +38,7 @@ const species: SpeciesRecord = {
     {
       name: "Tylopilus felleus (Bitter Bolete)",
       distinction:
-        "Similar shape and brown cap but has pink to pinkish-brown pores (not white to yellow-green) and a brown reticulation on the stem (not white). Extremely bitter taste. One tiny nibble of the flesh reveals the bitter flavor instantly. Not toxic but ruins any dish it touches.",
+        "Similar shape and brown cap but has pink to pinkish-brown pores (not white to yellow-green) and a brown reticulation on the stem (not white). Known for its extremely bitter flesh.",
       externalUrl: "https://en.wikipedia.org/wiki/Tylopilus_felleus",
       externalSource: "Wikipedia",
     },
@@ -59,12 +59,6 @@ const species: SpeciesRecord = {
       text: "A truffle and mushroom hunter in the hills near Arezzo described finding the first summer ceps of 2021 in late May, growing under centuries-old oaks in a pastoral landscape. 'The Italians do not distinguish much between summer and autumn porcini,' he said. 'To them, a porcino is a porcino. But the summer ones have this velvety cap that I find even more beautiful than the autumn ones.'",
       location: "Arezzo, Tuscany, Italy",
       source: "Italian Mycological Society",
-    },
-    {
-      title: "The Bitter Bolete Mistake",
-      text: "A forager in southern France added what he thought was a summer cep to a large batch of sauteed mushrooms. One bite revealed the catastrophe: it was Tylopilus felleus. The entire pan was inedible, ruined by the overwhelming bitterness. He now does a mandatory taste test on every bolete before it goes in the pan.",
-      location: "Provence, France",
-      source: "Societe Mycologique de France",
     },
     {
       title: "Summer Ceps at the Portuguese Market",
