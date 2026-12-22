@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "A mushroom that looks exactly like what its Latin name implies and smells like rotting flesh. The Common Stinkhorn is one of the most recognizable, most discussed, and most polarizing fungi in the world. It emerges from a white 'egg' and reaches full height in just a few hours, then attracts flies with a putrid, dark-green spore slime that coats its tip.",
   description:
-    "There is no polite way to describe Phallus impudicus. Linnaeus named it, and he was not being subtle. The mature mushroom is a pale, spongy, phallic column topped with a dark olive-green, foul-smelling spore mass called the gleba. The smell is often compared to rotting meat, and it serves a purpose: it attracts flies, which land on the gleba, eat it, and carry the spores away on their feet and bodies. It is one of the most effective insect-dispersal strategies in the fungal kingdom.\n\nThe life cycle starts with a structure called the 'egg,' a white, rubbery sphere about the size of a golf ball or small hen's egg, partially buried in the soil. Cut one open and you can see the compressed mushroom inside, already fully formed in miniature, surrounded by a gelatinous layer. The egg stage is actually edible and has been eaten in parts of Europe for centuries, typically sliced and fried.\n\nWhen conditions are right, the stinkhorn erupts from the egg with startling speed, reaching full height (15-25 cm) in as little as 4-6 hours. This rapid growth is powered not by cell division but by cell expansion; the cells absorb water and stretch like balloons. It is one of the fastest growth events in the biological world.\n\nThe Victorians were both horrified and fascinated by stinkhorns. Charles Darwin's granddaughter Etty Darwin reportedly organized search parties to find and destroy them before they could offend the sensibilities of female guests. She would burn them in secret, armed with a special pointed stick and a bag.",
+    "There is no polite way to describe Phallus impudicus. Linnaeus named it, and he was not being subtle. The mature mushroom is a pale, spongy, phallic column topped with a dark olive-green, foul-smelling spore mass called the gleba. The smell is often compared to rotting meat, and it serves a purpose: it attracts flies, which land on the gleba, eat it, and carry the spores away on their feet and bodies. It is one of the most effective insect-dispersal strategies in the fungal kingdom.\n\nThe life cycle starts with a structure called the 'egg,' a white, rubbery sphere about the size of a golf ball or small hen's egg, partially buried in the soil. Cut one open and you can see the compressed mushroom inside, already fully formed in miniature, surrounded by a gelatinous layer. The egg stage has a history of being eaten in parts of Europe, but deadly Amanitas also start as white eggs.\n\nWhen conditions are right, the stinkhorn erupts from the egg with startling speed, reaching full height (15-25 cm) in as little as 4-6 hours. This rapid growth is powered not by cell division but by cell expansion; the cells absorb water and stretch like balloons. It is one of the fastest growth events in the biological world.\n\nThe Victorians were both horrified and fascinated by stinkhorns. Charles Darwin's daughter Etty hunted them with a basket and a pointed stick, then burned them in secret, according to her niece Gwen Raverat.",
   identification: {
     cap: "Not a true cap. The tip (receptacle) is conical, honeycombed with pits and ridges, and coated in dark olive-green, foul-smelling spore slime (gleba) when fresh. Once flies remove the gleba, the white, pitted structure beneath is revealed.",
     gills:
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       name: "Dog Stinkhorn (Mutinus caninus)",
       slug: "mutinus-caninus",
       distinction:
-        "Smaller (5-12 cm tall), more slender, with a tapered orange-red tip rather than a distinct honeycomb head. Same putrid smell but less intense. Also grows from an egg. Edible at the egg stage but rarely collected.",
+        "Smaller (5-12 cm tall), more slender, with a tapered orange-red tip rather than a distinct honeycomb head. Same putrid smell but less intense. Also grows from an egg.",
       externalUrl:
         "https://www.inaturalist.org/taxa/63580-Mutinus-caninus",
       externalSource: "iNaturalist",
@@ -51,39 +51,24 @@ const species: SpeciesRecord = {
     {
       name: "Stinkhorn Egg vs Amanita Egg",
       distinction:
-        "Young stinkhorn eggs can superficially resemble the egg stage of deadly Amanita species. Key difference: cutting a stinkhorn egg in half reveals the compressed mushroom in gelatinous jelly. An Amanita egg shows the immature cap and gills of a typical mushroom. Always slice eggs open before consuming.",
+        "Young stinkhorn eggs can superficially resemble the egg stage of deadly Amanita species. Cut in half, a stinkhorn egg shows a jelly layer around the packed stem and dark spore mass. An Amanita egg shows a small cap, gills and stem, but these can be hard to see in a very young one. Cutting an egg open does not show that it is safe to eat.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Amanita",
       externalSource: "Wikipedia",
     },
   ],
   edibility: "edible-with-caution",
+  lookalikeWarning:
+    "The white eggs of deadly Amanita mushrooms can be mistaken for Stinkhorn eggs. No cut, color, size or photo can show that a find is safe to eat.",
   edibilityNote:
-    "The egg stage is edible and has been eaten in parts of France, Germany, and Eastern Europe for centuries. The gelatinous outer layer is peeled off, and the inner portion is sliced and fried or pickled. The taste is described as mild, slightly radish-like. The mature, erect form is technically non-toxic but the smell and texture make it thoroughly unappetizing. IMPORTANT: always slice eggs open to confirm they are stinkhorn eggs and not Amanita eggs.",
+    "The egg stage has a history of being eaten in parts of Europe. IMPORTANT: deadly Amanitas also start as white eggs. Cutting one open does not show that it is safe, so have an expert check it before anyone eats it.",
   gbifKey: 3314876,
   stories: [
     {
       title: "Etty Darwin's Stinkhorn Crusade",
-      text: "Etty Darwin, granddaughter of Charles Darwin, was so scandalized by stinkhorns appearing on the family estate that she organized regular search-and-destroy missions. Armed with a pointed stick, she would locate and remove the mushrooms before they could emerge and offend female visitors. She reportedly burned them in secret afterward. The story was recounted by her niece, Gwen Raverat, in the memoir 'Period Piece.'",
-      location: "Down House, Kent, England",
+      text: "Etty Darwin, Charles Darwin's daughter, hunted stinkhorns by smell, carrying a basket and a pointed stick, then burned them in secret. Her niece Gwen Raverat tells the story in her memoir 'Period Piece.'",
+      location: "England",
       source: "Period Piece by Gwen Raverat",
-    },
-    {
-      title: "The Garden Mulch Invasion",
-      text: "Gardening forums are full of alarmed homeowners discovering stinkhorns erupting from their bark mulch beds. One widely shared post from a gardener in Virginia described waking up to find 12 stinkhorns had appeared overnight in fresh hardwood mulch, filling the entire front porch with 'a smell like something died under the house.' The flies arrived within the hour.",
-      location: "Richmond, Virginia, USA",
-      source: "GardenWeb forums",
-    },
-    {
-      title: "The French Egg Hunters",
-      text: "In parts of Lorraine and Alsace, stinkhorn eggs (called 'oeufs du diable,' devil's eggs) have been collected and eaten as a spring delicacy for generations. Collectors probe soft soil near beech trees with sticks, looking for the firm, golf-ball-sized eggs just below the surface. Sliced and pan-fried in butter, they are said to taste mildly of radish.",
-      location: "Lorraine, France",
-    },
-    {
-      title: "Time-Lapse Fame",
-      text: "Several time-lapse videos of Phallus impudicus erupting from its egg have gone viral on social media, collectively accumulating tens of millions of views. The speed of growth, from egg to full height in under six hours, is genuinely dramatic on camera. One BBC Earth clip was described as 'the most disturbing nature footage we have ever broadcast.'",
-      location: "BBC Studios, UK",
-      source: "BBC Earth",
     },
   ],
   seoQueries: [
