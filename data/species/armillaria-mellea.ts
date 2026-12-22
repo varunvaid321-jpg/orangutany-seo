@@ -16,6 +16,12 @@ const species: SpeciesRecord = {
     "Honey fungus is reported as a food in some places, but it has toxic and deadly look-alikes and can make people ill, especially raw or undercooked. Oregon's famous 2,385-acre \"Humongous Fungus\" is a relative, Armillaria ostoyae, not this species.",
   description:
     "Here's a mushroom with a serious identity crisis. On one hand, it's a devastating tree parasite — foresters and gardeners despise it because it can silently kill oaks, fruit trees, and hedges through its underground network of black, bootlace-like rhizomorphs. On the other hand, it is reported as a food in Eastern Europe and Asia, though it has toxic and deadly look-alikes and can cause illness.\n\nThe Humongous Fungus in Oregon's Malheur National Forest is often credited to this mushroom, but it is a related species, Armillaria ostoyae. That single clone spans roughly 2,385 acres and may be thousands of years old. It kills trees from below, and the only visible sign is the clusters of honey-colored mushrooms that pop up at the base of dying trees each autumn.\n\nHoney mushrooms fruit in dense clusters on stumps and fallen logs. Galerina marginata, one of the deadliest mushrooms in North America, can grow on the same log, and it can also have a ring. Checking the ring and spore color does not make a cluster safe to gather. Never eat a find based on this page or a photo; have it examined in person by a qualified mushroom expert.",
+  claimLinks: [
+    {
+      text: "roughly 2,385 acres",
+      url: "https://www.fs.usda.gov/sites/nfs/files/r06/malheur/publication/Humongus%20Fungus.pdf#page=4",
+    },
+  ],
   identification: {
     cap: "3–15 cm across. Convex when young, flattening with age. Honey-yellow to tawny brown, sometimes with an olive tinge. Surface has fine dark scales or hairs concentrated at the center. Sticky when wet.",
     gills: "White to pale cream when young, developing pinkish-brown spots with age. Slightly decurrent (running down the stem). Moderately spaced.",
@@ -65,28 +71,7 @@ const species: SpeciesRecord = {
       text: "In Malheur National Forest, genetic testing showed that a single clone of Armillaria ostoyae, a relative of this species, covers 2,385 acres. It may be thousands of years old and is among the largest known organisms on Earth.",
       location: "Malheur National Forest, Oregon, USA",
       source: "US Forest Service",
-      sourceUrl: "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf",
-    },
-    {
-      title: "Kew Gardens' Ongoing Battle",
-      text: "The Royal Botanic Gardens at Kew has been fighting honey fungus for decades. It's the most common cause of plant death in UK gardens, and even Kew's expert horticulturists struggle to contain it. They've lost mature specimen trees to the pathogen's underground rhizomorph networks.",
-      location: "Kew Gardens, London, UK",
-      source: "Royal Horticultural Society",
-      sourceUrl: "https://www.rhs.org.uk/disease/honey-fungus",
-    },
-    {
-      title: "A Forager's Jackpot in the Catskills",
-      text: "A forager posted on r/foraging about finding over 15 pounds of honey mushrooms on a single oak stump in the Catskill Mountains during an October hike. They blanched and froze the haul, reporting it lasted through winter in soups and stews.",
-      location: "Catskill Mountains, New York, USA",
-      source: "r/foraging",
-      sourceUrl: "https://www.reddit.com/r/foraging/",
-    },
-    {
-      title: "Fatal Galerina Mix-Up at a Foray",
-      text: "In 2010, a mushroom club member in the Pacific Northwest accidentally included Galerina marginata specimens in a honey mushroom harvest. The mix-up was caught before cooking when a more experienced forager noticed the brown spore prints — a sobering reminder of why spore printing matters.",
-      location: "Pacific Northwest, USA",
-      source: "North American Mycological Association",
-      sourceUrl: "https://namyco.org/",
+      sourceUrl: "https://www.fs.usda.gov/sites/nfs/files/r06/malheur/publication/Humongus%20Fungus.pdf#page=4",
     },
     {
       title: "Bioluminescent Rhizomorphs Spotted at Night",

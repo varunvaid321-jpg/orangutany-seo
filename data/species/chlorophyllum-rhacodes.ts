@@ -16,6 +16,9 @@ const species: SpeciesRecord = {
     "The Shaggy Parasol is a big, dramatic mushroom with a scaly cap that can span a dinner plate — but fair warning: it causes nasty stomach problems in some people even when cooked, and it looks dangerously similar to the toxic Green-spored Parasol, so this is not one for beginners.",
   description:
     "Picture a mushroom that starts life as a smooth, egg-shaped button, then unfurls into a towering parasol covered in shaggy brown scales. That's Chlorophyllum rhacodes, and it's genuinely impressive — mature specimens can stand 30 cm tall with caps wider than your hand. Cut into the flesh and it immediately blushes a vivid saffron-orange. That color change is a useful clue, but it does not confirm the species or make a find safe.\n\nHere's the catch, though. Shaggy Parasols cause stomach upset in some people, even when cooked. To make matters worse, young Shaggy Parasols are nearly identical to Chlorophyllum molybdites (the Green-spored Parasol), a frequently reported cause of mushroom poisoning in North America. A spore print is one clue: white for the Shaggy, greenish for the toxic look-alike. Neither a print nor bruising can show that a mushroom is safe to eat. That takes a qualified expert examining it in person.\n\nThe toxic look-alike is not only an American problem: it has also been recorded in Europe, with poisonings reported in Sicily. The Shaggy Parasol pops up in parks, gardens, woodland edges, and compost heaps — anywhere rich soil meets shade. The name \"rhacodes\" comes from the Greek rhakos, meaning ragged cloth, which perfectly describes that magnificently tattered cap.",
+  claimLinks: [
+    { text: "poisonings reported in Sicily", url: "https://pubmed.ncbi.nlm.nih.gov/36128971/" },
+  ],
   identification: {
     cap: "10-20 cm across, sometimes up to 30 cm. Starts as a smooth, pale brown egg shape, then expands into a broad parasol. The surface cracks into large, coarse, upturned brown scales on a pale cream background — giving it that signature shaggy look. Flesh bruises vivid saffron-orange when cut or damaged.",
     gills: "White to cream, free (not attached to the stem), densely packed. They bruise orange-brown when touched. In older specimens they may develop a slight pinkish tint.",
@@ -67,36 +70,10 @@ const species: SpeciesRecord = {
   gbifKey: 5955395,
   stories: [
     {
-      title: "Mass Poisoning at a Dinner Party in Melbourne",
-      text: "In 2010, a group of six friends in suburban Melbourne cooked up a batch of mushrooms they'd picked from a park, believing them to be Shaggy Parasols. All six were hospitalized with severe vomiting and diarrhea — the mushrooms turned out to be Chlorophyllum molybdites, which thrives in Australian lawns.",
-      location: "Melbourne, Australia",
-      source: "Victorian Poisons Information Centre",
-    },
-    {
-      title: "A Forager's Stomach Rebellion in Surrey",
-      text: "A seasoned UK forager posted on a mycology forum in 2018 that after eating Shaggy Parasols without issue for 15 years, she suddenly had a severe GI reaction. Her doctor confirmed no other cause — some people simply develop sensitivity over time.",
-      location: "Surrey, England",
-      source: "Wild Food UK Forum",
-      sourceUrl: "https://www.wildfooduk.com/",
-    },
-    {
-      title: "The Spore Print That Saved a Family",
-      text: "A Reddit user in r/mycology (2021) described finding beautiful parasol-type mushrooms in their North Carolina yard. They almost cooked them but decided to do a spore print first — it came back green. They'd narrowly avoided eating Chlorophyllum molybdites.",
-      location: "North Carolina, USA",
-      source: "r/mycology",
-      sourceUrl: "https://www.reddit.com/r/mycology/",
-    },
-    {
       title: "Victorian Mycologist Names the Species",
       text: "Italian mycologist Carlo Vittadini first described this species in 1835. The name 'rhacodes' comes from the Greek 'rhakos' meaning ragged cloth — a nod to the magnificently tattered cap scales that make this mushroom so recognizable.",
       location: "Milan, Italy",
       source: "Vittadini, 'Descrizione dei funghi mangerecci' (1835)",
-    },
-    {
-      title: "Dog Poisoned by Lawn Parasols in Texas",
-      text: "A Texas family's golden retriever ate mushrooms from their backyard in 2020. The vet initially suspected Shaggy Parasols, but a mycologist identified them as C. molybdites from photos. The dog recovered after 48 hours of IV fluids — a reminder that the look-alike grows abundantly in warm-climate lawns.",
-      location: "Houston, Texas, USA",
-      source: "ASPCA Animal Poison Control",
     },
   ],
   seoQueries: [
