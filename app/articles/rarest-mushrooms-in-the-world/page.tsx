@@ -91,6 +91,12 @@ type Rare = {
   sources: { label: string; url: string }[];
 };
 
+/** "CC BY-SA 4.0" becomes the address of that licence. Anything else gets no link. */
+const licenseLink = (license: string) => {
+  const m = /^CC (BY|BY-SA) (\d\.\d)$/.exec(license);
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : undefined;
+};
+
 const commons = (by: string, file: string, license: string) => ({
   by,
   url: `https://commons.wikimedia.org/wiki/File:${file}`,
@@ -150,7 +156,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         img: "11-noble-polypore.jpg",
         alt: "Noble polypore, a large pale bracket with green moss on top, at the base of an old tree",
         caption: "A noble polypore with moss growing on top.",
-        photo: { by: "Chael Thomas", url: "https://www.inaturalist.org/photos/40313908", license: "CC BY-SA", site: "iNaturalist" },
+        photo: { by: "Chael Thomas", url: "https://www.inaturalist.org/photos/40313908", license: "CC BY-SA 4.0", site: "iNaturalist" },
         sources: [{ label: "Red List assessment, 2015", url: `${RED}/436295/` }],
       },
       {
@@ -189,7 +195,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         img: "12-loyo.jpg",
         alt: "Loyo, a large wine-red bolete with yellow pores, on a forest floor in Chile",
         caption: "A loyo in Chile.",
-        photo: { by: "Pablo Silva", url: "https://www.inaturalist.org/photos/373208325", license: "CC BY", site: "iNaturalist" },
+        photo: { by: "Pablo Silva", url: "https://www.inaturalist.org/photos/373208325", license: "CC BY 4.0", site: "iNaturalist" },
         sources: [{ label: "Red List assessment, 2019", url: `${RED}/247671/` }],
       },
       {
@@ -416,7 +422,15 @@ export default function RarestMushroomsPage() {
                     <a href={r.photo.url} target="_blank" rel="noopener noreferrer" className={link}>
                       {r.photo.site}
                     </a>{" "}
-                    ({r.photo.license})
+                    (
+                    {licenseLink(r.photo.license) ? (
+                      <a href={licenseLink(r.photo.license)} target="_blank" rel="noopener noreferrer" className={link}>
+                        {r.photo.license}
+                      </a>
+                    ) : (
+                      r.photo.license
+                    )}
+                    ), cropped to fit
                   </figcaption>
                 </figure>
                 <div className="space-y-3 text-base leading-relaxed text-foreground/80">
