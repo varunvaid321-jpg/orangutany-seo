@@ -52,23 +52,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Contains fasciculol E and other toxic sesquiterpenes. Ingestion of significant quantities causes nausea, vomiting, and diarrhea, followed by delayed liver and kidney damage over 2 to 6 days. Fatal cases have been reported. Cooking does not remove the toxins. Never taste a wild mushroom to identify it. Even small quantities can cause gastrointestinal distress.",
   gbifKey: 3293632,
-  stories: [
-    {
-      title: "Japanese Family Hospitalized After Stump Harvest",
-      text: "In 2004, a family of four in Nagano Prefecture, Japan, collected Sulphur Tuft from a cedar stump, mistaking them for the prized nameko mushroom. They ate a full meal. All four developed liver enzyme elevations within three days. One family member, an 80-year-old grandmother, died from liver failure.",
-      location: "Nagano, Japan",
-    },
-    {
-      title: "Confusion with Sheathed Woodtuft in Bavaria",
-      text: "In 2015, a German forager near Berchtesgaden collected clusters of mushrooms from beech stumps. He thought he had found Sheathed Woodtuft (Kuehneromyces mutabilis) and cooked a large batch. He spent two nights in hospital with liver damage.",
-      location: "Berchtesgaden, Bavaria, Germany",
-    },
-    {
-      title: "London Parks Warning Sign",
-      text: "In 2017, the Royal Parks organization in London installed small information signs near several dead tree stumps in Richmond Park where Sulphur Tuft fruited prolifically every autumn. The signs warned visitors not to pick or eat any mushrooms growing on dead wood without expert identification.",
-      location: "Richmond Park, London, England",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "sulphur tuft mushroom",
     "hypholoma fasciculare identification",

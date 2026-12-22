@@ -72,26 +72,6 @@ const species: SpeciesRecord = {
       source: "Suetonius, 'The Twelve Caesars'",
       sourceUrl: "https://en.wikipedia.org/wiki/Claudius#Death",
     },
-    {
-      title: "Italian Grandmothers Still Know the Spots",
-      text: "In Calabria and Basilicata, families guard their Caesar's Mushroom foraging spots like state secrets. A 2018 Reddit thread in r/mycology featured an Italian user whose 80-year-old grandmother had been collecting 'ovoli' from the same oak grove for 60+ years, returning each August with baskets of perfect specimens.",
-      location: "Calabria, Italy",
-      source: "r/mycology",
-      sourceUrl: "https://www.reddit.com/r/mycology/",
-    },
-    {
-      title: "The Most Expensive Mushroom at a Tuscan Market",
-      text: "At the Mercato Centrale in Florence, fresh Caesar's Mushrooms (ovoli) regularly sell for 40-60 euros per kilo in peak season — more expensive than porcini. Vendors display them still in their egg stage, sliced in half to show off the golden gills inside as proof of identity.",
-      location: "Florence, Italy",
-      source: "Mercato Centrale Firenze",
-      sourceUrl: "https://www.mercatocentrale.com/",
-    },
-    {
-      title: "Turkish Villagers' Ancient Tradition",
-      text: "In the Bolu province of Turkey, villagers have foraged 'kral mantari' (king mushroom) for centuries. A 2020 ethnomycological study documented that local knowledge of distinguishing Caesar's Mushroom from Fly Agaric was passed down verbally across at least five generations, with the yellow-gills test being the universal rule.",
-      location: "Bolu Province, Turkey",
-      source: "Journal of Ethnobiology and Ethnomedicine",
-    },
   ],
   seoQueries: [
     "caesar's mushroom identification",

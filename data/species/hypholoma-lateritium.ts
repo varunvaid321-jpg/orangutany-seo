@@ -66,33 +66,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Edible when thoroughly cooked. Has a mild, slightly nutty flavor and firm texture that holds up well in soups, stews, and stir-fries. Widely eaten in Japan and North America. Must be positively distinguished from the deadly Funeral Bell (Galerina marginata) and the toxic Sulphur Tuft (Hypholoma fasciculare). Not recommended for beginners. Always cook thoroughly — raw or undercooked specimens may cause stomach upset.",
   gbifKey: 2533424,
-  stories: [
-    {
-      title: "Japan's Beloved Kuritake",
-      text: "In Japan, Hypholoma lateritium has been harvested and eaten for centuries under the name kuritake (栗茸, 'chestnut mushroom'). It appears regularly at autumn farmers' markets in rural Tohoku and Hokkaido, sold in bundled clusters still attached to chunks of wood. Japanese field guides uniformly list it as a good edible, and it features in traditional nabe (hot pot) dishes alongside enoki and shiitake.",
-      location: "Tohoku and Hokkaido, Japan",
-      source: "Japanese Mycological Society",
-    },
-    {
-      title: "The Galerina Growing Among the Brick Caps",
-      text: "A 2016 case study from British Columbia described a seasoned forager who collected a large cluster of what he identified as Brick Caps from an oak stump. After cooking and eating them, he developed symptoms consistent with amatoxin poisoning — delayed onset vomiting and liver enzyme elevation. Investigation revealed that several small Galerina marginata fruitbodies had been growing intermixed within the Hypholoma cluster. He recovered after hospital treatment, but the case became a widely cited warning in North American foraging communities.",
-      location: "British Columbia, Canada",
-      source: "North American Mycological Association",
-      sourceUrl: "https://namyco.org/",
-    },
-    {
-      title: "From 'Suspect' to 'Edible' — A Reputation Rehabilitated",
-      text: "For most of the 20th century, European field guides listed Hypholoma lateritium as inedible, suspect, or mildly toxic. This reputation stemmed partly from confusion with Sulphur Tuft and partly from the European mycological tradition of erring heavily on the side of caution. Starting in the 1990s, as American and Japanese research confirmed its edibility, European guides gradually upgraded its status. Roger Phillips' landmark 'Mushrooms' (2006 edition) listed it as edible with caution.",
-      location: "Europe",
-      source: "Roger Phillips, Mushrooms (2006)",
-    },
-    {
-      title: "A Clustered Bounty on the Appalachian Trail",
-      text: "Foragers along the Appalachian Trail in the eastern United States consider Brick Caps one of the most reliable late-season mushrooms. A popular foraging blog documented finding over 15 kg of Brick Caps on a single half-mile stretch of trail in the Shenandoah Valley in November 2019, all growing on old oak stumps. The author noted that after the chanterelles and hen-of-the-woods are done, Brick Caps keep the season going well into the cold months.",
-      location: "Shenandoah Valley, Virginia, USA",
-      source: "Appalachian Foraging Blog",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "brick cap mushroom identification",
     "hypholoma lateritium edible",

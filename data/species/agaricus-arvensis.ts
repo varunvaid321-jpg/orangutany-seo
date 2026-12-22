@@ -66,33 +66,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "An excellent edible mushroom with a rich, slightly sweet flavor. Works well in any recipe that calls for button mushrooms but with considerably more depth. Must be carefully distinguished from the Yellow Stainer (Agaricus xanthodermus) — no single smell or color test is enough. A stem base that turns bright chrome-yellow is a warning, but the absence of yellow does not make it safe. Check the whole stem base for a volval sac, which points to a deadly Amanita, and remember that a sac can be missed or left in the ground. If there is any doubt, do not eat it.",
   gbifKey: 5243403,
-  stories: [
-    {
-      title: "The Fairy Ring of Avebury",
-      text: "Near the ancient stone circle at Avebury in Wiltshire, a fairy ring of Horse Mushrooms has been documented returning to the same meadow every autumn for over 40 years. Local naturalists have measured its diameter expanding by roughly 30 cm per year, and by 2020 it had reached nearly 15 meters across — a living circle older than many of the trees around it.",
-      location: "Avebury, Wiltshire, England",
-      source: "Wiltshire Natural History Society",
-    },
-    {
-      title: "Victorian Breakfast Staple",
-      text: "In 19th-century England, Horse Mushrooms were so commonly gathered from pastures that they appeared on breakfast tables almost as regularly as eggs and bacon. Mrs Beeton's 1861 'Book of Household Management' specifically recommended them for broiling on toast, noting their 'superior flavour' to the smaller field mushroom.",
-      location: "England",
-      source: "Mrs Beeton's Book of Household Management (1861)",
-    },
-    {
-      title: "Cavalry Fields to Cricket Grounds",
-      text: "Horse Mushrooms have a strong association with historic sites where horses were kept for centuries. Former cavalry grounds, old racecourses, and even cricket pitches with a long history of horse-drawn roller maintenance are known hotspots. Mycologists attribute this to centuries of accumulated organic matter from horse manure enriching the soil.",
-      location: "England",
-      source: "British Mycological Society",
-      sourceUrl: "https://www.britmycolsoc.org.uk/",
-    },
-    {
-      title: "The Amsterdam Park Forager",
-      text: "In 2021, a Dutch forager documented an entire season of Horse Mushroom harvesting from Vondelpark in central Amsterdam. Over eight weeks, she collected over 12 kg from fairy rings growing in the park's meadows — all within cycling distance of her apartment. The photo series went viral on Dutch social media and sparked a debate about urban foraging regulations.",
-      location: "Amsterdam, Netherlands",
-      source: "Dutch Mycological Society (NMV)",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "horse mushroom identification",
     "agaricus arvensis edible",

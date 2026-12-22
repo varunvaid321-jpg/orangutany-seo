@@ -53,32 +53,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "A frequently reported cause of mushroom poisoning in North America. Causes severe gastrointestinal syndrome within 1-3 hours: violent vomiting, watery diarrhea, and intense abdominal cramps lasting 6-12 hours. Hospitalization for IV fluid replacement is frequently required, especially for children and the elderly. Fatalities are rare but documented. The toxin is not fully characterized. Do not eat this mushroom.",
   gbifKey: 5243168,
-  stories: [
-    {
-      title: "The Fourth of July Barbecue Disaster",
-      text: "A family in Dallas, Texas, harvested large parasol mushrooms from their backyard for a Fourth of July cookout in 2018, thinking they were Parasol Mushrooms. Eight family members ate them. Within two hours, all eight were in the emergency room with violent vomiting and diarrhea. The mushrooms were later identified as Chlorophyllum molybdites. Everyone recovered, but the family described it as the worst holiday of their lives.",
-      location: "Dallas, Texas, USA",
-      source: "North Texas Poison Center",
-    },
-    {
-      title: "Soccer Field Fairy Ring in Florida",
-      text: "A youth soccer league in Jacksonville postponed games in 2021 after a massive fairy ring of Chlorophyllum molybdites appeared on the main field overnight following heavy rains. A volunteer coach who recognized the species alerted parents after seeing children picking the mushrooms before practice. The field was closed until groundskeepers removed them all.",
-      location: "Jacksonville, Florida, USA",
-      source: "Jacksonville Parks and Recreation",
-    },
-    {
-      title: "The Dog Park Problem",
-      text: "A veterinarian in Atlanta reported treating four dogs in a single weekend in August 2019, all from the same dog park, all with the same symptoms: vomiting, bloody diarrhea, and trembling. Chlorophyllum molybdites was growing prolifically throughout the park's grassy areas. The city eventually posted warning signs, but not before two dogs required overnight hospitalization for dehydration.",
-      location: "Atlanta, Georgia, USA",
-      source: "Georgia Veterinary Medical Association",
-    },
-    {
-      title: "The Nigerian Market Confusion",
-      text: "In parts of West Africa, closely related species of Chlorophyllum are eaten after extended boiling, and some foragers apply the same assumption to C. molybdites. A 2016 paper documented a cluster of poisonings in Lagos, Nigeria, where immigrants familiar with edible parasol species from their home regions ate C. molybdites from urban lawns without taking spore prints. Six people were hospitalized.",
-      location: "Lagos, Nigeria",
-      source: "African Journal of Emergency Medicine (2016)",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "chlorophyllum molybdites identification",
     "green spored parasol mushroom",

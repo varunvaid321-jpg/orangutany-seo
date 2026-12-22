@@ -59,38 +59,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Contains amatoxins (primarily alpha-amanitin) that cause irreversible liver and kidney damage. A single mushroom can contain a lethal dose. Symptoms are delayed 6-12 hours, creating a false sense of security. Cooking, drying, or freezing does NOT destroy the toxins. Fatality rate without aggressive medical treatment is 50-90%. Even with treatment, a liver transplant may be required. There is no antidote. Do not eat any all-white Amanita species under any circumstances.",
   gbifKey: 5240323,
-  stories: [
-    {
-      title: "The Wedding Feast Tragedy in Poland",
-      text: "In 2006, a Polish woman prepared a mushroom dish for a family gathering using what she believed were edible white mushrooms picked from a nearby forest. Three family members were hospitalized with acute liver failure within 48 hours. Two required emergency liver transplants. The third, an elderly man, did not survive. Toxicology confirmed amatoxin poisoning from Amanita virosa.",
-      location: "Poznan, Poland",
-      source: "Polish Journal of Gastroenterology",
-    },
-    {
-      title: "A Golden Retriever's Close Call",
-      text: "In 2018, a dog owner in Surrey, England, posted on a veterinary forum that her Golden Retriever had chewed on a white mushroom during a woodland walk. The vet induced vomiting within the hour and administered activated charcoal. Blood tests showed mildly elevated liver enzymes over the following days, but the dog made a full recovery — likely because so little was actually swallowed.",
-      location: "Surrey, England",
-      source: "Veterinary Poisons Information Service (UK)",
-    },
-    {
-      title: "Forager Mistakes Angel for Horse Mushroom",
-      text: "An experienced forager in France shared his story anonymously in a mycological society newsletter: he picked several white mushrooms he identified as Horse Mushrooms (Agaricus arvensis) during a morning walk. Something nagged at him, so he showed them to a friend that evening — who immediately spotted the volva at the base. They were Destroying Angels. He hadn't eaten any, but the mushrooms were already sliced and prepped for dinner.",
-      location: "Dordogne, France",
-      source: "Societe Mycologique de France",
-    },
-    {
-      title: "Emperor Charles VI's Suspicious Death",
-      text: "In 1740, Holy Roman Emperor Charles VI died after eating a dish of mushrooms. While some historians blame Amanita phalloides (Death Cap), others have suggested the culprit may have been Amanita virosa, given that the mushrooms were described as white. The delayed onset of symptoms and liver failure fit the amatoxin profile perfectly. Whether it was accidental or assassination remains debated nearly 300 years later.",
-      location: "Vienna, Austria",
-      source: "Duffy, 'The Killing of Kings' (2004)",
-    },
-    {
-      title: "The Field Mushroom Mix-Up That Didn't End Well",
-      text: "A retired teacher in the English Midlands regularly picked Field Mushrooms from a sheep pasture. In 2015, she ventured into the woodland edge bordering the field and picked several white mushrooms she assumed were the same species. She didn't check the gills or base. Severe vomiting began 10 hours later. She spent three weeks in hospital with acute liver injury and survived, but later described it as 'the closest I've come to dying over a free meal.'",
-      location: "Warwickshire, England",
-      source: "National Poisons Information Service (UK)",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "destroying angel mushroom",
     "white mushroom that kills you",
