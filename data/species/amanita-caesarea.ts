@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "The mushroom so delicious that Roman emperors hoarded it for themselves. Caesar's Mushroom is one of the few Amanitas you actually want on your plate — a bright orange beauty prized since antiquity, hiding in plain sight among its deadly relatives.",
   description:
-    "If you told someone that one of the world's most sought-after edible mushrooms belongs to the same genus as the Death Cap, they'd think you were joking. But Amanita caesarea has been the darling of Mediterranean cuisine for over two thousand years. The ancient Romans considered it the finest mushroom in existence — so much so that they reserved it for the emperor's table, cooked in special vessels called \"boletaria\" that were used for nothing else. Nero reportedly called it \"the food of the gods,\" which is darkly ironic given that Emperor Claudius was allegedly murdered with a poisoned mushroom dish (though that was probably a Death Cap, not this one).\n\nThe trick to loving Caesar's Mushroom is telling it apart from its toxic cousin, the Fly Agaric (Amanita muscaria). Both have orange-to-red caps and both emerge from a white egg-like volva. But flip them over and the difference is obvious: Caesar's has brilliant yellow gills and a yellow stem, while the Fly Agaric has white gills and a white stem. It's one of those rare cases where the \"safe\" one is actually flashier than the dangerous one.\n\nToday, Caesar's Mushroom is still a culinary treasure across southern Europe, North Africa, and parts of Asia. In Italy, it's eaten raw in salads when young, sliced paper-thin with olive oil and Parmesan. In Turkey and Iran, it's a prized forage find. You'll spot it pushing up through oak and chestnut leaf litter in late summer, often emerging as a perfect white egg that cracks open to reveal that unmistakable golden-orange cap.",
+    "If you told someone that one of the world's most sought-after edible mushrooms belongs to the same genus as the Death Cap, they'd think you were joking. But Amanita caesarea has been the darling of Mediterranean cuisine for over two thousand years. The ancient Romans considered it the finest mushroom in existence — so much so that they reserved it for the emperor's table, cooked in special vessels called \"boletaria\" that were used for nothing else.\n\nThe trick to loving Caesar's Mushroom is telling it apart from its toxic cousin, the Fly Agaric (Amanita muscaria). Both have orange-to-red caps and both emerge from a white egg-like volva. But flip them over and the difference is obvious: Caesar's has brilliant yellow gills and a yellow stem, while the Fly Agaric has white gills and a white stem. It's one of those rare cases where the \"safe\" one is actually flashier than the dangerous one.\n\nToday, Caesar's Mushroom is still a culinary treasure across southern Europe, North Africa, and parts of Asia. In Italy, it's eaten raw in salads when young, sliced paper-thin with olive oil and Parmesan. In Turkey and Iran, it's a prized forage find. You'll spot it pushing up through oak and chestnut leaf litter in late summer, often emerging as a perfect white egg that cracks open to reveal that unmistakable golden-orange cap.",
   identification: {
     cap: "6–20 cm across. Starts enclosed in a thick white egg (universal veil), then expands to convex and finally flat. Bright orange to orange-red, smooth and slightly sticky when wet. No warts or patches on the surface — this is a key distinction from Fly Agaric. The margin often has faint striations (grooves).",
     gills: "Bright golden yellow — this is the single most important identification feature. Free from the stem, closely spaced, and broad. No other large orange Amanita has yellow gills like this.",
@@ -66,13 +66,6 @@ const species: SpeciesRecord = {
   gbifKey: 5240269,
   stories: [
     {
-      title: "Emperor Claudius and the Mushroom Murder",
-      text: "In 54 AD, Emperor Claudius died after eating a dish of mushrooms — widely believed to have been poisoned by his wife Agrippina. Ancient sources suggest she slipped a Death Cap into his favorite Caesar's Mushroom dish. Nero, who succeeded him, later joked that mushrooms were 'the food of the gods' since they'd made Claudius a god.",
-      location: "Rome, Italy",
-      source: "Suetonius, 'The Twelve Caesars'",
-      sourceUrl: "https://en.wikipedia.org/wiki/Claudius#Death",
-    },
-    {
       title: "Italian Grandmothers Still Know the Spots",
       text: "In Calabria and Basilicata, families guard their Caesar's Mushroom foraging spots like state secrets. A 2018 Reddit thread in r/mycology featured an Italian user whose 80-year-old grandmother had been collecting 'ovoli' from the same oak grove for 60+ years, returning each August with baskets of perfect specimens.",
       location: "Calabria, Italy",
@@ -117,7 +110,6 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Ancient Romans cooked Caesar's Mushroom in special silver vessels called 'boletaria' that were reserved exclusively for this one species — no other food was worthy of touching them.",
-    "Emperor Nero called mushrooms 'the food of the gods' — a dark joke, since his stepfather Claudius was allegedly poisoned with a mushroom dish and then posthumously declared a god by the Roman Senate.",
     "In Italy, Caesar's Mushroom is called 'ovolo buono' (good egg) because it emerges from the ground looking exactly like a white chicken egg before the orange cap bursts through.",
     "It's one of the only mushrooms commonly eaten completely raw — young specimens are sliced paper-thin and served as 'insalata di ovoli' with olive oil, lemon, and shaved Parmesan in Italian cuisine.",
     "Despite being one of the most prized edible mushrooms in Europe, Caesar's Mushroom cannot be commercially cultivated — it requires a living tree partner, so every single one must be wild-foraged.",
