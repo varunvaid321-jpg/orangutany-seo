@@ -60,14 +60,14 @@ const species: SpeciesRecord = {
       externalSource: "MushroomExpert",
     },
   ],
-  edibility: "edible",
+  edibility: "edible-with-caution",
   edibilityNote:
     "Reported as a traditional food in parts of southern Europe. It can be confused with Fly Agaric (toxic) and, at the egg stage, with Death Cap (deadly). No list of features in a guide or app is enough to show that a find is safe to eat.",
   gbifKey: 5240269,
   stories: [
     {
-      title: "Emperor Claudius and the Mushroom Murder",
-      text: "In 54 AD, Emperor Claudius died after eating a dish of mushrooms — widely believed to have been poisoned by his wife Agrippina. Ancient sources suggest she slipped a Death Cap into his favorite Caesar's Mushroom dish. Nero, who succeeded him, later joked that mushrooms were 'the food of the gods' since they'd made Claudius a god.",
+      title: "How Did Emperor Claudius Die?",
+      text: "Emperor Claudius died in 54 AD. Some ancient writers, including Suetonius, report that he was poisoned with mushrooms. Accounts differ, and the cause of death has never been proven.",
       location: "Rome, Italy",
       source: "Suetonius, 'The Twelve Caesars'",
       sourceUrl: "https://en.wikipedia.org/wiki/Claudius#Death",
