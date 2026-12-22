@@ -153,7 +153,7 @@ export default function VarunVaidPage() {
               loading="lazy"
             />
             <p className="px-3 py-2 text-xs text-muted-foreground">
-              Honey mushrooms (Armillaria) fruiting on a standing dead tree. These pop up every fall across Southern Ontario. Edible but must be cooked thoroughly.
+              Honey mushrooms (Armillaria) fruiting on a standing dead tree. They grow in clusters on wood, mostly in fall. A photo can&apos;t show that a mushroom is safe to eat.
             </p>
           </div>
           <div className="overflow-hidden rounded-lg border border-border">
@@ -175,7 +175,7 @@ export default function VarunVaidPage() {
               loading="lazy"
             />
             <p className="px-3 py-2 text-xs text-muted-foreground">
-              Parasol mushroom (Macrolepiota) from above, the distinctive scaly cap pattern. Found in a grassy clearing. One of the best eating mushrooms if you get the ID right.
+              Parasol mushroom (Macrolepiota) from above, the distinctive scaly cap pattern. Found in a grassy clearing. Some poisonous mushrooms look very similar, so have an expert check any find.
             </p>
           </div>
           <div className="overflow-hidden rounded-lg border border-border">
