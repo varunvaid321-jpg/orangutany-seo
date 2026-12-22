@@ -349,7 +349,7 @@ export const articles: ContentEntry[] = [
     title: "Chicken of the Woods: A Field Guide",
     slug: "/articles/chicken-of-the-woods",
     type: "article",
-    summary: "How to find, identify, and cook chicken of the woods, from someone who eats it every fall.",
+    summary: "What chicken of the woods looks like, where it grows, what it is confused with, and why it can make people ill.",
     keyword: "chicken of the woods identification",
     ctaType: "identify",
     hub: "/articles",
