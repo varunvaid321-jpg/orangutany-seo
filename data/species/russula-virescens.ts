@@ -57,12 +57,6 @@ const species: SpeciesRecord = {
     "Has a history as a food mushroom in China and southern Europe. Deadly green mushrooms, including the Death Cap, can be confused with it, so expert identification of the whole mushroom is required. Do not taste a wild mushroom to identify it, and do not decide whether to eat one from this page, a photo or an app.",
   gbifKey: 2551423,
   stories: [
-    {
-      title: "Medicinal Research in China",
-      text: "Researchers at Kunming University published a 2019 study showing that polysaccharides extracted from R. virescens demonstrated immunomodulatory activity in cell culture experiments. While the study was preliminary, it added scientific interest to a species already valued as food, and sparked further investigation into bioactive compounds in wild Russula species.",
-      location: "Kunming, Yunnan, China",
-      source: "Journal of Ethnopharmacology",
-    },
   ],
   seoQueries: [
     "green cracking russula identification",

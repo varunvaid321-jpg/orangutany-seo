@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Cantharellus",
   },
   summary:
-    "The golden ticket of wild mushroom foraging. Chanterelles are the one mushroom that turns casual hikers into obsessive forest-crawlers who guard their secret spots like buried treasure.",
+    "A golden-yellow woodland mushroom with blunt ridges under the cap instead of true gills. It has a long history as food in Europe. The poisonous Jack O'Lantern can look similar.",
   description:
-    "If you've ever eaten at a nice French restaurant, you've probably had chanterelles — or at least seen them on the menu at a price that made you do a double-take. Golden Chanterelles are one of the most prized edible wild mushrooms on Earth, and they've stubbornly refused every attempt at commercial cultivation. You want them? You walk into the woods and find them yourself. That's part of the magic.\n\nThey fruit from late spring through fall, popping up in mossy hardwood and conifer forests after warm rains. Once you spot the first flash of egg-yolk yellow against the dark forest floor, your brain rewires itself — suddenly you're seeing them everywhere. Experienced foragers talk about \"getting your chanterelle eyes on,\" and it's a real phenomenon. They grow in the same spots year after year, which is why longtime hunters treat their patches like state secrets.\n\nChanterelles have a long history as food in Europe and are known for a fruity, apricot-like smell. That history does not make a mushroom you find yourself safe: the poisonous Jack O'Lantern can look similar.",
+    "The Golden Chanterelle is an egg-yolk yellow mushroom with a wavy, funnel-shaped cap. Underneath it has blunt, forking ridges instead of true gills.\n\nIt grows from the ground in mossy hardwood and conifer forests, from late spring through fall, often after warm rain. It lives in partnership with tree roots: the fungus and the tree exchange water, minerals and sugars. That partnership is one reason it is difficult to grow on farms.\n\nChanterelles have a long history as food in Europe and are known for a fruity, apricot-like smell. That history does not make a mushroom you find yourself safe: the poisonous Jack O'Lantern can look similar.",
   identification: {
     cap: "2–12 cm across. Starts convex, then flattens and develops a wavy, irregular funnel shape with age. Color ranges from pale egg-yolk yellow to deep golden orange. The surface is smooth and dry, sometimes slightly felty. The edges become wavy and lobed as the mushroom matures — no two caps look alike.",
     gills: "Not true gills at all — this is the key. Chanterelles have forked, blunt ridges (called 'false gills') that run down the stem. They look like wrinkles or veins rather than thin paper-like blades. They're the same color as the cap or slightly paler. If you see thin, blade-like gills, you're looking at something else.",
@@ -100,7 +100,7 @@ const species: SpeciesRecord = {
     "are chanterelles safe to eat",
   ],
   funFacts: [
-    "Chanterelles have never been successfully cultivated commercially — every single one you eat was picked wild from a forest. Scientists have been trying for decades.",
+    "Chanterelles are difficult to cultivate because they live in partnership with tree roots.",
     "The apricot-like smell of chanterelles comes from a compound called cis-3-nonenal, which is also found in fresh cucumbers and watermelon rind.",
     "In Sweden, chanterelle foraging is protected by 'Allemansratten' (the right to roam), meaning anyone can pick them in any forest regardless of who owns the land.",
     "Golden chanterelles contain significant amounts of vitamin D2 — one of very few non-animal food sources of this vitamin.",
