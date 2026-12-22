@@ -111,6 +111,14 @@ export default function PostFireMorelHuntingPage() {
           </figcaption>
         </figure>
 
+        <aside className="mt-8 rounded-xl border border-red-500/40 bg-red-500/10 p-4 text-sm leading-relaxed text-foreground/90">
+          <p>
+              <strong>If someone may have eaten a poisonous or unknown mushroom, call a poison centre right away.</strong>{" "}
+              Do not wait for symptoms or scan the mushroom first. US: 1-800-222-1222. Canada: 1-844-764-7669 (Quebec: 1-800-463-5060).
+              If the person collapses, has a seizure, has trouble breathing or cannot be woken, call 911.
+          </p>
+        </aside>
+
         {/* Why Fire Triggers Morel Fruiting */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
@@ -366,8 +374,8 @@ export default function PostFireMorelHuntingPage() {
             </p>
             <p>
               <strong>True morels can make people ill too.</strong> A 2023
-              outbreak in Montana linked to morels served at a restaurant made
-              51 people ill, and two of them died. Raw morels were more strongly
+              outbreak in Montana, likely linked to morels served at a restaurant,
+              made 51 people ill, and two of them died. Raw morels were more strongly
               linked to illness than cooked ones. The{" "}
               <a
                 href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
@@ -377,27 +385,9 @@ export default function PostFireMorelHuntingPage() {
               >
                 CDC report
               </a>{" "}
-              advises cooking morels thoroughly, which is likely to reduce the
-              toxins. Cooking does not make a false morel or any other poisonous
+              advises cooking morels thoroughly, which may reduce the harm but
+              does not guarantee safety. Cooking does not make a false morel or any other poisonous
               mushroom safe.
-            </p>
-            <p>
-              <strong>
-                If someone may have eaten a poisonous mushroom, call your local
-                poison centre right away.
-              </strong>{" "}
-              Do not wait for symptoms, which can take many hours to start. In
-              the US, call{" "}
-              <a
-                href="https://www.poison.org/articles/wild-mushroom-warning"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                Poison Control
-              </a>{" "}
-              at 1-800-222-1222. If the person collapses, has a seizure or has
-              trouble breathing, call emergency services.
             </p>
           </div>
         </section>

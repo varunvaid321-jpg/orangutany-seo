@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Amanita",
   },
   summary:
-    "The mushroom so delicious that Roman emperors hoarded it for themselves. Caesar's Mushroom is one of the few Amanitas you actually want on your plate — a bright orange beauty prized since antiquity, hiding in plain sight among its deadly relatives.",
+    "The mushroom so delicious that Roman emperors hoarded it for themselves. Caesar's Mushroom is a bright orange Amanita prized since antiquity, hiding in plain sight among its deadly relatives.",
   description:
-    "If you told someone that one of the world's most sought-after edible mushrooms belongs to the same genus as the Death Cap, they'd think you were joking. But Amanita caesarea has been the darling of Mediterranean cuisine for over two thousand years. The ancient Romans considered it the finest mushroom in existence — so much so that they reserved it for the emperor's table, cooked in special vessels called \"boletaria\" that were used for nothing else. Nero reportedly called it \"the food of the gods,\" which is darkly ironic given that Emperor Claudius was allegedly murdered with a poisoned mushroom dish (though that was probably a Death Cap, not this one).\n\nThe trick to loving Caesar's Mushroom is telling it apart from its toxic cousin, the Fly Agaric (Amanita muscaria). Both have orange-to-red caps and both emerge from a white egg-like volva. Caesar's usually has yellow gills and a yellow stem, while the Fly Agaric usually has white ones. That helps, but color alone doesn't settle it, and at the egg stage it can also be mistaken for the deadly Death Cap.\n\nToday, Caesar's Mushroom is still a culinary treasure across southern Europe, North Africa, and parts of Asia. In Italy, it's eaten raw in salads when young, sliced paper-thin with olive oil and Parmesan. In Turkey and Iran, it's a prized forage find. You'll spot it pushing up through oak and chestnut leaf litter in late summer, often emerging as a perfect white egg that cracks open to reveal that unmistakable golden-orange cap.",
+    "If you told someone that one of the world's most sought-after edible mushrooms belongs to the same genus as the Death Cap, they'd think you were joking. But Amanita caesarea has been the darling of Mediterranean cuisine for over two thousand years. The ancient Romans considered it the finest mushroom in existence — so much so that they reserved it for the emperor's table, cooked in special vessels called \"boletaria\" that were used for nothing else. Nero reportedly called it \"the food of the gods,\" which is darkly ironic given that Emperor Claudius was allegedly murdered with a poisoned mushroom dish (though that was probably a Death Cap, not this one).\n\nThe trick to loving Caesar's Mushroom is telling it apart from its toxic cousin, the Fly Agaric (Amanita muscaria). Both have orange-to-red caps and both emerge from a white egg-like volva. Caesar's usually has yellow gills and a yellow stem, while the Fly Agaric usually has white ones. That helps, but color alone doesn't settle it, and at the egg stage it can also be mistaken for the deadly Death Cap.\n\nToday, Caesar's Mushroom is still a culinary treasure across southern Europe, North Africa, and parts of Asia. In Italy, it has a long culinary tradition. In Turkey and Iran, it's a prized forage find. You'll spot it pushing up through oak and chestnut leaf litter in late summer, often emerging as a perfect white egg that cracks open to reveal that unmistakable golden-orange cap.",
   identification: {
     cap: "6–20 cm across. Starts enclosed in a thick white egg (universal veil), then expands to convex and finally flat. Bright orange to orange-red, smooth and slightly sticky when wet. No warts or patches on the surface — this is a key distinction from Fly Agaric. The margin often has faint striations (grooves).",
     gills: "Golden yellow, free from the stem, closely spaced, and broad. An important feature, but not enough alone: other orange Amanitas can also have yellow gills, so compare the stem, ring, and volva too.",
@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the finest edible mushrooms in the world, prized since Roman antiquity. Excellent raw in salads when young, or sauteed, grilled, or dried. However, positive identification is absolutely critical — confusion with Fly Agaric (toxic) or Death Cap (deadly) at the egg stage can be fatal. Yellow gills alone do not confirm it. Only eat this mushroom if an expert has confirmed every feature, and never from the egg stage.",
+    "Reported as a traditional food in parts of southern Europe. It can be confused with Fly Agaric (toxic) and, at the egg stage, with Death Cap (deadly). No list of features in a guide or app is enough to show that a find is safe to eat.",
   gbifKey: 5240269,
   stories: [
     {
@@ -110,7 +110,6 @@ const species: SpeciesRecord = {
     "roman emperor mushroom",
     "how to identify caesar's mushroom",
     "amanita caesarea where to find",
-    "caesar's mushroom recipe",
     "orange amanita edible or poisonous",
     "mushroom emerging from white egg",
     "caesar's mushroom europe",
@@ -119,7 +118,6 @@ const species: SpeciesRecord = {
     "Ancient Romans cooked Caesar's Mushroom in special silver vessels called 'boletaria' that were reserved exclusively for this one species — no other food was worthy of touching them.",
     "Emperor Nero called mushrooms 'the food of the gods' — a dark joke, since his stepfather Claudius was allegedly poisoned with a mushroom dish and then posthumously declared a god by the Roman Senate.",
     "In Italy, Caesar's Mushroom is called 'ovolo buono' (good egg) because it emerges from the ground looking exactly like a white chicken egg before the orange cap bursts through.",
-    "It's one of the only mushrooms commonly eaten completely raw — young specimens are sliced paper-thin and served as 'insalata di ovoli' with olive oil, lemon, and shaved Parmesan in Italian cuisine.",
     "Despite being one of the most prized edible mushrooms in Europe, Caesar's Mushroom cannot be commercially cultivated — it requires a living tree partner, so every single one must be wild-foraged.",
   ],
   images: [
