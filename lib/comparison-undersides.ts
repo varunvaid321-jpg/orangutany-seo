@@ -139,13 +139,13 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 6 (DOOF-0005, DOOF-0033, DOOF-0204): same body part in both photos, close up.
   "armillaria-mellea-vs-hypholoma-fasciculare": {
     heading: "Look at the gills and the stem",
-    intro: "Compare gill colour and look for a ring on the stem. Gills change colour with age and a ring can fall off, so these are clues, not proof.",
+    intro: "Start with the gills, then look for a ring on the stem. The photos are not to the same scale, gills change colour with age and a ring can fall off, so these are clues, not proof.",
     a: {
       src: "/compare/undersides/armillaria-mellea-underside.jpg",
       width: 1280,
       height: 1109,
       alt: "Underside of a Honey Fungus: pale cream to pinkish gills and a thick whitish ring high on the stem",
-      caption: "Pale to pinkish gills; a thick ring on the stem",
+      caption: "Gills reach the stem and show no green tint; ring just below them",
       author: "Michel Langeveld",
       source: "https://commons.wikimedia.org/wiki/File:Armillaria_mellea_168217981.jpg",
       license: "CC BY-SA 4.0",
