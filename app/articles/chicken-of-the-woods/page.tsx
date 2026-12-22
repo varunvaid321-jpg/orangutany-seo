@@ -62,28 +62,17 @@ export default function ChickenOfTheWoodsPage() {
       </div>
 
       <div className="space-y-8">
-        {/* Opening personal story */}
+        {/* Opening */}
         <section>
           <p className="text-base leading-relaxed text-foreground/90">
-            The first time I found <Link href="/mushrooms/laetiporus-sulphureus" className="text-primary underline hover:text-primary/80 transition">chicken of the woods</Link>, I genuinely thought
-            someone had stuck a painted shelf onto a fallen oak log. It was
-            mid-August, somewhere along the Bruce Trail north of Toronto, and
-            this thing was screaming orange. Not subtle orange, not
-            &ldquo;autumn leaves&rdquo; orange. Electric, almost fluorescent,
-            like someone had taken a highlighter to a tree stump. I crouched
-            down and just stared at it for a good thirty seconds before I even
-            touched it.
+            <Link href="/mushrooms/laetiporus-sulphureus" className="text-primary underline hover:text-primary/80 transition">Chicken of the woods</Link> is
+            an orange shelf fungus that grows on trees, stumps, and fallen
+            logs. Fresh brackets can be bright enough to spot from a distance.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            The edges were soft and pliable, almost like raw chicken breast. The
-            top surface faded from bright orange at the growing edge into a
-            muted yellow closer to where it attached to the wood. Underneath,
-            instead of gills, there were thousands of tiny pores, pale sulfur
-            yellow, smooth to the touch. I had been reading about this mushroom
-            for months. My PhD supervisor back in Lancaster, who first got me
-            into foraging, had told me &ldquo;when you find your first chicken
-            of the woods, you&apos;ll know.&rdquo; It is a striking
-            mushroom, but color alone is not enough to identify it.
+            Young edges are soft. The top is orange, often paler or yellower at
+            the edge, and the underside has tiny pores instead of gills. It is a
+            striking mushroom, but color alone is not enough to identify it.
           </p>
         </section>
 
@@ -145,10 +134,7 @@ export default function ChickenOfTheWoodsPage() {
             Look for it on standing dead trees, fallen logs, and large stumps.
             It tends to appear after a few days of rain followed by warm
             weather. The same log or stump will often produce flushes year after
-            year. My neighbor has a sugar maple in their front yard that
-            produces a beautiful cluster of chicken of the woods every September
-            like clockwork. I have been watching it for three years now. Same
-            spot on the trunk, same time of year, without fail.
+            year.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
             If you are on the west coast, be aware that the species situation is

@@ -109,7 +109,7 @@ export default function VarunVaidPage() {
               loading="lazy"
             />
             <p className="px-3 py-2 text-xs text-muted-foreground">
-              Chicken of the Woods on a dead log, one of the most unmistakable edible mushrooms. Found this one on the Bruce Trail near Hamilton.
+              Chicken of the Woods on a dead log. Found this one on the Bruce Trail near Hamilton.
             </p>
           </div>
           <div className="overflow-hidden rounded-lg border border-border">

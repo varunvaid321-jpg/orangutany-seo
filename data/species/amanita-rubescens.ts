@@ -29,6 +29,7 @@ const species: SpeciesRecord = {
   season: "June through November. Peak fruiting in August and September across most of its range.",
   range:
     "Temperate Europe and parts of Asia. A 2024 genetic study (Mycologia 116: 642-649) found that it does not occur naturally in the Americas. Similar mushrooms there have often been labelled Amanita rubescens, but belong to other species. Location alone does not identify a mushroom.",
+  rangeSource: { label: "Quintero-Corrales and others, Mycologia, 2024", url: "https://pubmed.ncbi.nlm.nih.gov/38913569/" },
   lookAlikes: [
     {
       name: "Panther Cap (Amanita pantherina)",

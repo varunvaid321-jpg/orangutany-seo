@@ -29,6 +29,7 @@ const species: SpeciesRecord = {
   season: "Late fall through spring (November to April). Fruits during the Pacific Coast rainy season, unlike most Amanitas which appear in summer and fall.",
   range:
     "Western North America, from British Columbia south through California and into Arizona and New Mexico. Most common in California's coast live oak woodlands. Other pink-staining Amanitas also grow in North America, and some are not yet named.",
+  rangeSource: { label: "Quintero-Corrales and others, Mycologia, 2024", url: "https://pubmed.ncbi.nlm.nih.gov/38913569/" },
   lookAlikes: [
     {
       name: "Western Destroying Angel (Amanita ocreata)",

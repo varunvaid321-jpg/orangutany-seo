@@ -28,6 +28,7 @@ const species: SpeciesRecord = {
   season: "July through November in the Northern Hemisphere. Peak fruiting in September and October.",
   range:
     "Europe. Also recorded in parts of Asia and North Africa. The common Panther Cap of the Pacific Northwest is now treated as a separate poisonous species, Amanita pantherinoides, though many guides still use the European name.",
+  rangeSource: { label: "Vancouver Mycological Society on Amanita pantherinoides", url: "https://vanmyco.org/about-mushrooms/poisonous/amanita-pantherinoides/" },
   lookAlikes: [
     {
       name: "The Blusher (Amanita rubescens)",
