@@ -24,7 +24,7 @@ for (const [ename, eng] of Object.entries({ chromium, webkit, firefox })) {
     const c = sent.slice(before).find((s) => s.body.event === "guide_click");
     ok(c && c.body.metadata.from === "compare" && ["scan", "upgrade", "other"].includes(c.body.metadata.target), `${ename}: click into app tagged (${JSON.stringify(c?.body)})`);
   } else ok(false, `${ename}: no link to orangutany.com on compare page`);
-  for (const [from, want] of [["https://www.google.com/search?q=private+words", "www.google.com"], ["https://orangutany.com/", undefined], [undefined, "direct"]]) {
+  for (const [from, want] of [["https://www.google.com/search?q=private+words", "google"], ["https://private-id-7.example.net/a", "other"], ["https://orangutany.com/", undefined], [undefined, "direct"]]) {
     const k = sent.length; const q = await ctx.newPage(); await q.goto("https://guide.orangutany.com/mushrooms/amanita-muscaria", { waitUntil: "load", referer: from }); await q.waitForTimeout(1200);
     const m = sent.slice(k).find((s) => s.body.event === "guide_view")?.body.metadata; ok(m && m.ref === want && !JSON.stringify(m).includes("private"), `${ename}: visit from ${from} reported as ${m?.ref}`); await q.close();
   }
