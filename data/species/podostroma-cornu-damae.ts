@@ -57,10 +57,10 @@ const species: SpeciesRecord = {
   gbifKey: 9698565,
   stories: [
     {
-      title: "The 1999 Japanese Group Poisoning",
-      text: "In 1999, a group of five people in Japan drank sake in which about 1 gram of Poison Fire Coral had been soaked. One of them died two days later.",
-      location: "Japan",
-      source: "Yonsei Medical Journal",
+      title: "Two Poisonings in Korea",
+      text: "Korean doctors described two people poisoned after drinking water in which wild mushrooms had been boiled. A piece of Poison Fire Coral was found among the mushrooms that were left. One patient died of organ failure. The other recovered in hospital.",
+      location: "South Korea",
+      source: "Yonsei Medical Journal (2013)",
       sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3521283/",
     },
   ],
