@@ -116,7 +116,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             {species.lookalikeWarning}
           </p>
         )}
-        {(species.edibility === "deadly" || species.edibility === "toxic" || species.lookalikeWarning) && <PoisonHelp />}
+        {(species.edibility === "deadly" || species.edibility === "toxic" || species.psychoactive || species.lookalikeWarning) && <PoisonHelp />}
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {species.lookAlikes.length > 0 && (
             <a href="#look-alikes" className="inline-flex min-h-[44px] items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-foreground hover:border-primary">

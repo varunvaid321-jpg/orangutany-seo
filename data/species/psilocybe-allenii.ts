@@ -58,6 +58,7 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible-with-caution",
+  psychoactive: true,
   edibilityNote:
     "Psilocybe allenii is a psychoactive mushroom containing psilocybin and psilocin, which are controlled substances in most jurisdictions. Consumption produces significant psychoactive effects and carries legal, psychological, and physiological risks. It must never be confused with the deadly Galerina marginata, which shares the same wood chip habitat and can fruit alongside Psilocybe species. This species is not recommended for consumption as food.",
   gbifKey: 8351552,

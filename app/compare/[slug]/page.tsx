@@ -1,3 +1,4 @@
+import { PoisonHelp } from "@/components/poison-help";
 import { Fragment } from "react";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
@@ -156,11 +157,13 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             This is a dangerous confusion.
           </p>
           <p className="mt-1 text-sm text-foreground/80">
-            At least one of these species is {DANGEROUS.has(a.edibility) && DANGEROUS.has(b.edibility) ? "toxic" : a.edibility === "deadly" || b.edibility === "deadly" ? "potentially deadly" : "toxic"}.
+            At least one of these species is {a.edibility === "deadly" || b.edibility === "deadly" ? "deadly" : "toxic"}.
             Never eat a wild mushroom based on a photo comparison alone — verify with local experts.
           </p>
         </div>
       )}
+
+      {dangerousMixup && <PoisonHelp />}
 
       <ComparisonDisclaimer className="mt-6" />
       <div className="grid gap-4 sm:grid-cols-2">
