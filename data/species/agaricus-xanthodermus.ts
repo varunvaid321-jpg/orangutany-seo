@@ -111,8 +111,8 @@ const species: SpeciesRecord = {
       source: "iNaturalist",
       sourceUrl: "https://www.inaturalist.org/photos/29713843",
       author: "Cindy Trubovitz",
-      license: "CC BY-SA",
-      licenseUrl: "https://www.inaturalist.org/photos/29713843",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     },
     {
       filename: "03-base-cut.jpg",
