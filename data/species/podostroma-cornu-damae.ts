@@ -58,23 +58,10 @@ const species: SpeciesRecord = {
   stories: [
     {
       title: "The 1999 Japanese Group Poisoning",
-      text: "In 1999, five people in the Niigata Prefecture of Japan ate Poison Fire Coral they had collected from a mountain forest, believing it was an edible coral fungus. All five were hospitalized within hours with severe gastrointestinal hemorrhage. One man, aged 65, died of multiple organ failure within a week. The others survived after prolonged intensive care.",
-      location: "Niigata, Japan",
-    },
-    {
-      title: "Korean Hiker Burns Hands on Fire Coral",
-      text: "In 2012, a hiker on Jirisan Mountain in South Korea picked several bright red specimens out of curiosity and carried them in his bare hands for about 20 minutes. Within hours, his palms developed severe chemical burns with blistering and skin peeling. He required treatment at a dermatology clinic for three weeks.",
-      location: "Jirisan National Park, South Korea",
-    },
-    {
-      title: "Misidentified as Traditional Medicine in China",
-      text: "In 2016, a man in Yunnan Province, China, collected red coral-like fungi from a mountainside, believing they were a traditional medicinal fungus. He made a tea from dried specimens. He was hospitalized with liver failure and bleeding gums within 48 hours. He survived after a month of treatment.",
-      location: "Yunnan Province, China",
-    },
-    {
-      title: "Japanese Documentary Crew Films With Gloves",
-      text: "In 2018, a nature documentary crew filming in Nara Prefecture, Japan, encountered a large cluster of Poison Fire Coral on a dead oak stump. The crew wore nitrile gloves and used long-handled tongs to handle the specimens. The segment aired on NHK and helped raise public awareness about the species.",
-      location: "Nara, Japan",
+      text: "In 1999, a group of five people in Japan drank sake in which about 1 gram of Poison Fire Coral had been soaked. One of them died two days later.",
+      location: "Japan",
+      source: "Yonsei Medical Journal",
+      sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3521283/",
     },
   ],
   seoQueries: [

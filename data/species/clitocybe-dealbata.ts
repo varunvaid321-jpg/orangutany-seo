@@ -54,23 +54,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Contains high concentrations of muscarine. Symptoms begin 15 to 30 minutes after ingestion and include profuse sweating, salivation, lacrimation (tears), nausea, vomiting, diarrhea, blurred vision, and bradycardia (slow heart rate). Severe cases can cause respiratory distress. The antidote is atropine, which is highly effective when administered promptly. Deaths are rare in adults with access to medical care but have occurred.",
   gbifKey: 2531052,
-  stories: [
-    {
-      title: "The Fairy Ring Mix-Up in Kent",
-      text: "In 2017, a couple in Kent, England, collected mushrooms from a fairy ring on their lawn, planning to make them into a soup. Within 30 minutes of eating, both began sweating profusely and drooling. The wife recognized the symptoms from a mushroom book and called 999. Both were treated with atropine at the local hospital and released the next day.",
-      location: "Canterbury, Kent, England",
-    },
-    {
-      title: "Child Picks Mushrooms at a Football Pitch",
-      text: "In 2019, a five-year-old in suburban Dublin picked and tasted small white mushrooms growing on the edge of a football pitch. His mother noticed him chewing something and rushed him to Temple Street Children's Hospital. He received atropine within the hour and recovered fully.",
-      location: "Dublin, Ireland",
-    },
-    {
-      title: "Golf Course Scare in Massachusetts",
-      text: "In autumn 2020, a golfer in western Massachusetts ate several small white mushrooms he found growing on a fairway, thinking they were puffballs. Within 20 minutes he was sweating through his shirt and his vision was blurring. His playing partners drove him to Baystate Medical Center, where staff identified muscarinic syndrome and treated him with atropine.",
-      location: "Springfield, Massachusetts, USA",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "ivory funnel mushroom",
     "clitocybe dealbata identification",

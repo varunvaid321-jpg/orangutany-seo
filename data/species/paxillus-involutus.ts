@@ -57,24 +57,11 @@ const species: SpeciesRecord = {
   gbifKey: 5240002,
   stories: [
     {
-      title: "The Mycologist Who Championed Then Died From It",
-      text: "German mycologist Julius Schaffer ate Brown Rollrims regularly and considered them a good edible. In 1944, after another meal of the mushrooms, he developed acute hemolytic anemia and died. His case became one of the most cited examples of cumulative mushroom toxicity in scientific literature.",
+      title: "The Mycologist Killed by a Brown Rollrim Meal",
+      text: "German mycologist Julius Schäffer died in October 1944 after eating Brown Rollrim. The other people at the meal had no symptoms. Until about 1970, mushroom books still described the species as edible if it was cooked long enough.",
       location: "Germany",
-    },
-    {
-      title: "Russian Grandmother's Lifelong Tradition Ends in Hospital",
-      text: "In 2015, a 72-year-old woman in Pskov, Russia, was hospitalized with severe anemia after eating pickled Brown Rollrims she had preserved herself, as she had done every autumn for over 40 years. Doctors attributed the crisis to cumulative sensitization. She survived but was told never to eat the species again.",
-      location: "Pskov, Russia",
-    },
-    {
-      title: "Polish Warning Campaign Falls on Deaf Ears",
-      text: "In 2010, Poland's Chief Sanitary Inspector issued a formal warning against eating Paxillus involutus, noting that it was still widely consumed in rural areas despite being classified as toxic. Many older foragers dismissed the warning, saying their grandparents had eaten it without problems.",
-      location: "Warsaw, Poland",
-    },
-    {
-      title: "Finnish Blood Bank Discovery",
-      text: "In 2008, researchers at the Finnish Red Cross Blood Service noticed that several blood donors who were regular mushroom foragers had unusually high levels of anti-Paxillus antibodies. The discovery led to a study published in Clinical Toxicology linking frequent Brown Rollrim consumption to subclinical hemolysis.",
-      location: "Helsinki, Finland",
+      source: "Czech Mycology 48(1), 31-38",
+      sourceUrl: "https://doi.org/10.33585/cmy.48105",
     },
   ],
   seoQueries: [
@@ -93,7 +80,6 @@ const species: SpeciesRecord = {
     "how to identify brown rollrim",
   ],
   funFacts: [
-    "Julius Schaffer's death from a mushroom he publicly endorsed as safe is considered one of the most ironic deaths in the history of mycology.",
     "The Brown Rollrim is still widely eaten in parts of Russia and Eastern Europe, where it is boiled multiple times and then pickled. This processing may reduce some toxins but does not eliminate the cumulative sensitization risk.",
     "The immunological mechanism of Paxillus involutus poisoning was not fully understood until the 1980s, when researchers demonstrated that repeated exposure builds IgG antibodies against a specific mushroom antigen.",
     "Brown Rollrims are so common in birch forests that in some areas of northern Europe, they are the single most frequently encountered mushroom species during autumn.",

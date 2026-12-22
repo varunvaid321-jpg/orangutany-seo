@@ -60,19 +60,11 @@ const species: SpeciesRecord = {
       source: "Toxicon Journal",
     },
     {
-      title: "Iranian Mass Poisoning Event",
-      text: "In 2012, eleven members of an extended family in the Fars Province of Iran were hospitalized after eating small Lepiota mushrooms collected from a garden. Four developed acute liver failure. Two died despite treatment. The mushrooms were identified as Lepiota brunneoincarnata by mycologists at Shiraz University.",
-      location: "Shiraz, Fars Province, Iran",
-    },
-    {
-      title: "Turkish Forager's Fatal Error",
-      text: "In 2016, a 60-year-old man in Antalya, Turkey, collected small parasol-like mushrooms from the edge of an olive grove. He cooked and ate them alone. He was found unconscious two days later and died in hospital from liver failure before the mushroom species could be formally confirmed.",
-      location: "Antalya, Turkey",
-    },
-    {
-      title: "French Pharmacist Catches It in Time",
-      text: "In 2018, a forager in Montpellier brought a basket of small dappled mushrooms to a pharmacy for identification. The pharmacist recognized them as Lepiota brunneoincarnata and advised the forager to discard them immediately. The forager had been planning to serve them that evening to dinner guests.",
-      location: "Montpellier, Herault, France",
+      title: "Iran's 2018 Mushroom Poisoning Outbreak",
+      text: "In April and May 2018, about 1,200 people in western Iran went to hospital emergency rooms after eating wild mushrooms. Iranian researchers confirmed Deadly Dapperling as the species responsible. Of 18 patients described by a hospital in Shiraz, three needed a liver transplant, and two of those three died.",
+      location: "Western Iran",
+      source: "International Journal of Hepatology",
+      sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824578/",
     },
   ],
   seoQueries: [

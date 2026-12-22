@@ -64,19 +64,9 @@ const species: SpeciesRecord = {
   gbifKey: 5239982,
   stories: [
     {
-      title: "The Puffball Soup That Wasn't",
-      text: "In 2018, a couple in the Lake District, England, collected what they thought were puffballs from a path near Windermere. They made soup. Within an hour both were vomiting. At the hospital, a doctor familiar with wild mushrooms asked if the interior had been white or dark. When they said dark purple, the diagnosis was immediate: Common Earthball.",
-      location: "Windermere, Cumbria, England",
-    },
-    {
       title: "Truffle Fraud at a French Market",
       text: "In 2011, a vendor at a small market in the Lot region of France was caught selling thinly sliced Common Earthball as 'truffle shavings' in oil. A customer who was a trained chef noticed the rubbery texture and reported the vendor. The case was covered by local newspapers.",
       location: "Cahors, Lot, France",
-    },
-    {
-      title: "Dog Owner's Scare in a Portland Park",
-      text: "In October 2019, a dog in Forest Park, Portland, Oregon, dug up and ate several Common Earthballs. The dog vomited repeatedly that evening. The owner brought a specimen and a bag of vomit to the emergency vet, who identified the mushroom and provided supportive care. The dog recovered within 24 hours.",
-      location: "Portland, Oregon, USA",
     },
   ],
   seoQueries: [

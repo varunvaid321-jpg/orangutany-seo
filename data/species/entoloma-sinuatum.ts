@@ -54,21 +54,6 @@ const species: SpeciesRecord = {
   gbifKey: 2539308,
   stories: [
     {
-      title: "The Surrey Dinner Party Disaster",
-      text: "In 2016, a hobby forager near Guildford, Surrey, collected large pale mushrooms from a park and served them at a dinner party for six. All six guests became violently ill within two hours. Three required overnight hospitalization for IV rehydration. The mushrooms were later identified as Livid Pinkgills.",
-      location: "Guildford, Surrey, England",
-    },
-    {
-      title: "French Market Incident",
-      text: "In 2012, a pharmacist in Bordeaux identified Livid Pinkgills in a basket brought in by a forager who had planned to sell them at a local market as 'white meadow mushrooms.' The pharmacist's intervention likely prevented a mass poisoning event.",
-      location: "Bordeaux, Gironde, France",
-    },
-    {
-      title: "Italian Family Hospitalized on Holiday",
-      text: "A German family vacationing near Lake Garda in 2018 collected mushrooms from a park near their rental house. The mother and two children were hospitalized after eating what turned out to be Entoloma sinuatum. All recovered after two days of treatment.",
-      location: "Lake Garda, Veneto, Italy",
-    },
-    {
       title: "Mycologist's Teaching Moment in the Cotswolds",
       text: "During an autumn foray in the Cotswolds in 2019, a group found a magnificent specimen of Livid Pinkgill under an old beech tree. The foray leader used it to demonstrate the salmon-pink spore print technique, making every participant press the gills onto white paper. The visible pink deposit became the most-photographed moment of the walk.",
       location: "Cotswolds, Gloucestershire, England",
