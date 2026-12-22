@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const title = "Mushroom Hunting Season: When to Find Morels, Chanterelles and Porcini";
 const description =
-  "Morels: April and May. Chanterelles: July to October. Porcini: August to November. Mushroom season month by month in North America and Europe, checked against sighting records.";
+  "Morels are seen most in April and May, chanterelles from July, porcini from August. Months for North America and Europe, from sighting records.";
 const url = "/guides/mushroom-foraging-by-season";
 
 export const metadata: Metadata = {
@@ -52,24 +52,26 @@ const jsonLd = {
 
 const sp = (slug: string) => `/mushrooms/${slug}`;
 
-// Shortest run of months holding at least two thirds of research-grade iNaturalist sightings, checked Dec 22 2026.
-// Morels, chanterelles, chicken of the woods, honey and velvet foot use the whole genus.
+// Shortest run of months holding at least two thirds of research-grade iNaturalist sightings up to Dec 21 2026.
+// Counts and filters: public/guides/mushroom-foraging-by-season/sightings.json, made by scripts/season-sightings.mjs.
+// A * counts several kinds together; the link opens our page on one kind. "|" starts a new line in a cell.
 const seasons: [string, string, string, string][] = [
-  ["Morels", "morchella-esculenta", "Apr–May", "Apr–May"],
-  ["Lobster mushroom", "hypomyces-lactifluorum", "Jul–Sep", "Few records"],
-  ["Chanterelles", "cantharellus-cibarius", "Jul–Oct", "Jul–Sep"],
-  ["Chicken of the woods", "laetiporus-sulphureus", "Aug–Oct", "May–Sep"],
+  ["Morels*", "morchella-esculenta", "Apr–May", "Apr–May"],
+  ["Lobster mushroom", "hypomyces-lactifluorum", "Jul–Sep", "None"],
+  ["Chanterelles*", "cantharellus-cibarius", "Jul–Oct", "Jul–Sep"],
+  ["Chicken of the woods*", "laetiporus-sulphureus", "Aug–Oct", "May–Sep"],
   ["Porcini", "boletus-edulis", "Aug–Nov", "Aug–Oct"],
   ["Giant puffball", "calvatia-gigantea", "Sep–Oct", "Aug–Oct"],
   ["Hen of the woods", "grifola-frondosa", "Sep–Oct", "Sep–Oct"],
-  ["Honey mushrooms", "armillaria-mellea", "Sep–Dec", "Oct–Nov"],
+  ["Honey mushrooms*", "armillaria-mellea", "Sep–Dec", "Oct–Nov"],
   ["Oyster mushroom", "pleurotus-ostreatus", "Oct–Jan", "Oct–Dec"],
-  ["Velvet foot", "flammulina-velutipes", "Oct–Jan", "Nov–Jan"],
+  ["Velvet foot*", "flammulina-velutipes", "Oct–Jan", "Nov–Jan"],
 ];
 const dangers: [string, string, string, string][] = [
-  ["False morels", "gyromitra-esculenta", "Apr–May", "Apr–May"],
-  ["Destroying angels", "amanita-virosa", "Jul–Sep", "Aug–Sep"],
+  ["False morels*", "gyromitra-esculenta", "Apr–May", "Apr–May"],
+  ["Destroying angels*", "amanita-virosa", "East: Jul–Sep|West: Feb–Apr", "Aug–Sep"],
   ["Death cap", "amanita-phalloides", "Nov–Jan", "Aug–Oct"],
+  ["Jack-o'-lanterns*", "omphalotus-olearius", "East: Aug–Oct", "Oct–Nov"],
   ["Funeral bell", "galerina-marginata", "Oct–Jan", "Oct–Dec"],
 ];
 
@@ -97,7 +99,7 @@ const parts: { title: string; months: Month[] }[] = [
         photo: { img: "/guides/mushroom-foraging-by-season/03.jpg", alt: "Morel mushrooms coming up through the ground in spring", caption: "Morels in spring.", by: "A much better place", file: "Spring_morel_mushrooms.jpg", license: "CC BY-SA 3.0" },
         text: [
           <><L to="morchella-esculenta">Morels</L> start. Warm southern areas come first and cooler northern areas follow. Some kinds of morel grow in large numbers the spring after a forest fire.</>,
-          <><strong>Watch out:</strong> poisonous <L to="gyromitra-esculenta">false morels</L> are out in the same two months. A true morel is completely hollow when you cut it from top to bottom. That is only one check, so have an expert look too.</>,
+          <><strong>Watch out:</strong> poisonous <L to="gyromitra-esculenta">false morels</L> are seen most in the same two months. Cutting one open does not prove it is safe. Only an expert who has the mushroom in hand can name it. Even true morels, raw or cooked, have <a href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">made people sick</a>.</>,
           <>In Europe, <L to="calocybe-gambosa">St. George&rsquo;s mushroom</L> appears in grassland in April and May. The poisonous <L to="inocybe-erubescens">deadly fibrecap</L> can grow nearby and look similar.</>,
         ],
       },
@@ -118,17 +120,17 @@ const parts: { title: string; months: Month[] }[] = [
         name: "June",
         photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles on the forest floor.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
         text: [
-          <>The first <L to="cantharellus-cibarius">chanterelles</L> appear after rain, mostly in warmer areas. They grow near living trees and often come back to the same place each year.</>,
-          <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange. It has true, thin gills and usually grows in tight clumps on wood.</>,
+          <>Some early <L to="cantharellus-cibarius">chanterelles</L> are seen, about 1 in 12 of the year&rsquo;s sightings in North America and 1 in 11 in Europe. Most come later. They grow near living trees.</>,
+          <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings rise in July in eastern North America.</>,
         ],
       },
       {
         name: "July",
         photo: { img: "/guides/mushroom-foraging-by-season/06.jpg", alt: "Black trumpet mushrooms among leaves", caption: "Black trumpets.", by: "Marko Vainu", file: "Craterellus_cornucopioides_Eestis.JPG", license: "CC BY-SA 3.0" },
         text: [
-          <>Chanterelles are now common in both North America and Europe. <L to="craterellus-cornucopioides">Black trumpets</L> begin too, but their dark color hides them in old leaves.</>,
+          <>Chanterelle sightings are high from July to October in North America and from July to September in Europe. <L to="craterellus-cornucopioides">Black trumpets</L> begin too, but their dark color hides them in old leaves.</>,
           <>In North America, <L to="hypomyces-lactifluorum">lobster mushrooms</L> run from July to September. They are really one fungus growing over another mushroom.</>,
-          <><strong>Watch out:</strong> white <L to="amanita-virosa">destroying angels</L> are out from July in North America. They are deadly.</>,
+          <><strong>Watch out:</strong> white <L to="amanita-virosa">destroying angels</L> are deadly. In eastern North America they are seen most from July to September. On the west coast another kind is seen most from February to April.</>,
         ],
       },
       {
@@ -136,7 +138,7 @@ const parts: { title: string; months: Month[] }[] = [
         photo: { img: "/guides/mushroom-foraging-by-season/07.jpg", alt: "Giant puffball in a green meadow", caption: "A giant puffball in a meadow.", by: "Holger Krisp", file: "Riesenbovist_Calvatia_gigantea.JPG", license: "CC BY 3.0" },
         text: [
           <><L to="boletus-edulis">Porcini</L> season starts. <L to="calvatia-gigantea">Giant puffballs</L> show up in European fields, and in North America mostly from September.</>,
-          <><strong>Watch out:</strong> a young <L to="amanita-phalloides">death cap</L> or destroying angel can look like a small puffball. Inside, a puffball is plain white all the way through. If you see the outline of a cap, stem or gills, it may be deadly.</>,
+          <><strong>Watch out:</strong> a young <L to="amanita-phalloides">death cap</L> or destroying angel can look like a small puffball. Cutting it open does not prove it is safe: the outline of a young deadly mushroom can be faint, and poisonous earthballs can be pale inside when young.</>,
         ],
       },
     ],
@@ -165,7 +167,7 @@ const parts: { title: string; months: Month[] }[] = [
         photo: { img: "/guides/mushroom-foraging-by-season/10.jpg", alt: "Oyster mushrooms in layers on a dead tree", caption: "Oyster mushrooms on dead wood.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_31-12-2020_(d.j.b.)_03.jpg", license: "CC BY-SA 4.0" },
         text: [
           <><L to="pleurotus-ostreatus">Oyster mushrooms</L> do well in the cold and grow on dead wood. Purple blewits are at their best in October and November in Europe.</>,
-          <><strong>Watch out:</strong> the death cap season in North America runs from November to January. Many are on the west coast, once the winter rain begins.</>,
+          <><strong>Watch out:</strong> in North America the death cap is seen most from November to January, but it has been found in every month. No month is safe.</>,
         ],
       },
     ],
@@ -203,12 +205,14 @@ export default function MushroomForagingBySeasonPage() {
           </header>
 
           <p className="mt-6 rounded-lg border border-primary/30 bg-primary/5 p-3 text-base leading-relaxed text-foreground/80">
-            <strong>Short answer:</strong> morels grow in April and May.
-            Chanterelles start in July. Porcini start in August. September and
-            October are the busiest months for most of the mushrooms below.
+            <strong>Short answer:</strong> morels are seen most in April and May,
+            chanterelles from July and porcini from August. September and October
+            are the busiest months for many of the mushrooms below. Your area can differ.
           </p>
 
-          <SeasonTable caption="Main months for popular wild mushrooms" head="Mushroom" rows={seasons} />
+          <PoisonNote />
+
+          <SeasonTable caption="Months when popular wild mushrooms are seen most" head="Mushroom" rows={seasons} />
 
           <h2 className="mt-10 font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
             Deadly or poisonous, and out at the same time
@@ -217,17 +221,22 @@ export default function MushroomForagingBySeasonPage() {
             Learn these before you pick anything. A date or a photo can never
             tell you that a wild mushroom is safe to eat.
           </p>
-          <SeasonTable caption="Main months for dangerous mushrooms" head="Dangerous" rows={dangers} />
+          <SeasonTable caption="Months when dangerous mushrooms are seen most" head="Dangerous" rows={dangers} />
 
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            <strong>Where the months come from:</strong> each range covers at least
-            two of every three checked sightings on{" "}
+            <strong>Where the months come from:</strong> we counted sightings on{" "}
             <a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer" className="text-primary underline">
               iNaturalist
             </a>{" "}
-            in December 2026. You can still find these mushrooms outside those
-            months. Your area may be earlier or later, because North America and
-            Europe are large and the weather changes each year.
+            that other people had confirmed, up to December 21, 2026. Each range is the
+            shortest run of months with two of every three sightings. It is not the first
+            or last date. More people looking also means more sightings, so it does not
+            show how many mushrooms grow. A star (*) means several kinds counted together.
+            See{" "}
+            <a href="/guides/mushroom-foraging-by-season/sightings.json" className="text-primary underline">
+              every count by month
+            </a>
+            .
           </p>
 
           {parts.map((part) => (
@@ -294,10 +303,27 @@ export default function MushroomForagingBySeasonPage() {
   );
 }
 
+const tel = "whitespace-nowrap font-semibold underline";
+function PoisonNote() {
+  return (
+    <section className="mt-6 rounded-xl border border-red-800/50 bg-red-950/30 p-4 text-[15px] leading-relaxed text-foreground/90">
+      <p className="font-semibold text-red-300">If someone may have eaten a wild mushroom</p>
+      <p className="mt-2">
+        <strong>Call <a href="tel:911" className={tel}>911</a> now</strong> if they have collapsed, have trouble breathing, have
+        had a seizure or cannot be woken. Otherwise <strong>call a poison centre right away</strong>, even if they feel fine.
+      </p>
+      <p className="mt-2">
+        Ontario Poison Centre <a href="tel:18002689017" className={tel}>1-800-268-9017</a> · US Poison Help{" "}
+        <a href="tel:18002221222" className={tel}>1-800-222-1222</a>
+      </p>
+    </section>
+  );
+}
+
 function SeasonTable({ caption, head, rows }: { caption: string; head: string; rows: [string, string, string, string][] }) {
   return (
     <div className="mt-6 overflow-hidden rounded-xl border border-border">
-      <table className="w-full text-left text-sm">
+      <table className="w-full text-left text-[13px] sm:text-sm">
         <caption className="sr-only">{caption}</caption>
         <thead className="bg-muted/50 text-foreground">
           <tr>
@@ -314,7 +340,7 @@ function SeasonTable({ caption, head, rows }: { caption: string; head: string; r
                   {name}
                 </Link>
               </td>
-              <td className="whitespace-nowrap p-2 text-foreground/80 sm:p-3">{na}</td>
+              <td className="whitespace-nowrap p-2 text-foreground/80 sm:p-3">{na.split("|").map((x) => <span key={x} className="block">{x}</span>)}</td>
               <td className="whitespace-nowrap p-2 text-foreground/80 sm:p-3">{eu}</td>
             </tr>
           ))}
