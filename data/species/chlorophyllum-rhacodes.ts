@@ -96,7 +96,6 @@ const species: SpeciesRecord = {
     "The Shaggy Parasol's flesh turns saffron-orange within seconds of being cut — this dramatic color change is caused by oxidation of compounds in the flesh. It is a clue, not proof of identity.",
     "Despite being in the same genus as the toxic Green-spored Parasol (C. molybdites), the Shaggy Parasol was only reclassified into Chlorophyllum in 2003 — before that, scientists placed it in Macrolepiota and Lepiota based on appearance alone.",
     "The movable ring on the Shaggy Parasol's stem can slide up and down like a sleeve — a feature it shares with the true Parasol mushroom and one that delights first-time finders.",
-    "In parts of Eastern Europe, Shaggy Parasols are breaded and fried like schnitzel — the wide, flat caps are the perfect shape and size for it.",
     "A single mature Shaggy Parasol can release billions of spores. If you place the cap on dark paper overnight, you'll see a beautiful white spore print radiating outward like a starburst.",
   ],
   images: [

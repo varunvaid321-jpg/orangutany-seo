@@ -102,7 +102,6 @@ const species: SpeciesRecord = {
     "Oregon's Humongous Fungus covers 2,385 acres and is among the largest known organisms on Earth, but it is Armillaria ostoyae, a relative of this species.",
     "Honey fungus spreads underground through black, bootlace-like structures called rhizomorphs that can travel several meters through soil to find new trees to infect.",
     "Some Armillaria species are bioluminescent — their underground rhizomorphs glow faintly in the dark, a phenomenon called \"foxfire\" that has been reported since ancient Greece.",
-    "In Eastern Europe, honey mushrooms are one of the most commonly collected wild mushrooms. In Russia, they're called opyata and are pickled, fried, and added to soups.",
     "A single honey fungus infection can kill a mature oak tree over the course of several years by slowly digesting its root system from the inside out.",
   ],
   images: [
