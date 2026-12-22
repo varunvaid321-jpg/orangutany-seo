@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PoisonHelp } from "@/components/poison-help";
 
 const title = "Mushroom Hunting Season: When to Find Morels, Chanterelles and Porcini";
 const description =
-  "Morels are seen most in April and May, chanterelles from July, porcini from August. Months for North America and Europe, from sighting records.";
+  "Morels are seen most in April and May, chanterelles from July to October, porcini from August on. Months for North America and Europe, from sighting records.";
 const url = "/guides/mushroom-foraging-by-season";
 
 export const metadata: Metadata = {
@@ -121,7 +122,7 @@ const parts: { title: string; months: Month[] }[] = [
         photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles on the forest floor.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
         text: [
           <>Some early <L to="cantharellus-cibarius">chanterelles</L> are seen, about 1 in 12 of the year&rsquo;s sightings in North America and 1 in 11 in Europe. Most come later. They grow near living trees.</>,
-          <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings rise in July in eastern North America.</>,
+          <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings rise in July in eastern North America, where the usual kind is <em>Omphalotus illudens</em>. Our page is about the European kind, <em>Omphalotus olearius</em>.</>,
         ],
       },
       {
@@ -130,7 +131,7 @@ const parts: { title: string; months: Month[] }[] = [
         text: [
           <>Chanterelle sightings are high from July to October in North America and from July to September in Europe. <L to="craterellus-cornucopioides">Black trumpets</L> begin too, but their dark color hides them in old leaves.</>,
           <>In North America, <L to="hypomyces-lactifluorum">lobster mushrooms</L> run from July to September. They are really one fungus growing over another mushroom.</>,
-          <><strong>Watch out:</strong> white <L to="amanita-virosa">destroying angels</L> are deadly. In eastern North America they are seen most from July to September. On the west coast another kind is seen most from February to April.</>,
+          <><strong>Watch out:</strong> white <L to="amanita-virosa">destroying angels</L> are deadly. In eastern North America they are seen most from July to September. On the west coast another kind is seen most from February to April. These are <em>Amanita bisporigera</em> in the east and <em>Amanita ocreata</em> in the west. Our page is about the European kind, <em>Amanita virosa</em>. All are deadly.</>,
         ],
       },
       {
@@ -206,11 +207,13 @@ export default function MushroomForagingBySeasonPage() {
 
           <p className="mt-6 rounded-lg border border-primary/30 bg-primary/5 p-3 text-base leading-relaxed text-foreground/80">
             <strong>Short answer:</strong> morels are seen most in April and May,
-            chanterelles from July and porcini from August. September and October
-            are the busiest months for many of the mushrooms below. Your area can differ.
+            chanterelles from July to October in North America (July to September in
+            Europe), and porcini from August on. Some turn up earlier or later.
+            September and October are the busiest months for many of the mushrooms below.
+            Your area can differ.
           </p>
 
-          <PoisonNote />
+          <PoisonHelp />
 
           <SeasonTable caption="Months when popular wild mushrooms are seen most" head="Mushroom" rows={seasons} />
 
@@ -300,23 +303,6 @@ export default function MushroomForagingBySeasonPage() {
           </section>
         </article>
     </>
-  );
-}
-
-const tel = "whitespace-nowrap font-semibold underline";
-function PoisonNote() {
-  return (
-    <section className="mt-6 rounded-xl border border-red-800/50 bg-red-950/30 p-4 text-[15px] leading-relaxed text-foreground/90">
-      <p className="font-semibold text-red-300">If someone may have eaten a wild mushroom</p>
-      <p className="mt-2">
-        <strong>Call <a href="tel:911" className={tel}>911</a> now</strong> if they have collapsed, have trouble breathing, have
-        had a seizure or cannot be woken. Otherwise <strong>call a poison centre right away</strong>, even if they feel fine.
-      </p>
-      <p className="mt-2">
-        Ontario Poison Centre <a href="tel:18002689017" className={tel}>1-800-268-9017</a> · US Poison Help{" "}
-        <a href="tel:18002221222" className={tel}>1-800-222-1222</a>
-      </p>
-    </section>
   );
 }
 
