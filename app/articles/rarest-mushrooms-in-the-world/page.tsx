@@ -273,7 +273,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         alt: "Sky blue mushroom growing on moss in a New Zealand forest",
         caption: "A sky blue mushroom in New Zealand.",
         photo: commons("Steve Olsen", "Entoloma_Hochstetteri.jpg", "CC BY 2.0"),
-        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2539706" }, { label: "Reserve Bank of New Zealand", url: "https://www.rbnz.govt.nz/money-and-cash/banknotes/banknotes-in-circulation/50-banknote" }],
+        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2539706" }, { label: "Reserve Bank of New Zealand", url: "https://www.rbnz.govt.nz/money-and-cash/banknotes-and-coins/banknotes-in-circulation/50-banknote" }],
       },
     ],
   },
