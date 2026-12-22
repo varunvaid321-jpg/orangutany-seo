@@ -72,7 +72,7 @@ const species: SpeciesRecord = {
       text: "Victoria's health department says the Yellow Stainer causes most poisonings from eating wild fungi in the state. It grows in lawns and gardens, looks very similar to shop-bought mushrooms and field mushrooms, and in urban areas is much more common than edible mushrooms. The department also says there is no home test that separates safe mushrooms from poisonous ones.",
       location: "Victoria, Australia",
       source: "Victorian Department of Health",
-      sourceUrl: "https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-in-victoria",
+      sourceUrl: "https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-victoria",
     },
   ],
   seoQueries: [

@@ -50,7 +50,7 @@ export default function AustralianMushroomPoisoningPage() {
 
         <section className="mt-8 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           <p>The <Link href="/mushrooms/amanita-phalloides" className="text-primary underline hover:text-primary/80 transition">Death Cap (<em>Amanita phalloides</em>)</Link> grows in parts of Australia and can be fatal. It can look like an ordinary mushroom, and cooking does not make it safe.</p>
-          <p>Many people heard of it after a lunch in Leongatha, Victoria, in July 2023. Three people died and one survived. In 2025 a jury found that the poisoning was deliberate (<a href="https://www.abc.net.au/news/2025-09-08/mushroom-murderer-erin-patterson-sentenced-to-life-in-prison/105735360" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">ABC News</a>). This page is about the mushroom and how to stay safe.</p>
+          <p>It became widely known after a criminal case in Leongatha, Victoria (<a href="https://www.abc.net.au/news/2025-09-08/mushroom-murderer-erin-patterson-sentenced-to-life-in-prison/105735360" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">ABC News</a>). This page is about the mushroom and how to stay safe.</p>
         </section>
 
         <figure className="my-6"><img src="/articles/australian-mushroom-poisoning/01.jpg" alt="Death Cap mushroom growing on a forest floor" className="w-full rounded-xl" loading="lazy" /><figcaption className="mt-2 text-center text-xs text-muted-foreground">A Death Cap in woodland. Photo: _Alicja_ / <a href="https://commons.wikimedia.org/wiki/File:Amanita-Phalloides-Forest-2802335.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC0)</figcaption></figure>
@@ -58,7 +58,7 @@ export default function AustralianMushroomPoisoningPage() {
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">Where and When It Grows</h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>Victoria&apos;s Department of Health says Death Caps usually grow under oak trees and appear in autumn, when the weather turns wetter and cooler (<a href="https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-in-victoria" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">health advisory</a>).</p>
+            <p>Victoria&apos;s Department of Health says Death Caps usually grow under oak trees and appear in autumn, when the weather turns wetter and cooler (<a href="https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-victoria" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">health advisory</a>).</p>
             <p>The species came to Australia with European trees. It lives in partnership with tree roots, so it can appear in parks, gardens and streets where oaks are planted.</p>
           </div>
         </section>
