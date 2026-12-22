@@ -150,7 +150,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         img: "11-noble-polypore.jpg",
         alt: "Noble polypore, a large pale bracket with green moss on top, at the base of an old tree",
         caption: "A noble polypore with moss growing on top.",
-        photo: { by: "Chael Thomas", url: "https://www.inaturalist.org/photos/40313908", license: "CC BY-SA 4.0", site: "iNaturalist" },
+        photo: { by: "Chael Thomas", url: "https://www.inaturalist.org/photos/40313908", license: "CC BY-SA", site: "iNaturalist" },
         sources: [{ label: "Red List assessment, 2015", url: `${RED}/436295/` }],
       },
       {
@@ -189,7 +189,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         img: "12-loyo.jpg",
         alt: "Loyo, a large wine-red bolete with yellow pores, on a forest floor in Chile",
         caption: "A loyo in Chile.",
-        photo: { by: "Pablo Silva", url: "https://www.inaturalist.org/photos/373208325", license: "CC BY 4.0", site: "iNaturalist" },
+        photo: { by: "Pablo Silva", url: "https://www.inaturalist.org/photos/373208325", license: "CC BY", site: "iNaturalist" },
         sources: [{ label: "Red List assessment, 2019", url: `${RED}/247671/` }],
       },
       {
