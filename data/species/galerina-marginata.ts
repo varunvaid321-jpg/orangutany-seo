@@ -15,12 +15,12 @@ const species: SpeciesRecord = {
   summary:
     "Don't let the size fool you. Galerina marginata is a tiny, innocent-looking brown mushroom that grows on rotting wood — and it contains the exact same amatoxins that make the Death Cap one of the deadliest organisms on Earth. It's responsible for multiple documented fatalities and is regularly confused with edible species.",
   description:
-    "If the Death Cap is the notorious serial killer of the mushroom world, the Funeral Bell is the quiet one nobody suspects. It's small, brown, and utterly unremarkable-looking — the kind of mushroom you'd walk past a thousand times without a second glance. But gram for gram, it's just as lethal as Amanita phalloides. The amatoxins it produces destroy your liver and kidneys over the course of several agonizing days, and by the time symptoms appear (6-12 hours after eating), the damage is often irreversible.\n\nWhat makes Galerina marginata especially dangerous is what it looks like. It grows in clusters on decaying wood — exactly like the popular edible Sheathed Woodtuft (Kuehneromyces mutabilis), a favorite of European foragers. It also bears an uncomfortable resemblance to Honey Mushrooms and, critically, to certain Psilocybe species that grow on wood chips. Every few years, someone looking for a psychedelic trip ends up in the ICU instead. The key difference is a faint ring on the stem and a rusty brown spore print, but these details are easy to miss in the field.\n\nIt fruits year-round in mild climates, peaking in autumn, and is found on every continent except Antarctica. It's one of the most widespread deadly mushrooms on the planet, and its ordinariness is exactly what makes it so dangerous. Mycologists have a saying: \"When in doubt, throw it out.\" Galerina marginata is the reason that saying exists.",
+    "If the Death Cap is the notorious serial killer of the mushroom world, the Funeral Bell is the quiet one nobody suspects. It's small, brown, and utterly unremarkable-looking — the kind of mushroom you'd walk past a thousand times without a second glance. But gram for gram, it's just as lethal as Amanita phalloides. The amatoxins it produces destroy your liver and kidneys over the course of several agonizing days, and by the time symptoms appear (6-12 hours after eating), the damage is often irreversible.\n\nWhat makes Galerina marginata especially dangerous is what it looks like. It grows in clusters on decaying wood — exactly like the Sheathed Woodtuft (Kuehneromyces mutabilis), which some people in Europe collect. It also bears an uncomfortable resemblance to Honey Mushrooms and, critically, to certain Psilocybe species that grow on wood chips. Every few years, someone looking for a psychedelic trip ends up in the ICU instead. A faint ring on the stem and a rusty brown spore print are clues, but the ring can fall off and neither one can prove which mushroom you have.\n\nIt fruits year-round in mild climates, peaking in autumn, and is found on every continent except Antarctica. It's one of the most widespread deadly mushrooms on the planet, and its ordinariness is exactly what makes it so dangerous. Mycologists have a saying: \"When in doubt, throw it out.\" Galerina marginata is the reason that saying exists.",
   identification: {
-    cap: "1.5-5 cm across. Convex when young, flattening with age. Honey-brown to tawny when moist, drying to a pale tan from the center outward (hygrophanous). Smooth, slightly sticky when wet. Margin often shows faint striations when moist.",
+    cap: "1.5-5 cm across. Convex when young, flattening with age. Honey-brown to tawny when moist, fading to a pale tan as it dries, often two-toned on the way (hygrophanous). Smooth, slightly sticky when wet. Margin often shows faint striations when moist.",
     gills: "Attached to slightly decurrent. Crowded, yellowish-brown becoming rusty brown as spores mature. Edges may appear slightly lighter.",
     stem: "3-8 cm tall, 3-8 mm thick. Pale above the ring, darker brown below. Has a fragile, membranous ring (annulus) that often darkens with deposited spores. Base may have whitish mycelial threads.",
-    sporePrint: "Rusty brown to orange-brown — a critical identification feature that separates it from Psilocybe species (which have purple-brown to black spore prints).",
+    sporePrint: "Rusty brown to orange-brown. Psilocybe species usually give a purple-brown to black print. A spore print is a clue, not a safety check.",
     odor: "Mealy or flour-like when fresh. Some describe it as faintly earthy.",
   },
   habitat:
@@ -34,14 +34,14 @@ const species: SpeciesRecord = {
       name: "Sheathed Woodtuft (Kuehneromyces mutabilis)",
       slug: "kuehneromyces-mutabilis",
       distinction:
-        "Grows in similar clusters on wood. Key differences: Kuehneromyces has a scaly stem below the ring (Galerina's stem is smooth or silky), and the cap dries from the center in a distinctive two-tone pattern. However, the two can grow side by side on the same log — expert-level identification only.",
+        "Grows in similar clusters on wood. Sheathed Woodtuft usually has dark scales on the stem below the ring, where Funeral Bell has fine pale fibres, but scales can wear off and some descriptions say Funeral Bell can have them too. Both caps can look two-toned as they dry. The two can grow side by side on the same log, and no field feature can rule out Funeral Bell.",
     },
     {
       name: "Honey Mushroom (Armillaria mellea)",
       slug: "armillaria-mellea",
       image: "lookalike-armillaria.jpg",
       distinction:
-        "Also grows in clusters on wood, but Honey Mushrooms are significantly larger, have a thick persistent ring, white spore print (not rusty brown), and often have fine dark scales on the cap center. If the spore print is white, it's not Galerina.",
+        "Also grows in clusters on wood, but Honey Mushrooms are significantly larger, have a thicker ring, give a white spore print rather than a rusty brown one, and often have fine dark scales on the cap center. Both can grow on the same log, so one print does not clear the rest of a cluster, and a white print does not make a mushroom safe.",
       externalUrl: "https://en.wikipedia.org/wiki/Armillaria_mellea",
       externalSource: "Wikipedia",
     },
@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
       slug: "psilocybe-cyanescens",
       image: "lookalike-psilocybe.jpg",
       distinction:
-        "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Galerina never bruises blue and has a rusty brown spore print. Always check both features before consuming any wood-chip mushroom.",
+        "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Galerina is not known to bruise blue and has a rusty brown spore print. The two can grow mixed together, so neither check makes a wood-chip mushroom safe.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Psilocybe_cyanescens",
       externalSource: "Wikipedia",
