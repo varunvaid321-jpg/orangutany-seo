@@ -32,14 +32,14 @@ const species: SpeciesRecord = {
     {
       name: "Russula virescens (Green-Cracked Russula)",
       distinction:
-        "Green cap that cracks into a distinctive mosaic pattern of patches. Gills are BRITTLE (the standard Russula texture), not flexible. Also an excellent edible. Young or wet caps may not show the cracks. The deadly Death Cap can also be green: it has a cup at the base and usually a ring, but either can be hidden or missing.",
+        "Green cap that cracks into a distinctive mosaic pattern of patches. Gills are BRITTLE (the standard Russula texture), not flexible. Young or wet caps may not show the cracks. The deadly Death Cap can also be green: it has a cup at the base and usually a ring, but either can be hidden or missing.",
       externalUrl: "https://www.mushroomexpert.com/russula_virescens.html",
       externalSource: "MushroomExpert",
     },
     {
       name: "Russula emetica (The Sickener)",
       distinction:
-        "Bright red cap (not the variable purple-green-gray of charcoal burner). Gills are brittle, not flexible. Taste is extremely peppery and hot (charcoal burner is mild). Causes vomiting if eaten.",
+        "Bright red cap (not the variable purple-green-gray of charcoal burner). Gills are brittle, not flexible. Causes vomiting if eaten.",
       externalUrl: "https://en.wikipedia.org/wiki/Russula_emetica",
       externalSource: "Wikipedia",
     },
