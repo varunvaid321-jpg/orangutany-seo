@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "The golden ticket of wild mushroom foraging. Chanterelles are the one mushroom that turns casual hikers into obsessive forest-crawlers who guard their secret spots like buried treasure.",
   description:
-    "If you've ever eaten at a nice French restaurant, you've probably had chanterelles — or at least seen them on the menu at a price that made you do a double-take. Golden Chanterelles are one of the most prized edible wild mushrooms on Earth, and they've stubbornly refused every attempt at commercial cultivation. You want them? You walk into the woods and find them yourself. That's part of the magic.\n\nThey fruit from late spring through fall, popping up in mossy hardwood and conifer forests after warm rains. Once you spot the first flash of egg-yolk yellow against the dark forest floor, your brain rewires itself — suddenly you're seeing them everywhere. Experienced foragers talk about \"getting your chanterelle eyes on,\" and it's a real phenomenon. They grow in the same spots year after year, which is why longtime hunters treat their patches like state secrets.\n\nThe flavor is hard to describe if you haven't tried it — peppery, slightly fruity, with an aroma that genuinely smells like fresh apricots. They hold up beautifully to sauteing in butter (the classic French preparation) and pair absurdly well with eggs, cream sauces, and pasta. In Scandinavian countries, chanterelle season is practically a national holiday.",
+    "If you've ever eaten at a nice French restaurant, you've probably had chanterelles — or at least seen them on the menu at a price that made you do a double-take. Golden Chanterelles are one of the most prized edible wild mushrooms on Earth, and they've stubbornly refused every attempt at commercial cultivation. You want them? You walk into the woods and find them yourself. That's part of the magic.\n\nThey fruit from late spring through fall, popping up in mossy hardwood and conifer forests after warm rains. Once you spot the first flash of egg-yolk yellow against the dark forest floor, your brain rewires itself — suddenly you're seeing them everywhere. Experienced foragers talk about \"getting your chanterelle eyes on,\" and it's a real phenomenon. They grow in the same spots year after year, which is why longtime hunters treat their patches like state secrets.\n\nChanterelles have a long history as food in Europe and are known for a fruity, apricot-like smell. That history does not make a mushroom you find yourself safe: the poisonous Jack O'Lantern can look similar.",
   identification: {
     cap: "2–12 cm across. Starts convex, then flattens and develops a wavy, irregular funnel shape with age. Color ranges from pale egg-yolk yellow to deep golden orange. The surface is smooth and dry, sometimes slightly felty. The edges become wavy and lobed as the mushroom matures — no two caps look alike.",
     gills: "Not true gills at all — this is the key. Chanterelles have forked, blunt ridges (called 'false gills') that run down the stem. They look like wrinkles or veins rather than thin paper-like blades. They're the same color as the cap or slightly paler. If you see thin, blade-like gills, you're looking at something else.",
@@ -59,7 +59,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the most prized edible wild mushrooms worldwide. Toxic look-alikes exist, including the Jack O'Lantern, so expert identification is required. Cook before eating — raw chanterelles can cause mild stomach upset in some people. Pairs beautifully with butter, cream, eggs, and white wine.",
+    "Has a long history as a food mushroom. Toxic look-alikes exist, including the Jack O'Lantern, so expert identification is required. Raw chanterelles can cause stomach upset in some people. Do not taste a wild mushroom to identify it, and do not decide whether to eat one from this page, a photo or an app.",
   gbifKey: 5249504,
   stories: [
     {
@@ -80,13 +80,6 @@ const species: SpeciesRecord = {
       text: "Every September, Vilnius hosts a chanterelle cooking competition where amateur foragers bring their harvest and compete for best dish. In 2022, the winning entry was a chanterelle and smoked eel tart that judges described as 'insane.' Lithuania takes its mushroom foraging extremely seriously.",
       location: "Vilnius, Lithuania",
       source: "Lithuanian Mycological Society",
-    },
-    {
-      title: "Golden Retriever Eats a Chanterelle Patch",
-      text: "A forager in Washington State posted in 2021 that their Golden Retriever ate several raw chanterelles before they could stop her. The dog had mild diarrhea for a day but was otherwise fine. The forager was more upset about the lost mushrooms than the vet bill.",
-      location: "Olympic Peninsula, Washington, USA",
-      source: "r/foraging",
-      sourceUrl: "https://www.reddit.com/r/foraging/",
     },
   ],
   seoQueries: [
