@@ -68,12 +68,6 @@ const species: SpeciesRecord = {
       location: "Homestead, Florida, USA",
       source: "American Orchid Society",
     },
-    {
-      title: "The Toddler Scare in London",
-      text: "A mother in south London called NHS 111 in 2020 after her two-year-old broke off a Leucocoprinus birnbaumii from a houseplant pot and put it in his mouth. The child was observed in the hospital for four hours. No symptoms developed beyond mild stomach upset, but the incident prompted the family to move all houseplants to high shelves. The pediatrician noted it was the third such call from their practice that year.",
-      location: "London, England",
-      source: "NHS 111 / UK Poison Information Service",
-    },
   ],
   seoQueries: [
     "yellow mushroom in houseplant",

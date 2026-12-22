@@ -53,14 +53,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Contains ibotenic acid and muscimol in higher concentrations than Fly Agaric. Symptoms begin 30 minutes to 2 hours after ingestion and include confusion, agitation, hallucinations, muscle twitching, seizures, and in severe cases, coma. Deaths have been recorded, particularly in children and the elderly. No specific antidote exists; treatment is supportive.",
   gbifKey: 8961574,
-  stories: [
-    {
-      title: "Pacific Northwest Poison Control Spike",
-      text: "Oregon Poison Center reported a cluster of five Panther Cap poisonings in a single week during October 2019, all from the Portland metro area. Three involved children who handled mushrooms in backyards. All recovered after hospital observation.",
-      location: "Portland, Oregon, USA",
-      source: "Oregon Poison Center",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "panther cap mushroom",
     "amanita pantherina identification",

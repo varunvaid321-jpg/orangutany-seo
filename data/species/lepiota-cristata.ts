@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Lepiota",
   },
   summary:
-    "A small toxic mushroom found in gardens, parks, and woodland edges across temperate regions. Recognized by its reddish-brown concentrically scaled cap and distinctive unpleasant rubbery odor, it contains amatoxins — the same deadly compounds found in the Death Cap.",
+    "A small toxic mushroom found in gardens, parks, and woodland edges across temperate regions. Recognized by its reddish-brown concentrically scaled cap and distinctive unpleasant rubbery odor, it is easily confused with small Lepiota species that contain the same deadly poisons as the Death Cap.",
   description:
-    "Lepiota cristata is a small, delicate mushroom with a cap 2-5 cm across. The cap is whitish with distinctive concentric rings of reddish-brown to chestnut-brown scales that radiate outward from a solid, darker central disc. The scales become more spread apart toward the margin, giving it a characteristically patterned look. The overall stature is slender and fragile.\n\nThis saprotrophic fungus feeds on decaying organic matter in soil. It thrives in nutrient-rich, disturbed habitats including garden beds, park lawns, woodland edges, hedgerows, and along paths. It often appears in small groups or scattered troops after rain in summer and autumn. It is one of the most common small Lepiota species in Europe and North America.\n\nLepiota cristata contains amatoxins (primarily alpha-amanitin), the same class of toxins found in Amanita phalloides. While the small size of the fruitbodies means accidental lethal doses are less likely than with larger amatoxin-containing species, ingestion can still cause serious poisoning with delayed-onset liver and kidney damage. Symptoms may not appear until 6-12 hours after consumption, by which time organ damage may already be underway.\n\nBecause several small white-capped mushrooms grow in similar habitats, correct identification is critical. The distinctive unpleasant odor — often described as rubbery, chemical, or like burnt rubber — is one of the most reliable field characters. Its free gills, thin annular ring, and concentric cap scales further aid identification. The name 'cristata' means 'crested,' referring to the pointed central disc of scales on the cap.",
+    "Lepiota cristata is a small, delicate mushroom with a cap 2-5 cm across. The cap is whitish with distinctive concentric rings of reddish-brown to chestnut-brown scales that radiate outward from a solid, darker central disc. The scales become more spread apart toward the margin, giving it a characteristically patterned look. The overall stature is slender and fragile.\n\nThis saprotrophic fungus feeds on decaying organic matter in soil. It thrives in nutrient-rich, disturbed habitats including garden beds, park lawns, woodland edges, hedgerows, and along paths. It often appears in small groups or scattered troops after rain in summer and autumn. It is one of the most common small Lepiota species in Europe and North America.\n\nOlder guides often say this species contains amatoxins, the poisons found in the Death Cap. Laboratory studies published in 2014 and 2022 tested it and found none. It is still treated as poisonous, and several small Lepiota species that look like it do contain amatoxins and can kill. Never eat any small Lepiota.\n\nBecause several small white-capped mushrooms grow in similar habitats, correct identification is critical. The distinctive unpleasant odor — often described as rubbery, chemical, or like burnt rubber — is one of the most reliable field characters. Its free gills, thin annular ring, and concentric cap scales further aid identification. The name 'cristata' means 'crested,' referring to the pointed central disc of scales on the cap.",
   identification: {
     cap: "2-5 cm diameter. Convex becoming flat with age. White background with concentric reddish-brown to chestnut scales radiating from a solid dark-brown central disc. Margin sometimes slightly striate.",
     gills:
@@ -53,13 +53,13 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   edibilityNote:
-    "Toxic. Contains amatoxins including alpha-amanitin, which cause delayed-onset liver poisoning. Symptoms typically begin 6-12 hours after ingestion with severe gastrointestinal distress, followed by an apparent recovery period, then potentially fatal liver and kidney failure 3-5 days later. While the small size makes accidental lethal poisoning less common than with larger amatoxin species like Amanita phalloides, any ingestion should be treated as a medical emergency. Never consume any small Lepiota species — multiple species in this genus are deadly.",
+    "Toxic. Do not eat. Two laboratory studies found no amatoxins in this species, but it is easily confused with small Lepiota species that contain them and can kill, such as the Deadly Dapperling. With those species, symptoms may not start until 6-12 hours after eating, and liver damage can follow. If anyone has eaten a small Lepiota, contact a poison centre or emergency services immediately, even if they feel well.",
   gbifKey: 2535471,
   funFacts: [
     "The name 'cristata' comes from Latin meaning 'crested,' referring to the pointed central disc of scales on the cap.",
     "Lepiota cristata is so common in British gardens that it was once called the 'garden dapperling' before its toxicity was fully understood.",
     "The unpleasant chemical odor is so distinctive that experienced mycologists can often identify this species by smell alone, even before seeing the mushroom.",
-    "Despite its small size, L. cristata contains the same class of toxins (amatoxins) as the Death Cap — one of the deadliest mushroom toxins known.",
+    "Lepiota cristata was long reported to contain Death Cap poisons, but laboratory studies published in 2014 and 2022 found none. Its deadly look-alikes do contain them.",
     "Lepiota cristata can appear in potted houseplants and greenhouse soils, occasionally surprising indoor gardeners with its sudden appearance.",
   ],
   seoQueries: [
@@ -82,10 +82,11 @@ const species: SpeciesRecord = {
   ],
   stories: [
     {
-      title: "Amatoxins Found in Small Lepiota Species",
-      text: "Research published in Mycologia confirmed that Lepiota cristata produces alpha-amanitin, the same toxin responsible for over 90% of mushroom fatality cases worldwide. This finding expanded the known range of amatoxin-producing genera beyond Amanita and Galerina.",
-      location: "International collaboration",
-      source: "Mycologia (2014)",
+      title: "Two Studies Looked for Amatoxins",
+      text: "Laboratory studies published in 2014 and 2022 tested Stinking Dapperling for amatoxins, the poisons in the Death Cap, and found none. That does not make it safe to eat. The same studies found amatoxins in other small Lepiota species, including the Deadly Dapperling, and these are easily confused.",
+      location: "Italy and Germany",
+      source: "Phytochemistry (2022)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/34965486/",
     },
     {
       title: "Britain's Most Common Small Lepiota",
@@ -94,22 +95,10 @@ const species: SpeciesRecord = {
       source: "British Mycological Society",
     },
     {
-      title: "European Poison Center Warnings",
-      text: "French and German poison control centers have issued periodic warnings about small Lepiota species after clusters of poisoning incidents. In several cases, immigrants unfamiliar with European fungi mistook small Lepiota species for edible mushrooms from their home countries.",
-      location: "France and Germany",
-      source: "Centre Antipoison de Paris",
-    },
-    {
       title: "DNA Barcoding Reveals Cryptic Species",
       text: "Molecular studies by mycologist Else Vellinga used DNA barcoding to clarify species boundaries within Lepiota, confirming L. cristata as a distinct, widespread species and revealing several cryptic species previously lumped under the same name.",
       location: "International",
       source: "Vellinga, Mycotaxon (2004)",
-    },
-    {
-      title: "The Little Brown Mushroom Problem",
-      text: "Mycologists have long warned that small Lepiota species are among the most dangerous 'LBMs' (little brown mushrooms). A 2004 review in Clinical Toxicology documented multiple European poisoning cases from small Lepiota species, highlighting that foragers mistaking them for edible species faced severe liver damage.",
-      location: "Europe",
-      source: "Clinical Toxicology (2004)",
     },
   ],
   images: [

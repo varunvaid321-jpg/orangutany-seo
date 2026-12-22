@@ -73,12 +73,6 @@ const species: SpeciesRecord = {
       source: "r/mycology",
       sourceUrl: "https://www.reddit.com/r/mycology/",
     },
-    {
-      title: "The Great False Morel Scare",
-      text: "A novice forager in Minnesota collected what he thought were black morels in 2018, but some were actually Gyromitra esculenta mixed in with the haul. His wife noticed the brain-like texture on a few specimens before cooking. They separated them out and avoided a potential poisoning. He now runs a morel ID workshop for beginners each spring.",
-      location: "Duluth, Minnesota, USA",
-      source: "Minnesota Mycological Society",
-    },
   ],
   seoQueries: [
     "black morel identification",

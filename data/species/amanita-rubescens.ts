@@ -69,23 +69,10 @@ const species: SpeciesRecord = {
   gbifKey: 7496350,
   stories: [
     {
-      title: "The Cut Test That Saves Lives",
-      text: "In central European foraging traditions, the 'Anschnittprobe' (cut test) is taught to every beginner before they're allowed to collect Blushers. You slice the cap and wait. If it turns pink within five minutes, you have a Blusher. If it stays white, you might have a Panther Cap, and you put it down. German and Czech mycological societies have documented cases where this single test prevented fatal mix-ups. The tradition goes back centuries in regions where both species grow side by side under the same oaks.",
-      location: "Central Europe (Germany, Czech Republic, Poland)",
-      source: "German Mycological Society",
-      sourceUrl: "https://en.wikipedia.org/wiki/Amanita_rubescens",
-    },
-    {
       title: "A Hemolytic Toxin Nobody Expected",
       text: "In the 1960s, French researchers isolated rubescenslysin from raw Blusher tissue and showed it could rupture red blood cells in vitro. The discovery explained why people occasionally became ill after eating undercooked Blushers, something folk wisdom had warned about for generations. The toxin is a protein, so heat denatures it completely during cooking. This made the Blusher one of the first mushrooms where science confirmed a specific mechanism behind the old rule of 'always cook it well.'",
       location: "France",
       source: "Mycological research, 1960s",
-    },
-    {
-      title: "The Most Eaten Amanita in Europe",
-      text: "Despite belonging to a genus famous for killing people (Death Cap, Destroying Angel), the Blusher is one of the most commonly collected wild mushrooms in Poland, Czech Republic, and parts of Germany. In Polish markets during autumn, Blushers appear alongside Boletes and Chanterelles. The cultural confidence comes from generations of foraging knowledge passed within families, where the pink blushing reaction is taught as the first and most important identification step.",
-      location: "Poland, Czech Republic",
-      source: "European mycological tradition",
     },
     {
       title: "Maggots That Gave It Away",

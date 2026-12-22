@@ -62,34 +62,17 @@ const species: SpeciesRecord = {
   gbifKey: 5242740,
   stories: [
     {
-      title: "The Mushroom That Outed Secret Drinkers",
-      text: "In mid-20th century Europe, doctors experimented with feeding Common Ink Cap to patients in alcohol treatment programs. The idea was simple: eat the mushroom, and any attempt to sneak a drink would trigger violent illness. It reportedly worked — but was abandoned in favor of the pharmaceutical drug disulfiram (Antabuse), which does the same thing more reliably.",
-      location: "Europe",
-      source: "Benjamin, 'Mushrooms: Poisons and Panaceas' (1995)",
-    },
-    {
       title: "Medieval Monks and Mushroom Ink",
       text: "Monasteries across medieval Europe collected the black liquid from dissolving ink caps and used it as writing ink. The spores embedded in the ink served as an unintentional security feature — documents could be verified centuries later by examining the ink under a microscope for the presence of Coprinopsis spores.",
       location: "Medieval Europe",
       source: "Money, 'Mushroom' (2011)",
     },
     {
-      title: "Wedding Reception Gone Wrong in Poland",
-      text: "A 2003 case report described a Polish couple who served foraged Common Ink Caps as part of their wedding feast. Multiple guests who paired the dish with champagne toasts experienced facial flushing, rapid heartbeat, and nausea within 30 minutes. All recovered within a few hours, but the reception was effectively over.",
-      location: "Poland",
-      source: "Polish Journal of Toxicology",
-    },
-    {
-      title: "A Dog Walker's Discovery in London",
-      text: "A post on the UK-based Wild Food forum in 2017 described a dog walker in Hampstead Heath who noticed dense clusters of ink caps near an old oak stump every autumn for years. One year they collected a batch, fried them in butter, and enjoyed them — then had a beer an hour later. The resulting hour of nausea and bright red face taught them a lesson they shared in vivid detail online.",
-      location: "London, England",
-      source: "Wild Food UK Forum",
-    },
-    {
-      title: "Coprine Almost Became a Drug",
-      text: "In the 1970s, researchers at Karolinska Institute in Sweden isolated coprine and studied its mechanism. They found it was a prodrug — the body converts it to 1-aminocyclopropanol, which irreversibly blocks aldehyde dehydrogenase. Pharmaceutical companies briefly considered developing it as an alcoholism treatment before deciding that existing drugs were easier to dose reliably.",
-      location: "Stockholm, Sweden",
-      source: "Lindberg et al., Journal of Medicinal Chemistry (1977)",
+      title: "Why Coprine Never Became a Drug",
+      text: "The mushroom's reaction with alcohol led researchers to look for a new medicine for alcoholism. They identified the compound responsible, coprine, and worked out how it acts. Toxicology studies then found that coprine was mutagenic and harmful to the reproductive organs, which made it unsuitable as a treatment.",
+      location: "International",
+      source: "Natural Toxins (1992)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/1344910/",
     },
   ],
   seoQueries: [

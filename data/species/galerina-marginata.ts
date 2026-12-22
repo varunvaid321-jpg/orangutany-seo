@@ -62,18 +62,6 @@ const species: SpeciesRecord = {
   gbifKey: 8118872,
   stories: [
     {
-      title: "A Fatal Mix-Up in Northern California",
-      text: "In 2012, a woman in Santa Cruz County died after eating Galerina marginata she had collected from a local park, believing them to be edible Honey Mushrooms. She was hospitalized with liver failure three days after the meal and died despite emergency treatment. The case was documented by the California Poison Control System.",
-      location: "Santa Cruz County, California, USA",
-      source: "California Poison Control System",
-    },
-    {
-      title: "Magic Mushroom Hunters Get the Wrong Species",
-      text: "Poison control centers in the Pacific Northwest have documented multiple cases of people seeking Psilocybe cyanescens on wood chips who accidentally collected Galerina marginata growing alongside them. A 2010 case in Vancouver involved two young men hospitalized with liver damage after brewing a 'mushroom tea' from a mixed collection that included Galerina.",
-      location: "Vancouver, BC, Canada",
-      source: "BC Drug and Poison Information Centre",
-    },
-    {
       title: "Paul Stamets' Warning on Galerina",
       text: "Renowned mycologist Paul Stamets has repeatedly warned about Galerina marginata in talks and in his book 'Mycelium Running,' calling it 'the most dangerous mushroom that most people have never heard of.' He emphasizes that its resemblance to Psilocybe species makes it a particular threat to inexperienced foragers.",
       location: "Olympia, Washington, USA",

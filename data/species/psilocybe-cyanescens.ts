@@ -68,12 +68,6 @@ const species: SpeciesRecord = {
       source: "Wakefield, Transactions of the British Mycological Society (1946)",
     },
     {
-      title: "The Mixed Basket Hospitalization",
-      text: "A 2014 case in Vancouver involved a man who collected what he thought was a uniform batch of P. cyanescens from a wood chip bed in a public park. Some of the mushrooms were actually Galerina marginata. He experienced both psilocybin effects and, twelve hours later, severe GI symptoms. He was hospitalized with elevated liver enzymes and spent three days in the hospital before recovering.",
-      location: "Vancouver, British Columbia, Canada",
-      source: "BC Drug and Poison Information Centre",
-    },
-    {
       title: "The University Campus Flushes",
       text: "Several universities in the Pacific Northwest have dealt with annual autumn appearances of P. cyanescens on their landscaped grounds. The University of Washington documented hundreds of fruiting bodies appearing on wood chip paths near the botany building in November 2019, leading to campus advisories warning students not to pick or eat wild mushrooms.",
       location: "Seattle, Washington, USA",

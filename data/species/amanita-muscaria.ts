@@ -70,12 +70,6 @@ const species: SpeciesRecord = {
       sourceUrl: "https://en.wikipedia.org/wiki/Amanita_muscaria#Siberia",
     },
     {
-      title: "A Family Poisoned in British Columbia",
-      text: "In 2012, a family in the Fraser Valley picked what they thought were edible mushrooms from a park. Three ended up in hospital with nausea and visual disturbances after eating cooked Fly Agaric. All recovered within 24 hours.",
-      location: "Fraser Valley, BC, Canada",
-      source: "BC Centre for Disease Control",
-    },
-    {
       title: "Dog Ate a Fly Agaric in Oregon",
       text: "A Reddit user in 2019 posted that their Labrador ate a Fly Agaric from their backyard near Portland. The dog became wobbly and drooled excessively within 30 minutes. After an emergency vet visit and activated charcoal, the dog fully recovered overnight.",
       location: "Portland, Oregon, USA",

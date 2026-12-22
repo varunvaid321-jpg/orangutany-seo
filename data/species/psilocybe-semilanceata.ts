@@ -70,12 +70,6 @@ const species: SpeciesRecord = {
   gbifKey: 5242507,
   stories: [
     {
-      title: "The Accidental Trip in a Welsh Hospital",
-      text: "In 2005, a groundskeeper at a hospital in South Wales mowed a patch of grass and collected what he thought were ordinary field mushrooms for his lunch. He spent the afternoon experiencing vivid hallucinations in the break room. His colleagues called an ambulance. He recovered fully by evening.",
-      location: "South Wales, UK",
-      source: "BBC News",
-    },
-    {
       title: "The Dutch Tightrope",
       text: "The Netherlands banned dried magic mushrooms in 2008 but left fresh 'magic truffles' (sclerotia) legal — a loophole that persists today. Liberty Caps growing wild in Dutch pastures exist in a grey area: picking them is technically illegal, but they fruit abundantly in public grasslands every autumn.",
       location: "Netherlands",

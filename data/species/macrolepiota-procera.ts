@@ -73,12 +73,6 @@ const species: SpeciesRecord = {
       source: "Czech mycological tradition",
     },
     {
-      title: "Hospital Trip After Lawn Mushroom Dinner",
-      text: "A family in Houston, Texas picked what they thought were Parasol Mushrooms from their yard in 2018 and ate them for dinner. They turned out to be Chlorophyllum molybdites (green-spored parasol). All four family members spent the night in the ER with severe GI distress. Everyone recovered, but it was a rough 12 hours.",
-      location: "Houston, Texas, USA",
-      source: "Texas Poison Center Network",
-    },
-    {
       title: "A Fairy Ring of Giants in Sussex",
       text: "A mycological survey in the South Downs, UK, documented a fairy ring of 23 Parasol Mushrooms in a single meadow, with the largest cap measuring 38 cm across. The ring had been returning to the same spot for at least 15 years according to the landowner.",
       location: "South Downs, England",

@@ -80,9 +80,10 @@ const species: SpeciesRecord = {
     },
     {
       title: "Angel Wings Scare in Japan",
-      text: "In 2004, 59 people in Japan fell ill after eating Angel Wings mushrooms — which look similar to oyster mushrooms but grow on conifers. Seventeen people with pre-existing kidney conditions died. The incident was a wake-up call for foragers worldwide to never assume a white shelf fungus on a conifer is an oyster mushroom.",
-      location: "Akita and Niigata prefectures, Japan",
-      source: "Japanese Ministry of Health reports (2004)",
+      text: "In 2004, 59 people in Japan developed acute brain disease after eating Angel Wings, a white shelf fungus that can be confused with oyster mushrooms. Seventeen died. Many of the patients had kidney disease. Researchers are still studying which compounds were responsible.",
+      location: "Japan",
+      source: "Toxicon (2023)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/36377137/",
     },
     {
       title: "Farm-to-Table Oysters at a Brooklyn Restaurant",
