@@ -15,11 +15,11 @@ const species: SpeciesRecord = {
   summary:
     "The Shaggy Parasol is a big, dramatic mushroom with a scaly cap that can span a dinner plate — but fair warning: it causes nasty stomach problems in some people even when cooked, and it looks dangerously similar to the toxic Green-spored Parasol, so this is not one for beginners.",
   description:
-    "Picture a mushroom that starts life as a smooth, egg-shaped button, then unfurls into a towering parasol covered in shaggy brown scales. That's Chlorophyllum rhacodes, and it's genuinely impressive — mature specimens can stand 30 cm tall with caps wider than your hand. Cut into the flesh and it immediately blushes a vivid saffron-orange, which is both beautiful and your best field ID trick. That bruising reaction is so reliable that foragers call it the \"reddening parasol\" in several languages.\n\nHere's the catch, though. Some people eat Shaggy Parasols for years with no issues — sauteed in butter, they're actually quite good. But roughly 1 in 10 people get hit with serious gastrointestinal distress: cramping, nausea, the works. Scientists still aren't entirely sure why some stomachs rebel and others don't. To make matters worse, young Shaggy Parasols are nearly identical to Chlorophyllum molybdites (the Green-spored Parasol), a frequently reported cause of mushroom poisoning in North America. The only reliable way to tell them apart? A spore print — white for the Shaggy, green for the toxic imposter.\n\nDespite the risks, this mushroom has a loyal following among experienced foragers in Europe, where C. molybdites doesn't occur. It pops up in parks, gardens, woodland edges, and compost heaps — anywhere rich soil meets shade. The name \"rhacodes\" comes from the Greek rhakos, meaning ragged cloth, which perfectly describes that magnificently tattered cap.",
+    "Picture a mushroom that starts life as a smooth, egg-shaped button, then unfurls into a towering parasol covered in shaggy brown scales. That's Chlorophyllum rhacodes, and it's genuinely impressive — mature specimens can stand 30 cm tall with caps wider than your hand. Cut into the flesh and it immediately blushes a vivid saffron-orange. That color change is a useful clue, but it does not confirm the species or make a find safe.\n\nHere's the catch, though. Shaggy Parasols cause stomach upset in some people, even when cooked. To make matters worse, young Shaggy Parasols are nearly identical to Chlorophyllum molybdites (the Green-spored Parasol), a frequently reported cause of mushroom poisoning in North America. A spore print is one clue: white for the Shaggy, greenish for the toxic look-alike. Neither a print nor bruising can show that a mushroom is safe to eat. That takes a qualified expert examining it in person.\n\nThe toxic look-alike is not only an American problem: it has also been recorded in Europe, with poisonings reported in Sicily. The Shaggy Parasol pops up in parks, gardens, woodland edges, and compost heaps — anywhere rich soil meets shade. The name \"rhacodes\" comes from the Greek rhakos, meaning ragged cloth, which perfectly describes that magnificently tattered cap.",
   identification: {
     cap: "10-20 cm across, sometimes up to 30 cm. Starts as a smooth, pale brown egg shape, then expands into a broad parasol. The surface cracks into large, coarse, upturned brown scales on a pale cream background — giving it that signature shaggy look. Flesh bruises vivid saffron-orange when cut or damaged.",
     gills: "White to cream, free (not attached to the stem), densely packed. They bruise orange-brown when touched. In older specimens they may develop a slight pinkish tint.",
-    stem: "10-15 cm tall, up to 2 cm thick. Smooth, white to pale brown, with a bulbous base. Has a thick, movable double ring (annulus) that slides up and down the stem. Flesh inside the stem turns orange-red when sliced — a key identification feature.",
+    stem: "10-15 cm tall, up to 2 cm thick. Smooth, white to pale brown, with a bulbous base. Has a thick, movable double ring (annulus) that slides up and down the stem. Flesh inside the stem turns orange-red when sliced, which is one clue among several.",
     sporePrint: "White to cream. A green print is a warning sign. A white or unclear print does not make a find safe.",
     odor: "Pleasant, mildly mushroomy. Nothing alarming.",
   },
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
-        "A toxic look-alike and a frequently reported cause of mushroom poisoning in North America. Nearly identical when young. Key difference: its spore print is greenish (vs. white for the Shaggy Parasol), and mature gills develop a green tint. Does NOT bruise orange-red when cut. Always do a spore print.",
+        "A toxic look-alike and a frequently reported cause of mushroom poisoning in North America. Nearly identical when young. Key difference: its spore print is greenish (vs. white for the Shaggy Parasol), and mature gills develop a green tint. Its flesh usually lacks the strong orange-red change, though the stem base can redden. A spore print and bruising are clues only, never proof that a find is safe.",
       externalUrl:
         "https://www.inaturalist.org/taxa/117308-Chlorophyllum-molybdites",
       externalSource: "iNaturalist",
@@ -63,7 +63,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Edible when thoroughly cooked, and considered good eating by many experienced foragers — but causes significant gastrointestinal distress (nausea, vomiting, cramps) in a minority of people, even when properly prepared. Never eat raw. Start with a small portion your first time. The bigger risk is misidentification: in North America, young specimens are nearly identical to the toxic Chlorophyllum molybdites. A spore print is one clue only and cannot show that a find is safe. Have it identified in person by an expert.",
+    "Reported as a food in some places, but it causes stomach upset (nausea, vomiting, cramps) in some people even when cooked. Cooking does not make a misidentified mushroom safe. Young specimens are nearly identical to the toxic Chlorophyllum molybdites. A spore print or bruising is one clue only and cannot show that a find is safe. Never eat a find based on this page; have it examined in person by a qualified mushroom expert.",
   gbifKey: 5955395,
   stories: [
     {
@@ -116,7 +116,7 @@ const species: SpeciesRecord = {
     "shaggy parasol mushroom recipe",
   ],
   funFacts: [
-    "The Shaggy Parasol's flesh turns saffron-orange within seconds of being cut — this dramatic color change is caused by oxidation of compounds in the flesh and is one of the most reliable field identification features.",
+    "The Shaggy Parasol's flesh turns saffron-orange within seconds of being cut — this dramatic color change is caused by oxidation of compounds in the flesh. It is a clue, not proof of identity.",
     "Despite being in the same genus as the toxic Green-spored Parasol (C. molybdites), the Shaggy Parasol was only reclassified into Chlorophyllum in 2003 — before that, scientists placed it in Macrolepiota and Lepiota based on appearance alone.",
     "The movable ring on the Shaggy Parasol's stem can slide up and down like a sleeve — a feature it shares with the true Parasol mushroom and one that delights first-time finders.",
     "In parts of Eastern Europe, Shaggy Parasols are breaded and fried like schnitzel — the wide, flat caps are the perfect shape and size for it.",
