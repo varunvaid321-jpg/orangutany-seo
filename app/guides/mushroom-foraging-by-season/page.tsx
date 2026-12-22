@@ -98,7 +98,7 @@ const parts: { title: string; months: Month[] }[] = [
         name: "March",
         photo: { img: "/guides/mushroom-foraging-by-season/02.jpg", alt: "Scarlet elf cups on mossy sticks", caption: "Scarlet elf cups on mossy sticks in California.", by: "Ryane Snow", file: "Sarcoscypha_coccinea_74716.jpg", license: "CC BY-SA 3.0" },
         text: [
-          <>Woods are still quiet. In Europe, bright red scarlet elf cups are at their best from February to April. They grow on damp, mossy sticks.</>,
+          <>Woods are still quiet. In Europe, bright red scarlet elf cups are <a href="https://www.first-nature.com/fungi/sarcoscypha-austriaca.php" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">most common in the colder months</a>. They grow on damp, mossy sticks.</>,
         ],
       },
       {
@@ -107,7 +107,7 @@ const parts: { title: string; months: Month[] }[] = [
         text: [
           <><L to="morchella-esculenta">Morels</L>: sightings rise fast. Warm southern areas come first and cooler northern areas follow. Some kinds of morel grow in large numbers the spring after a forest fire.</>,
           <><strong>Watch out:</strong> poisonous <L to="gyromitra-esculenta">false morels</L> are seen most in the same two months. Cutting one open does not prove it is safe. Only an expert who has the mushroom in hand can name it. Even true morels, raw or cooked, have <a href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">made people sick</a>.</>,
-          <>In Europe, <L to="calocybe-gambosa">St. George&rsquo;s mushroom</L> appears in grassland in April and May. The poisonous <L to="inocybe-erubescens">deadly fibrecap</L> can grow nearby and look similar.</>,
+          <>In Europe, <L to="calocybe-gambosa">St. George&rsquo;s mushroom</L> appears <a href="https://www.first-nature.com/fungi/calocybe-gambosa.php" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">from April to June in Britain and Ireland</a>. The poisonous <L to="inocybe-erubescens">deadly fibrecap</L> can look similar and can appear from late spring.</>,
         ],
       },
       {
@@ -125,7 +125,7 @@ const parts: { title: string; months: Month[] }[] = [
     months: [
       {
         name: "June",
-        photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles on the forest floor.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles on the forest floor, seen in Austria in September.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
         text: [
           <>Some early <L to="cantharellus-cibarius">chanterelles</L> are seen, about 1 in 12 of the year&rsquo;s sightings in North America and 1 in 11 in Europe. Most come later. They grow near living trees.</>,
           <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings of the eastern North American kind, <em>Omphalotus illudens</em>, rise in July. Our page is about the European kind, <em>Omphalotus olearius</em>.</>,
@@ -173,7 +173,7 @@ const parts: { title: string; months: Month[] }[] = [
         name: "November",
         photo: { img: "/guides/mushroom-foraging-by-season/10.jpg", alt: "Oyster mushrooms in layers on a dead tree", caption: "Oyster mushrooms on dead wood.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_31-12-2020_(d.j.b.)_03.jpg", license: "CC BY-SA 4.0" },
         text: [
-          <><L to="pleurotus-ostreatus">Oyster mushrooms</L> do well in the cold and grow on dead wood. Purple blewits are at their best in October and November in Europe.</>,
+          <><L to="pleurotus-ostreatus">Oyster mushrooms</L> do well in the cold and grow on dead wood. Purple blewits are <a href="https://www.first-nature.com/fungi/lepista-nuda.php" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">most plentiful from August to December</a> in Britain and Ireland.</>,
           <><strong>Watch out:</strong> in North America the death cap is seen most from November to January, but it has been found in every month. No month is safe.</>,
         ],
       },
@@ -186,7 +186,7 @@ const parts: { title: string; months: Month[] }[] = [
         name: "December, January and February",
         photo: { img: "/images/species/flammulina-velutipes/03-field.jpg", alt: "Wild velvet foot mushrooms with orange caps growing on a dead stump", caption: "Wild velvet foot on a stump.", by: "František Šaržík, cropped by Ak ccm", file: "2009-11-19_Flammulina_velutipes_agg_biolib.cz_crop.jpg", license: "CC BY-SA 3.0" },
         text: [
-          <><L to="flammulina-velutipes">Velvet foot</L> can grow in near-freezing weather. Oyster mushrooms return in mild spells. In California, candy caps are at their best from December to February.</>,
+          <><L to="flammulina-velutipes">Velvet foot</L> can grow in near-freezing weather. Oyster mushrooms return in mild spells. In California, candy caps grow <a href="https://www.mykoweb.com/CAF/species/Lactarius_rubidus.html" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">from mid to late winter</a>.</>,
           <><strong>Watch out:</strong> the deadly funeral bell grows on wood in winter too and can be mistaken for velvet foot. See <Link href="/compare/flammulina-velutipes-vs-galerina-marginata" className="text-primary underline hover:text-primary/80">how they differ</Link>.</>,
         ],
       },
