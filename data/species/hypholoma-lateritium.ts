@@ -22,7 +22,7 @@ const species: SpeciesRecord = {
       "Attached to the stem (adnate). Pale yellowish-white when young, becoming olive-grey, then purplish-brown as spores mature. This color progression is important — Sulphur Tuft gills turn greenish-black. Crowded and thin.",
     stem: "5–12 cm tall, 0.5–1.5 cm wide. Pale yellowish above, darkening to rusty brown toward the base. No true ring (annulus), but may have a faint fibrous zone from the partial veil. This is critical: the Funeral Bell has a distinct membranous ring. If you see a proper ring, stop and re-examine.",
     sporePrint: "Purplish-brown to dark purple-grey.",
-    odor: "Mild and pleasant, slightly mushroomy. Not distinctive. Importantly, it lacks the unpleasant bitter smell of Sulphur Tuft.",
+    odor: "Mild and pleasant, slightly mushroomy. Not distinctive.",
   },
   habitat:
     "Grows exclusively as a saprobe on dead hardwood — stumps, fallen logs, and buried roots of oak, beech, maple, birch, and other deciduous trees. Almost always in dense overlapping clusters of 10–50+ fruiting bodies. Occasionally found on conifer wood but this is unusual. Common in deciduous and mixed forests, parks, and old orchards.",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "hypholoma-fasciculare",
       image: "lookalike-fasciculare.jpg",
       distinction:
-        "The most common confusion species. Cap is sulfur-yellow to greenish-yellow — NOT brick-red. Gills turn greenish-black with age (Brick Cap gills go purplish-brown). Taste is intensely, unmistakably bitter — if you nibble a tiny piece and spit it out, the bitterness is immediate and lingering. Toxic, causing severe gastrointestinal distress and potentially liver damage.",
+        "The most common confusion species. Cap is sulfur-yellow to greenish-yellow — NOT brick-red. Gills turn greenish-black with age (Brick Cap gills go purplish-brown). Never taste a mushroom to tell them apart. Toxic, causing severe gastrointestinal distress and potentially liver damage.",
       externalUrl:
         "https://www.inaturalist.org/taxa/48767-Hypholoma-fasciculare",
       externalSource: "iNaturalist",
@@ -91,12 +91,6 @@ const species: SpeciesRecord = {
       text: "Foragers along the Appalachian Trail in the eastern United States consider Brick Caps one of the most reliable late-season mushrooms. A popular foraging blog documented finding over 15 kg of Brick Caps on a single half-mile stretch of trail in the Shenandoah Valley in November 2019, all growing on old oak stumps. The author noted that after the chanterelles and hen-of-the-woods are done, Brick Caps keep the season going well into the cold months.",
       location: "Shenandoah Valley, Virginia, USA",
       source: "Appalachian Foraging Blog",
-    },
-    {
-      title: "The Taste Test That Tells All",
-      text: "Mycologist David Arora, in his classic guide 'Mushrooms Demystified,' recommended a simple field test for anyone unsure whether they had Brick Cap or Sulphur Tuft: nibble a tiny piece of raw cap and spit it out. Sulphur Tuft is so aggressively, face-scrunchingly bitter that there is zero ambiguity. Brick Cap tastes mild to slightly bitter but never with that punishing chemical bitterness. Arora noted that this test is safe because you spit it out — no swallowing needed.",
-      location: "California, USA",
-      source: "David Arora, Mushrooms Demystified",
     },
   ],
   seoQueries: [

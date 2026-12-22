@@ -54,7 +54,7 @@ const species: SpeciesRecord = {
       slug: "amanita-phalloides",
       image: "lookalike-phalloides.jpg",
       distinction:
-        "The egg stage of Caesar's Mushroom can be confused with the egg stage of the Death Cap — both emerge from a white universal veil. Never eat an Amanita egg unless you can clearly see yellow gills inside when you slice it open. Death Cap eggs reveal white-green gills. This confusion has killed people.",
+        "The egg stage of Caesar's Mushroom can be confused with the egg stage of the Death Cap — both emerge from a white universal veil. Do not eat an Amanita egg. Colour inside a cut egg cannot show that it is safe. This confusion has killed people.",
       externalUrl:
         "https://www.mushroomexpert.com/amanita_phalloides.html",
       externalSource: "MushroomExpert",
@@ -78,12 +78,6 @@ const species: SpeciesRecord = {
       location: "Calabria, Italy",
       source: "r/mycology",
       sourceUrl: "https://www.reddit.com/r/mycology/",
-    },
-    {
-      title: "A Close Call in Catalonia",
-      text: "In 2015, a forager near Girona collected what he thought were Caesar's Mushrooms at the egg stage. His wife noticed the gills were white, not yellow, when she cut one open in the kitchen — they were Fly Agarics. The local mycological society later used the incident in a safety presentation.",
-      location: "Girona, Catalonia, Spain",
-      source: "Societat Catalana de Micologia",
     },
     {
       title: "The Most Expensive Mushroom at a Tuscan Market",
