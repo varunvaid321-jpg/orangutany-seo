@@ -74,14 +74,14 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
 function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-border bg-card">
-      {/* Unmodified source photo, shown whole (object-contain) so no detail is cropped away */}
+      {/* Shown whole (object-contain); any crop was made in the file itself and is stated in the credit */}
       <img src={p.src} width={p.width} height={p.height} alt={p.alt} loading="lazy" className="aspect-[4/3] w-full bg-black/40 object-contain" />
       <figcaption className="p-4">
         <p className="text-base font-semibold text-foreground">{name}: {p.caption}</p>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           Photo: {p.author},{" "}
           <a href={p.source} className="underline hover:text-primary" rel="noopener">Wikimedia Commons</a>,{" "}
-          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.resized ? "Resized, otherwise not modified." : "Not modified."}
+          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
         </p>
       </figcaption>
     </figure>
