@@ -49,7 +49,7 @@ const species: SpeciesRecord = {
       name: "Ghost Fungus (Omphalotus nidiformis)",
       image: "lookalike-ghost-fungus.jpg",
       distinction:
-        "Found in Australia and parts of Asia. Bioluminescent — the gills glow green in the dark. Causes severe vomiting and cramps if eaten. The gills are more orange-tinted, and the overall color is creamier to yellowish. If you're in Australia, check the gills in a dark room before eating any oyster-like mushroom.",
+        "Found in Australia and parts of Asia. Bioluminescent — the gills glow green in the dark. Causes severe vomiting and cramps if eaten. The gills are more orange-tinted, and the overall color is creamier to yellowish. The glow can be too faint to see, so a mushroom that does not glow is not shown to be safe.",
       externalUrl: "https://www.inaturalist.org/taxa/155166-Omphalotus-nidiformis",
       externalSource: "iNaturalist",
     },

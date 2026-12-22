@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
     {
       name: "Stinkhorn Egg vs Amanita Egg",
       distinction:
-        "Young stinkhorn eggs can superficially resemble the egg stage of deadly Amanita species. Key difference: cutting a stinkhorn egg in half reveals the compressed mushroom in gelatinous jelly. An Amanita egg shows the immature cap and gills of a typical mushroom. Always slice eggs open before consuming.",
+        "Young stinkhorn eggs can superficially resemble the egg stage of deadly Amanita species. Cut in half, a stinkhorn egg shows a jelly layer around the packed stem and dark spore mass. An Amanita egg shows a small cap, gills and stem, but these can be hard to see in a very young one. Cutting an egg open does not show that it is safe to eat.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Amanita",
       externalSource: "Wikipedia",
@@ -59,7 +59,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "The egg stage is edible and has been eaten in parts of France, Germany, and Eastern Europe for centuries. The gelatinous outer layer is peeled off, and the inner portion is sliced and fried or pickled. The taste is described as mild, slightly radish-like. The mature, erect form is technically non-toxic but the smell and texture make it thoroughly unappetizing. IMPORTANT: always slice eggs open to confirm they are stinkhorn eggs and not Amanita eggs.",
+    "The egg stage is edible and has been eaten in parts of France, Germany, and Eastern Europe for centuries. The gelatinous outer layer is peeled off, and the inner portion is sliced and fried or pickled. The taste is described as mild, slightly radish-like. The mature, erect form is technically non-toxic but the smell and texture make it thoroughly unappetizing. IMPORTANT: deadly Amanitas also start as white eggs. Cutting one open does not show that it is safe, so have an expert check it before anyone eats it.",
   gbifKey: 3314876,
   stories: [
     {
