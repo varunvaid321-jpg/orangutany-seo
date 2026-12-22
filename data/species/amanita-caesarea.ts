@@ -13,7 +13,7 @@ const species: SpeciesRecord = {
     genus: "Amanita",
   },
   summary:
-    "The mushroom so delicious that Roman emperors hoarded it for themselves. Caesar's Mushroom is a bright orange Amanita prized since antiquity, hiding in plain sight among its deadly relatives.",
+    "Caesar's Mushroom is a bright orange Amanita, known since antiquity, that has deadly relatives. A young one can be mistaken for a Death Cap.",
   description:
     "If you told someone that one of the world's most sought-after edible mushrooms belongs to the same genus as the Death Cap, they'd think you were joking. But Amanita caesarea has been the darling of Mediterranean cuisine for over two thousand years. The ancient Romans considered it the finest mushroom in existence — so much so that they reserved it for the emperor's table, cooked in special vessels called \"boletaria\" that were used for nothing else. Nero reportedly called it \"the food of the gods,\" which is darkly ironic given that Emperor Claudius was allegedly murdered with a poisoned mushroom dish (though that was probably a Death Cap, not this one).\n\nThe trick to loving Caesar's Mushroom is telling it apart from its toxic cousin, the Fly Agaric (Amanita muscaria). Both have orange-to-red caps and both emerge from a white egg-like volva. Caesar's usually has yellow gills and a yellow stem, while the Fly Agaric usually has white ones. That helps, but color alone doesn't settle it, and at the egg stage it can also be mistaken for the deadly Death Cap.\n\nToday, Caesar's Mushroom is still a culinary treasure across southern Europe, North Africa, and parts of Asia. In Italy, it has a long culinary tradition. In Turkey and Iran, it's a prized forage find. You'll spot it pushing up through oak and chestnut leaf litter in late summer, often emerging as a perfect white egg that cracks open to reveal that unmistakable golden-orange cap.",
   identification: {
@@ -61,6 +61,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible-with-caution",
+  lookalikeWarning:
+    "A young Caesar's Mushroom can be mistaken for the deadly Death Cap, and a mature one for the toxic Fly Agaric. A photo, a guide or a cut egg cannot show that a find is safe to eat.",
   edibilityNote:
     "Reported as a traditional food in parts of southern Europe. It can be confused with Fly Agaric (toxic) and, at the egg stage, with Death Cap (deadly). No list of features in a guide or app is enough to show that a find is safe to eat.",
   gbifKey: 5240269,

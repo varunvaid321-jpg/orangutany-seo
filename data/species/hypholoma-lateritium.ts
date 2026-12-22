@@ -63,6 +63,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible-with-caution",
+  lookalikeWarning:
+    "Brick Cap can be mistaken for the deadly Funeral Bell and the toxic Sulphur Tuft. Cooking does not make a misidentified mushroom safe.",
   edibilityNote:
     "Reported as a food in Japan and parts of North America. It can be confused with the deadly Funeral Bell (Galerina marginata) and the toxic Sulphur Tuft (Hypholoma fasciculare). Cooking does not make a misidentified mushroom safe. Not for beginners.",
   gbifKey: 2533424,

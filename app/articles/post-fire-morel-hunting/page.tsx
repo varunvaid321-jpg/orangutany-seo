@@ -66,6 +66,15 @@ export default function PostFireMorelHuntingPage() {
           </p>
         </header>
 
+        <aside className="mt-6 rounded-xl border border-red-500/40 bg-red-500/10 p-4 text-sm leading-relaxed text-foreground/90">
+          <p>
+              <strong>If someone may have eaten a poisonous or unknown mushroom, call a poison centre right away.</strong>{" "}
+              Do not wait for symptoms or scan the mushroom first. US: <a href="tel:+18002221222" className="underline">1-800-222-1222</a>. Canada: <a href="tel:+18447647669" className="underline">1-844-764-7669</a> (Quebec: <a href="tel:+18004635060" className="underline">1-800-463-5060</a>).
+              If the person collapses, has a seizure, has trouble breathing or cannot be woken, call <a href="tel:911" className="underline">911</a>.{" "}
+              Sources: <a href="https://www.poison.org/first-aid-for-poisonings" target="_blank" rel="noopener noreferrer" className="underline">Poison Control</a>, <a href="https://www.canada.ca/en/health-canada/news/2023/03/canada-launches-new-toll-free-1-844-poison-x-number-for-poison-centres.html" target="_blank" rel="noopener noreferrer" className="underline">Health Canada</a>.
+          </p>
+        </aside>
+
         {/* Opening */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
@@ -111,14 +120,6 @@ export default function PostFireMorelHuntingPage() {
           </figcaption>
         </figure>
 
-        <aside className="mt-8 rounded-xl border border-red-500/40 bg-red-500/10 p-4 text-sm leading-relaxed text-foreground/90">
-          <p>
-              <strong>If someone may have eaten a poisonous or unknown mushroom, call a poison centre right away.</strong>{" "}
-              Do not wait for symptoms or scan the mushroom first. US: <a href="tel:+18002221222" className="underline">1-800-222-1222</a>. Canada: <a href="tel:+18447647669" className="underline">1-844-764-7669</a> (Quebec: <a href="tel:+18004635060" className="underline">1-800-463-5060</a>).
-              If the person collapses, has a seizure, has trouble breathing or cannot be woken, call <a href="tel:911" className="underline">911</a>.{" "}
-              Sources: <a href="https://www.poison.org/first-aid-for-poisonings" target="_blank" rel="noopener noreferrer" className="underline">Poison Control</a>, <a href="https://www.canada.ca/en/health-canada/news/2023/03/canada-launches-new-toll-free-1-844-poison-x-number-for-poison-centres.html" target="_blank" rel="noopener noreferrer" className="underline">Health Canada</a>.
-          </p>
-        </aside>
 
         {/* Why Fire Triggers Morel Fruiting */}
         <section className="mt-10">

@@ -141,6 +141,15 @@ export default function BeginnersGuidePage() {
           </p>
         </header>
 
+        <aside className="mt-6 rounded-xl border border-red-500/40 bg-red-500/10 p-4 text-sm leading-relaxed text-foreground/90">
+          <p>
+              <strong>If someone may have eaten a poisonous or unknown mushroom, call a poison centre right away.</strong>{" "}
+              Do not wait for symptoms or scan the mushroom first. US: <a href="tel:+18002221222" className="underline">1-800-222-1222</a>. Canada: <a href="tel:+18447647669" className="underline">1-844-764-7669</a> (Quebec: <a href="tel:+18004635060" className="underline">1-800-463-5060</a>).
+              If the person collapses, has a seizure, has trouble breathing or cannot be woken, call <a href="tel:911" className="underline">911</a>.{" "}
+              Sources: <a href="https://www.poison.org/first-aid-for-poisonings" target="_blank" rel="noopener noreferrer" className="underline">Poison Control</a>, <a href="https://www.canada.ca/en/health-canada/news/2023/03/canada-launches-new-toll-free-1-844-poison-x-number-for-poison-centres.html" target="_blank" rel="noopener noreferrer" className="underline">Health Canada</a>.
+          </p>
+        </aside>
+
         {/* Opening */}
         <section className="mt-8 space-y-4 text-sm leading-relaxed text-foreground/80">
           <figure className="my-8">
@@ -162,14 +171,6 @@ export default function BeginnersGuidePage() {
           </p>
         </section>
 
-        <aside className="mt-8 rounded-xl border border-red-500/40 bg-red-500/10 p-4 text-sm leading-relaxed text-foreground/90">
-          <p>
-              <strong>If someone may have eaten a poisonous or unknown mushroom, call a poison centre right away.</strong>{" "}
-              Do not wait for symptoms or scan the mushroom first. US: <a href="tel:+18002221222" className="underline">1-800-222-1222</a>. Canada: <a href="tel:+18447647669" className="underline">1-844-764-7669</a> (Quebec: <a href="tel:+18004635060" className="underline">1-800-463-5060</a>).
-              If the person collapses, has a seizure, has trouble breathing or cannot be woken, call <a href="tel:911" className="underline">911</a>.{" "}
-              Sources: <a href="https://www.poison.org/first-aid-for-poisonings" target="_blank" rel="noopener noreferrer" className="underline">Poison Control</a>, <a href="https://www.canada.ca/en/health-canada/news/2023/03/canada-launches-new-toll-free-1-844-poison-x-number-for-poison-centres.html" target="_blank" rel="noopener noreferrer" className="underline">Health Canada</a>.
-          </p>
-        </aside>
 
         {/* What You Actually Need */}
         <section className="mt-8">
@@ -190,11 +191,7 @@ export default function BeginnersGuidePage() {
                 also lets spores fall as you walk, which is good for the forest.
               </li>
               <li>
-                <strong className="text-foreground">A knife</strong>, any
-                pocket knife works. You want to cut mushrooms at the base rather
-                than pulling them out of the ground, partly to keep the
-                mycelium intact and partly so you can check the base for
-                identification.
+                <strong className="text-foreground">A knife or small trowel</strong>. Where picking is allowed and you need it identified, lift the whole mushroom, base included. A base cut off and left behind can hide the most important clue.
               </li>
               <li>
                 <strong className="text-foreground">
@@ -245,10 +242,7 @@ export default function BeginnersGuidePage() {
               <strong className="text-foreground">
                 State and national forests
               </strong>{" "}
-              are generally your best bet. Most allow foraging for personal use
-             ; no permit needed, just don&apos;t show up with a truck. Check
-              the specific forest&apos;s regulations before you go, but rules differ
-              from place to place.
+              can be good places to look, but rules differ. Check with the land manager whether picking is allowed and whether you need a permit.
             </p>
             <p>
               <strong className="text-foreground">Private land</strong>: ask
@@ -383,21 +377,15 @@ export default function BeginnersGuidePage() {
             <ol className="ml-4 list-decimal space-y-3">
               <li>
                 <strong className="text-foreground">
-                  Never eat anything you can&apos;t identify with 100%
-                  confidence.
+                  Do not eat a wild mushroom that an expert has not identified in person.
                 </strong>{" "}
-                Not 95%. Not &ldquo;pretty sure.&rdquo; One hundred percent.
-                There are mushrooms that will kill you, and they look ordinary. If someone may have eaten one, call a poison centre right away (numbers near the top of this page).
+                Your own confidence, a photo, an app or a stack of books is not a safety test. Some deadly mushrooms look ordinary. If someone may have eaten one, call a poison centre right away (numbers at the top of this page).
               </li>
               <li>
                 <strong className="text-foreground">
-                  When you find a new species, take it home and verify against
-                  three sources.
+                  Keep the whole mushroom for identification.
                 </strong>{" "}
-                Photograph it in the field. Take a spore print at home. Compare
-                to your field guide, a second reference, and ideally confirm
-                with an experienced forager or mycological society. Three
-                sources, minimum.
+                Where collecting is allowed, keep the base, and note where and on what it grew. Photographs and a spore print help an expert, but do not replace one.
               </li>
               <li>
                 <strong className="text-foreground">
