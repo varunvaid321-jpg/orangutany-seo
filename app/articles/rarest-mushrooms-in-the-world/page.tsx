@@ -3,12 +3,12 @@ import Link from "next/link";
 import { CtaBlock } from "@/components/shared/cta-block";
 
 export const metadata: Metadata = {
-  title: "10 Rarest Mushrooms in the World (Photos + Where They Grow)",
+  title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
   description:
-    "There is no official rarest mushroom. The devil's cigar is a strong candidate, recorded only in Texas, Oklahoma and Japan. See 10 rare mushrooms with photos, where they grow and their Red List status.",
+    "There is no official rarest mushroom. The devil's cigar is one candidate, recorded in Texas, Oklahoma, Japan and Taiwan. See 10 remarkable mushrooms with photos, where they grow and their Red List status.",
   alternates: { canonical: "/articles/rarest-mushrooms-in-the-world" },
   openGraph: {
-    title: "10 Rarest Mushrooms in the World (Photos + Where They Grow)",
+    title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
     description:
       "Mushrooms known from a handful of places, mushrooms in serious decline, and a few that are only rare in some countries. With photos and Red List status.",
     images: [
@@ -50,7 +50,7 @@ const breadcrumbJsonLd = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "The 10 Rarest Mushrooms in the World (With Photos)",
+  headline: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
   description:
     "Mushrooms known from a handful of places, mushrooms in serious decline, and a few that are only rare in some countries. With photos and Red List status.",
   author: {
@@ -106,12 +106,12 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
       {
         name: "Devil's Cigar (Texas Star)",
         latin: "Chorioactis geaster",
-        where: "Texas, Oklahoma and Japan",
+        where: "Texas, Oklahoma, Japan and Taiwan",
         status: "Not yet assessed",
         text: [
           "It starts as a dark brown, cigar-shaped pod. When it is ready, the pod splits into a star and lets out a puff of spores, sometimes with a hiss you can hear.",
-          "For more than a century its only American records came from Texas. In January 2017 it was collected in southeast Oklahoma too. The only other country where it is known is Japan. DNA work suggests the American and Japanese lines separated about 19 million years ago.",
-          "It is easier to find than its fame suggests if you live in the right part of Texas, where it grows on dead cedar elm. Texas made it the state mushroom in 2021.",
+          "For more than a century its only American records came from Texas. In January 2017 it was collected in Oklahoma too. It is also known from Japan, and a museum in Taiwan now holds a specimen collected there in 2025. DNA work suggests the American and Japanese lines separated about 19 million years ago.",
+          "In Texas it grows on dead cedar elm. Texas made it the state mushroom in 2021.",
         ],
         img: "01-devils-cigar.jpg",
         alt: "Devil's cigar mushroom split open into a star on the forest floor",
@@ -120,6 +120,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         sources: [
           { label: "First Oklahoma record", url: "https://ojs.library.okstate.edu/osu/index.php/ONPR/article/view/7401" },
           { label: "Fort Worth Botanic Garden", url: "https://fwbg.org/2021/06/07/texas-star-mushroom/" },
+          { label: "Taiwan museum specimen", url: "https://www.nmns.edu.tw/collect/catalog/detail/?id=1741545" },
         ],
       },
       {
@@ -144,7 +145,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         status: "Critically Endangered",
         text: [
           "A huge, shaggy bracket that grows at the base of very old fir trees and lives for many years. Moss and small plants often grow on top.",
-          "Fewer than 25 places with a living bracket were known when it was assessed in 2015, most with only one or two. Its old fir forests have been cut and replaced by other trees.",
+          "In 2015 it was known from fewer than 30 places, with one or two brackets at each. The fungus itself also lives hidden inside some smaller trees, so it may be more widespread than its brackets show. Many of its old fir forests have been cut.",
         ],
         img: "11-noble-polypore.jpg",
         alt: "Noble polypore, a large pale bracket with green moss on top, at the base of an old tree",
@@ -159,7 +160,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         status: "Endangered (first listed as Critically Endangered)",
         text: [
           "A pale oyster mushroom relative from high mountain pastures. It was long thought to live only in Sicily. It has since been confirmed on a few mountains in Greece.",
-          "People pick it because it is good to eat, often before it has dropped its spores. Specialists counted fewer than 150 mature mushrooms in Sicily, where picking is now restricted.",
+          "Heavy picking is its main threat, often before it has dropped its spores. A 2017 review estimated fewer than 150 mature mushrooms in Sicily, where picking is now restricted. If you see one, leave it in place.",
         ],
         img: "07-ferla-mushroom.jpg",
         alt: "Ferla mushroom growing in mountain grassland in Greece",
@@ -183,7 +184,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         status: "Endangered",
         text: [
           "A big, wine-red bolete with yellow pores that can weigh up to 5 kilograms. It grows with southern beech trees and is a traditional food in Chile.",
-          "About 20 places are known. Its numbers are thought to have fallen by more than half in 50 years, from heavy picking, forest loss and fire.",
+          "In 2019 about 20 places were known. Its numbers were thought to have fallen by more than half in 50 years, from heavy picking, forest loss and fire.",
         ],
         img: "12-loyo.jpg",
         alt: "Loyo, a large wine-red bolete with yellow pores, on a forest floor in Chile",
@@ -251,13 +252,13 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         status: "Not yet assessed",
         text: [
           "Young ones push out drops of thick red liquid, which is how it got its name.",
-          "It looks like it should be rare, but Sweden alone has thousands of records. In other parts of Europe, such as the Netherlands and the Czech Republic, it has become hard to find.",
+          "It looks like it should be rare, but in some places it is not. In December 2026 the GBIF database held about 17,000 records from Sweden and about 15 from the Czech Republic. Records show where people looked, not how many there are.",
         ],
         img: "06-bleeding-tooth.jpg",
         alt: "Bleeding tooth fungus with bright red drops on a white cap",
         caption: "A young bleeding tooth with red drops.",
         photo: commons("Holger Krisp", "Scharfer_Korkstacheling_Hydnellum_peckii.jpg", "CC BY 3.0"),
-        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2522210" }, { label: "Wikipedia", url: "https://en.wikipedia.org/wiki/Hydnellum_peckii" }],
+        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2522210" }],
       },
       {
         name: "Sky Blue Mushroom",
@@ -266,13 +267,13 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         status: "Not yet assessed",
         text: [
           "A small, bright blue mushroom from New Zealand forests. It is pictured on the country's $50 note.",
-          "It is a rare sight for the rest of the world, but not for New Zealand, where thousands of records exist. Similar blue mushrooms have been reported from India and Australia, and it is not clear that they are the same species.",
+          "It is a rare sight for the rest of the world, but not for New Zealand. In December 2026 the GBIF database held more than 2,400 records from there.",
         ],
         img: "04-blue-mushroom.jpg",
         alt: "Sky blue mushroom growing on moss in a New Zealand forest",
         caption: "A sky blue mushroom in New Zealand.",
         photo: commons("Steve Olsen", "Entoloma_Hochstetteri.jpg", "CC BY 2.0"),
-        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2539706" }, { label: "Wikipedia", url: "https://en.wikipedia.org/wiki/Entoloma_hochstetteri" }],
+        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2539706" }, { label: "Reserve Bank of New Zealand", url: "https://www.rbnz.govt.nz/money-and-cash/banknotes/banknotes-in-circulation/50-banknote" }],
       },
     ],
   },
@@ -327,7 +328,7 @@ export default function RarestMushroomsPage() {
 
         <header>
           <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
-            10 of the Rarest Mushrooms in the World
+            What Is the Rarest Mushroom in the World? 10 Remarkable Fungi
           </h1>
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
@@ -345,16 +346,16 @@ export default function RarestMushroomsPage() {
         <section className="mt-6 space-y-4 text-base leading-relaxed text-foreground/80">
           <p className="rounded-lg border border-primary/30 bg-primary/5 p-3">
             <strong>Short answer:</strong> nobody can name one rarest mushroom,
-            because most fungi have never been counted. A strong candidate is the
-            devil&apos;s cigar (<em>Chorioactis geaster</em>), recorded only in
-            Texas, Oklahoma and Japan. The noble polypore (
+            because most fungi have never been counted. One candidate is the
+            devil&apos;s cigar (<em>Chorioactis geaster</em>), recorded in Texas,
+            Oklahoma, Japan and, more recently, Taiwan. The noble polypore (
             <em>Bridgeoporus nobilissimus</em>) of the American west coast is
             Critically Endangered, the highest risk level for a living wild
             species.
           </p>
           <p>
-            Here are ten mushrooms often called rare, grouped by why. The numbers
-            are for finding your place, not a ranking.
+            Here are ten remarkable mushrooms often called rare, grouped by why. The
+            numbers are for finding your place, not a ranking.
           </p>
         </section>
 
@@ -396,7 +397,7 @@ export default function RarestMushroomsPage() {
               {g.intro}
             </p>
             {g.items.map((r, i) => (
-              <section key={r.latin} id={slugOf(r)} className="mt-8 scroll-mt-20">
+              <section key={r.latin} id={slugOf(r)} className="mt-8 scroll-mt-28">
                 <h3 className="font-[family-name:var(--font-heading)] text-lg font-bold text-foreground">
                   {starts[gi] + i + 1}. {r.name}
                 </h3>

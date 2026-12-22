@@ -437,7 +437,7 @@ export const articles: ContentEntry[] = [
     author: "orangutany-team",
   },
   {
-    title: "The 10 Rarest Mushrooms in the World (With Photos)",
+    title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
     slug: "/articles/rarest-mushrooms-in-the-world",
     type: "article",
     summary: "Mushrooms known from a handful of places, mushrooms in serious decline, and a few that are only rare in some countries. With photos and Red List status.",
