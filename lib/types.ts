@@ -30,6 +30,10 @@ export type SpeciesRecord = {
     slug?: string;
     distinction: string;
     image?: string;
+    /** Badge for a look-alike that has no page of its own. */
+    edibility?: "edible" | "edible-with-caution" | "inedible" | "toxic" | "deadly";
+    /** Credit shown under `image`. */
+    imageCredit?: { author: string; sourceUrl: string; license: string; licenseUrl: string };
     externalUrl?: string;
     externalSource?: string;
   }[];
