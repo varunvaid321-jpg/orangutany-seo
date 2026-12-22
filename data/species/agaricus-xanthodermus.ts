@@ -13,16 +13,16 @@ const species: SpeciesRecord = {
     genus: "Agaricus",
   },
   summary:
-    "The cause of most wild mushroom poisonings in Victoria, Australia. The Yellow Stainer is a wolf in sheep's clothing — it looks almost exactly like an edible field mushroom, but scratch the cap or slice the base and it stains a vivid chrome-yellow. Cook it and your kitchen fills with a nauseating chemical stink. Eat it and you'll spend the next 12 hours regretting every life choice that led you to that moment.",
+    "A toxic white mushroom that causes most wild mushroom poisonings in Victoria, Australia. It looks very similar to field mushrooms and shop-bought mushrooms. Its flesh often stains bright yellow, but no stain or smell can show that a mushroom is safe.",
   description:
-    "Agaricus xanthodermus causes most poisonings from wild mushrooms in the Australian state of Victoria, according to the state health department. The reason is painfully simple: it looks very similar to the mushrooms people buy in supermarkets.\n\nThe Yellow Stainer grows in the same habitats where people expect to find edible field mushrooms — gardens, parks, grassy roadsides, under hedgerows, beside compost heaps. It fruits prolifically from summer through autumn, often in large groups, and a casual glance reveals a perfectly normal-looking white Agaricus with pink-to-brown gills and a ring on the stem. Everything screams 'edible.' Everything lies.\n\nThe giveaway is the staining reaction. Scratch the cap surface firmly with a fingernail and within seconds a bright chrome-yellow patch appears. Slice through the base of the stem and the flesh instantly turns the same alarming yellow. No edible Agaricus does this with such intensity. The other telltale sign is the smell — where a field mushroom smells pleasantly mushroomy, the Yellow Stainer has an unpleasant chemical odor, often described as ink, phenol, or iodine. This smell becomes overpowering when the mushroom is cooked, which is sometimes the first warning people get that something is wrong.",
+    "Agaricus xanthodermus causes most poisonings from wild mushrooms in the Australian state of Victoria, according to the state health department. It looks very similar to the mushrooms people buy in supermarkets.\n\nThe Yellow Stainer grows in gardens, parks, grassy roadsides, under hedgerows and beside compost heaps. It fruits from summer through autumn, often in large groups. It is a white Agaricus with pink-to-brown gills and a ring on the stem.\n\nThe cap and the base of the stem often turn bright yellow where they are damaged, and the smell is often described as ink, phenol or iodine. Both can be weak or missing, and other Agaricus species can also turn yellow. These are descriptions of the species, not tests: they cannot show that a mushroom is safe to eat. Victoria's health department says there is no home test that separates safe mushrooms from poisonous ones.",
   identification: {
-    cap: "5–15 cm across, initially domed or squarish (a slightly boxy shape when young is characteristic), expanding to convex then flat. White to off-white, sometimes with faint grey-brown tones at the center. Surface smooth to slightly scaly. Stains bright chrome-yellow when scratched or rubbed — this is the defining feature.",
+    cap: "5–15 cm across, initially domed or squarish (a slightly boxy shape when young is characteristic), expanding to convex then flat. White to off-white, sometimes with faint grey-brown tones at the center. Surface smooth to slightly scaly. Often stains bright chrome-yellow where damaged, though the stain can be weak or missing.",
     gills:
-      "Free from the stem. White when very young, turning pink, then chocolate-brown, and finally dark brown-black as spores mature. Crowded and thin. Identical in progression to edible Agaricus species — gills alone won't save you.",
-    stem: "6–15 cm tall, 1–2 cm wide, white, smooth above the ring. Has a prominent membranous ring (annulus) on the upper half. The critical test: slice the very base of the stem lengthwise and the flesh turns bright chrome-yellow instantly. This yellow staining at the base is the single most reliable field test.",
+      "Free from the stem. White when very young, turning pink, then chocolate-brown, and finally dark brown-black as spores mature. Crowded and thin. Edible Agaricus species go through the same colors.",
+    stem: "6–15 cm tall, 1–2 cm wide, white, smooth above the ring. Has a prominent membranous ring (annulus) on the upper half. The flesh at the very base often turns bright chrome-yellow when damaged. A base that does not turn yellow does not make a mushroom safe.",
     sporePrint: "Dark chocolate-brown to purplish-brown.",
-    odor: "Unpleasant chemical smell — described as ink, phenol, carbolic acid, or Indian ink. Faint when raw but becomes overpoweringly obvious when the mushroom is cooked. A normal field mushroom smells pleasant and mushroomy; if it smells like a chemistry lab, put it down.",
+    odor: "Unpleasant chemical smell — described as ink, phenol, carbolic acid, or Indian ink. It can be faint or missing, and a pleasant smell does not make a mushroom safe.",
   },
   habitat:
     "Extremely common in disturbed, nutrient-rich ground. Gardens, lawns, parks, playing fields, roadsides, hedgerows, churchyards, wood chip mulch, compost heaps. Also found in mixed woodland edges and under cypresses. Thrives in urban and suburban environments — which is exactly why so many people encounter it.",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "agaricus-arvensis",
       image: "lookalike-arvensis.jpg",
       distinction:
-        "Also stains slightly yellowish, but the color is a dull ochre-yellow, not the intense chrome-yellow of the Yellow Stainer. Crucially, the Horse Mushroom smells of anise (aniseed) — a pleasant, sweet smell — not chemicals. The base of the stem does not turn chrome-yellow when cut. Edible and excellent.",
+        "Also stains slightly yellowish, but the color is a dull ochre-yellow, not the intense chrome-yellow of the Yellow Stainer. It is usually described as smelling of anise, not chemicals, and the base of the stem does not usually turn chrome-yellow. Stain and smell cannot prove which one you have.",
       externalUrl:
         "https://www.inaturalist.org/taxa/58699-Agaricus-arvensis",
       externalSource: "iNaturalist",
@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       slug: "agaricus-campestris",
       image: "lookalike-campestris.jpg",
       distinction:
-        "No yellow staining whatsoever — flesh stays white when cut or scratched. Pleasant, classic mushroomy smell. Typically smaller (cap 3–10 cm), with a thinner, more fragile ring. Grows in pastures grazed by horses or cattle rather than gardens. Edible and delicious.",
+        "Usually shows no strong yellow stain and has a mild mushroom smell. Neither proves which mushroom you have. Typically smaller (cap 3–10 cm), with a thinner, more fragile ring. Grows in pastures grazed by horses or cattle rather than gardens.",
       externalUrl:
         "https://www.inaturalist.org/taxa/143563-Agaricus-campestris",
       externalSource: "iNaturalist",
@@ -64,7 +64,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   edibilityNote:
-    "TOXIC — causes severe nausea, vomiting, diarrhea, abdominal cramps. Symptoms appear 1-2 hours after eating. Not fatal but very unpleasant. Recovery typically takes 24-48 hours. Some individuals appear less sensitive, but repeated exposure can worsen reactions. Never worth the risk given how easily it's confused with edible species.",
+    "TOXIC. Can cause nausea, vomiting, diarrhea and stomach cramps. Do not eat it. It is easily confused with edible species, and the absence of a yellow stain or chemical smell does not make a mushroom safe.",
   gbifKey: 5243412,
   stories: [
     {
@@ -94,9 +94,9 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Agaricus xanthodermus causes most poisonings from eating wild fungi in the Australian state of Victoria, according to the state health department.",
-    "The yellow staining reaction is caused by phenol and related compounds in the flesh. These same chemicals give the mushroom its distinctive ink-like smell — and they're what make you sick.",
+    "The yellow staining reaction is caused by phenol and related compounds in the flesh. These same chemicals give the mushroom its distinctive ink-like smell and are thought to cause the illness.",
     "Some people can eat Yellow Stainers without any symptoms at all, which creates a dangerous false confidence. Sensitivity varies hugely between individuals, and even tolerant people can suddenly react after multiple exposures.",
-    "The species name 'xanthodermus' literally means 'yellow skin' in Greek (xanthos = yellow, derma = skin). For once, a scientific name that actually tells you exactly what to look for.",
+    "The species name 'xanthodermus' literally means 'yellow skin' in Greek (xanthos = yellow, derma = skin).",
     "Yellow Stainers are so common in suburban Australian gardens that mycologists in Melbourne have described them as 'the most frequently encountered Agaricus species in the city' — outnumbering even the deliberately planted commercial strains.",
   ],
   images: [

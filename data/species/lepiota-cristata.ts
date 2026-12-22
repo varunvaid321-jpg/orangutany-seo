@@ -82,9 +82,16 @@ const species: SpeciesRecord = {
   ],
   stories: [
     {
-      title: "Two Studies Looked for Amatoxins",
-      text: "Laboratory studies published in 2014 and 2022 tested Stinking Dapperling for amatoxins, the poisons in the Death Cap, and found none. That does not make it safe to eat. The same studies found amatoxins in other small Lepiota species, including the Deadly Dapperling, and these are easily confused.",
-      location: "Italy and Germany",
+      title: "A 2014 Study Looked for Amatoxins",
+      text: "Researchers tested six Italian Lepiota species for amatoxins, the main poisons in the Death Cap. They detected none in their Stinking Dapperling samples, but did find them in the Deadly Dapperling.",
+      location: "Italy",
+      source: "Toxins (2014)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/25098279/",
+    },
+    {
+      title: "A 2022 Study Had a Similar Result",
+      text: "A second team tested 16 Lepiota species and also detected no amatoxins in Stinking Dapperling. That does not make it safe to eat. Several small Lepiota species do contain amatoxins, and they are easily confused with it.",
+      location: "Germany",
       source: "Phytochemistry (2022)",
       sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/34965486/",
     },

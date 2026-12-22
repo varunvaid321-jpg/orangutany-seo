@@ -63,13 +63,6 @@ const species: SpeciesRecord = {
   gbifKey: 5240325,
   stories: [
     {
-      title: "The Leongatha Lunch That Killed Three",
-      text: "In July 2023, Erin Patterson served beef Wellington containing Death Cap mushrooms to four relatives in Leongatha, Victoria, Australia. Three of them died. In 2025 she was convicted of three murders and one attempted murder, and on September 8, 2025, she was sentenced to life in prison with a 33-year non-parole period.",
-      location: "Leongatha, Victoria, Australia",
-      source: "ABC News Australia",
-      sourceUrl: "https://www.abc.net.au/news/2025-09-08/mushroom-murderer-erin-patterson-sentenced-to-life-in-prison/105735360",
-    },
-    {
       title: "Canberra New Year's Tragedy",
       text: "A chef in Canberra cooked Death Caps for friends on New Year's Eve 2011. Friends believe he had mistaken them for edible straw mushrooms. He and a 52-year-old woman died of liver failure in a Sydney hospital while waiting for transplants.",
       location: "Canberra, ACT, Australia",
