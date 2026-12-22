@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Calvatia",
   },
   summary:
-    "A mushroom that can grow to the size of a basketball — or bigger. The Giant Puffball is one of the easiest fungi on the planet to identify, and when you find a fresh young one, you've basically stumbled onto a free volleyball-sized block of mild, edible mushroom meat.",
+    "A round white puffball that can grow bigger than a basketball. Small ones can be confused with poisonous Earthballs and with deadly young Amanita mushrooms.",
   description:
-    "If you've ever been walking through a meadow and thought someone left a soccer ball in the grass, congratulations — you may have just found a Giant Puffball. These things are absurd. They can reach 50 cm (20 inches) or more across and weigh several kilograms. The largest recorded specimens have tipped the scales at over 20 kg.\n\nWhen young and fresh, the interior is pure white, firm, and has a texture like tofu or marshmallow. This is when it's edible — slice it into thick steaks, bread and fry it, or cube it into stir-fries. The moment the inside starts turning yellow or olive-green, you're looking at trillions of spores maturing, and it's no longer good to eat. A single mature Giant Puffball can produce around 7 trillion spores. If every one germinated and grew to full size, the resulting fungal mass would be about 800 times the size of Earth.\n\nThey pop up seemingly overnight in meadows, pastures, parks, and woodland edges — anywhere there's rich, disturbed soil. You'll often find them in the same spot year after year because the underground mycelium persists. Despite their size, they have no stem, no gills, no cap in the traditional sense — just one big round blob of fungus sitting on the ground.",
+    "If you've ever been walking through a meadow and thought someone left a soccer ball in the grass, it may have been a Giant Puffball. They can reach 50 cm (20 inches) or more across and weigh several kilograms. The largest recorded specimens have tipped the scales at over 20 kg.\n\nWhen young and fresh, the interior is pure white, firm, and has a texture like tofu or marshmallow. As the spores mature, the inside turns yellow, then olive-brown. A single mature Giant Puffball can produce around 7 trillion spores. If every one germinated and grew to full size, the resulting fungal mass would be about 800 times the size of Earth.\n\nThey pop up seemingly overnight in meadows, pastures, parks, and woodland edges — anywhere there's rich, disturbed soil. You'll often find them in the same spot year after year because the underground mycelium persists. Despite their size, they have no stem, no gills, no cap in the traditional sense — just one big round blob of fungus sitting on the ground.",
   identification: {
     cap: "Not really a cap — it's a round to slightly flattened sphere, 10–50 cm (sometimes larger). Smooth white skin when young that becomes leathery and tan-brown with age. No visible pores or gills on the outside. Eventually cracks open to release clouds of olive-brown spores.",
     stem: "Essentially absent. Attaches to the ground via a small cord-like base. No ring, no volva, no stalk to speak of.",
@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "The dangerous one to watch for. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is purplish-black even when young — not white. If you slice it open and see anything other than pure white, put it down. Earthballs cause vomiting and gastrointestinal distress.",
+        "POISONOUS. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is purplish-black even when young — not white. They cause vomiting and stomach pain. A white inside does not show that a mushroom is a puffball or safe: deadly young Amanitas are white inside too.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -42,7 +42,7 @@ const species: SpeciesRecord = {
       slug: "lycoperdon-perlatum",
       image: "lookalike-lycoperdon.jpg",
       distinction:
-        "Much smaller — golf ball to tennis ball sized. Covered in tiny spines or bumps that rub off. Has a visible stem-like base. Also edible when the interior is white, so this is a friendly look-alike. The key difference is simply size — Giant Puffballs dwarf these.",
+        "Much smaller — golf ball to tennis ball sized. Covered in tiny spines or bumps that rub off. Has a visible stem-like base. Usually far smaller than a Giant Puffball, but a young Giant Puffball can be small too.",
       externalUrl: "https://www.inaturalist.org/taxa/48443-Lycoperdon-perlatum",
       externalSource: "iNaturalist",
     },
@@ -51,34 +51,23 @@ const species: SpeciesRecord = {
       slug: "calvatia-cyathiformis",
       image: "lookalike-cyathiformis.jpg",
       distinction:
-        "A close relative that's also edible when young. Slightly smaller, more pear-shaped, and develops a purple-tinged interior as spores mature (vs. olive-brown in Giant Puffball). Often found in similar habitats. Not dangerous — just a different species.",
+        "A close relative. Slightly smaller, more pear-shaped, and develops a purple-tinged interior as spores mature (vs. olive-brown in Giant Puffball). Often found in similar habitats.",
       externalUrl: "https://www.inaturalist.org/taxa/153296-Calvatia-cyathiformis",
       externalSource: "iNaturalist",
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "Deadly young Amanita mushrooms and poisonous Earthballs can be mistaken for a puffball. No cut, color, size or photo can show that a find is safe to eat.",
   edibilityNote:
-    "Edible and delicious when young and the interior is uniformly pure white. Slice it open before eating — if there's any yellow, green, or brown discoloration inside, it's past its prime and should not be eaten. Also check that the interior is featureless white flesh with no outline of a developing mushroom inside (which would indicate a young Amanita egg, not a puffball). Commonly sliced into steaks and pan-fried with butter, or breaded and deep-fried.",
+    "Eaten by some people when young. Deadly young Amanita mushrooms and poisonous Earthballs can look similar, so expert identification of the whole mushroom is required. Do not decide whether to eat one from this page, a photo, a cut through the middle or an app.",
   gbifKey: 2536058,
   stories: [
-    {
-      title: "The One That Fed a Whole Street",
-      text: "In 2010, a man in Swindon, England found a Giant Puffball in his garden weighing over 15 kg. It was so large he sliced it up and distributed pieces to his entire street. Local news ran the story with the headline 'Mushroom feeds a village.'",
-      location: "Swindon, England",
-      source: "BBC News",
-    },
     {
       title: "Used as Surgical Dressing for Centuries",
       text: "Before modern medicine, dried Giant Puffball slices were used to stop bleeding. The spore mass has mild hemostatic properties and was applied directly to wounds. This practice was documented as far back as the 1700s and continued in rural areas into the 20th century.",
       location: "Europe",
       source: "Rolfe & Rolfe, 'The Romance of the Fungus World' (1925)",
-    },
-    {
-      title: "A Dog Owner's Scare in Wisconsin",
-      text: "A Reddit user in 2021 panicked when their golden retriever bit into a Giant Puffball in a park near Madison. After a frantic call to the vet and a quick ID confirmation from r/mycology, they learned it was harmless. The dog apparently enjoyed it.",
-      location: "Madison, Wisconsin, USA",
-      source: "r/mycology",
-      sourceUrl: "https://www.reddit.com/r/mycology/",
     },
     {
       title: "7 Trillion Spores From a Single Mushroom",
@@ -97,15 +86,12 @@ const species: SpeciesRecord = {
     "giant puffball mushroom",
     "giant white mushroom in my yard",
     "can you eat giant puffball",
-    "how to cook giant puffball",
     "giant puffball identification",
     "big white ball mushroom",
     "calvatia gigantea edible",
     "giant puffball look alikes",
     "giant puffball vs earthball",
     "white round mushroom in grass",
-    "giant puffball recipe",
-    "when to pick giant puffball",
     "giant puffball poisonous",
     "puffball mushroom safe to eat",
     "huge mushroom in field",
