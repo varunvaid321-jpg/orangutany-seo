@@ -52,6 +52,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "The deadly Death Cap can be green and can be mistaken for a Charcoal Burner. No gill test, taste, color or photo can show that a find is safe to eat.",
   edibilityNote:
     "Eaten in Europe, with a mild flavor. Bending gills do not show that a mushroom is safe: the deadly Death Cap can be green and its gills also bend. Do not taste a mushroom to identify it. Have an expert check the whole mushroom, including the base, before anyone eats it.",
   gbifKey: 2551542,

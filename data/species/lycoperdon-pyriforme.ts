@@ -50,6 +50,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "Deadly young Amanita mushrooms and poisonous Earthballs can be mistaken for a puffball. No cut, color, size or photo can show that a find is safe to eat.",
   edibilityNote:
     "Some people eat it young, while the inside is still white and firm. If the inside is yellow, olive, or shows any developing structure, do not eat it. A white inside does not show that it is safe, so have an expert check it. Deadly Amanitas start as white eggs, and the outline of the young mushroom inside can be too faint to see.",
   gbifKey: 10852503,

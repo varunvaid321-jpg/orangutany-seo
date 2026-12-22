@@ -58,6 +58,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible-with-caution",
+  lookalikeWarning:
+    "The white eggs of deadly Amanita mushrooms can be mistaken for Stinkhorn eggs. No cut, color, size or photo can show that a find is safe to eat.",
   edibilityNote:
     "The egg stage has a history of being eaten in parts of Europe. IMPORTANT: deadly Amanitas also start as white eggs. Cutting one open does not show that it is safe, so have an expert check it before anyone eats it.",
   gbifKey: 3314876,
