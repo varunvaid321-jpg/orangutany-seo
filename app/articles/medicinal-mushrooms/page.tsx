@@ -195,21 +195,23 @@ export default function MedicinalMushroomsPage() {
               </p>
               <p>
                 PSK is an add-on. It is used alongside conventional treatment,
-                not instead of it. The evidence suggests
-                it may improve survival rates when combined with chemotherapy,
-                likely through immune system modulation. A meta-analysis of
-                randomized controlled trials found that PSK combined with
-                chemotherapy improved survival in gastric cancer patients
-                compared to chemotherapy alone
+                not instead of it. A meta-analysis of older
+                trials in stomach cancer reported longer survival with PSK plus
+                chemotherapy than with chemotherapy alone
                 <sup className="text-xs text-muted-foreground"> Oba et al., 2007</sup>.
+                Other studies found no clear difference, and treatment has
+                changed since then. None of this shows that a supplement helps
+                people live longer. See the{" "}
+                <a href="https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition">National Cancer Institute review</a>.
               </p>
               <p>
                 In the US, a{" "}
                 <a href="https://pubmed.ncbi.nlm.nih.gov/22701186/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition">Phase I clinical trial</a>{" "}
                 funded by the National Institutes of Health and the Gateway for
                 Cancer Research tested a turkey tail preparation in women with
-                breast cancer who had completed radiation therapy. Nine women
-                finished it. The authors reported trends toward higher
+                breast cancer who had completed radiation therapy. Nine of the
+                eleven women finished it, and nine side effects were reported, one
+                of them severe. The authors reported trends toward higher
                 lymphocyte counts, and toward higher natural killer cell activity
                 at the middle dose
                 <sup className="text-xs text-muted-foreground"> Torkelson et al., 2012</sup>.
