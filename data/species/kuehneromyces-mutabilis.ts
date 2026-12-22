@@ -53,6 +53,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible-with-caution",
+  lookalikeWarning:
+    "Do not eat a wild mushroom based on this page or any photo ID. The deadly Funeral Bell (Galerina marginata) grows on the same wood and can look almost identical.",
   edibilityNote:
     "Collected as food in parts of Europe, but not a mushroom to pick from a guide, a photo or an app. The deadly Funeral Bell (Galerina marginata) grows on the same wood, can look almost identical, and contains amatoxins, the poisons found in Death Caps. Cooking does not destroy them. Stem scales, the ring, cap drying and spore print cannot rule out Funeral Bell. If you are not an expert with the whole mushroom in hand, leave it alone.",
   gbifKey: 2533962,
