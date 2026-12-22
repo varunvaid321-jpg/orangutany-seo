@@ -312,6 +312,14 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                 : `Is ${titleName(species.commonName)} Edible?`}
             </h2>
             <p className="text-sm text-foreground/80">{species.edibilityNote}</p>
+            {(species.edibility === "deadly" || species.edibility === "toxic" || species.lookalikeWarning) && (
+              <p className="mt-3 text-sm text-foreground">
+                <strong>If someone may have eaten a poisonous or unknown mushroom, call a poison centre right away.</strong>{" "}
+                Do not wait for symptoms or scan the mushroom first. US: <a href="tel:+18002221222" className="underline">1-800-222-1222</a>. Canada: <a href="tel:+18447647669" className="underline">1-844-764-7669</a> (Quebec: <a href="tel:+18004635060" className="underline">1-800-463-5060</a>).
+                If the person collapses, has a seizure, has trouble breathing or cannot be woken, call <a href="tel:911" className="underline">911</a>.{" "}
+                Source: <a href="https://www.poison.org/articles/wild-mushroom-warning" target="_blank" rel="noopener noreferrer" className="underline">Poison Control</a>.
+              </p>
+            )}
             <p className="mt-2 text-xs text-muted-foreground">
               Always verify with local experts before consuming wild mushrooms.
             </p>
