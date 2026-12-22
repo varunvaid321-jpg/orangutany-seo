@@ -128,11 +128,9 @@ export default function PsychoactiveMushroomsSciencePage() {
               <p>
                 The modern era of psilocybin research started with one study.
                 In 2006, Roland Griffiths at Johns Hopkins gave psilocybin to 36
-                healthy volunteers in a controlled setting, in a <a href="https://pubmed.ncbi.nlm.nih.gov/28613706/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">landmark study</a>. The results were
-                striking: 60% of participants rated the experience among the
-                most personally meaningful of their entire lives. Not
-                immediately after. 14 months later, when the novelty had long
-                worn off.
+                healthy volunteers in a controlled setting, in a <a href="https://pubmed.ncbi.nlm.nih.gov/16826400/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">landmark study</a>. In a <a href="https://pubmed.ncbi.nlm.nih.gov/18593735/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">follow-up 14 months later</a>,
+                58% of participants rated the experience among the five most
+                personally meaningful of their lives.
               </p>
               <p>
                 That study cracked open a door. In 2016, two landmark trials at
