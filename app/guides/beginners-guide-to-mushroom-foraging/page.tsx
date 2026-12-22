@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title:
     "A Beginner's Guide to Mushroom Foraging (From Someone Who Started Last Year)",
   description:
-    "Everything you need to know to start mushroom foraging: gear, where to go, 10 beginner-friendly species, and the mistakes to avoid. A first-timer's honest walkthrough.",
+    "Everything you need to know to start mushroom foraging: gear, where to go, 10 well-known species and their look-alikes, and the mistakes to avoid. A first-timer's honest walkthrough.",
   alternates: { canonical: "/guides/beginners-guide-to-mushroom-foraging" },
   openGraph: {
     title:
       "A Beginner's Guide to Mushroom Foraging (From Someone Who Started Last Year)",
     description:
-      "Everything you need to know to start mushroom foraging: gear, where to go, 10 beginner-friendly species, and the mistakes to avoid. A first-timer's honest walkthrough.",
+      "Everything you need to know to start mushroom foraging: gear, where to go, 10 well-known species and their look-alikes, and the mistakes to avoid. A first-timer's honest walkthrough.",
   },
 };
 
@@ -21,7 +21,7 @@ const jsonLd = {
   headline:
     "A Beginner's Guide to Mushroom Foraging (From Someone Who Started Last Year)",
   description:
-    "Everything you need to know to start mushroom foraging: gear, where to go, 10 beginner-friendly species, and the mistakes to avoid.",
+    "Everything you need to know to start mushroom foraging: gear, where to go, 10 well-known species and their look-alikes, and the mistakes to avoid.",
   author: {
     "@type": "Person",
     name: "James Whitfield",
@@ -32,7 +32,7 @@ const jsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2025-09-14",
-  dateModified: "2025-11-02",
+  dateModified: "2026-12-22",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://guide.orangutany.com/guides/beginners-guide-to-mushroom-foraging",
@@ -46,7 +46,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/03.jpg",
     imageAlt: "Bright orange Chicken of the Woods (Laetiporus sulphureus) shelf mushrooms growing on a tree trunk",
     imageCaption: 'Chicken of the Woods in the wild — Photo: Andreas Eichler / <a href="https://commons.wikimedia.org/wiki/File:2017.05.13.-04-Bruehl_Rohrhof--Laetiporus_sulphureus_(Gemeiner_Schwefelporling).jpg" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 4.0)',
-    text: `This is the one that got me into foraging. Bright orange and yellow shelves growing right out of a tree trunk; you genuinely cannot miss it. It has no gills, no stem, and nothing else in the forest looks like it. The texture when cooked is shockingly similar to chicken breast. Find it on oaks, cherry, and willow from late summer through fall. If the edges are still tender and bright, you're golden. If it's dried out and chalky, leave it.`,
+    text: `This is the one that got me into foraging. Bright orange and yellow shelves growing right out of a tree trunk; hard to miss. The underside has tiny pores, not gills. Other shelf fungi can look similar, including toxic ones such as Hapalopilus, and some people get sick from Chicken of the Woods even when it is cooked. The texture when cooked is shockingly similar to chicken breast. Find it on oaks, cherry, and willow from late summer through fall. Bright, tender edges tell you it's fresh, not that it's safe. If it's dried out and chalky, leave it.`,
   },
   {
     name: "Chanterelles",
@@ -54,7 +54,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/04.jpg",
     imageAlt: "Golden chanterelles (Cantharellus cibarius) growing on the forest floor among moss and leaves",
     imageCaption: 'Golden chanterelles in their natural habitat — Photo: George Chernilevsky / <a href="https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_2009_G3.jpg" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (Public domain)',
-    text: `Golden, funnel-shaped, and they smell like apricots. Honestly, the smell alone is worth the hike. The key identification feature is the "false gills": instead of thin blade-like gills, chanterelles have blunt, forking ridges that run down the stem. They grow on the ground near hardwoods, especially oaks and beeches. The main look-alike is the jack-o-lantern mushroom, which grows in clusters on wood and has true gills. Once you've seen both side by side, you'll never confuse them.`,
+    text: `Golden, funnel-shaped, and they smell like apricots. Honestly, the smell alone is worth the hike. One feature to compare is the "false gills": instead of thin blade-like gills, chanterelles have blunt, forking ridges that run down the stem. They grow on the ground near hardwoods, especially oaks and beeches. The toxic jack-o'-lantern mushroom has true gills and usually grows in clusters on wood, but that wood can be buried, so it can look like it is growing from soil. People do confuse them, so check every feature and get an expert to look.`,
   },
   {
     name: "Porcini (King Bolete)",
@@ -62,7 +62,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/05.jpg",
     imageAlt: "A thick sturdy porcini mushroom (Boletus edulis) growing on the forest floor",
     imageCaption: 'Porcini in the wild — Photo: Bernie / <a href="https://commons.wikimedia.org/wiki/File:AD2009Sep13_Boletus_edulis_01.jpg" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (Public domain)',
-    text: `Thick, sturdy stem with a brown cap and a spongy pore surface underneath instead of gills. That sponge layer is your best friend; it immediately tells you you're in bolete territory. Porcini grow on the ground near conifers and some hardwoods. They're one of the most prized culinary mushrooms in the world, and finding a fresh one feels like finding buried treasure. Check for worm holes in the stem; older specimens get buggy fast.`,
+    text: `Thick, sturdy stem with a brown cap and a spongy pore surface underneath instead of gills. That sponge layer points to a bolete, but it doesn't tell you which one, and some boletes are poisonous. Porcini grow on the ground near conifers and some hardwoods. They're one of the most prized culinary mushrooms in the world, and finding a fresh one feels like finding buried treasure. Check for worm holes in the stem; older specimens get buggy fast.`,
   },
   {
     name: "Giant Puffball",
@@ -70,7 +70,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/06.jpg",
     imageAlt: "A massive white giant puffball mushroom (Calvatia gigantea) in a grassy meadow",
     imageCaption: 'Giant puffball in a meadow — Photo: Holger Krisp / <a href="https://commons.wikimedia.org/wiki/File:Riesenbovist_Calvatia_gigantea.JPG" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)',
-    text: `Here's the rule: if it's bigger than your head, round, white, and pure white inside when you slice it open, it's a giant puffball and it's edible. That's it. If the inside has any color (yellow, brown, purple) or if you can see the outline of a tiny mushroom forming inside, put it down. Slice them into steaks and pan-fry in butter. They grow in meadows, lawns, and field edges from late summer into fall.`,
+    text: `Big, round and white, with solid white flesh all the way through when it's young. Size and colour alone don't prove what it is. Slice every one from top to bottom: any colour inside (yellow, brown, purple), or the outline of a tiny mushroom, means put it down. That outline can be a young deadly Amanita. White flesh is not proof that it's safe, so get an expert to confirm it. They grow in meadows, lawns, and field edges from late summer into fall.`,
   },
   {
     name: "Oyster Mushroom",
@@ -78,7 +78,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/07.jpg",
     imageAlt: "Oyster mushrooms (Pleurotus ostreatus) growing in overlapping shelf clusters on dead wood",
     imageCaption: 'Oyster mushrooms on dead wood — Photo: Dominicus Johannes Bergsma / <a href="https://commons.wikimedia.org/wiki/File:Gewone_oesterzwam_(Pleurotus_ostreatus)_25-12-2020_(d.j.b.)_01.jpg" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 4.0)',
-    text: `These grow in overlapping shelf clusters on dead or dying hardwoods, especially beech, aspen, and oak. White to pale gray, with a short offset stem and gills that run down to the attachment point. They're one of the easiest mushrooms to identify in the wild and one of the most versatile in the kitchen. You can find them almost year-round in mild climates. The angel wing mushroom looks similar but grows on conifers and is thinner; stick to hardwoods and you're safe.`,
+    text: `These grow in overlapping shelf clusters on dead or dying hardwoods, especially beech, aspen, and oak. White to pale gray, with a short offset stem and gills that run down to the attachment point. They're popular in the kitchen, but several other pale, shelf-like mushrooms look similar. You can find them almost year-round in mild climates. Angel wings look similar, are usually thinner and mostly grow on conifers, and have been linked to deaths. The type of wood does not make a mushroom safe, so compare every feature and get an expert to check.`,
   },
   {
     name: "Morels",
@@ -86,7 +86,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/08.jpg",
     imageAlt: "A wild morel mushroom (Morchella esculenta) with its distinctive honeycomb cap on the forest floor",
     imageCaption: 'Wild morel in spring — Photo: U.S. Fish and Wildlife Service / <a href="https://commons.wikimedia.org/wiki/File:Wild_morel_sponge_mushroom_morchella_esculenta_vaporarius.jpg" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (Public domain)',
-    text: `The holy grail for a lot of foragers. Honeycomb-textured cap, hollow from top to bottom when you slice them lengthwise. That hollow interior is the critical ID check; false morels (Gyromitra species) have cottony or chambered insides. Morels fruit in spring, often near dead elms, tulip poplars, and in old orchards. They're also notorious for popping up in burn areas the year after a forest fire. Learn the false morels before you go morel hunting. This one matters.`,
+    text: `The holy grail for a lot of foragers. Pitted, ridged cap, and usually hollow when you slice them lengthwise. False morels (Gyromitra species) often have cottony or chambered insides, but some have hollow areas too, so the cut alone does not settle it. True morels can also make people ill, especially raw or undercooked. Morels fruit in spring, often near dead elms, tulip poplars, and in old orchards. They're also notorious for popping up in burn areas the year after a forest fire. Learn the false morels before you go morel hunting. This one matters.`,
   },
   {
     name: "Lion's Mane",
@@ -94,7 +94,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/09.jpg",
     imageAlt: "Wild Lion's Mane mushroom (Hericium erinaceus) with white cascading spines growing on a tree",
     imageCaption: 'Lion\'s Mane in the wild — Photo: Robert Volpe / <a href="https://commons.wikimedia.org/wiki/File:Hericium_erinaceus_wild.jpg" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY 4.0)',
-    text: `Look, this mushroom looks like a white waterfall of icicles hanging off a tree. There is nothing else in the forest that looks remotely like it. It grows on dead or dying hardwoods, especially beech and oak. It has a mild, sweet, lobster-like flavor and a meaty texture. It's also one of the mushrooms with the most research behind its potential cognitive benefits, but I'm a forager, not a doctor. I just know it tastes incredible sauteed in butter with garlic.`,
+    text: `Look, this mushroom looks like a white waterfall of icicles hanging off a tree. Its close relatives in the Hericium group look similar, so check the whole mushroom, not just the spines. It grows on dead or dying hardwoods, especially beech and oak. It has a mild, sweet, lobster-like flavor and a meaty texture. It's also one of the mushrooms with the most research behind its potential cognitive benefits, but I'm a forager, not a doctor. I just know it tastes incredible sauteed in butter with garlic.`,
   },
   {
     name: "Hen of the Woods (Maitake)",
@@ -110,7 +110,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/11.jpg",
     imageAlt: "Hedgehog mushroom (Hydnum repandum) showing its distinctive teeth-like spines underneath the cap",
     imageCaption: 'Hedgehog mushroom showing its teeth — Photo: Holger Krisp / <a href="https://commons.wikimedia.org/wiki/File:Semmel-Stoppelpilz_Semmelgelber_Stacheling_Hydnum_repandum.JPG" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)',
-    text: `Instead of gills or pores, the underside of the cap is covered in tiny teeth-like spines. That's the whole ID. Nothing dangerous has teeth like that. The cap is pale orange to cream-colored, and they grow on the ground in mixed forests. Mild, nutty flavor. These are maybe the single safest wild mushroom for a beginner to learn because the teeth feature is so distinctive and there are no dangerous look-alikes with that characteristic.`,
+    text: `Instead of gills or pores, the underside of the cap is covered in tiny teeth-like spines. That's a helpful feature, not the whole ID. The cap is pale orange to cream-colored, and they grow on the ground in mixed forests. Mild, nutty flavor. Other mushrooms have teeth too, and not all of them are good to eat, so check the cap, stem, flesh and habitat as well and have an expert confirm it.`,
   },
   {
     name: "Black Trumpet",
@@ -118,7 +118,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/12.jpg",
     imageAlt: "Dark funnel-shaped Black Trumpet mushrooms (Craterellus cornucopioides) growing in leaf litter",
     imageCaption: 'Black trumpets in leaf litter — Photo: Marko Vainu / <a href="https://commons.wikimedia.org/wiki/File:Craterellus_cornucopioides_Eestis.JPG" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)',
-    text: `Dark gray to black, funnel-shaped, thin-fleshed, and growing in clusters on the ground near oaks and beeches. They have no gills; the outer surface is smooth or slightly wrinkled. They're hard to spot because they blend in with leaf litter, but the smell gives them away: rich, fruity, almost smoky. There are no dangerous look-alikes. Dried black trumpets are incredible crumbled over pasta. The French call them "trumpets of death" because of the color, which is terrible marketing for an amazing mushroom.`,
+    text: `Dark gray to black, funnel-shaped, thin-fleshed, and growing in clusters on the ground near oaks and beeches. They have no gills; the outer surface is smooth or slightly wrinkled. They're hard to spot because they blend in with leaf litter, but the smell gives them away: rich, fruity, almost smoky. Other dark, cup-shaped or funnel-shaped fungi can be mistaken for them, so confirm the identification before you cook any. Dried black trumpets are incredible crumbled over pasta. The French call them "trumpets of death" because of the color, which is terrible marketing for an amazing mushroom.`,
   },
 ];
 
@@ -295,13 +295,13 @@ export default function BeginnersGuidePage() {
         {/* 10 Species */}
         <section className="mt-8">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            10 Species a Beginner Can Actually Learn
+            10 Species to Start Learning About
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            These are species with strong identification features, less
-            dangerous look-alikes to worry about, and (this is important) they
-            actually taste good. There&apos;s no point learning a mushroom
-            that&apos;s safe but mediocre.
+            Use these notes as a place to start learning, not as a test for what to
+            eat. Every one of them can be confused with something else. No photo,
+            app or single feature can prove a mushroom is safe, so have each find
+            checked in person by a local expert.
           </p>
 
           <div className="mt-6 space-y-8">
@@ -450,8 +450,7 @@ export default function BeginnersGuidePage() {
                   Cook everything.
                 </strong>{" "}
                 Even confirmed edible species can cause gastrointestinal
-                reactions when eaten raw. Some, like morels, are mildly toxic
-                until cooked. Just cook them. It&apos;s not a salad.
+                reactions when eaten raw. Some, like morels, can make you seriously ill raw or undercooked. But cooking does not make a poisonous mushroom safe. It&apos;s not a salad.
               </li>
               <li>
                 <strong className="text-foreground">
@@ -514,7 +513,8 @@ export default function BeginnersGuidePage() {
             >
               Orangutany
             </a>{" "}
-            can help you identify mushrooms from a photo.
+            can suggest possible matches from a photo. It can&apos;t tell you whether
+            a mushroom is safe to eat.
           </p>
         </section>
 
@@ -523,9 +523,9 @@ export default function BeginnersGuidePage() {
           <p className="text-xs text-muted-foreground leading-relaxed">
             Related searches: mushroom foraging for beginners, how to start
             mushroom hunting, best mushrooms for beginners, mushroom foraging
-            tips, what mushrooms can I eat in the wild, mushroom hunting gear,
+            tips, mushroom hunting gear,
             easiest wild mushrooms to identify, is mushroom foraging legal,
-            beginner mushroom foraging guide, safest wild mushrooms to eat,
+            beginner mushroom foraging guide,
             how to forage mushrooms safely.
           </p>
         </footer>

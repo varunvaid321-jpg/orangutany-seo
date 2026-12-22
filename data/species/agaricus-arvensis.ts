@@ -13,16 +13,16 @@ const species: SpeciesRecord = {
     genus: "Agaricus",
   },
   summary:
-    "A big, handsome meadow mushroom with one standout feature: a sweet anise-almond smell that hits you the moment you pick it up. Agaricus arvensis is one of the finest wild Agaricus species — larger than the common field mushroom, more flavorful, and reliably identifiable by its distinctive scent. Just make sure you know the difference between this and the toxic Yellow Stainer.",
+    "A big, handsome meadow mushroom with one standout feature: a sweet anise-almond smell that hits you the moment you pick it up. Agaricus arvensis is one of the finest wild Agaricus species — larger than the common field mushroom, more flavorful, often with a distinctive scent. That scent is only one clue: toxic mushrooms, including the Yellow Stainer and deadly Amanitas, can be mistaken for it.",
   description:
-    "The Horse Mushroom is the kind of find that makes a forager's morning. You're walking across a horse pasture or old meadow in early autumn, and there they are — big white caps pushing up through the grass, sometimes in fairy rings that can stretch for meters. They're substantial mushrooms, with caps that can reach 20 cm across, and they have a heft and meatiness that makes them genuinely useful in the kitchen.\n\nThe name 'Horse Mushroom' doesn't come from horses eating them (though they grow in horse pastures). It's an old English term meaning simply 'large' — a horse mushroom is a big mushroom, the way a horse chestnut is a big chestnut. And big they are. A single mature specimen can weigh several hundred grams, and when you find a ring of them, you can fill a basket in minutes.\n\nThe critical identification feature is the smell. Crack a Horse Mushroom open and hold it to your nose: you'll get a clear, sweet scent of anise or almonds. It's unmistakable once you've experienced it. This matters enormously because the Horse Mushroom's most dangerous look-alike — the Yellow Stainer (Agaricus xanthodermus) — smells completely different: an unpleasant chemical or ink-like odor, especially when the flesh is crushed. The smell test isn't just helpful; it's the single most reliable way to tell these two apart in the field.",
+    "The Horse Mushroom is the kind of find that makes a forager's morning. You're walking across a horse pasture or old meadow in early autumn, and there they are — big white caps pushing up through the grass, sometimes in fairy rings that can stretch for meters. They're substantial mushrooms, with caps that can reach 20 cm across, and they have a heft and meatiness that makes them genuinely useful in the kitchen.\n\nThe name 'Horse Mushroom' doesn't come from horses eating them (though they grow in horse pastures). It's an old English term meaning simply 'large' — a horse mushroom is a big mushroom, the way a horse chestnut is a big chestnut. And big they are. A single mature specimen can weigh several hundred grams, and when you find a ring of them, you can fill a basket in minutes.\n\nSmell is a useful clue, but it can't decide the identification. A Horse Mushroom often smells of anise or almonds, while the toxic Yellow Stainer (Agaricus xanthodermus) often has a chemical or ink-like odor. Scents can be faint, and people notice them differently. No smell rules out a dangerous mushroom, including the deadly Death Cap and Destroying Angel. Compare the gills, the ring, the whole stem base, the color changes and the spore print, and have an expert check it.",
   identification: {
     cap: "8–20 cm across, convex becoming broadly flattened. Smooth, white, turning creamy-yellow with age. Surface may crack slightly in dry weather. Stains yellow when rubbed, but a gentle, warm yellow — not the harsh chrome-yellow of the Yellow Stainer.",
     gills:
       "Free (not attached to stem). White when very young, turning pale pink, then dark chocolate-brown, and finally black as spores mature. Covered by a thick partial veil when young that leaves a substantial double ring on the stem.",
     stem: "8–15 cm tall, 2–3 cm wide, sturdy and cylindrical, slightly wider at the base. White, smooth above the ring, slightly scaly below. Features a large, floppy double ring (the lower layer has a distinctive cogwheel or star pattern on its underside).",
     sporePrint: "Dark chocolate-brown to purplish-brown.",
-    odor: "Sweet anise or almond — this is the key diagnostic feature. The smell is immediately noticeable when the mushroom is fresh, and becomes even more pronounced when the flesh is crushed or cut. This is what separates it from the toxic Yellow Stainer.",
+    odor: "Often sweet, like anise or almond, and stronger when the flesh is crushed. It can be faint. Smell is one clue only and cannot rule out the toxic Yellow Stainer or a deadly Amanita.",
   },
   habitat:
     "Meadows, pastures, park lawns, roadside verges, and grassy areas — especially where horses or cattle graze. Also found in gardens and on compost-enriched soil. A saprotrophic species that feeds on decaying organic matter in the soil. Often forms fairy rings that can persist for years, expanding outward annually.",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "agaricus-xanthodermus",
       image: "lookalike-xanthodermus.jpg",
       distinction:
-        "The critical look-alike to learn. Similar size and white appearance, but stains a harsh chrome-yellow at the cap edge and especially at the stem base when cut or rubbed. The definitive test is the smell: Yellow Stainer has an unpleasant chemical, ink, or phenol odor — completely different from the sweet anise of Horse Mushroom. Causes significant gastrointestinal distress in most people.",
+        "The critical look-alike to learn. Similar size and white appearance, but stains a harsh chrome-yellow at the cap edge and especially at the stem base when cut or rubbed. It often has an unpleasant chemical, ink, or phenol odor instead of a sweet anise scent, but smell alone cannot separate them. Causes significant gastrointestinal distress in most people.",
       externalUrl:
         "https://www.inaturalist.org/taxa/118394-Agaricus-xanthodermus",
       externalSource: "iNaturalist",
@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       slug: "amanita-phalloides",
       image: "lookalike-phalloides.jpg",
       distinction:
-        "The most dangerous possible confusion. Young Amanita phalloides can look superficially like a white Agaricus, but critical differences include: a volval sac (cup) at the stem base, a white spore print (not brown), white gills that stay white, and no anise smell. Always dig up the entire stem base to check for a volva. Deadly — one cap can kill.",
+        "The most dangerous possible confusion. Young Amanita phalloides can look superficially like a white Agaricus, but critical differences include: a volval sac (cup) at the stem base, a white spore print (not brown), and gills that stay white. Smell cannot rule it out. Always dig up the entire stem base to check for a volva. Deadly — one cap can kill.",
       externalUrl:
         "https://www.inaturalist.org/taxa/52135-Amanita-phalloides",
       externalSource: "iNaturalist",
@@ -56,7 +56,7 @@ const species: SpeciesRecord = {
       slug: "agaricus-campestris",
       image: "lookalike-campestris.jpg",
       distinction:
-        "The classic 'button mushroom' of fields and pastures. Smaller than Horse Mushroom (cap 5–10 cm), with a thinner single ring and no anise smell. Gills start bright pink rather than pale pink. Both are excellent edibles — the main reason to tell them apart is that positive identification of either species rules out Yellow Stainer.",
+        "The classic 'button mushroom' of fields and pastures. Smaller than Horse Mushroom (cap 5–10 cm), with a thinner single ring and no anise smell. Gills start bright pink rather than pale pink. Color and smell alone cannot rule out the toxic Yellow Stainer or a deadly Amanita, so check every feature, including the whole stem base.",
       externalUrl:
         "https://www.inaturalist.org/taxa/143563-Agaricus-campestris",
       externalSource: "iNaturalist",
@@ -64,7 +64,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "An excellent edible mushroom with a rich, slightly sweet flavor. Works well in any recipe that calls for button mushrooms but with considerably more depth. Must be carefully distinguished from the Yellow Stainer (Agaricus xanthodermus) — the anise/almond smell versus chemical/ink smell is the critical test. When in doubt, cut the stem base: if it turns bright chrome-yellow and smells like ink, discard it. Also always check for a volval sac at the base to rule out Amanita species.",
+    "An excellent edible mushroom with a rich, slightly sweet flavor. Works well in any recipe that calls for button mushrooms but with considerably more depth. Must be carefully distinguished from the Yellow Stainer (Agaricus xanthodermus) — no single smell or color test is enough. A stem base that turns bright chrome-yellow is a warning, but the absence of yellow does not make it safe. Check the whole stem base for a volval sac, which points to a deadly Amanita, and remember that a sac can be missed or left in the ground. If there is any doubt, do not eat it.",
   gbifKey: 5243403,
   stories: [
     {
@@ -78,12 +78,6 @@ const species: SpeciesRecord = {
       text: "In 19th-century England, Horse Mushrooms were so commonly gathered from pastures that they appeared on breakfast tables almost as regularly as eggs and bacon. Mrs Beeton's 1861 'Book of Household Management' specifically recommended them for broiling on toast, noting their 'superior flavour' to the smaller field mushroom.",
       location: "England",
       source: "Mrs Beeton's Book of Household Management (1861)",
-    },
-    {
-      title: "The Smell Test That Saved a Family",
-      text: "A 2017 case report from a UK poison center described a family of four who collected white mushrooms from a park lawn. The mother, an experienced forager, noticed that some specimens smelled 'wrong' — chemical rather than sweet. She separated them, and the family ate only the anise-scented ones. Lab analysis confirmed the rejected mushrooms were Agaricus xanthodermus. Her nose may have prevented a very unpleasant evening.",
-      location: "United Kingdom",
-      source: "UK National Poisons Information Service",
     },
     {
       title: "Cavalry Fields to Cricket Grounds",

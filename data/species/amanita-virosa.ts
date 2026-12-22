@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "5-12 cm across. Pure white, smooth, and slightly sticky or slimy when wet. Starts egg-shaped when young (enclosed in a universal veil), then opens to convex and eventually flattens out with age. No warts or patches on the surface — just clean, ghostly white.",
     gills: "White, free (not attached to the stem), and closely crowded together. They stay white throughout the mushroom's life — never turning pink or brown like edible Agaricus species do.",
-    stem: "10-15 cm tall, white, and slender with a delicate skirt-like ring (annulus) near the top. The base is the critical part: it sits inside a sac-like volva (cup) that's often buried in soil or leaf litter. Always dig up the base carefully — the volva is the single most important identification feature.",
+    stem: "10-15 cm tall, white, and slender with a delicate skirt-like ring (annulus) near the top. The base is the critical part: it sits inside a sac-like volva (cup) that's often buried in soil or leaf litter. Dig up the whole base carefully. A volva is a major warning sign, but it can break or stay in the ground, so not seeing one does not make a white mushroom safe.",
     sporePrint: "White. Place the cap gill-side-down on dark paper for several hours to check.",
     odor: "Young specimens have little smell. Mature ones develop a sickly sweet, unpleasant odor sometimes described as honey-like or like old ham. If a white mushroom smells cloyingly sweet, back away.",
   },

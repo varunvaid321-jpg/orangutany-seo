@@ -32,7 +32,7 @@ const jsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2026-03-09",
-  dateModified: "2026-03-09",
+  dateModified: "2026-12-22",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id":
@@ -107,7 +107,7 @@ export default function PostFireMorelHuntingPage() {
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            A morel (Morchella) displaying the characteristic honeycomb texture that distinguishes true morels from lookalikes — Photo: Olga Aleksandra / Wikimedia Commons (CC BY 4.0)
+            A morel (Morchella) showing a pitted, ridged cap. This is one feature to compare, not proof of a species or that a mushroom is safe to eat — Photo: Olga Aleksandra / Wikimedia Commons (CC BY 4.0)
           </figcaption>
         </figure>
 
@@ -336,29 +336,68 @@ export default function PostFireMorelHuntingPage() {
               Lakes region, the Northeast, and parts of the Pacific Northwest.
             </p>
             <p>
-              Distinguishing true morels from false morels is straightforward
-              once you know what to look for:
+              These are typical features to compare. Both groups vary, and no single feature proves which species you have or that it is safe to eat:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                <strong>True morels</strong> have a honeycomb-patterned cap
-                with defined pits and ridges. The cap is attached to the stem
-                at the base. When sliced vertically, the interior is completely
-                hollow from top to bottom.
+                <strong>True morels (Morchella)</strong> usually have a cap
+                with pits and ridges. In many species the lower edge of the cap
+                joins the stem, but in half-free morels part of the cap hangs
+                free. Cut lengthwise, the inside is typically one hollow space.
               </li>
               <li>
-                <strong>False morels (Gyromitra)</strong> have a wrinkled,
-                brain-like, irregularly lobed cap. The cap may hang freely from
-                the stem or be attached at multiple points. When sliced, the
-                interior is chambered or cottony, not cleanly hollow.
+                <strong>False morels (Gyromitra)</strong> usually have a
+                wrinkled or lobed cap rather than regular pits. The inside is
+                often chambered or cottony, but some have large hollow areas.
               </li>
             </ul>
             <p>
-              The &ldquo;hollow test&rdquo; &mdash; slicing the mushroom in
-              half lengthwise to confirm a single, continuous hollow cavity
-              &mdash; is the simplest and most reliable way to confirm you have
-              a true morel. Make it a habit with every morel you pick,
-              especially in areas where Gyromitra species are known to occur.
+              Cutting a mushroom lengthwise lets you compare the inside, but a
+              hollow stem does not confirm a true morel. Have every find checked
+              in person by a local expert, and do not eat it if there is any
+              doubt. Our{" "}
+              <Link
+                href="/articles/morel-vs-false-morel"
+                className="text-primary underline hover:text-primary/80 transition"
+              >
+                morel vs false morel comparison
+              </Link>{" "}
+              goes through the features together.
+            </p>
+            <p>
+              <strong>True morels can make people ill too.</strong> A 2023
+              outbreak in Montana linked to morels served at a restaurant made
+              51 people ill, and two of them died. Raw morels were more strongly
+              linked to illness than cooked ones. The{" "}
+              <a
+                href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary underline hover:text-primary/80 transition"
+              >
+                CDC report
+              </a>{" "}
+              advises cooking morels thoroughly, which is likely to reduce the
+              toxins. Cooking does not make a false morel or any other poisonous
+              mushroom safe.
+            </p>
+            <p>
+              <strong>
+                If someone may have eaten a poisonous mushroom, call your local
+                poison centre right away.
+              </strong>{" "}
+              Do not wait for symptoms, which can take many hours to start. In
+              the US, call{" "}
+              <a
+                href="https://www.poison.org/articles/wild-mushroom-warning"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary underline hover:text-primary/80 transition"
+              >
+                Poison Control
+              </a>{" "}
+              at 1-800-222-1222. If the person collapses, has a seizure or has
+              trouble breathing, call emergency services.
             </p>
           </div>
         </section>
@@ -371,7 +410,7 @@ export default function PostFireMorelHuntingPage() {
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Gyromitra esculenta, the toxic false morel, with its irregular brain-like cap — unlike the clean honeycomb pattern of true morels — Photo: Kruczy89 / Wikimedia Commons (CC0)
+            Gyromitra esculenta, the toxic false morel, with a wrinkled, lobed cap. Shapes vary, so cap texture alone cannot rule out a toxic species — Photo: Kruczy89 / Wikimedia Commons (CC0)
           </figcaption>
         </figure>
 
@@ -390,40 +429,41 @@ export default function PostFireMorelHuntingPage() {
               thousands of dollars in income over a few weeks.
             </p>
             <p>
-              In the United States, mushroom harvesting on National Forest land
-              requires a permit from the U.S. Forest Service. There are two
-              types:
+              Rules depend on who manages the land, what you plan to do with the
+              mushrooms, and the year. There is no single rule that covers every
+              burn area:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                <strong>Personal use permits</strong> are typically free or
-                cost a nominal fee ($5&ndash;$20) and allow harvesting of
-                limited quantities (usually 1&ndash;5 gallons per day) for
-                personal consumption.
+                <strong>US National Forests.</strong> Each forest sets its own
+                rules on permits, quantities and closed areas. Personal use and
+                picking to sell are often treated differently. Ask the local
+                Ranger District before you go.
               </li>
               <li>
-                <strong>Commercial harvest permits</strong> are required for
-                anyone selling their harvest. Costs vary by National Forest and
-                year, typically ranging from $50 to $200 for a season permit.
-                Some forests also set daily or seasonal harvest limits.
+                <strong>British Columbia.</strong> Rules differ between Crown
+                land, parks, First Nations land and private land. Check with the
+                land manager before picking.{" "}
+                <a
+                  href="https://bcparks.ca/plan-your-trip/visit-responsibly/responsible-recreation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary underline hover:text-primary/80 transition"
+                >
+                  BC Parks
+                </a>{" "}
+                asks visitors not to remove mushrooms.
+              </li>
+              <li>
+                <strong>Other parks and private land.</strong> Many parks do not
+                allow picking. On private land, get the owner&apos;s permission
+                first.
               </li>
             </ul>
             <p>
-              Individual National Forests have discretion over permit
-              requirements and may impose area closures in active burn zones
-              due to safety concerns (falling trees, unstable terrain). Check
-              with the local Ranger District before heading out.
-            </p>
-            <p>
-              In British Columbia, commercial mushroom harvesting on Crown land
-              requires a permit from the BC Ministry of Forests. BC&apos;s
-              system is more formalized than the US, with designated harvesting
-              areas and permit quotas.
-            </p>
-            <p>
-              Harvesting on private land always requires landowner permission.
-              Harvesting in National Parks is generally prohibited in both the
-              US and Canada.
+              Burned areas may also be closed for safety because of falling trees
+              or unstable ground. Check for current closures, even where picking
+              is normally allowed.
             </p>
           </div>
         </section>
