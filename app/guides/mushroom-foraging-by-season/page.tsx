@@ -51,6 +51,12 @@ const jsonLd = {
   },
 };
 
+/** "CC BY-SA 4.0" becomes the address of that licence. Anything else gets no link. */
+const licenseLink = (license: string) => {
+  const m = /^CC (BY|BY-SA) (\d\.\d)$/.exec(license);
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : undefined;
+};
+
 const sp = (slug: string) => `/mushrooms/${slug}`;
 
 // Shortest run of months holding at least two thirds of research-grade iNaturalist sightings up to Dec 21 2026.
@@ -58,7 +64,7 @@ const sp = (slug: string) => `/mushrooms/${slug}`;
 // A * counts several kinds together; the link opens our page on one kind. "|" starts a new line in a cell.
 const seasons: [string, string, string, string][] = [
   ["Morels*", "morchella-esculenta", "Apr–May", "Apr–May"],
-  ["Lobster mushroom", "hypomyces-lactifluorum", "Jul–Sep", "None"],
+  ["Lobster mushroom", "hypomyces-lactifluorum", "Jul–Sep", "No records in this count"],
   ["Chanterelles*", "cantharellus-cibarius", "Jul–Oct", "Jul–Sep"],
   ["Chicken of the woods*", "laetiporus-sulphureus", "Aug–Oct", "May–Sep"],
   ["Porcini", "boletus-edulis", "Aug–Nov", "Aug–Oct"],
@@ -70,13 +76,13 @@ const seasons: [string, string, string, string][] = [
 ];
 const dangers: [string, string, string, string][] = [
   ["False morels*", "gyromitra-esculenta", "Apr–May", "Apr–May"],
-  ["Destroying angels*", "amanita-virosa", "East: Jul–Sep|West: Feb–Apr", "Aug–Sep"],
+  ["Destroying angels*", "amanita-virosa", "Eastern kind: Jul–Sep|Western kind: Feb–Apr", "Aug–Sep"],
   ["Death cap", "amanita-phalloides", "Nov–Jan", "Aug–Oct"],
-  ["Jack-o'-lanterns*", "omphalotus-olearius", "East: Aug–Oct", "Oct–Nov"],
+  ["Jack-o'-lanterns*", "omphalotus-olearius", "Eastern kind: Aug–Oct", "Oct–Nov"],
   ["Funeral bell", "galerina-marginata", "Oct–Jan", "Oct–Dec"],
 ];
 
-type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string };
+type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string; /** Show the whole photo, not a crop. */ whole?: boolean };
 type Month = { name: string; photo?: Photo; text: React.ReactNode[] };
 const L = ({ to, children }: { to: string; children: React.ReactNode }) => (
   <Link href={sp(to)} className="text-primary underline hover:text-primary/80">
@@ -90,16 +96,16 @@ const parts: { title: string; months: Month[] }[] = [
     months: [
       {
         name: "March",
-        photo: { img: "/guides/mushroom-foraging-by-season/02.jpg", alt: "Scarlet elf cups on mossy sticks", caption: "Scarlet elf cups on mossy sticks.", by: "Ryane Snow", file: "Sarcoscypha_coccinea_74716.jpg", license: "CC BY-SA 3.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/02.jpg", alt: "Scarlet elf cups on mossy sticks", caption: "Scarlet elf cups on mossy sticks in California.", by: "Ryane Snow", file: "Sarcoscypha_coccinea_74716.jpg", license: "CC BY-SA 3.0" },
         text: [
           <>Woods are still quiet. In Europe, bright red scarlet elf cups are at their best from February to April. They grow on damp, mossy sticks.</>,
         ],
       },
       {
         name: "April",
-        photo: { img: "/guides/mushroom-foraging-by-season/03.jpg", alt: "Morel mushrooms coming up through the ground in spring", caption: "Morels in spring.", by: "A much better place", file: "Spring_morel_mushrooms.jpg", license: "CC BY-SA 3.0" },
+        photo: { img: "/images/species/morchella-esculenta/02-cluster.jpg", alt: "One tan morel with a honeycomb cap growing among leaves", caption: "A common morel in the Netherlands in April.", by: "Michel Langeveld", file: "Morchella_esculenta_8.jpg", license: "CC BY 4.0", whole: true },
         text: [
-          <><L to="morchella-esculenta">Morels</L> start. Warm southern areas come first and cooler northern areas follow. Some kinds of morel grow in large numbers the spring after a forest fire.</>,
+          <><L to="morchella-esculenta">Morels</L>: sightings rise fast. Warm southern areas come first and cooler northern areas follow. Some kinds of morel grow in large numbers the spring after a forest fire.</>,
           <><strong>Watch out:</strong> poisonous <L to="gyromitra-esculenta">false morels</L> are seen most in the same two months. Cutting one open does not prove it is safe. Only an expert who has the mushroom in hand can name it. Even true morels, raw or cooked, have <a href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">made people sick</a>.</>,
           <>In Europe, <L to="calocybe-gambosa">St. George&rsquo;s mushroom</L> appears in grassland in April and May. The poisonous <L to="inocybe-erubescens">deadly fibrecap</L> can grow nearby and look similar.</>,
         ],
@@ -122,7 +128,7 @@ const parts: { title: string; months: Month[] }[] = [
         photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles on the forest floor.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
         text: [
           <>Some early <L to="cantharellus-cibarius">chanterelles</L> are seen, about 1 in 12 of the year&rsquo;s sightings in North America and 1 in 11 in Europe. Most come later. They grow near living trees.</>,
-          <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings rise in July in eastern North America, where the usual kind is <em>Omphalotus illudens</em>. Our page is about the European kind, <em>Omphalotus olearius</em>.</>,
+          <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings of the eastern North American kind, <em>Omphalotus illudens</em>, rise in July. Our page is about the European kind, <em>Omphalotus olearius</em>.</>,
         ],
       },
       {
@@ -131,14 +137,14 @@ const parts: { title: string; months: Month[] }[] = [
         text: [
           <>Chanterelle sightings are high from July to October in North America and from July to September in Europe. <L to="craterellus-cornucopioides">Black trumpets</L> begin too, but their dark color hides them in old leaves.</>,
           <>In North America, <L to="hypomyces-lactifluorum">lobster mushrooms</L> run from July to September. They are really one fungus growing over another mushroom.</>,
-          <><strong>Watch out:</strong> white <L to="amanita-virosa">destroying angels</L> are deadly. In eastern North America they are seen most from July to September. On the west coast another kind is seen most from February to April. These are <em>Amanita bisporigera</em> in the east and <em>Amanita ocreata</em> in the west. Our page is about the European kind, <em>Amanita virosa</em>. All are deadly.</>,
+          <><strong>Watch out:</strong> white <L to="amanita-virosa">destroying angels</L> are deadly. The eastern North American kind, <em>Amanita bisporigera</em>, is recorded most from July to September. The western kind, <em>Amanita ocreata</em>, is recorded most from February to April. Our page is about the European kind, <em>Amanita virosa</em>. All are deadly.</>,
         ],
       },
       {
         name: "August",
         photo: { img: "/guides/mushroom-foraging-by-season/07.jpg", alt: "Giant puffball in a green meadow", caption: "A giant puffball in a meadow.", by: "Holger Krisp", file: "Riesenbovist_Calvatia_gigantea.JPG", license: "CC BY 3.0" },
         text: [
-          <><L to="boletus-edulis">Porcini</L> season starts. <L to="calvatia-gigantea">Giant puffballs</L> show up in European fields, and in North America mostly from September.</>,
+          <><L to="boletus-edulis">Porcini</L> sightings rise. <L to="calvatia-gigantea">Giant puffballs</L> show up in European fields, and in North America mostly from September.</>,
           <><strong>Watch out:</strong> a young <L to="amanita-phalloides">death cap</L> or destroying angel can look like a small puffball. Cutting it open does not prove it is safe: the outline of a young deadly mushroom can be faint, and poisonous earthballs can be pale inside when young.</>,
         ],
       },
@@ -160,7 +166,7 @@ const parts: { title: string; months: Month[] }[] = [
         photo: { img: "/guides/mushroom-foraging-by-season/09.jpg", alt: "Fly agaric with a red cap and white spots", caption: "Fly agaric, a poisonous mushroom seen most in fall.", by: "Bernard Spragg", file: "Amanita_muscaria_fly_agaric.jpg", license: "Public domain" },
         text: [
           <>More than half of all hen of the woods sightings are in October. <L to="armillaria-mellea">Honey mushrooms</L> grow in clumps on trees and stumps, and <L to="coprinus-comatus">shaggy manes</L> come up in grass and beside paths.</>,
-          <><strong>Watch out:</strong> the deadly <L to="galerina-marginata">funeral bell</L> starts now. It is small and brown, and it grows on wood, just like some mushrooms people pick.</>,
+          <><strong>Watch out:</strong> the deadly <L to="galerina-marginata">funeral bell</L> is recorded most often from October, but it has been found in every month. It is small and brown, and it grows on wood, just like some mushrooms people pick.</>,
         ],
       },
       {
@@ -234,12 +240,12 @@ export default function MushroomForagingBySeasonPage() {
             that other people had confirmed, up to December 21, 2026. Each range is the
             shortest run of months with two of every three sightings. It is not the first
             or last date. More people looking also means more sightings, so it does not
-            show how many mushrooms grow. A star (*) means several kinds counted together.
+            show how many mushrooms grow. A star (*) means several kinds counted together. We give a range only where there are 100 or more sightings.
             See{" "}
             <a href="/guides/mushroom-foraging-by-season/sightings.json" className="text-primary underline">
               every count by month
             </a>
-            .
+            , with a link to the exact search behind each one.
           </p>
 
           {parts.map((part) => (
@@ -257,7 +263,7 @@ export default function MushroomForagingBySeasonPage() {
                       <img
                         src={m.photo.img}
                         alt={m.photo.alt}
-                        className="aspect-[4/3] w-full rounded-xl object-cover"
+                        className={m.photo.whole ? "mx-auto max-h-[420px] w-auto max-w-full rounded-xl" : "aspect-[4/3] w-full rounded-xl object-cover"}
                         loading="lazy"
                       />
                       <figcaption className="mt-2 text-center text-xs text-muted-foreground">
@@ -265,7 +271,15 @@ export default function MushroomForagingBySeasonPage() {
                         <a href={`https://commons.wikimedia.org/wiki/File:${m.photo.file}`} target="_blank" rel="noopener noreferrer" className="text-primary underline">
                           Wikimedia Commons
                         </a>{" "}
-                        ({m.photo.license})
+                        (
+                        {licenseLink(m.photo.license) ? (
+                          <a href={licenseLink(m.photo.license)} target="_blank" rel="noopener noreferrer" className="text-primary underline">
+                            {m.photo.license}
+                          </a>
+                        ) : (
+                          m.photo.license
+                        )}
+                        ){m.photo.whole ? "" : ", cropped to fit"}
                       </figcaption>
                     </figure>
                   )}
@@ -326,8 +340,8 @@ function SeasonTable({ caption, head, rows }: { caption: string; head: string; r
                   {name}
                 </Link>
               </td>
-              <td className="whitespace-nowrap p-2 text-foreground/80 sm:p-3">{na.split("|").map((x) => <span key={x} className="block">{x}</span>)}</td>
-              <td className="whitespace-nowrap p-2 text-foreground/80 sm:p-3">{eu}</td>
+              <td className="p-2 text-foreground/80 sm:p-3">{na.split("|").map((x) => <span key={x} className="block">{x.split(/(?<=:) /).map((y) => <span key={y} className="mr-1 inline-block whitespace-nowrap">{y}</span>)}</span>)}</td>
+              <td className={`${eu.length > 12 ? "" : "whitespace-nowrap "}p-2 text-foreground/80 sm:p-3`}>{eu}</td>
             </tr>
           ))}
         </tbody>

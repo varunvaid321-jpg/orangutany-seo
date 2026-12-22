@@ -1,6 +1,7 @@
 {
  "source": "iNaturalist, research-grade observations",
  "observedUntil": "2026-12-21",
+ "rangeNeeds": "100 or more sightings",
  "counted": "2026-12-22",
  "places": {
   "North America": 97394,
@@ -13,6 +14,7 @@
    "rank": "genus",
    "taxonId": 56830,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=56830&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 19892,
    "twoThirds": "Apr–May",
    "months": [
@@ -36,6 +38,7 @@
    "rank": "genus",
    "taxonId": 56830,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=56830&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 5664,
    "twoThirds": "Apr–May",
    "months": [
@@ -59,6 +62,7 @@
    "rank": "species",
    "taxonId": 48215,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48215&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 18881,
    "twoThirds": "Jul–Sep",
    "months": [
@@ -82,6 +86,7 @@
    "rank": "species",
    "taxonId": 48215,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48215&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 0,
    "twoThirds": null,
    "months": [
@@ -105,6 +110,7 @@
    "rank": "genus",
    "taxonId": 47348,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=47348&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 27175,
    "twoThirds": "Jul–Oct",
    "months": [
@@ -128,6 +134,7 @@
    "rank": "genus",
    "taxonId": 47348,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=47348&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 13308,
    "twoThirds": "Jul–Sep",
    "months": [
@@ -151,6 +158,7 @@
    "rank": "genus",
    "taxonId": 48431,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48431&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 67212,
    "twoThirds": "Aug–Oct",
    "months": [
@@ -174,6 +182,7 @@
    "rank": "genus",
    "taxonId": 48431,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48431&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 35125,
    "twoThirds": "May–Sep",
    "months": [
@@ -197,6 +206,7 @@
    "rank": "species",
    "taxonId": 48701,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48701&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 8455,
    "twoThirds": "Aug–Nov",
    "months": [
@@ -220,6 +230,7 @@
    "rank": "species",
    "taxonId": 48701,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48701&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 20768,
    "twoThirds": "Aug–Oct",
    "months": [
@@ -243,6 +254,7 @@
    "rank": "species",
    "taxonId": 57692,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=57692&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 10794,
    "twoThirds": "Sep–Oct",
    "months": [
@@ -266,6 +278,7 @@
    "rank": "species",
    "taxonId": 57692,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=57692&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 3543,
    "twoThirds": "Aug–Oct",
    "months": [
@@ -289,6 +302,7 @@
    "rank": "species",
    "taxonId": 53714,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=53714&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 13663,
    "twoThirds": "Sep–Oct",
    "months": [
@@ -312,6 +326,7 @@
    "rank": "species",
    "taxonId": 53714,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=53714&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 1442,
    "twoThirds": "Sep–Oct",
    "months": [
@@ -335,6 +350,7 @@
    "rank": "genus",
    "taxonId": 55930,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=55930&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 14867,
    "twoThirds": "Sep–Dec",
    "months": [
@@ -358,6 +374,7 @@
    "rank": "genus",
    "taxonId": 55930,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=55930&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 9395,
    "twoThirds": "Oct–Nov",
    "months": [
@@ -381,6 +398,7 @@
    "rank": "species",
    "taxonId": 48494,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48494&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 11261,
    "twoThirds": "Oct–Jan",
    "months": [
@@ -404,6 +422,7 @@
    "rank": "species",
    "taxonId": 48494,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=48494&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 7911,
    "twoThirds": "Oct–Dec",
    "months": [
@@ -427,6 +446,7 @@
    "rank": "genus",
    "taxonId": 67595,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=67595&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 7464,
    "twoThirds": "Oct–Jan",
    "months": [
@@ -450,6 +470,7 @@
    "rank": "genus",
    "taxonId": 67595,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=67595&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 17669,
    "twoThirds": "Nov–Jan",
    "months": [
@@ -473,6 +494,7 @@
    "rank": "genus",
    "taxonId": 85118,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=85118&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 3184,
    "twoThirds": "Apr–May",
    "months": [
@@ -496,6 +518,7 @@
    "rank": "genus",
    "taxonId": 85118,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=85118&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 3079,
    "twoThirds": "Apr–May",
    "months": [
@@ -519,6 +542,7 @@
    "rank": "species",
    "taxonId": 85120,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=85120&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 3001,
    "twoThirds": "Apr–May",
    "months": [
@@ -542,6 +566,7 @@
    "rank": "species",
    "taxonId": 85120,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=85120&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 3064,
    "twoThirds": "Apr–May",
    "months": [
@@ -565,6 +590,7 @@
    "rank": "species",
    "taxonId": 58685,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=58685&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 12,
    "twoThirds": null,
    "months": [
@@ -588,6 +614,7 @@
    "rank": "species",
    "taxonId": 58685,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=58685&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 908,
    "twoThirds": "Aug–Sep",
    "months": [
@@ -611,6 +638,7 @@
    "rank": "species",
    "taxonId": 125390,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=125390&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 2992,
    "twoThirds": "Jul–Sep",
    "months": [
@@ -634,6 +662,7 @@
    "rank": "species",
    "taxonId": 125390,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=125390&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 0,
    "twoThirds": null,
    "months": [
@@ -657,6 +686,7 @@
    "rank": "species",
    "taxonId": 67356,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=67356&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 1523,
    "twoThirds": "Feb–Apr",
    "months": [
@@ -680,6 +710,7 @@
    "rank": "species",
    "taxonId": 67356,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=67356&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 0,
    "twoThirds": null,
    "months": [
@@ -703,6 +734,7 @@
    "rank": "species",
    "taxonId": 52135,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=52135&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 6529,
    "twoThirds": "Nov–Jan",
    "months": [
@@ -726,6 +758,7 @@
    "rank": "species",
    "taxonId": 52135,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=52135&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 6888,
    "twoThirds": "Aug–Oct",
    "months": [
@@ -749,6 +782,7 @@
    "rank": "species",
    "taxonId": 154735,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=154735&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 8956,
    "twoThirds": "Oct–Jan",
    "months": [
@@ -772,6 +806,7 @@
    "rank": "species",
    "taxonId": 154735,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=154735&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 1669,
    "twoThirds": "Oct–Dec",
    "months": [
@@ -795,6 +830,7 @@
    "rank": "species",
    "taxonId": 126831,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=126831&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 19926,
    "twoThirds": "Aug–Oct",
    "months": [
@@ -818,6 +854,7 @@
    "rank": "species",
    "taxonId": 126831,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=126831&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 72,
    "twoThirds": null,
    "months": [
@@ -841,6 +878,7 @@
    "rank": "species",
    "taxonId": 64021,
    "place": "North America",
+   "search": "https://www.inaturalist.org/observations?taxon_id=64021&place_id=97394&quality_grade=research&d2=2026-12-21",
    "total": 0,
    "twoThirds": null,
    "months": [
@@ -864,6 +902,7 @@
    "rank": "species",
    "taxonId": 64021,
    "place": "Europe",
+   "search": "https://www.inaturalist.org/observations?taxon_id=64021&place_id=97391&quality_grade=research&d2=2026-12-21",
    "total": 1933,
    "twoThirds": "Oct–Nov",
    "months": [

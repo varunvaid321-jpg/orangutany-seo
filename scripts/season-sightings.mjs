@@ -22,9 +22,9 @@ for (const [label, taxon, rank] of taxa) {
   for (const [place, id] of Object.entries(places)) {
     const h = (await get(`observations/histogram?taxon_id=${hit.id}&place_id=${id}&quality_grade=research&d2=${until}&interval=month_of_year`)).results.month_of_year;
     const months = names.map((_, i) => h[i + 1] || 0), total = months.reduce((a, b) => a + b, 0);
-    rows.push({ label, taxon, rank, taxonId: hit.id, place, total, twoThirds: total >= 100 ? run(months) : null, months });
+    rows.push({ label, taxon, rank, taxonId: hit.id, place, search: `https://www.inaturalist.org/observations?taxon_id=${hit.id}&place_id=${id}&quality_grade=research&d2=${until}`, total, twoThirds: total >= 100 ? run(months) : null, months });
     await new Promise((d) => setTimeout(d, 1100));
   }
 }
-fs.writeFileSync("public/guides/mushroom-foraging-by-season/sightings.json", JSON.stringify({ source: "iNaturalist, research-grade observations", observedUntil: until, counted: new Date().toISOString().slice(0, 10), places, rows }, null, 1) + "\n");
+fs.writeFileSync("public/guides/mushroom-foraging-by-season/sightings.json", JSON.stringify({ source: "iNaturalist, research-grade observations", observedUntil: until, rangeNeeds: "100 or more sightings", counted: new Date().toISOString().slice(0, 10), places, rows }, null, 1) + "\n");
 for (const r of rows) console.log(r.label, "|", r.place, "|", r.total, "|", r.twoThirds, "|", r.months.join(" "));

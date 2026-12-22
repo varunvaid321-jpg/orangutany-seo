@@ -12386,42 +12386,10 @@
       "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_8.jpg",
       "fileUrl": "",
       "localPath": "/images/species/morchella-esculenta/02-cluster.jpg",
-      "creator": "rudolphous",
+      "creator": "Michel Langeveld",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "attributionText": "Photo by rudolphous",
-      "width": 0,
-      "height": 0,
-      "orientation": "unknown",
-      "imageClass": [
-        "gallery_general"
-      ],
-      "showsFeatures": [
-        "cap_top"
-      ],
-      "speciesConfidence": "high",
-      "sectionRelevance": {
-        "hero": false,
-        "cap": false,
-        "gills": false,
-        "stem": false,
-        "habitat_context": false
-      },
-      "cropPolicy": "contain",
-      "visualReviewStatus": "approved",
-      "approved": true
-    },
-    {
-      "imageId": "morchella-esculenta-gallery-003",
-      "speciesSlug": "morchella-esculenta",
-      "source": "wikimedia",
-      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_36771717.jpg",
-      "fileUrl": "",
-      "localPath": "/images/species/morchella-esculenta/03-forest-floor.jpg",
-      "creator": "iNaturalist user",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "attributionText": "Photo by iNaturalist user",
+      "attributionText": "Photo by Michel Langeveld",
       "width": 0,
       "height": 0,
       "orientation": "unknown",
