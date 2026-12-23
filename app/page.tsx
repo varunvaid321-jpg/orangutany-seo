@@ -3,7 +3,7 @@ import Link from "next/link";
 import { allSpecies } from "@/data/species";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { getCardImage } from "@/lib/card-image";
-import { RECIPES } from "@/data/recipes";
+import { ACTIVE_RECIPES } from "@/data/recipes";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -76,10 +76,10 @@ export default function Home() {
           className="rounded-xl border border-amber-900/30 bg-amber-950/20 p-5 transition hover:border-amber-800/50"
         >
           <h2 className="font-[family-name:var(--font-heading)] text-base font-semibold text-amber-300">
-            Cooking Wild Mushrooms
+            Wild Mushroom Recipes
           </h2>
           <p className="mt-1 text-sm text-foreground/60">
-            8 real recipes from chanterelle risotto to lion&apos;s mane crab cakes.
+            {ACTIVE_RECIPES.length} dishes with shop-bought mushrooms, from chanterelle risotto to lion&apos;s mane cakes.
           </p>
         </Link>
         <Link
@@ -149,7 +149,7 @@ export default function Home() {
         Wild Mushroom Recipes
       </h2>
       <div className="mb-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {RECIPES.slice(0, 4).map((recipe) => {
+        {ACTIVE_RECIPES.slice(0, 4).map((recipe) => {
           const species = allSpecies.find((s) => s.slug === recipe.speciesSlug);
           if (!species) return null;
           const card = getCardImage(species);
@@ -183,7 +183,7 @@ export default function Home() {
       </div>
       <div className="-mt-8 mb-12 text-center">
         <Link href="/articles/cooking-wild-mushrooms" className="text-sm text-primary hover:underline">
-          View all {RECIPES.length} recipes &rarr;
+          View all {ACTIVE_RECIPES.length} recipes &rarr;
         </Link>
       </div>
 

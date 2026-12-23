@@ -3,12 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allSpecies } from "@/data/species";
 import { getCardImage } from "@/lib/card-image";
-import { DistributionMap } from "@/components/species/distribution-map";
-import { ImageGallery } from "@/components/species/image-gallery";
 import { articleSchema } from "@/lib/schema";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/shared/breadcrumb";
-import { CtaBlock } from "@/components/shared/cta-block";
-import { RECIPES, getRecipeBySlug } from "@/data/recipes";
+import { PoisonHelp } from "@/components/poison-help";
+import { RecipeSafetyNote } from "@/components/shared/recipe-safety-note";
+import { ACTIVE_RECIPES, RECIPES, getRecipeBySlug } from "@/data/recipes";
 
 export function generateStaticParams() {
   return RECIPES.map((r) => ({ recipe: r.slug }));
@@ -18,11 +17,19 @@ export async function generateMetadata({ params }: { params: Promise<{ recipe: s
   const { recipe: recipeSlug } = await params;
   const recipe = getRecipeBySlug(recipeSlug);
   if (!recipe) return {};
+  if (recipe.hold) {
+    return {
+      title: `${recipe.recipeName}: Recipe Taken Down`,
+      description: "We took this recipe down for safety. Here is why, with sources.",
+      alternates: { canonical: `/articles/cooking-wild-mushrooms/${recipe.slug}` },
+      robots: { index: false, follow: true },
+    };
+  }
   const species = allSpecies.find((s) => s.slug === recipe.speciesSlug);
   const speciesName = species ? ` (${species.commonName})` : "";
   return {
-    title: `${recipe.recipeName} — Wild Mushroom Recipe`,
-    description: `${recipe.recipeIntro.slice(0, 155)}...`,
+    title: `${recipe.recipeName}: Recipe`,
+    description: recipe.recipeIntro.length > 155 ? `${recipe.recipeIntro.slice(0, recipe.recipeIntro.lastIndexOf(" ", 152))}...` : recipe.recipeIntro,
     alternates: { canonical: `/articles/cooking-wild-mushrooms/${recipe.slug}` },
     openGraph: {
       title: `${recipe.recipeName}${speciesName}`,
@@ -41,39 +48,54 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
 
   const cardImage = getCardImage(species);
   const heroSrc = cardImage?.src ?? `/images/species/${species.slug}/${species.images[0]?.filename ?? "01-field.jpg"}`;
-  const galleryImages = species.images.slice(0, 5);
+  const speciesPhoto = species.images.find((img) => heroSrc.endsWith(`/${img.filename}`)) ?? species.images[0];
+  const activeIndex = ACTIVE_RECIPES.findIndex((r) => r.slug === recipe.slug);
+  const next = activeIndex >= 0 ? ACTIVE_RECIPES[activeIndex + 1] : undefined;
 
-  // Parse prepTime like "45 min", "30 min", "20 min (plus 1 hr chill)" into ISO 8601
-  const prepMinutes = parseInt(recipe.prepTime.match(/(\d+)\s*min/)?.[1] ?? "0", 10);
-  // Estimate cook time as ~60% of total, prep as ~40% (these are total times in the data)
-  const cookMinutes = Math.round(prepMinutes * 0.6);
-  const prepOnlyMinutes = prepMinutes - cookMinutes;
-
-  const recipeJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Recipe",
-    name: recipe.recipeName,
-    description: recipe.recipeIntro.slice(0, 200),
-    image: `https://guide.orangutany.com${heroSrc}`,
-    author: {
-      "@type": "Organization",
-      name: "Orangutany",
-      url: "https://orangutany.com",
-    },
-    prepTime: `PT${prepOnlyMinutes}M`,
-    cookTime: `PT${cookMinutes}M`,
-    totalTime: `PT${prepMinutes}M`,
-    recipeYield: `${recipe.servings} servings`,
-    recipeIngredient: recipe.ingredients,
-    recipeInstructions: recipe.steps.map((step, i) => ({
-      "@type": "HowToStep",
-      position: i + 1,
-      text: step,
-    })),
-    recipeCategory: "Dinner",
-    recipeCuisine: "Wild Mushroom",
-    keywords: `${species.commonName}, ${species.scientificName}, wild mushroom recipe, ${recipe.recipeName.toLowerCase()}, foraging recipe`,
-  };
+  if (recipe.hold) {
+    return (
+      <article className="mx-auto max-w-3xl px-6 py-10">
+        <Breadcrumb
+          items={[
+            { label: "Articles", href: "/articles" },
+            { label: "Recipes", href: "/articles/cooking-wild-mushrooms" },
+            { label: species.commonName },
+          ]}
+        />
+        <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+          {recipe.recipeName}
+        </h1>
+        <p className="mt-4 text-base leading-relaxed text-foreground/90">
+          <strong>We took this recipe down for safety.</strong> The earlier version gave safety advice that was wrong.
+          Please do not follow a saved copy.
+        </p>
+        <h2 className="mt-8 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">Why</h2>
+        <ul className="mt-3 list-disc space-y-3 pl-5 text-sm leading-relaxed text-foreground/90">
+          {recipe.hold.reasons.map((reason) => (
+            <li key={reason.text}>
+              {reason.text}
+              {reason.source && (
+                <>
+                  {" "}
+                  <a href={reason.source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline">
+                    {reason.source.label}
+                  </a>
+                </>
+              )}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-8">
+          <PoisonHelp />
+        </div>
+        <p className="mt-8 border-t border-border pt-6">
+          <Link href="/articles/cooking-wild-mushrooms" className="text-sm text-primary hover:underline">
+            &larr; All recipes
+          </Link>
+        </p>
+      </article>
+    );
+  }
 
   return (
     <article className="mx-auto max-w-3xl px-6 py-10">
@@ -93,7 +115,6 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
               author: "Varun Vaid",
               authorSlug: "varun-vaid",
             }),
-            recipeJsonLd,
           ]),
         }}
       />
@@ -106,45 +127,14 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         ]}
       />
 
-      {/* Hero */}
-      <div className="relative -mx-6 sm:mx-0 sm:rounded-2xl overflow-hidden mb-8">
-        <img
-          src={heroSrc}
-          alt={`${species.commonName} (${species.scientificName})`}
-          className="aspect-[2/1] w-full object-contain bg-black/40"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 p-6">
-          <Link
-            href={`/mushrooms/${species.slug}`}
-            className="text-xs font-medium text-white/60 hover:text-white transition uppercase tracking-wider"
-          >
-            {species.commonName} &middot; {species.scientificName}
-          </Link>
-          <h1 className="font-[family-name:var(--font-heading)] text-2xl sm:text-3xl font-bold text-white mt-1">
-            {recipe.recipeName}
-          </h1>
-          <div className="mt-2 flex flex-wrap gap-3 text-xs text-white/60">
-            <span>{recipe.prepTime}</span>
-            <span>&middot;</span>
-            <span>Serves {recipe.servings}</span>
-            <span>&middot;</span>
-            <span>
-              Adapted from{" "}
-              <a href={recipe.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
-                {recipe.sourceLabel}
-              </a>
-            </span>
-          </div>
-        </div>
-      </div>
+      <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+        {recipe.recipeName}
+      </h1>
+      <p className="mt-2 mb-5 text-sm text-muted-foreground">
+        About {recipe.totalTime} &middot; Serves {recipe.servings}
+      </p>
 
-      {/* Photo gallery */}
-      {galleryImages.length > 1 && (
-        <div className="mb-8">
-          <ImageGallery images={galleryImages} slug={species.slug} />
-        </div>
-      )}
+      <RecipeSafetyNote />
 
       {/* Intro */}
       <p className="text-base leading-relaxed text-foreground/85 mb-8">
@@ -166,6 +156,9 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
             ))}
           </ul>
         </div>
+        <p className="mt-3 text-sm leading-relaxed text-foreground/80">
+          <strong>Allergens:</strong> {recipe.allergens}
+        </p>
       </section>
 
       {/* Method */}
@@ -185,10 +178,10 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         </ol>
       </section>
 
-      {/* Forager's tip */}
+      {/* Kitchen tip */}
       <div className="rounded-xl border border-primary/15 bg-primary/5 p-4 mb-6">
-        <p className="text-xs font-semibold text-primary mb-1">Forager&apos;s tip</p>
-        <p className="text-sm text-foreground/70 leading-relaxed">{recipe.cookingTip}</p>
+        <p className="text-xs font-semibold text-primary mb-1">Kitchen tip</p>
+        <p className="text-sm text-foreground/70 leading-relaxed">{recipe.kitchenTip}</p>
       </div>
 
       {/* What it tastes like */}
@@ -202,47 +195,74 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         </div>
       </div>
 
-      {/* Where to find it */}
+      <p className="mb-8 text-sm leading-relaxed text-foreground/80">
+        We have not tested this recipe in a kitchen, so the time is an estimate.
+        {recipe.source && (
+          <>
+            {" "}For a similar published recipe or method, see{" "}
+            <a href={recipe.source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline">
+              {recipe.source.label}
+            </a>.
+          </>
+        )}
+      </p>
+
+      {/* About the mushroom, after the recipe */}
       <section className="mb-8">
-        <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2">
-          Where to find {species.commonName} in the wild
+        <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
+          About {species.commonName}
         </h2>
-        <div className="rounded-xl overflow-hidden border border-border">
-          <DistributionMap slug={species.slug} />
-        </div>
-        <p className="mt-2 text-xs text-foreground/60 leading-relaxed">
-          {species.range.length > 250 ? species.range.slice(0, 250) + "..." : species.range}
-          {" "}
+        <figure>
+          <img
+            src={heroSrc}
+            alt={`${species.commonName} (${species.scientificName})`}
+            className="aspect-[3/2] w-full rounded-xl object-cover"
+            loading="lazy"
+          />
+          <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
+            {species.scientificName}. This is not the cooked dish, and a photo cannot show that a mushroom you found is safe.
+            {speciesPhoto && (
+              <>
+                {" "}Photo: {speciesPhoto.author} /{" "}
+                <a href={speciesPhoto.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                  source
+                </a>{" "}
+                ({speciesPhoto.license})
+              </>
+            )}
+          </figcaption>
+        </figure>
+        <p className="mt-3 text-sm">
           <Link href={`/mushrooms/${species.slug}`} className="text-primary hover:underline">
-            Full species guide &rarr;
+            Read about {species.commonName} and its look-alikes &rarr;
           </Link>
         </p>
       </section>
 
+      <div id="poison-help" className="mb-8 scroll-mt-4">
+        <PoisonHelp />
+      </div>
+
       {/* Navigation */}
-      <div className="flex items-center justify-between border-t border-border pt-6 mb-6">
+      <div className="flex items-start justify-between gap-6 border-t border-border pt-6">
         <Link
           href="/articles/cooking-wild-mushrooms"
-          className="text-sm text-primary hover:underline"
+          className="shrink-0 text-sm text-primary hover:underline"
         >
           &larr; All recipes
         </Link>
-        {(() => {
-          const idx = RECIPES.findIndex((r) => r.slug === recipe.slug);
-          const next = RECIPES[idx + 1];
-          if (!next) return <span />;
-          return (
-            <Link
-              href={`/articles/cooking-wild-mushrooms/${next.slug}`}
-              className="text-sm text-primary hover:underline"
-            >
-              Next: {next.recipeName.split(" ").slice(0, 3).join(" ")}... &rarr;
-            </Link>
-          );
-        })()}
+        {next ? (
+          <Link
+            href={`/articles/cooking-wild-mushrooms/${next.slug}`}
+            className="text-right text-sm text-primary hover:underline"
+          >
+            Next: {next.recipeName} &rarr;
+          </Link>
+        ) : (
+          <span />
+        )}
       </div>
 
-      <CtaBlock ctaType="identify" variant="subtle" />
     </article>
   );
 }

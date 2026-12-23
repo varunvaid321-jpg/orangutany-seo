@@ -4,13 +4,14 @@ import { allSpecies } from "@/data/species";
 import { getCardImage } from "@/lib/card-image";
 import { articleSchema } from "@/lib/schema";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/shared/breadcrumb";
-import { CtaBlock } from "@/components/shared/cta-block";
-import { RECIPES } from "@/data/recipes";
+import { PoisonHelp } from "@/components/poison-help";
+import { RecipeSafetyNote } from "@/components/shared/recipe-safety-note";
+import { ACTIVE_RECIPES } from "@/data/recipes";
 
 const slug = "/articles/cooking-wild-mushrooms";
-const title = "Cooking Wild Mushrooms: 8 Recipes From the Forest to the Pan";
+const title = "Wild Mushroom Recipes, Made With Shop-Bought Mushrooms";
 const description =
-  "Real recipes for real wild mushrooms. Chanterelle risotto, porcini pasta, morel cream sauce, and more, with foraging maps showing where each species grows.";
+  "Chanterelle risotto, porcini pasta, lion's mane cakes and more. Ingredients, steps and allergens for wild mushroom varieties sold as food.";
 
 export const metadata: Metadata = {
   title,
@@ -51,7 +52,7 @@ export default function CookingWildMushroomsPage() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
-          Cooking Wild Mushrooms: 8 Recipes From the Forest to the Pan
+          {title}
         </h1>
         <p className="mt-2 text-xs text-muted-foreground">
           By{" "}
@@ -65,16 +66,10 @@ export default function CookingWildMushroomsPage() {
       {/* Intro */}
       <div className="mb-10 space-y-3">
         <p className="text-base leading-relaxed text-foreground/90">
-          There is a gap between &ldquo;I found a mushroom&rdquo; and &ldquo;this is dinner.&rdquo;
-          Most foraging guides stop at identification. They tell you what&apos;s edible and wish you
-          luck. This page closes that gap.
+          Chanterelles, porcini, lion&apos;s mane, maitake, black trumpets and oyster mushrooms are all sold as food,
+          fresh or dried. Here is one dish for each.
         </p>
-        <div className="rounded-lg border border-amber-500/20 bg-amber-500/5 p-3">
-          <p className="text-xs text-amber-200/80">
-            <strong className="text-amber-300">Safety first:</strong> Never eat a wild mushroom
-            unless you are 100% certain of the identification. When in doubt, throw it out.
-          </p>
-        </div>
+        <RecipeSafetyNote />
       </div>
 
       <figure className="my-8">
@@ -91,7 +86,7 @@ export default function CookingWildMushroomsPage() {
 
       {/* Recipe grid — clickable cards */}
       <div className="grid gap-4 sm:grid-cols-2">
-        {RECIPES.map((recipe) => {
+        {ACTIVE_RECIPES.map((recipe) => {
           const species = allSpecies.find((s) => s.slug === recipe.speciesSlug);
           if (!species) return null;
           const cardImage = getCardImage(species);
@@ -119,11 +114,9 @@ export default function CookingWildMushroomsPage() {
                     {recipe.recipeName}
                   </h2>
                   <div className="mt-1.5 flex gap-2 text-[10px] text-white/50">
-                    <span>{recipe.prepTime}</span>
+                    <span>About {recipe.totalTime}</span>
                     <span>&middot;</span>
                     <span>Serves {recipe.servings}</span>
-                    <span>&middot;</span>
-                    <span>{recipe.sourceLabel}</span>
                   </div>
                 </div>
               </div>
@@ -140,7 +133,7 @@ export default function CookingWildMushroomsPage() {
           loading="lazy"
         />
         <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-          Fresh porcini (Boletus edulis), one of the most prized wild edible mushrooms — Photo: Bff / <a href="https://commons.wikimedia.org/wiki/File:Boletus_edulis20130728_095.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
+          Fresh porcini (Boletus edulis), a mushroom sold fresh and dried — Photo: Bff / <a href="https://commons.wikimedia.org/wiki/File:Boletus_edulis20130728_095.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
         </figcaption>
       </figure>
 
@@ -159,37 +152,19 @@ export default function CookingWildMushroomsPage() {
       {/* Closing safety rules */}
       <div className="mt-10 space-y-3">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-          A Few Rules for Cooking Any Wild Mushroom
+          Kitchen Rules
         </h2>
-        <ul className="space-y-2 text-sm text-foreground/80 leading-relaxed">
-          <li className="flex gap-2">
-            <span className="text-primary shrink-0">&bull;</span>
-            <span><strong>Always cook them.</strong> Do not eat wild mushrooms raw.</span>
-          </li>
-          <li className="flex gap-2">
-            <span className="text-primary shrink-0">&bull;</span>
-            <span><strong>Cook them dry first.</strong> Start in a dry pan, let the water evaporate, then add fat.</span>
-          </li>
-          <li className="flex gap-2">
-            <span className="text-primary shrink-0">&bull;</span>
-            <span><strong>Try a small amount first.</strong> Even confirmed edible species can cause reactions in some people.</span>
-          </li>
-          <li className="flex gap-2">
-            <span className="text-primary shrink-0">&bull;</span>
-            <span><strong>Don&apos;t forage near roads or treated lawns.</strong> Mushrooms absorb heavy metals and pesticides.</span>
-          </li>
-          <li className="flex gap-2">
-            <span className="text-primary shrink-0">&bull;</span>
-            <span><strong>Be cautious with alcohol.</strong> Some wild mushrooms cause severe reactions when combined with alcohol.</span>
-          </li>
-          <li className="flex gap-2">
-            <span className="text-primary shrink-0">&bull;</span>
-            <span><strong>When in doubt, don&apos;t.</strong> There is no meal worth a trip to the emergency room.</span>
-          </li>
+        <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/90">
+          <li><strong>Buy them.</strong> Use mushrooms from a shop or market that sells them as food.</li>
+          <li><strong>Cook them all the way through.</strong> Do not serve these mushrooms raw.</li>
+          <li><strong>Keep them cold and dry.</strong> Store them in the fridge in their own packaging or a paper bag. Throw out any that are slimy or smell bad.</li>
+          <li><strong>Cooking is not a safety test.</strong> It does not make a poisonous mushroom safe, and neither does trying a small piece.</li>
         </ul>
       </div>
 
-      <CtaBlock ctaType="identify" variant="card" />
+      <div id="poison-help" className="mt-8 scroll-mt-4">
+        <PoisonHelp />
+      </div>
     </article>
   );
 }

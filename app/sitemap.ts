@@ -4,7 +4,7 @@ import { generaWith, genusSlug } from "@/lib/genera";
 import type { MetadataRoute } from "next";
 import { allSpecies } from "@/data/species";
 import { articles, guides, authors } from "@/lib/content-index";
-import { RECIPES } from "@/data/recipes";
+import { ACTIVE_RECIPES } from "@/data/recipes";
 import { lastModFor } from "@/lib/lastmod";
 import { allComparisons } from "@/lib/comparisons";
 
@@ -89,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...species,
     ...articleEntries,
-    ...RECIPES.map((r) => ({
+    ...ACTIVE_RECIPES.map((r) => ({
       url: `${BASE}/articles/cooking-wild-mushrooms/${r.slug}`,
       lastModified: lastModFor("data/recipes.ts"),
       changeFrequency: "monthly" as const,
