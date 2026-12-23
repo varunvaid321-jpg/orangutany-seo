@@ -245,7 +245,7 @@ export const articles: ContentEntry[] = [
     title: "How Long Until Mushroom Poisoning Symptoms Start?",
     slug: "/articles/mushroom-poisoning-symptom-timing",
     type: "article",
-    summary: "From half an hour to almost three weeks. Why feeling fine after a wild mushroom is no reason to wait.",
+    summary: "From 15 minutes to almost three weeks. Why feeling fine after a wild mushroom is no reason to wait.",
     keyword: "how long until mushroom poisoning symptoms",
     ctaType: "identify",
     hub: "/articles",
