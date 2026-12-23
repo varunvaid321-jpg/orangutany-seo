@@ -86,7 +86,8 @@ const kinds: Kind[] = [
     look: <><L to="cantharellus-cibarius">Chanterelles</L> are golden yellow and shaped like a trumpet. Under the cap are blunt wrinkles that run down the stem, not thin blades. They grow from the soil near oak, chestnut and hazel, and under conifers too.</>,
     seen: "July to October in North America, July to September in Europe.",
     watch: [
-      <>the <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is orange too, and it is <Src to={firstNature("omphalotus-illudens")}>poisonous</Src>. The <L to="cortinarius-rubellus">deadly webcap</L> has been <Src to={firstNature("cortinarius-rubellus")}>picked by mistake for chanterelles</Src>, and people have died. No single feature proves a mushroom is a chanterelle, not even the wrinkles.</>,
+      <>the <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is orange too, and it is <Src to={firstNature("omphalotus-illudens")}>poisonous</Src>. One kind (<em>Omphalotus illudens</em>) grows in eastern North America and parts of Europe. Another (<em>Omphalotus olearius</em>) grows in southern Europe, mostly near olive trees.</>,
+      <>The <L to="cortinarius-rubellus">deadly webcap</L> has been <Src to={firstNature("cortinarius-rubellus")}>picked by mistake for chanterelles</Src>, and people have died. No single feature proves a mushroom is a chanterelle, not even the wrinkles.</>,
       <>Compare: <Vs to="cantharellus-cibarius-vs-omphalotus-olearius">chanterelle and jack-o&rsquo;-lantern</Vs>, <Vs to="cantharellus-cibarius-vs-cortinarius-rubellus">chanterelle and deadly webcap</Vs>.</>,
     ],
   },
@@ -107,12 +108,13 @@ const kinds: Kind[] = [
     id: "chicken-of-the-woods",
     name: "Chicken of the woods",
     grows: "Tree trunks",
-    mixedUp: "Jack-o’-lantern (poisonous)",
+    mixedUp: "Purple dye polypore and jack-o’-lantern (both poisonous)",
     photo: { img: "/images/species/laetiporus-sulphureus/01-shelf-orange.jpg", alt: "Bright orange shelves with yellow edges on the trunk of an oak", caption: "Chicken of the woods on an oak in Ukraine in May.", by: "George Chernilevsky", file: "Laetiporus_sulphureus_2023_G1.jpg", license: "CC BY 4.0" },
     look: <><L to="laetiporus-sulphureus">Chicken of the woods</L> grows as bright orange and yellow shelves on a tree trunk, often an oak, one above the other. Under each shelf are tiny holes, not gills.</>,
     seen: "August to October in North America, May to September in Europe.",
     watch: [
-      <>it <Src to="https://www.mykoweb.com/CAF/species/Laetiporus_gilbertsonii.html">upsets some people&rsquo;s stomachs</Src>, above all when it is old or not cooked enough. The kind of tree does not show that it is safe. Trying a small piece is not a safety test.</>,
+      <>even the right mushroom can make you ill. Some people are <Src to="https://ask.ifas.ufl.edu/publication/pp358">allergic to it</Src>, and it can upset your stomach, most of all when it is raw or not cooked enough. In 1988 doctors wrote about <Src to="https://pubmed.ncbi.nlm.nih.gov/3383041/">a child who saw things that were not there</Src> after eating a mushroom of this group. Trying a small piece is not a safety test.</>,
+      <>The purple dye polypore (<em>Hapalopilus rutilans</em>) is <Src to="https://www.publichealthontario.ca/-/media/documents/e/2019/eb-foraged-mushroom-consumption.pdf">poisonous and can be mistaken for it</Src>. It grows on wood and has tiny holes too, but it is <Src to="https://www.mushroomexpert.com/hapalopilus_nidulans.html">smaller and a dull orange-brown</Src>. The jack-o&rsquo;-lantern is bright orange, but it has gills.</>,
       <>Compare: <Vs to="laetiporus-sulphureus-vs-omphalotus-olearius">chicken of the woods and jack-o&rsquo;-lantern</Vs>.</>,
     ],
   },
@@ -126,7 +128,7 @@ const kinds: Kind[] = [
     seen: "April and May in North America and in Europe.",
     watch: [
       <><L to="gyromitra-esculenta">false morels</L> come up in the same months and <Src to={firstNature("morchella-esculenta")}>can kill</Src>. Their caps have folds like a brain, not pits. Cutting a mushroom open does not prove that it is safe.</>,
-      <>True morels can harm you too. In 2023, 51 people became ill and two died after eating at one restaurant in Montana. The illness was <Src to="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm">linked to morels</Src>, and most strongly to raw ones.</>,
+      <>True morels can harm you too. In 2023, 51 people became ill and two died after eating at one restaurant in Montana. The illness was <Src to="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm">linked to morels</Src>, and most strongly to raw ones. Cooking them well may lower the risk, but it does not take it away.</>,
       <>Compare: <Vs to="gyromitra-esculenta-vs-morchella-esculenta">false morel and morel</Vs>.</>,
     ],
   },
@@ -175,7 +177,7 @@ const kinds: Kind[] = [
     look: <><L to="hericium-erinaceus">Lion&rsquo;s mane</L> looks like a white beard. Long, soft spines hang from one lump on a beech or oak.</>,
     seen: "October to December in North America, October and November in Europe.",
     watch: [
-      <>in Britain it is rare, and <Src to={firstNature("hericium-erinaceus")}>picking it is against the law</Src>. Take a photo and leave it. Shops sell lion&rsquo;s mane that was grown on farms.</>,
+      <>in Britain it is <Src to={firstNature("hericium-erinaceus")}>rare</Src>, and <Src to="https://www.legislation.gov.uk/ukpga/1981/69/schedule/8">the law protects it</Src>, so you may not pick it. Take a photo and leave it. Shops sell lion&rsquo;s mane that was grown on farms.</>,
     ],
   },
   {
@@ -218,22 +220,32 @@ export default function EdibleWildMushroomsTrailPage() {
 
         <PoisonHelp />
 
-        <div className="mt-6 overflow-hidden rounded-xl border border-border">
-          <table className="w-full text-left text-[13px] sm:text-sm">
+        {/* A list on phones, where three columns are too narrow. A table on wider screens. */}
+        <ul aria-label="Nine wild mushrooms, where they grow and what they get mixed up with" className="mt-6 divide-y divide-border rounded-xl border border-border text-sm sm:hidden">
+          {kinds.map((k) => (
+            <li key={k.id} className="px-3 py-2 text-foreground/80">
+              <a href={`#${k.id}`} className={`inline-block py-1 text-base ${a}`}>{k.name}</a>
+              <p>Grows on: {k.grows}</p>
+              <p>Mixed up with: {k.mixedUp}</p>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-6 hidden overflow-hidden rounded-xl border border-border sm:block">
+          <table className="w-full text-left text-sm break-normal">
             <caption className="sr-only">Nine wild mushrooms, where they grow and what they get mixed up with</caption>
             <thead className="bg-muted/50 text-foreground">
               <tr>
-                <th scope="col" className="p-2 font-semibold sm:p-3">Mushroom</th>
-                <th scope="col" className="p-2 font-semibold sm:p-3">Grows on</th>
-                <th scope="col" className="p-2 font-semibold sm:p-3">Mixed up with</th>
+                <th scope="col" className="p-3 font-semibold">Mushroom</th>
+                <th scope="col" className="p-3 font-semibold">Grows on</th>
+                <th scope="col" className="p-3 font-semibold">Mixed up with</th>
               </tr>
             </thead>
             <tbody>
               {kinds.map((k) => (
                 <tr key={k.id} className="border-t border-border align-top">
-                  <td className="p-2 sm:p-3"><a href={`#${k.id}`} className={a}>{k.name}</a></td>
-                  <td className="p-2 text-foreground/80 sm:p-3">{k.grows}</td>
-                  <td className="p-2 text-foreground/80 sm:p-3">{k.mixedUp}</td>
+                  <td className="p-3"><a href={`#${k.id}`} className={a}>{k.name}</a></td>
+                  <td className="p-3 text-foreground/80">{k.grows}</td>
+                  <td className="p-3 text-foreground/80">{k.mixedUp}</td>
                 </tr>
               ))}
             </tbody>
@@ -287,6 +299,9 @@ export default function EdibleWildMushroomsTrailPage() {
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>
+              <strong>Want mushrooms for dinner?</strong> Buy farm-grown ones from a shop you trust.
+            </li>
+            <li>
               <strong>Ask an expert.</strong> A local mushroom club is a good place to start. Show the whole mushroom, with the bottom of the stem.
             </li>
             <li>
@@ -296,7 +311,7 @@ export default function EdibleWildMushroomsTrailPage() {
               <strong>Cook it well, but do not trust cooking.</strong> Heat <Src to="https://www.poison.org/articles/wild-mushroom-warning">does not make a poisonous mushroom safe</Src>.
             </li>
             <li>
-              <strong>Check the rules.</strong> Some parks ban picking. In Ontario&rsquo;s provincial parks <Src to="https://blog.ontarioparks.ca/foraging/">you may not pick any mushroom</Src>.
+              <strong>Check the rules.</strong> Some parks ban picking. In Ontario&rsquo;s provincial parks, <Src to="https://blog.ontarioparks.ca/foraging/">visitors may not pick any mushroom</Src>. The parks respect the treaty rights of Indigenous peoples.
             </li>
             <li>
               <strong>Stay on the path where you can.</strong> In a ten-year Swiss test, picking did not change how many mushrooms came up. Walking on the ground <Src to="https://conservationevidencejournal.com/individual-study/230">cut the number by about 30 percent</Src>.
