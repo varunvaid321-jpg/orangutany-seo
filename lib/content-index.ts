@@ -505,7 +505,7 @@ export const articles: ContentEntry[] = [
     title: "Psilocybin Therapy: The Race for FDA Approval",
     slug: "/articles/psilocybin-therapy-fda-approval",
     type: "article",
-    summary: "Compass Pathways expects an FDA decision by early 2027. What the clinical trials show and what it means.",
+    summary: "The FDA is reviewing a psilocybin drug for depression. It is not approved yet. What the trials found and what happens next.",
     keyword: "psilocybin therapy FDA approval",
     ctaType: "try-app",
     hub: "/articles",
