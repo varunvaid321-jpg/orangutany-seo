@@ -1,4 +1,5 @@
 import { PoisonHelp } from "@/components/poison-help";
+import { hasPoisonousLookAlike } from "@/lib/poison-lookalikes";
 import type { SpeciesRecord } from "@/lib/types";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
@@ -82,8 +83,6 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
   const species = getSpeciesBySlug(slug);
   if (!species) notFound();
 
-  // Emergency numbers also show on pages of harmless or edible species that can be mistaken for a deadly one.
-  const deadlyLookAlike = species.lookAlikes.some((l) => l.slug && getSpeciesBySlug(l.slug)?.edibility === "deadly");
   const imgBase = `/images/species/${species.slug}`;
 
   return (
@@ -118,7 +117,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             {species.lookalikeWarning}
           </p>
         )}
-        {(species.edibility === "deadly" || species.edibility === "toxic" || species.psychoactive || species.lookalikeWarning || deadlyLookAlike) && <PoisonHelp />}
+        {(species.edibility === "deadly" || species.edibility === "toxic" || species.psychoactive || species.lookalikeWarning || hasPoisonousLookAlike(species)) && <PoisonHelp />}
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {species.lookAlikes.length > 0 && (
             <a href="#look-alikes" className="inline-flex min-h-[44px] items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-foreground hover:border-primary">
