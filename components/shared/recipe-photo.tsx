@@ -23,16 +23,16 @@ export function RecipeFigure({ photo, first }: { photo: RecipePhoto; first?: boo
   );
 }
 
-/** Finished plate on top, name and time underneath. */
+/** Finished plate on top, whole, in a frame that is the same on every card. Name and time underneath. */
 export function RecipeCard({ recipe, heading: Heading = "h2", small, className = "" }: { recipe: RecipeEntry; heading?: "h2" | "h3"; small?: boolean; className?: string }) {
   const photo = recipe.photos?.dish;
   return (
     <Link
       href={`/articles/cooking-wild-mushrooms/${recipe.slug}`}
-      className={`block overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/50 ${className}`}
+      className={`flex flex-col overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/50 ${className}`}
     >
       {photo && (
-        <img src={recipePhotoSrc(photo)} width={photo.width} height={photo.height} alt={photo.alt} className="h-auto w-full" loading="lazy" />
+        <img src={recipePhotoSrc(photo)} width={photo.width} height={photo.height} alt={photo.alt} className="aspect-[4/3] w-full bg-black/30 object-contain" loading="lazy" />
       )}
       <div className={small ? "p-3" : "p-4"}>
         <Heading className={`${small ? "text-sm" : "text-base"} font-bold leading-snug text-foreground`}>{recipe.recipeName}</Heading>
