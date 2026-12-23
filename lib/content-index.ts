@@ -453,7 +453,7 @@ export const articles: ContentEntry[] = [
     title: "Wild Mushroom Recipes",
     slug: "/articles/cooking-wild-mushrooms",
     type: "article",
-    summary: "Chanterelle risotto, porcini pappardelle, lion's mane cakes and more, with photos, ingredients and simple steps.",
+    summary: "Chanterelle risotto, porcini pappardelle, a lion's mane sandwich and more, with photos, ingredients and simple steps.",
     keyword: "cooking wild mushrooms recipes",
     ctaType: "identify",
     hub: "/articles",

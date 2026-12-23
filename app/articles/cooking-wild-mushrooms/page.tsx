@@ -8,7 +8,7 @@ import { ACTIVE_RECIPES } from "@/data/recipes";
 const slug = "/articles/cooking-wild-mushrooms";
 const title = "Wild Mushroom Recipes";
 const description =
-  "Chanterelle risotto, porcini pappardelle, lion's mane cakes, roasted maitake and more. Every recipe has photos, ingredients and simple steps.";
+  "Chanterelle risotto, porcini pappardelle, a lion's mane sandwich, roasted maitake and more. Every recipe has photos, ingredients and simple steps.";
 
 export const metadata: Metadata = {
   title,
