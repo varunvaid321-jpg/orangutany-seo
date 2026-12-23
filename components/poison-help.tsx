@@ -1,4 +1,4 @@
-const link = "underline";
+const link = "whitespace-nowrap underline";
 
 /** One compact box: what to do if someone may have eaten a poisonous mushroom. */
 export function PoisonHelp({ australia = false }: { australia?: boolean }) {
