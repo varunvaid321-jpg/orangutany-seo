@@ -326,7 +326,6 @@ export default function MushroomForagingBySeasonPage() {
 function SeasonTable({ caption, head, rows }: { caption: string; head: string; rows: [string, string, string, string][] }) {
   return (
     <div className="mt-6 overflow-hidden rounded-xl border border-border">
-      {/* break-normal: the site lets words break anywhere, which splits them in narrow columns. */}
       <table className="w-full text-left text-[13px] break-normal sm:text-sm">
         <caption className="sr-only">{caption}</caption>
         <thead className="bg-muted/50 text-foreground">
