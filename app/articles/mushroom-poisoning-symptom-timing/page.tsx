@@ -75,8 +75,8 @@ function EmergencyBox() {
         <li>Anywhere else: your local poison centre or emergency number</li>
       </ul>
       <p className="mt-2">
-        <strong>Go to the emergency room</strong> if it may be a Death Cap, or if nobody answers. Do not make anyone vomit.
-        Take any leftover mushroom with you, but do not go looking for one.
+        <strong>Go to the emergency room now</strong>, even if they feel fine, when it may be a Death Cap or when nobody
+        answers the phone. Do not make anyone vomit. Take any leftover mushroom with you, but do not go looking for one.
       </p>
     </section>
   );
@@ -211,7 +211,7 @@ export default function SymptomTimingPage() {
         <p>
           In 1979, <a href="https://pubmed.ncbi.nlm.nih.gov/6107589/" {...ext} className={link}>three young people in
           Scotland</a> ate it. A day and a half later, their stomachs were upset. Two of them went to hospital only after ten
-          days. Their kidneys never worked again, and both needed new ones.
+          days. Their kidneys never worked again, and both needed a kidney transplant. The third got well.
         </p>
         <Photo
           src="deadly-webcap.jpg" w={1400} h={1050}
@@ -221,11 +221,11 @@ export default function SymptomTimingPage() {
         />
 
         <h2 className={h2}>The cruel trick: feeling better</h2>
-        <p>Death Cap poisoning often comes in three steps. The hours and days count from the meal.</p>
+        <p>Death Cap poisoning often comes in three steps:</p>
         <ol className="list-decimal space-y-2 pl-6">
-          <li><strong>After 6 to 24 hours:</strong> bad vomiting and diarrhea start.</li>
-          <li><strong>Then the person may feel better,</strong> even for up to three days. The liver is still being hurt.</li>
-          <li><strong>After 3 to 5 days, sometimes sooner:</strong> the liver and other organs can stop working.</li>
+          <li><strong>6 to 24 hours after the meal:</strong> bad vomiting and diarrhea start.</li>
+          <li><strong>Then the person may feel better,</strong> sometimes for up to three days. The liver is still being hurt.</li>
+          <li><strong>3 to 5 days after the meal, sometimes sooner:</strong> the liver and other organs can stop working.</li>
         </ol>
         <p>
           The US health agency CDC warns that people seen early may be sent home, and come back with a failing liver. Of
@@ -236,7 +236,7 @@ export default function SymptomTimingPage() {
         <h2 className={h2}>Getting sick fast does not mean it is harmless</h2>
         <p>
           Doctors use six hours as a clue. Sickness that starts later often means a poison that attacks the liver or the
-          kidneys. But getting sick fast does not mean you are safe. The Deadly Fibrecap works within two hours. Smith&apos;s
+          kidneys. But getting sick fast does not mean you are safe. The Deadly Fibrecap usually works within two hours. Smith&apos;s
           Amanita, from the Pacific Northwest, can upset the stomach within an hour and harm the kidneys later. And one meal
           can hold a fast poison and a slow one.
         </p>
@@ -246,6 +246,7 @@ export default function SymptomTimingPage() {
           <li>When the meal was, and how much was eaten.</li>
           <li>Everyone who shared it, and how old they are.</li>
           <li>How each person feels, even if the answer is &quot;fine&quot;.</li>
+          <li>Where the mushrooms grew.</li>
         </ul>
         <p>
           Was it cooked? Call anyway.{" "}
