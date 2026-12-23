@@ -19,7 +19,7 @@ export function LinkedText({ text, links = [] }: { text: string; links?: ClaimLi
       const [before, after] = part.split(l.text);
       return [
         before,
-        <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className="text-primary underline">{l.text}</a>,
+        <a key={l.text} href={l.url} target="_blank" rel="noopener noreferrer" className="text-primary underline">{l.text}</a>,
         after,
       ];
     });
