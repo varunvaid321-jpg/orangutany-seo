@@ -62,7 +62,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
             { label: species.commonName },
           ]}
         />
-        <h1 className="font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
+        <h1 className="-mt-2 sm:mt-0 font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
           {recipe.recipeName}
         </h1>
         <p className="mt-2 text-base sm:mt-4 leading-relaxed text-foreground/90">
@@ -125,7 +125,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         ]}
       />
 
-      <h1 className="font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
+      <h1 className="-mt-2 sm:mt-0 font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
         {recipe.recipeName}
       </h1>
       <p className="mt-1 mb-3 text-sm sm:mt-2 sm:mb-5 text-muted-foreground">

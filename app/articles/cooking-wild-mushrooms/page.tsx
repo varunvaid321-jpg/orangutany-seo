@@ -51,7 +51,7 @@ export default function CookingWildMushroomsPage() {
 
       {/* Header */}
       <div className="mb-3 sm:mb-8">
-        <h1 className="font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
+        <h1 className="-mt-2 sm:mt-0 font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
           {title}
         </h1>
         <p className="mt-1 text-xs text-muted-foreground sm:mt-2">
