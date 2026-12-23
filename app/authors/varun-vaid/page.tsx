@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Varun Vaid, Mushroom Guide Author & Forager",
     description:
-      "Software engineer turned mushroom forager. Based in Markham, Ontario. Building Orangutany to help people identify wild mushrooms safely.",
+      "Software engineer turned mushroom forager. Based in Markham, Ontario. Building Orangutany to help people explore possible mushroom matches and learn about look-alikes.",
     images: [{ url: "/images/authors/varun-vaid/forest-backpack.jpg" }],
   },
 };
