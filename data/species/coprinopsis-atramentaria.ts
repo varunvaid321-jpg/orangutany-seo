@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "A gray-brown ink cap that is poisonous with alcohol. Anyone who drinks within three days before or after eating it can become very ill, with nausea, a racing heart and a bright red face. Its nickname is 'Tippler's Bane'. Old ones melt into black ink.",
   description:
-    "Coprinopsis atramentaria looks harmless: clusters of smooth gray-brown caps in parks, gardens and along roadsides. But it contains coprine, which stops the body from breaking down alcohol. Drinking within three days before or after the meal can bring flushing, nausea, vomiting and a racing heart, and some cases are severe. Doctors call it a disulfiram-like reaction, after the drug Antabuse, which works in much the same way.\n\nThe cap also digests itself. Once it has released its spores, it melts from the edge inward into a black, inky liquid. This is not rot. The ink drips down and carries spores with it.\n\nSome people eat it without alcohol. That does not make a mushroom you find yourself safe.",
+    "Coprinopsis atramentaria looks harmless: clusters of smooth gray-brown caps in parks, gardens and along roadsides. But it contains coprine, which stops the body from breaking down alcohol. Drinking within three days before or after the meal can bring flushing, nausea, vomiting and a racing heart, and some cases are severe. Nobody can promise that a later drink is safe. Doctors call it a disulfiram-like reaction, after the drug Antabuse, which works in much the same way.\n\nThe cap also digests itself. Once it has released its spores, it melts from the edge inward into a black, inky liquid. This is not rot. The ink drips down and carries spores with it.\n\nSome people eat it without alcohol. That does not make a mushroom you find yourself safe.",
   claimLinks: [
     { text: "three days before or after the meal", url: "https://www.first-nature.com/fungi/coprinopsis-atramentaria.php" },
   ],
@@ -114,7 +114,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Coprine, the compound that causes the alcohol reaction, works almost identically to the prescription drug Antabuse (disulfiram), which is given to people trying to quit drinking.",
-    "You don't even need to drink at the same meal. Alcohol up to three days before or after it can cause the reaction.",
+    "You don't even need to drink at the same meal. Alcohol up to three days before or after it can cause the reaction, and nobody can promise that a later drink is safe.",
     "The reaction can be severe. Anyone who has it should call a poison center or a doctor.",
     "Ink caps can appear seemingly overnight after rain and dissolve into mush within 24 hours. The entire lifecycle from fresh mushroom to puddle of black ink can happen faster than most mushrooms take to open their caps.",
   ],
