@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PoisonHelp } from "@/components/poison-help";
+import { WholePhoto } from "@/components/whole-photo";
 
 const title = "9 Edible Wild Mushrooms and Their Look-Alikes";
 const description =
@@ -66,7 +67,7 @@ const Src = ({ to, children }: { to: string; children: React.ReactNode }) => (
 );
 const firstNature = (page: string) => `https://www.first-nature.com/fungi/${page}.php`;
 
-type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string; /** Upright 3:4 photo, shown whole. */ upright?: boolean };
+type Photo = { img: string; size: [number, number]; alt: string; caption: string; by: string; file: string; license: string };
 type Kind = { id: string; name: string; grows: string; mixedUp: string; photo: Photo; look: React.ReactNode; seen: string; watch: React.ReactNode[] };
 
 /** "CC BY-SA 4.0" becomes the address of that licence. Anything else gets no link. */
@@ -82,7 +83,7 @@ const kinds: Kind[] = [
     name: "Chanterelle",
     grows: "Soil, near trees",
     mixedUp: "Jack-o’-lantern (poisonous), deadly webcap",
-    photo: { img: "/images/species/cantharellus-cibarius/03-side.jpg", alt: "One golden chanterelle in moss, with ridges running down its pale stem", caption: "A chanterelle in Germany in August.", by: "Holger Krisp", file: "Pfifferling_Cantharellus_cibarius.jpg", license: "CC BY 3.0" },
+    photo: { img: "/images/species/cantharellus-cibarius/03-side.jpg", size: [1920, 1244], alt: "One golden chanterelle in moss, with ridges running down its pale stem", caption: "A chanterelle in Germany in August.", by: "Holger Krisp", file: "Pfifferling_Cantharellus_cibarius.jpg", license: "CC BY 3.0" },
     look: <><L to="cantharellus-cibarius">Chanterelles</L> are golden yellow and shaped like a trumpet. Under the cap are blunt wrinkles that run down the stem, not thin blades. They grow from the soil near oak, chestnut and hazel, and under conifers too.</>,
     seen: "July to October in North America, July to September in Europe.",
     watch: [
@@ -96,7 +97,7 @@ const kinds: Kind[] = [
     name: "Porcini",
     grows: "Soil, near trees",
     mixedUp: "Satan’s bolete (poisonous), bitter bolete",
-    photo: { img: "/guides/edible-wild-mushrooms-trail/03.jpg", alt: "Porcini with a round brown cap and a thick pale stem in moss", caption: "Porcini in moss.", by: "Arthur Kaljas", file: "Penny_bun.JPG", license: "CC BY-SA 4.0" },
+    photo: { img: "/guides/edible-wild-mushrooms-trail/03.jpg", size: [1280, 853], alt: "Porcini with a round brown cap and a thick pale stem in moss", caption: "Porcini in moss.", by: "Arthur Kaljas", file: "Penny_bun.JPG", license: "CC BY-SA 4.0" },
     look: <><L to="boletus-edulis">Porcini</L> are also called king bolete, cep or penny bun. They have a brown cap and a thick, pale stem. Under the cap is a sponge of tiny holes, not gills. They grow from the soil near beech, birch, pine and spruce.</>,
     seen: "August to November in North America, August to October in Europe.",
     watch: [
@@ -109,7 +110,7 @@ const kinds: Kind[] = [
     name: "Chicken of the woods",
     grows: "Tree trunks",
     mixedUp: "Purple dye polypore and jack-o’-lantern (both poisonous)",
-    photo: { img: "/images/species/laetiporus-sulphureus/01-shelf-orange.jpg", alt: "Bright orange shelves with yellow edges on the trunk of an oak", caption: "Chicken of the woods on an oak in Ukraine in May.", by: "George Chernilevsky", file: "Laetiporus_sulphureus_2023_G1.jpg", license: "CC BY 4.0" },
+    photo: { img: "/images/species/laetiporus-sulphureus/01-shelf-orange.jpg", size: [1200, 886], alt: "Bright orange shelves with yellow edges on the trunk of an oak", caption: "Chicken of the woods on an oak in Ukraine in May.", by: "George Chernilevsky", file: "Laetiporus_sulphureus_2023_G1.jpg", license: "CC BY 4.0" },
     look: <><L to="laetiporus-sulphureus">Chicken of the woods</L> grows as bright orange and yellow shelves on a tree trunk, often an oak, one above the other. Under each shelf are tiny holes, not gills.</>,
     seen: "August to October in North America, May to September in Europe.",
     watch: [
@@ -123,7 +124,7 @@ const kinds: Kind[] = [
     name: "Morel",
     grows: "Soil, in spring",
     mixedUp: "False morel (deadly)",
-    photo: { img: "/guides/edible-wild-mushrooms-trail/05.jpg", alt: "One brown morel with a pitted cap among green plants", caption: "A morel among spring plants.", by: "U.S. Fish and Wildlife Service", file: "Wild_morel_sponge_mushroom_morchella_esculenta_vaporarius.jpg", license: "Public domain", upright: true },
+    photo: { img: "/guides/edible-wild-mushrooms-trail/05.jpg", size: [1280, 1707], alt: "One brown morel with a pitted cap among green plants", caption: "A morel among spring plants.", by: "U.S. Fish and Wildlife Service", file: "Wild_morel_sponge_mushroom_morchella_esculenta_vaporarius.jpg", license: "Public domain" },
     look: <><L to="morchella-esculenta">Morels</L> have a tan or brown cap covered in deep pits, like a honeycomb. The cap and the stem are hollow. They come up from the soil in spring, often under trees.</>,
     seen: "April and May in North America and in Europe.",
     watch: [
@@ -137,7 +138,7 @@ const kinds: Kind[] = [
     name: "Oyster mushroom",
     grows: "Dead or dying trees",
     mixedUp: "Angel wings (poisonous)",
-    photo: { img: "/guides/edible-wild-mushrooms-trail/06.jpg", alt: "Gray-brown oyster mushrooms in layers on a dead log", caption: "Oyster mushrooms on a dead trunk in the Netherlands in December.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_25-12-2020_(d.j.b.)_01.jpg", license: "CC BY-SA 4.0" },
+    photo: { img: "/guides/edible-wild-mushrooms-trail/06.jpg", size: [1280, 1280], alt: "Gray-brown oyster mushrooms in layers on a dead log", caption: "Oyster mushrooms on a dead trunk in the Netherlands in December.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_25-12-2020_(d.j.b.)_01.jpg", license: "CC BY-SA 4.0" },
     look: <><L to="pleurotus-ostreatus">Oyster mushrooms</L> grow in layers of fan-shaped caps on dead or dying trees, often beech and oak. They can be white, cream, brown or blue-gray. Pale gills run down to a very short stem.</>,
     seen: "October to January in North America, October to December in Europe.",
     watch: [
@@ -149,7 +150,7 @@ const kinds: Kind[] = [
     name: "Black trumpet",
     grows: "Soil, among leaves",
     mixedUp: "Devil’s urn and other dark cups",
-    photo: { img: "/images/species/craterellus-cornucopioides/04-cluster.jpg", alt: "A group of dark gray, horn-shaped black trumpets among leaves and grass", caption: "Black trumpets among leaves in July.", by: "Jerzy Opioła", file: "Craterellus_cornucopioides_a1_(1).JPG", license: "CC BY-SA 4.0" },
+    photo: { img: "/images/species/craterellus-cornucopioides/04-cluster.jpg", size: [1280, 960], alt: "A group of dark gray, horn-shaped black trumpets among leaves and grass", caption: "Black trumpets among leaves in July.", by: "Jerzy Opioła", file: "Craterellus_cornucopioides_a1_(1).JPG", license: "CC BY-SA 4.0" },
     look: <><L to="craterellus-cornucopioides">Black trumpets</L> are dark gray to black and shaped like a horn. They are hollow all the way down, and the outside has fine wrinkles, not gills. They grow under beech and oak, where the dark color makes them hard to see.</>,
     seen: "July to September in eastern North America, December to February in the west, August to October in Europe.",
     watch: [
@@ -161,7 +162,7 @@ const kinds: Kind[] = [
     name: "Hedgehog mushroom",
     grows: "Soil, near trees",
     mixedUp: "Other mushrooms with spines",
-    photo: { img: "/images/species/hydnum-repandum/02-woodland-pair.jpg", alt: "Hedgehog mushroom seen from below, with pale spines under a cream cap", caption: "The spines under a hedgehog mushroom.", by: "D J Kelly", file: "Hedgehog_fungi.jpg", license: "Public domain" },
+    photo: { img: "/images/species/hydnum-repandum/02-woodland-pair.jpg", size: [800, 530], alt: "Hedgehog mushroom seen from below, with pale spines under a cream cap", caption: "The spines under a hedgehog mushroom.", by: "D J Kelly", file: "Hedgehog_fungi.jpg", license: "Public domain" },
     look: <><L to="hydnum-repandum">Hedgehog mushrooms</L> have a cream or tan cap. Soft spines hang under it, where other mushrooms have gills. They grow in moss and old leaves, sometimes in a ring.</>,
     seen: "August to December in North America, August to November in Europe.",
     watch: [
@@ -173,7 +174,7 @@ const kinds: Kind[] = [
     name: "Lion’s mane",
     grows: "Old beech and oak",
     mixedUp: "Other white mushrooms with spines",
-    photo: { img: "/images/species/hericium-erinaceus/05-mature.jpg", alt: "White lion's mane with long hanging spines on a tree trunk", caption: "Lion’s mane on a tree in November.", by: "Becky", file: "Hericium_erinaceus_104664221.jpg", license: "CC0", upright: true },
+    photo: { img: "/images/species/hericium-erinaceus/05-mature.jpg", size: [1536, 2048], alt: "White lion's mane with long hanging spines on a tree trunk", caption: "Lion’s mane on a tree in November.", by: "Becky", file: "Hericium_erinaceus_104664221.jpg", license: "CC0" },
     look: <><L to="hericium-erinaceus">Lion&rsquo;s mane</L> looks like a white beard. Long, soft spines hang from one lump on a beech or oak.</>,
     seen: "October to December in North America, October and November in Europe.",
     watch: [
@@ -185,7 +186,7 @@ const kinds: Kind[] = [
     name: "Hen of the woods",
     grows: "The foot of oaks",
     mixedUp: "Black-staining polypore",
-    photo: { img: "/images/species/grifola-frondosa/01-field.jpg", alt: "A large clump of gray-brown, wavy fans on the ground beside a tree", caption: "Hen of the woods in a London park in September.", by: "Lukas", file: "Grifola_frondosa_(29715305790).jpg", license: "CC BY-SA 2.0" },
+    photo: { img: "/images/species/grifola-frondosa/01-field.jpg", size: [1920, 1365], alt: "A large clump of gray-brown, wavy fans on the ground beside a tree", caption: "Hen of the woods in a London park in September.", by: "Lukas", file: "Grifola_frondosa_(29715305790).jpg", license: "CC BY-SA 2.0" },
     look: <><L to="grifola-frondosa">Hen of the woods</L>, also called maitake, is a big clump of gray-brown, wavy fans. It grows at the foot of a tree, most often an oak.</>,
     seen: "September and October in North America and in Europe.",
     watch: [
@@ -258,15 +259,7 @@ export default function EdibleWildMushroomsTrailPage() {
               {k.name}
             </h2>
             <figure className="my-4">
-              {/* The limit sits on the div: globals.css sets max-width on every img. */}
-              <div className={k.photo.upright ? "mx-auto max-w-[315px]" : undefined}>
-                <img
-                  src={k.photo.img}
-                  alt={k.photo.alt}
-                  className={`${k.photo.upright ? "aspect-[3/4]" : "aspect-[4/3]"} w-full rounded-xl object-cover`}
-                  loading="lazy"
-                />
-              </div>
+              <WholePhoto src={k.photo.img} alt={k.photo.alt} size={k.photo.size} />
               <figcaption className="mt-2 text-center text-xs text-muted-foreground">
                 {k.photo.caption} Photo: {k.photo.by} /{" "}
                 <a href={`https://commons.wikimedia.org/wiki/File:${k.photo.file}`} target="_blank" rel="noopener noreferrer" className="text-primary underline">
@@ -280,7 +273,7 @@ export default function EdibleWildMushroomsTrailPage() {
                 ) : (
                   k.photo.license
                 )}
-                ){k.photo.upright ? "" : ", cropped to fit"}
+                )
               </figcaption>
             </figure>
             <div className="space-y-3 text-base leading-relaxed text-foreground/80">
