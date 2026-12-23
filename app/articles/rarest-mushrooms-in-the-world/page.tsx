@@ -189,8 +189,8 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
         where: "South-central and southern Chile",
         status: "Endangered",
         text: [
-          "A big, wine-red bolete with yellow pores that can weigh up to 5 kilograms. It grows with southern beech trees and is a traditional food in Chile.",
-          "In 2019 about 20 places were known. Its numbers were thought to have fallen by more than half in 50 years, from heavy picking, forest loss and fire.",
+          "A big, wine-red bolete with yellow pores that can weigh up to 5 kilograms. It grows with southern beech trees. People in Chile have long gathered it, and heavy picking is one reason it is now endangered. If you see one, leave it in place.",
+          "In 2019 about 20 places were known. Its numbers were thought to have fallen by more than half in 50 years, from picking, forest loss and fire.",
         ],
         img: "12-loyo.jpg",
         alt: "Loyo, a large wine-red bolete with yellow pores, on a forest floor in Chile",
