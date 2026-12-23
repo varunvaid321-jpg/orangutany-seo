@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "4–15 cm across, convex becoming flatter with age. Dark chestnut-brown to bay-brown, smooth, slightly sticky when wet, with a fine velvety texture when dry. The color is notably darker and more uniform than porcini.",
     gills:
-      "No gills — has a pore surface like all boletes. Pores are pale yellow when young, becoming olive-yellow with age. The key diagnostic: pores bruise blue-green when pressed, a reaction that happens within seconds and is unmistakable.",
+      "No gills — has a pore surface like all boletes. Pores are pale yellow when young, becoming olive-yellow with age. They bruise blue-green within seconds when pressed. The poisonous Satan's Bolete turns blue too, so this is a clue, not proof.",
     stem: "4–12 cm tall, 1.5–4 cm wide, cylindrical to slightly club-shaped. Pale brown with darker brown streaks or fibers. Crucially, it lacks the white reticulation (net pattern) found on porcini stems — this is one of the fastest ways to tell them apart.",
     sporePrint: "Olive-brown to yellowish-brown.",
     odor: "Mild and pleasant, slightly mushroomy. Nothing distinctive — no strong nutty or yeasty notes like porcini.",
@@ -64,7 +64,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "A good, reliable edible mushroom with a mild, pleasant flavor. Works well sautéed, in soups, stews, and risotto. Also dries well, though it doesn't develop the intense umami concentration of dried porcini. Young, firm specimens are best — older ones can become soft and waterlogged. The blue-green bruising on the pores is harmless and disappears during cooking.",
+    "A good, reliable edible mushroom with a mild, pleasant flavor. Works well sautéed, in soups, stews, and risotto. Also dries well, though it doesn't develop the intense umami concentration of dried porcini. Young, firm specimens are best — older ones can become soft and waterlogged. The blue-green bruising fades during cooking. Expert identification is required before eating a wild one.",
   gbifKey: 7832732,
   stories: [
     {

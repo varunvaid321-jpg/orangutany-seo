@@ -60,7 +60,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the finest wild edible mushrooms. Rich, smoky, almost truffle-like flavor that intensifies when dried. No special preparation needed — just clean off debris and cook. Excellent sauteed in butter, in cream sauces, with pasta, or dried and ground into powder. Called \"black gold\" and \"poor man's truffle\" by foragers. Expert identification of the whole mushroom is required before eating a wild one.",
+    "One of the finest edible mushrooms, with a rich, smoky, almost truffle-like flavor that intensifies when dried. Cooks clean shop-bought ones and fry them in butter, stir them into cream sauces or pasta, or dry and grind them into powder. Called \"black gold\" and \"poor man's truffle\" by foragers. Expert identification of the whole mushroom is required before eating a wild one.",
   gbifKey: 2554662,
   stories: [
     {

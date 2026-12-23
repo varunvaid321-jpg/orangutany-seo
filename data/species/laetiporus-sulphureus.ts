@@ -15,8 +15,10 @@ const species: SpeciesRecord = {
   summary:
     "Chicken of the Woods is a bright orange and yellow shelf fungus that grows on trees, and many people say it tastes like chicken. It can make people ill even when it is cooked, and it has poisonous look-alikes, such as the Jack O'Lantern and the Purple Dye Polypore, so expert identification is required.",
   description:
-    "Laetiporus sulphureus grows in big, impossible-to-miss shelves on the sides of hardwood trees — usually oaks, but also cherry, beech, and willow. The color screams at you: vivid orange on top fading to sulfur yellow at the edges and underneath. Young specimens are soft, moist, and almost rubbery. Old ones get chalky and crumbly.\n\nThe taste and texture genuinely resemble chicken breast when sliced and sauteed. Some people bread and fry it, others shred it for tacos or stir-fries. A handful of restaurants have even served it as a \"vegan chicken\" substitute (technically accurate — it's a fungus, not a plant, but close enough). The flavor is mild and takes on whatever seasoning you throw at it.\n\nIt can also make people ill, even when it has been identified correctly and cooked. Reported symptoms include nausea, vomiting and stomach cramps. Several related species share the name. Some grow on hardwoods such as oak and others on conifers. The tree does not show that a mushroom is safe to eat, and trying a small piece is not a safety test. US Poison Control says it is never safe to eat a wild mushroom unless an expert has identified it.",
+    "Laetiporus sulphureus grows in big, impossible-to-miss shelves on the sides of hardwood trees — usually oaks, but also cherry, beech, and willow. The color screams at you: vivid orange on top fading to sulfur yellow at the edges and underneath. Young specimens are soft, moist, and almost rubbery. Old ones get chalky and crumbly.\n\nThe taste and texture genuinely resemble chicken breast when sliced and sauteed. Some people bread and fry it, others shred it for tacos or stir-fries. A handful of restaurants have even served it as a \"vegan chicken\" substitute (technically accurate — it's a fungus, not a plant, but close enough). The flavor is mild and takes on whatever seasoning you throw at it.\n\nIt can also make people ill, even when it has been identified correctly and cooked. Reported symptoms include nausea, vomiting and stomach cramps, and some people are allergic to it. Several related species share the name. Some grow on hardwoods such as oak and others on conifers. The tree does not show that a mushroom is safe to eat, and trying a small piece is not a safety test. US Poison Control says it is never safe to eat a wild mushroom unless an expert has identified it.",
   claimLinks: [
+    { text: "some people are allergic to it", url: "https://ask.ifas.ufl.edu/publication/PP358" },
+    { text: "Several related species share the name", url: "https://ask.ifas.ufl.edu/publication/PP358" },
     { text: "never safe to eat a wild mushroom unless an expert has identified it", url: "https://www.poison.org/articles/wild-mushroom-warning" },
   ],
   identification: {
@@ -36,7 +38,7 @@ const species: SpeciesRecord = {
       slug: "laetiporus-cincinnatus",
       image: "lookalike-cincinnatus.jpg",
       distinction:
-        "Very closely related and also edible. The key difference: white to pale salmon pore surface instead of yellow. Tends to grow at the base of trees or from buried roots rather than high up on trunks. Some foragers consider it even tastier than the standard Chicken of the Woods.",
+        "Very closely related, with a white to pale salmon pore surface instead of yellow. It tends to grow at the base of trees or from buried roots rather than high up on trunks. People eat it too, and like the yellow one it can make some of them ill.",
       externalUrl: "https://www.inaturalist.org/taxa/487301-Laetiporus-cincinnatus",
       externalSource: "iNaturalist",
     },
@@ -45,7 +47,7 @@ const species: SpeciesRecord = {
       slug: "omphalotus-olearius",
       image: "lookalike-jack-o-lantern.jpg",
       distinction:
-        "Orange and grows on wood, so beginners sometimes confuse them — but Jack O'Lanterns have true gills, a central stem, and a classic mushroom shape. They grow in clusters from buried wood. Poisonous (severe GI distress). If it has gills and a stem, it's not Chicken of the Woods.",
+        "Poisonous. It causes severe stomach illness. It is orange and grows on wood too, but it has true gills, a central stem and a classic mushroom shape. One kind (Omphalotus illudens) grows in eastern North America and another (Omphalotus olearius) in southern Europe.",
       externalUrl: "https://en.wikipedia.org/wiki/Omphalotus_olearius",
       externalSource: "Wikipedia",
     },
@@ -61,7 +63,7 @@ const species: SpeciesRecord = {
       slug: "phaeolus-schweinitzii",
       image: "lookalike-velvet-top.jpg",
       distinction:
-        "Another bracket fungus found on conifers. Dark brown to greenish-brown with a velvety surface — much darker than Chicken of the Woods. Grows at the base of trees. Not considered edible. The color difference is obvious once you've seen both side by side.",
+        "Another bracket fungus found on conifers. Dark brown to greenish-brown with a velvety surface — much darker than Chicken of the Woods. Grows at the base of trees. Not considered edible.",
       externalUrl: "https://www.inaturalist.org/taxa/118084-Phaeolus-schweinitzii",
       externalSource: "iNaturalist",
     },

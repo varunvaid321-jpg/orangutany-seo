@@ -57,7 +57,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "A good edible mushroom with a unique, slightly perfumed flavor, but MUST be thoroughly cooked before eating. Raw or undercooked Blewits contain thermolabile proteins that cause nausea, vomiting, and diarrhea. Cook for at least 15 minutes. Some individuals experience allergic reactions even to cooked specimens, so try a small amount first. The texture becomes smooth and slightly slippery when sauteed. Pairs well with cream sauces, eggs, and pasta.",
+    "A good edible mushroom with a unique, slightly perfumed flavor, but MUST be thoroughly cooked before eating. Raw or undercooked Blewits contain thermolabile proteins that cause nausea, vomiting, and diarrhea. Cook for at least 15 minutes. Some individuals experience allergic reactions even to cooked specimens, and trying a small piece is not a safety test. The texture becomes smooth and slightly slippery when sauteed. Pairs well with cream sauces, eggs, and pasta.",
   gbifKey: 5242048,
   stories: [
     {

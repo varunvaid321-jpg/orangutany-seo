@@ -21,7 +21,7 @@ const species: SpeciesRecord = {
   ],
   identification: {
     cap: "3-17 cm across. Irregular, wavy shape — rarely perfectly round. Cream to pale orange-tan, sometimes with darker spots. Surface is dry and slightly felty. Edges often curl under, especially in older specimens. Can be lobed or almost funnel-shaped with age.",
-    gills: "No gills. Instead, the underside is covered in dense, soft, downward-pointing spines (teeth) 2-6 mm long. Cream to pale salmon colored. They snap off easily when touched — rub your finger across and they'll break away cleanly. This is THE identification feature.",
+    gills: "No gills. Instead, the underside is covered in dense, soft, downward-pointing spines (teeth) 2-6 mm long. Cream to pale salmon colored. They snap off easily when touched. Other mushrooms have spines too, so this is a clue, not proof.",
     stem: "3-10 cm tall, 1-3 cm thick. Solid, white to cream, sometimes off-center. Smooth or slightly fuzzy. Sturdy and chunky — doesn't snap as easily as it looks.",
     sporePrint: "White to cream.",
     odor: "Pleasant, mildly fruity. Nothing harsh or chemical.",
@@ -55,7 +55,7 @@ const species: SpeciesRecord = {
       slug: "cantharellus-cibarius",
       image: "lookalike-chanterelle.jpg",
       distinction:
-        "Similar color but has ridges (false gills) running down the stem — NOT spines. A quick flip will settle it instantly: spines vs. ridges. The Golden Chanterelle has a poisonous look-alike of its own, the Jack O'Lantern.",
+        "Similar color, but it has ridges running down the stem, not spines. That tells these two apart. It does not show that either one is safe to eat: the Golden Chanterelle has a poisonous look-alike of its own, the Jack O'Lantern.",
       externalUrl:
         "https://www.mushroomexpert.com/cantharellus_cibarius.html",
       externalSource: "MushroomExpert",
@@ -65,20 +65,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Widely eaten. Mild, slightly sweet flavor when cooked. Older specimens can taste bitter, so people pick young, firm ones. Expert identification of the whole mushroom is required before eating a wild one.",
   gbifKey: 2554716,
-  stories: [
-    {
-      title: "Michelin-Star Mushroom in Scandinavia",
-      text: "Noma's Rene Redzepi has featured Hedgehog Mushrooms on the menu multiple times, prizing them for their clean flavor and firm texture. Scandinavian foragers consider autumn hedgehog patches a closely guarded secret.",
-      location: "Copenhagen, Denmark",
-      source: "Noma restaurant",
-    },
-    {
-      title: "Dog Walker's Surprise Bounty",
-      text: "A forager in British Columbia stumbled on a massive flush of Hedgehog Mushrooms while walking her dog in Stanley Park in October 2020. She filled two bags and reported that the mushrooms were growing in a fairy ring nearly three meters across under old oak trees.",
-      location: "Vancouver, BC, Canada",
-      source: "Vancouver Mycological Society",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "hedgehog mushroom identification",
     "mushroom with teeth underneath",
@@ -96,7 +83,7 @@ const species: SpeciesRecord = {
   funFacts: [
     "The spores form on the outside of the tiny spines under the cap. Most familiar mushrooms use gills or pores for this instead.",
     "In French markets, it's sold as 'pied de mouton' (sheep's foot), and it's been a beloved market mushroom since before the French Revolution.",
-    "The spines break off easily when touched, which is actually a helpful ID feature. Rub your thumb across the underside — if tiny teeth crumble away, you've got a hedgehog.",
+    "The spines are so brittle that they crumble when you rub them.",
     "Unlike most mushrooms that release spores from gills or pores, the Hedgehog Mushroom drops its spores from the tips of those hanging teeth — gravity does all the work.",
     "A single hedgehog patch can produce mushrooms in the same spot for decades, as the underground mycelium network can live for many years in partnership with its host trees.",
   ],

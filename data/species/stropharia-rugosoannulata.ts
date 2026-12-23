@@ -45,14 +45,14 @@ const species: SpeciesRecord = {
     {
       name: "Stropharia aeruginosa (Verdigris Agaric)",
       distinction:
-        "Same genus, similar shape and ring structure. Distinguished by its blue-green to verdigris-colored cap with slimy white scales. Not considered edible. The color is unmistakable.",
-      externalUrl: "https://www.inaturalist.org/taxa/55583-Stropharia-aeruginosa",
-      externalSource: "iNaturalist",
+        "Same genus, similar shape and ring structure. It has a blue-green, slimy cap with white scales. First Nature lists it as probably poisonous. Color alone does not identify a mushroom.",
+      externalUrl: "https://www.first-nature.com/fungi/stropharia-aeruginosa.php",
+      externalSource: "First Nature",
     },
   ],
   edibility: "edible",
   edibilityNote:
-    "Excellent edible mushroom. Best when young, while the caps are still burgundy and firm. The flavor is mild, nutty, and slightly earthy, with a firm, meaty texture that holds up well to cooking. Can be sauteed, grilled, added to soups, or used as a portobello substitute. Older specimens with faded caps and dark gills are still edible but less desirable. As with all wild mushrooms, cook thoroughly before eating.",
+    "Excellent edible mushroom. Best when young, while the caps are still burgundy and firm. The flavor is mild, nutty, and slightly earthy, with a firm, meaty texture that holds up well to cooking. Can be sauteed, grilled, added to soups, or used as a portobello substitute. Older specimens with faded caps and dark gills are still edible but less desirable. Cook it thoroughly before eating.",
   gbifKey: 2533347,
   stories: [
     {
