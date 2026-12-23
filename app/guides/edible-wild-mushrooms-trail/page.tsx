@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PoisonHelp } from "@/components/poison-help";
 
-const title =
-  "Mushrooms You Can Eat Right Off the Trail (If You Know What You're Doing)";
+const title = "9 Edible Wild Mushrooms and Their Look-Alikes";
 const description =
-  "A trail-by-trail guide to the best edible wild mushrooms you can forage on a hike: chanterelles, porcini, morels, chicken of the woods, and more. Written by a Pacific Northwest forager who's eaten them all.";
+  "Nine wild mushrooms people eat, from chanterelles to hen of the woods: what they look like, where and when they grow, and the poisonous ones they get mixed up with.";
 const url = "/guides/edible-wild-mushrooms-trail";
 
 export const metadata: Metadata = {
@@ -44,21 +44,152 @@ const jsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2026-03-06",
-  mainEntityOfPage: url,
+  dateModified: "2026-12-23",
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": url,
+  },
 };
 
-const seoQueries = [
-  "edible wild mushrooms",
-  "mushrooms you can eat in the wild",
-  "trail mushrooms edible",
-  "foraging mushrooms pacific northwest",
-  "best wild mushrooms to eat",
-  "chanterelle foraging",
-  "wild mushroom identification edible",
-  "mushrooms you can eat on a hike",
-  "beginner edible wild mushrooms",
-  "cooking wild mushrooms campfire",
-  "how to forage mushrooms safely",
+const a = "text-primary underline hover:text-primary/80";
+/** Our page on one kind of mushroom. */
+const L = ({ to, children }: { to: string; children: React.ReactNode }) => (
+  <Link href={`/mushrooms/${to}`} className={a}>{children}</Link>
+);
+/** Our side-by-side page on two kinds. */
+const Vs = ({ to, children }: { to: string; children: React.ReactNode }) => (
+  <Link href={`/compare/${to}`} className={a}>{children}</Link>
+);
+/** Where a fact comes from. */
+const Src = ({ to, children }: { to: string; children: React.ReactNode }) => (
+  <a href={to} target="_blank" rel="noopener noreferrer" className={a}>{children}</a>
+);
+const firstNature = (page: string) => `https://www.first-nature.com/fungi/${page}.php`;
+
+type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string; /** Upright 3:4 photo, shown whole. */ upright?: boolean };
+type Kind = { id: string; name: string; grows: string; mixedUp: string; photo: Photo; look: React.ReactNode; seen: string; watch: React.ReactNode[] };
+
+/** "CC BY-SA 4.0" becomes the address of that licence. Anything else gets no link. */
+const licenseLink = (license: string) => {
+  const m = /^CC (BY|BY-SA) (\d\.\d)$/.exec(license);
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : undefined;
+};
+
+// "seen" months: public/guides/mushroom-foraging-by-season/sightings.json, made by scripts/season-sightings.mjs.
+const kinds: Kind[] = [
+  {
+    id: "chanterelle",
+    name: "Chanterelle",
+    grows: "Soil, near trees",
+    mixedUp: "Jack-o’-lantern (poisonous), deadly webcap",
+    photo: { img: "/images/species/cantharellus-cibarius/03-side.jpg", alt: "One golden chanterelle in moss, with ridges running down its pale stem", caption: "A chanterelle in Germany in August.", by: "Holger Krisp", file: "Pfifferling_Cantharellus_cibarius.jpg", license: "CC BY 3.0" },
+    look: <><L to="cantharellus-cibarius">Chanterelles</L> are golden yellow and shaped like a trumpet. Under the cap are blunt wrinkles that run down the stem, not thin blades. They grow from the soil near oak, chestnut and hazel, and under conifers too.</>,
+    seen: "July to October in North America, July to September in Europe.",
+    watch: [
+      <>the <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is orange too, and it is <Src to={firstNature("omphalotus-illudens")}>poisonous</Src>. The <L to="cortinarius-rubellus">deadly webcap</L> has been <Src to={firstNature("cortinarius-rubellus")}>picked by mistake for chanterelles</Src>, and people have died. No single feature proves a mushroom is a chanterelle, not even the wrinkles.</>,
+      <>Compare: <Vs to="cantharellus-cibarius-vs-omphalotus-olearius">chanterelle and jack-o&rsquo;-lantern</Vs>, <Vs to="cantharellus-cibarius-vs-cortinarius-rubellus">chanterelle and deadly webcap</Vs>.</>,
+    ],
+  },
+  {
+    id: "porcini",
+    name: "Porcini",
+    grows: "Soil, near trees",
+    mixedUp: "Satan’s bolete (poisonous), bitter bolete",
+    photo: { img: "/guides/edible-wild-mushrooms-trail/03.jpg", alt: "Porcini with a round brown cap and a thick pale stem in moss", caption: "Porcini in moss.", by: "Arthur Kaljas", file: "Penny_bun.JPG", license: "CC BY-SA 4.0" },
+    look: <><L to="boletus-edulis">Porcini</L> are also called king bolete, cep or penny bun. They have a brown cap and a thick, pale stem. Under the cap is a sponge of tiny holes, not gills. They grow from the soil near beech, birch, pine and spruce.</>,
+    seen: "August to November in North America, August to October in Europe.",
+    watch: [
+      <>some mushrooms of this kind are poisonous, such as <L to="rubroboletus-satanas">Satan&rsquo;s bolete</L>. A 2025 report describes two people who became <Src to="https://pubmed.ncbi.nlm.nih.gov/40013857/">seriously ill</Src> after eating mushrooms thought to be porcini and a related kind.</>,
+      <>Compare: <Vs to="boletus-edulis-vs-rubroboletus-satanas">porcini and Satan&rsquo;s bolete</Vs>, <Vs to="boletus-edulis-vs-tylopilus-felleus">porcini and bitter bolete</Vs>.</>,
+    ],
+  },
+  {
+    id: "chicken-of-the-woods",
+    name: "Chicken of the woods",
+    grows: "Tree trunks",
+    mixedUp: "Jack-o’-lantern (poisonous)",
+    photo: { img: "/images/species/laetiporus-sulphureus/01-shelf-orange.jpg", alt: "Bright orange shelves with yellow edges on the trunk of an oak", caption: "Chicken of the woods on an oak in Ukraine in May.", by: "George Chernilevsky", file: "Laetiporus_sulphureus_2023_G1.jpg", license: "CC BY 4.0" },
+    look: <><L to="laetiporus-sulphureus">Chicken of the woods</L> grows as bright orange and yellow shelves on a tree trunk, often an oak, one above the other. Under each shelf are tiny holes, not gills.</>,
+    seen: "August to October in North America, May to September in Europe.",
+    watch: [
+      <>it <Src to="https://www.mykoweb.com/CAF/species/Laetiporus_gilbertsonii.html">upsets some people&rsquo;s stomachs</Src>, above all when it is old or not cooked enough. The kind of tree does not show that it is safe. Trying a small piece is not a safety test.</>,
+      <>Compare: <Vs to="laetiporus-sulphureus-vs-omphalotus-olearius">chicken of the woods and jack-o&rsquo;-lantern</Vs>.</>,
+    ],
+  },
+  {
+    id: "morel",
+    name: "Morel",
+    grows: "Soil, in spring",
+    mixedUp: "False morel (deadly)",
+    photo: { img: "/guides/edible-wild-mushrooms-trail/05.jpg", alt: "One brown morel with a pitted cap among green plants", caption: "A morel among spring plants.", by: "U.S. Fish and Wildlife Service", file: "Wild_morel_sponge_mushroom_morchella_esculenta_vaporarius.jpg", license: "Public domain", upright: true },
+    look: <><L to="morchella-esculenta">Morels</L> have a tan or brown cap covered in deep pits, like a honeycomb. The cap and the stem are hollow. They come up from the soil in spring, often under trees.</>,
+    seen: "April and May in North America and in Europe.",
+    watch: [
+      <><L to="gyromitra-esculenta">false morels</L> come up in the same months and <Src to={firstNature("morchella-esculenta")}>can kill</Src>. Their caps have folds like a brain, not pits. Cutting a mushroom open does not prove that it is safe.</>,
+      <>True morels can harm you too. In 2023, 51 people became ill and two died after eating at one restaurant in Montana. The illness was <Src to="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm">linked to morels</Src>, and most strongly to raw ones.</>,
+      <>Compare: <Vs to="gyromitra-esculenta-vs-morchella-esculenta">false morel and morel</Vs>.</>,
+    ],
+  },
+  {
+    id: "oyster-mushroom",
+    name: "Oyster mushroom",
+    grows: "Dead or dying trees",
+    mixedUp: "Angel wings (poisonous)",
+    photo: { img: "/guides/edible-wild-mushrooms-trail/06.jpg", alt: "Gray-brown oyster mushrooms in layers on a dead log", caption: "Oyster mushrooms on a dead trunk in the Netherlands in December.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_25-12-2020_(d.j.b.)_01.jpg", license: "CC BY-SA 4.0" },
+    look: <><L to="pleurotus-ostreatus">Oyster mushrooms</L> grow in layers of fan-shaped caps on dead or dying trees, often beech and oak. They can be white, cream, brown or blue-gray. Pale gills run down to a very short stem.</>,
+    seen: "October to January in North America, October to December in Europe.",
+    watch: [
+      <>angel wings are thin and white, and grow on <Src to={firstNature("pleurocybella-porrigens")}>old conifer wood</Src>. In 2004, 59 people in Japan became ill after eating them, and <Src to="https://pubmed.ncbi.nlm.nih.gov/36377137/">17 died</Src>.</>,
+    ],
+  },
+  {
+    id: "black-trumpet",
+    name: "Black trumpet",
+    grows: "Soil, among leaves",
+    mixedUp: "Devil’s urn and other dark cups",
+    photo: { img: "/images/species/craterellus-cornucopioides/04-cluster.jpg", alt: "A group of dark gray, horn-shaped black trumpets among leaves and grass", caption: "Black trumpets among leaves in July.", by: "Jerzy Opioła", file: "Craterellus_cornucopioides_a1_(1).JPG", license: "CC BY-SA 4.0" },
+    look: <><L to="craterellus-cornucopioides">Black trumpets</L> are dark gray to black and shaped like a horn. They are hollow all the way down, and the outside has fine wrinkles, not gills. They grow under beech and oak, where the dark color makes them hard to see.</>,
+    seen: "July to September in eastern North America, December to February in the west, August to October in Europe.",
+    watch: [
+      <>other dark mushrooms are shaped like a cup or horn too. One is <Src to="https://www.mushroomexpert.com/urnula_craterium.html">devil&rsquo;s urn</Src>, which comes up in spring. The shape and color alone do not tell you which one you have.</>,
+    ],
+  },
+  {
+    id: "hedgehog-mushroom",
+    name: "Hedgehog mushroom",
+    grows: "Soil, near trees",
+    mixedUp: "Other mushrooms with spines",
+    photo: { img: "/images/species/hydnum-repandum/02-woodland-pair.jpg", alt: "Hedgehog mushroom seen from below, with pale spines under a cream cap", caption: "The spines under a hedgehog mushroom.", by: "D J Kelly", file: "Hedgehog_fungi.jpg", license: "Public domain" },
+    look: <><L to="hydnum-repandum">Hedgehog mushrooms</L> have a cream or tan cap. Soft spines hang under it, where other mushrooms have gills. They grow in moss and old leaves, sometimes in a ring.</>,
+    seen: "August to December in North America, August to November in Europe.",
+    watch: [
+      <>other mushrooms have spines too. Spines do not prove which one you have, or that it is safe.</>,
+    ],
+  },
+  {
+    id: "lions-mane",
+    name: "Lion’s mane",
+    grows: "Old beech and oak",
+    mixedUp: "Other white mushrooms with spines",
+    photo: { img: "/images/species/hericium-erinaceus/05-mature.jpg", alt: "White lion's mane with long hanging spines on a tree trunk", caption: "Lion’s mane on a tree in November.", by: "Becky", file: "Hericium_erinaceus_104664221.jpg", license: "CC0", upright: true },
+    look: <><L to="hericium-erinaceus">Lion&rsquo;s mane</L> looks like a white beard. Long, soft spines hang from one lump on a beech or oak.</>,
+    seen: "October to December in North America, October and November in Europe.",
+    watch: [
+      <>in Britain it is rare, and <Src to={firstNature("hericium-erinaceus")}>picking it is against the law</Src>. Take a photo and leave it. Shops sell lion&rsquo;s mane that was grown on farms.</>,
+    ],
+  },
+  {
+    id: "hen-of-the-woods",
+    name: "Hen of the woods",
+    grows: "The foot of oaks",
+    mixedUp: "Black-staining polypore",
+    photo: { img: "/images/species/grifola-frondosa/01-field.jpg", alt: "A large clump of gray-brown, wavy fans on the ground beside a tree", caption: "Hen of the woods in a London park in September.", by: "Lukas", file: "Grifola_frondosa_(29715305790).jpg", license: "CC BY-SA 2.0" },
+    look: <><L to="grifola-frondosa">Hen of the woods</L>, also called maitake, is a big clump of gray-brown, wavy fans. It grows at the foot of a tree, most often an oak.</>,
+    seen: "September and October in North America and in Europe.",
+    watch: [
+      <>the black-staining polypore also grows in big clumps at the foot of trees. It turns black where you press it, and it has <Src to={firstNature("meripilus-giganteus")}>upset some people&rsquo;s stomachs</Src>.</>,
+    ],
+  },
 ];
 
 export default function EdibleWildMushroomsTrailPage() {
@@ -68,736 +199,119 @@ export default function EdibleWildMushroomsTrailPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <main className="min-h-screen bg-background text-foreground">
-        <article className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
-          {/* Header */}
-          <header className="mb-12">
-            <h1 className="font-heading text-4xl font-bold tracking-tight sm:text-5xl">
-              {title}
-            </h1>
-            <p className="mt-4 text-sm text-muted-foreground">
-              By{" "}
-              <a
-                href="https://orangutany.com"
-                className="font-medium text-foreground hover:underline"
-              >
-                Orangutany Team
-              </a>{" "}
-              &middot; March 6, 2026
-            </p>
-          </header>
+      <article className="mx-auto max-w-3xl px-6 py-8">
+        <header>
+          <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+            {title}
+          </h1>
+          <p className="mt-2 text-xs text-muted-foreground">
+            By <Link href="/authors/orangutany-team" className="underline">Orangutany Team</Link> &middot; March 2026 &middot; Rewritten and rechecked December 23, 2026
+          </p>
+        </header>
 
-          <figure className="my-8">
-            <img
-              src="/guides/edible-wild-mushrooms-trail/01.jpg"
-              alt="Lush green Hoh Rainforest trail in Olympic National Park, Washington State, with towering moss-draped trees and dense fern understory"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Hoh Rainforest, Olympic National Park — Photo: Doug Kerr / <a href="https://commons.wikimedia.org/wiki/File:Hoh_Rainforest_-_Olympic_National_Park_-_Washington_State_(9780003142).jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 2.0)
-            </figcaption>
-          </figure>
+        <p className="mt-6 rounded-lg border border-primary/30 bg-primary/5 p-3 text-base leading-relaxed text-foreground/80">
+          <strong>Short answer:</strong> do not eat a wild mushroom straight off the
+          trail. People in many countries eat the nine kinds below. But eat one only if
+          an expert has looked at that very mushroom and named it, and cook it well. A
+          photo, an app or this page cannot tell you that a mushroom is safe.
+        </p>
 
-          {/* Opening */}
-          <section className="prose-section mb-12">
-            <p className="text-lg leading-relaxed text-muted-foreground">
-              It&rsquo;s mile three on the Hoh River Trail in Olympic National
-              Park, and the rain finally stopped about an hour ago. The moss is
-              dripping. The air smells like wet cedar and something else,
-              something earthy and sharp, like the forest is exhaling.
-              That&rsquo;s when you see them: golden chanterelles, dozens of
-              them, pushing through the moss along a nurse log.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-              You drop your pack. You crouch down. And for a second you forget
-              about the twelve miles still ahead of you, because right here,
-              right now, the forest just handed you dinner.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-              I&rsquo;ve been foraging wild mushrooms on trails across the
-              Pacific Northwest, the Rockies, the Appalachians, and a few
-              mountain ranges in Europe for close to fifteen years. What follows
-              are the mushrooms I trust enough to eat on the trail,the
-              ones I&rsquo;ve cooked over camp stoves and open fires, the ones
-              I&rsquo;d feed to friends without a second thought. Every single
-              one of them has a story attached to it.
-            </p>
-          </section>
+        <PoisonHelp />
 
-          {/* Chanterelles */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/cantharellus-cibarius"
-                className="hover:underline"
-              >
-                Chanterelles
-              </Link>
+        <div className="mt-6 overflow-hidden rounded-xl border border-border">
+          <table className="w-full text-left text-[13px] sm:text-sm">
+            <caption className="sr-only">Nine wild mushrooms, where they grow and what they get mixed up with</caption>
+            <thead className="bg-muted/50 text-foreground">
+              <tr>
+                <th scope="col" className="p-2 font-semibold sm:p-3">Mushroom</th>
+                <th scope="col" className="p-2 font-semibold sm:p-3">Grows on</th>
+                <th scope="col" className="p-2 font-semibold sm:p-3">Mixed up with</th>
+              </tr>
+            </thead>
+            <tbody>
+              {kinds.map((k) => (
+                <tr key={k.id} className="border-t border-border align-top">
+                  <td className="p-2 sm:p-3"><a href={`#${k.id}`} className={a}>{k.name}</a></td>
+                  <td className="p-2 text-foreground/80 sm:p-3">{k.grows}</td>
+                  <td className="p-2 text-foreground/80 sm:p-3">{k.mixedUp}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {kinds.map((k) => (
+          <section key={k.id} id={k.id} className="mt-12 scroll-mt-20">
+            <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground sm:text-2xl">
+              {k.name}
             </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Cantharellus cibarius
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/02.jpg"
-                alt="A cluster of golden chanterelle mushrooms (Cantharellus cibarius) growing together on the forest floor"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
+            <figure className="my-4">
+              {/* The limit sits on the div: globals.css sets max-width on every img. */}
+              <div className={k.photo.upright ? "mx-auto max-w-[315px]" : undefined}>
+                <img
+                  src={k.photo.img}
+                  alt={k.photo.alt}
+                  className={`${k.photo.upright ? "aspect-[3/4]" : "aspect-[4/3]"} w-full rounded-xl object-cover`}
+                  loading="lazy"
+                />
+              </div>
               <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Golden chanterelles in their natural habitat — Photo: Phobulos / <a href="https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_-_group.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)
+                {k.photo.caption} Photo: {k.photo.by} /{" "}
+                <a href={`https://commons.wikimedia.org/wiki/File:${k.photo.file}`} target="_blank" rel="noopener noreferrer" className="text-primary underline">
+                  Wikimedia Commons
+                </a>{" "}
+                (
+                {licenseLink(k.photo.license) ? (
+                  <a href={licenseLink(k.photo.license)} target="_blank" rel="noopener noreferrer" className="text-primary underline">
+                    {k.photo.license}
+                  </a>
+                ) : (
+                  k.photo.license
+                )}
+                ){k.photo.upright ? "" : ", cropped to fit"}
               </figcaption>
             </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                You almost stepped on the first one. That&rsquo;s how it always
-                goes with chanterelles,you walk right past a dozen
-                before your eyes adjust. They blend into the duff until suddenly
-                they don&rsquo;t, and then you see them everywhere, like your
-                brain flipped a switch.
-              </p>
-              <p>
-                These are the mushrooms of Pacific Northwest old growth. Douglas
-                fir, Sitka spruce, western hemlock,chanterelles form
-                mycorrhizal relationships with all of them. You&rsquo;ll find
-                them from September through November in Washington and Oregon,
-                often along game trails and in the mossy gaps between nurse logs.
-                Bend down and smell one. If it smells faintly of apricots,
-                you&rsquo;re in the right place.
-              </p>
-              <p>
-                The key identification feature is the false gills (see <a href="https://www.mushroomexpert.com" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">MushroomExpert.com</a> for detailed descriptions):
-                they&rsquo;re not true blade-like gills but shallow, forking
-                ridges that run down the stem. That&rsquo;s what separates a
-                real chanterelle from a jack-o&rsquo;-lantern mushroom, which
-                has true gills and will ruin your night.
-              </p>
-              <p>
-                When you harvest, cut them at the base with a knife. Don&rsquo;t
-                pull. Leave the mycelium intact so the patch keeps producing
-                year after year. I&rsquo;ve been going back to the same spots on
-                the Hoh for over a decade.
-              </p>
-              <p>
-                The campfire saute is simple because it should be: butter,
-                garlic, a pinch of salt. Maybe some thyme if you packed it. Cook
-                them until the edges go golden and crispy. If I could only eat
-                one wild mushroom for the rest of my life, this is it.
-              </p>
-            </div>
-          </section>
-
-          {/* Porcini */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/boletus-edulis"
-                className="hover:underline"
-              >
-                Porcini / King Bolete
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Boletus edulis
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/03.jpg"
-                alt="A thick-stemmed porcini mushroom (Boletus edulis) with its characteristic brown cap growing on the forest floor"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                King bolete (porcini) in a European forest — Photo: Arthur Kaljas / <a href="https://commons.wikimedia.org/wiki/File:Penny_bun.JPG" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 4.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                The Italian hikers found them before we did. We were above
-                treeline in the Dolomites, somewhere between Rifugio Lagazuoi
-                and Cortina, and this couple in their sixties was crouching in a
-                meadow with a wicker basket already half full. They didn&rsquo;t
-                speak much English. They didn&rsquo;t need to. The smiles said
-                everything.
-              </p>
-              <p>
-                Porcini are the royalty of wild mushrooms. You&rsquo;ll find
-                them in alpine meadows and conifer forests across Europe, and if
-                you know where to look, in the Colorado Rockies and the Cascades
-                too. They&rsquo;re mycorrhizal with spruce, pine, and fir. The
-                cap is brown and slightly tacky when wet. Flip it over and
-                instead of gills, you&rsquo;ll see a spongy pore surface
-               ,that&rsquo;s the bolete family signature.
-              </p>
-              <p>
-                Here&rsquo;s the thing about porcini though: check for worms.
-                Slice the stem lengthwise before you get too excited. If
-                it&rsquo;s riddled with tiny tunnels, the larvae got there
-                first. Small holes near the base? You can usually trim around
-                those. But if the whole thing looks like Swiss cheese, leave it
-                for the forest.
-              </p>
-              <p>
-                My trail move is to slice them thin and dry them on a flat rock
-                in the sun, or string them on paracord and hang them from your
-                pack. Dried porcini weigh nothing and they turn a basic trail
-                risotto into something you&rsquo;d pay forty dollars for in a
-                restaurant.
-              </p>
-            </div>
-          </section>
-
-          {/* Chicken of the Woods */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/laetiporus-sulphureus"
-                className="hover:underline"
-              >
-                Chicken of the Woods
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Laetiporus sulphureus
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/04.jpg"
-                alt="Bright orange and yellow chicken of the woods (Laetiporus sulphureus) shelf fungus growing on a dead oak tree trunk"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Chicken of the woods erupting from a dead oak — Photo: Henk Monster / <a href="https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_(Chicken_of_the_Woods_or_Sulphur_shelf,_D%3D_Schwefelporling,_F%3D_Polypore_soufr%C3%A9,_NL%3D_Zwavelzwam)_white_spores_and_causes_brown_rot,_at_a_dead_trunk_of_an_Oak_tree_at_Schaarsbergen_-_panoramio.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                You don&rsquo;t find chicken of the woods. It finds you.
-                You&rsquo;re hiking along some section of the Appalachian Trail
-                in Virginia, thinking about nothing in particular, and suddenly
-                there&rsquo;s this explosion of neon orange and yellow on a dead
-                oak twenty feet off trail. It looks almost fake, like someone
-                glued a sculpture to the tree.
-              </p>
-              <p>
-                This is one of the easiest wild mushrooms to identify. Nothing
-                else in the forest looks like this,bright sulfur-orange
-                shelving brackets, sometimes as big as a dinner plate, growing
-                in overlapping clusters on dead or dying hardwoods. The
-                underside is bright yellow with tiny pores.
-              </p>
-              <p>
-                And it honestly tastes and cooks like actual chicken. I&rsquo;m
-                not exaggerating. Tear it into strips, saute it with oil and
-                seasoning, and you could fool a vegetarian&rsquo;s carnivore
-                friends at a cookout. The texture is meaty and fibrous in a way
-                that no other mushroom quite matches.
-              </p>
-              <p>
-                The rule: young specimens only. You want the edges to be tender
-                and moist, almost juicy when you press them. If the edges are
-                dry, crumbly, or chalky white, it&rsquo;s past prime. Older
-                chicken of the woods gets tough and can upset your stomach. Also
-                avoid any growing on conifers or eucalyptus,some people
-                react badly to those.
-              </p>
-            </div>
-          </section>
-
-          {/* Morels */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/morchella-esculenta"
-                className="hover:underline"
-              >
-                Morels
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Morchella esculenta
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/05.jpg"
-                alt="Wild morel mushroom (Morchella esculenta) with its distinctive honeycomb-ridged cap emerging from the soil"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                A wild morel emerging from the ground — Photo: U.S. Fish and Wildlife Service / <a href="https://commons.wikimedia.org/wiki/File:Wild_morel_sponge_mushroom_morchella_esculenta_vaporarius.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (Public domain)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                Fire season ended three months ago, and now the hillside is
-                covered. This is a burn site east of the Cascades,
-                charred ponderosa pine trunks standing like matchsticks, and
-                between them, hundreds and hundreds of morels pushing through
-                the ash and gravel. It looks like the forest is healing itself,
-                which in a way it is.
-              </p>
-              <p>
-                Burn morels are one of the great treasures of the mushroom
-                world. The season after a wildfire, these things erupt in
-                unbelievable quantities. People drive hours, hike miles, and
-                guard their burn sites like family secrets. I&rsquo;ve seen
-                people get genuinely angry when they find another forager in
-                &ldquo;their&rdquo; burn. People guard their morel spots like
-                family secrets.
-              </p>
-              <p>
-                Identification is straightforward: that honeycomb-ridged cap is
-                unmistakable. But here&rsquo;s the test that matters:
-                slice one in half lengthwise. A true morel is completely hollow
-                from the tip of the cap to the base of the stem. One continuous
-                hollow chamber. A false morel (Gyromitra) has a cottony or
-                chambered interior. That distinction could save your life,
-                because false morels contain gyromitrin, which is a serious
-                toxin.
-              </p>
-              <p>
-                Spring is morel season. March through May depending on elevation
-                and latitude. They like disturbed ground,burn sites, old
-                orchards, river bottoms, even landscaping bark around suburban
-                tulip poplars. But the burn morels in the eastern Cascades are
-                the ones that haunt my dreams.
-              </p>
-            </div>
-          </section>
-
-          {/* Oyster Mushrooms */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/pleurotus-ostreatus"
-                className="hover:underline"
-              >
-                Oyster Mushrooms
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Pleurotus ostreatus
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/06.jpg"
-                alt="A cluster of pale oyster mushrooms (Pleurotus ostreatus) fanning out from a tree trunk in winter"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Oyster mushrooms fruiting on a tree in late December — Photo: Dominicus Johannes Bergsma / <a href="https://commons.wikimedia.org/wiki/File:Gewone_oesterzwam_(Pleurotus_ostreatus)_25-12-2020_(d.j.b.)_01.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 4.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                February in the Pacific Northwest. Everything is gray and dead
-                except these. You&rsquo;re on some soggy trail outside of
-                Olympia, the kind of hike you do in February just to prove you
-                still go outside, and there on a fallen alder is a cascade of
-                pale, fan-shaped mushrooms that look almost luminous against the
-                dark bark.
-              </p>
-              <p>
-                Oyster mushrooms are the winter forager&rsquo;s best friend.
-                When nothing else fruits,when the chanterelles are done
-                and the morels are months away,oysters are out there on
-                dead and dying hardwoods, fruiting through rain and
-                near-freezing temperatures. They&rsquo;re saprophytic, meaning
-                they decompose dead wood rather than forming relationships with
-                living trees.
-              </p>
-              <p>
-                Identification: fan or shelf-shaped caps, white to gray to
-                brown, with white gills running down a short offset stem (or no
-                stem at all). They grow in overlapping clusters. The smell is
-                mild and pleasant, slightly anise-like. The one look-alike to
-                watch for is the angel wing (Pleurocybella porrigens), which is
-                thinner, pure white, and grows on conifer wood. Stick to
-                hardwoods and you&rsquo;re safe.
-              </p>
-              <p>
-                Oysters are mild and versatile,they take on whatever
-                flavor you cook them with. Tear them into strips and they crisp
-                up beautifully. Not the most exciting mushroom on this list, but
-                when it&rsquo;s February and you&rsquo;re cold and wet and you
-                find a massive flush of them, they feel like a gift.
-              </p>
-            </div>
-          </section>
-
-          {/* Black Trumpets */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/craterellus-cornucopioides"
-                className="hover:underline"
-              >
-                Black Trumpets
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Craterellus cornucopioides
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/07.jpg"
-                alt="Dark funnel-shaped black trumpet mushrooms (Craterellus cornucopioides) growing among forest floor debris"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Black trumpets nestled in the forest floor — Photo: Igorgrujovski / <a href="https://commons.wikimedia.org/wiki/File:Black_Trumpet.JPG" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                You have to get down on your knees to see them. Seriously. Black
-                trumpets are laying right there in the leaf litter, dark little
-                funnels the exact same color as the decomposing oak leaves
-                around them, and you will walk past them fifty times before you
-                find your first one. Then you find a hundred.
-              </p>
-              <p>
-                They grow in oak and beech forests, often along the edges of
-                trails and in mossy depressions where moisture collects. The
-                Pacific Northwest has them. So does the eastern US. So does most
-                of Europe. They&rsquo;re called &ldquo;the poor man&rsquo;s
-                truffle&rdquo; in France (trompette de la mort, which translates
-                to &ldquo;trumpet of death&rdquo;,a terrible name for
-                such a delicious mushroom).
-              </p>
-              <p>
-                The flavor is rich, smoky, almost fruity. Dried black trumpets
-                are incredible,they concentrate into something intensely
-                savory, and you can crumble them into pasta, risotto, cream
-                sauces, anything. They&rsquo;re thin-fleshed so they dry fast,
-                even just in your pack on a warm day.
-              </p>
-              <p>
-                Here&rsquo;s the beautiful thing: black trumpets have almost no
-                dangerous look-alikes. The dark color, the funnel shape, the
-                smooth underside with no true gills,nothing toxic shares
-                that combination. This is one of the safest wild mushrooms to
-                forage if you&rsquo;re just starting out.
-              </p>
-            </div>
-          </section>
-
-          {/* Hedgehog Mushroom */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/hydnum-repandum"
-                className="hover:underline"
-              >
-                Hedgehog Mushroom
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Hydnum repandum
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/08.jpg"
-                alt="Hedgehog mushroom (Hydnum repandum) showing its distinctive spiny teeth on the underside of the cap"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Hedgehog mushroom with its signature teeth — Photo: Martin / <a href="https://commons.wikimedia.org/wiki/File:Hydnum_repandum_102029247.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY 4.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                Flip it over and instead of gills, there are tiny teeth. Little
-                spines hanging down from the underside of the cap, like a soft
-                brush. That&rsquo;s the hedgehog mushroom, and it&rsquo;s one of
-                the most beginner-friendly wild edibles out there because
-                nothing dangerous looks like this.
-              </p>
-              <p>
-                You&rsquo;ll find hedgehogs in the same forests as chanterelles
-               ,Pacific Northwest conifers, European mixed forests,
-                anywhere with a thick duff layer and decent rainfall.
-                They&rsquo;re mycorrhizal, so they&rsquo;re always near living
-                trees. The cap is cream to pale orange, wavy and irregular, and
-                the stem is thick and off-center. They look a little like a
-                chanterelle from above, but that toothed underside is completely
-                unique.
-              </p>
-              <p>
-                The flavor is nutty and mild, slightly sweet. Not as punchy as a
-                chanterelle, not as rich as a porcini, but deeply satisfying in
-                its own quiet way. They saute well and hold their texture. I
-                like them in scrambled eggs on a camp stove morning, when
-                you&rsquo;re not trying to be fancy and just want something
-                good.
-              </p>
-              <p>
-                If you&rsquo;re nervous about foraging,and you should be
-                a little nervous, that&rsquo;s healthy,start with
-                hedgehogs. The teeth make them one of the easiest mushrooms to
-                recognise. Still check every feature, and if in doubt, leave it.
-              </p>
-            </div>
-          </section>
-
-          {/* Lion's Mane */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/hericium-erinaceus"
-                className="hover:underline"
-              >
-                Lion&rsquo;s Mane
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Hericium erinaceus
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/09.jpg"
-                alt="White lion's mane mushroom (Hericium erinaceus) with cascading icicle-like spines growing from a beech tree"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Lion&rsquo;s mane on a beech tree in January — Photo: Henk Monster / <a href="https://commons.wikimedia.org/wiki/File:Hericium_erinaceus_(Bearded_Tooth_or_Lion%27s_Mane_Mushroom,_D%3D_Igel-Stachelbart_or_L%C3%B6wenm%C3%A4hne,_F%3D_Hydne_h%C3%A9risson,_NL%3D_Pruikzwam)_white_spores_and_causes_white_rot,_at_Lichtenbeek._Even_mid_Januari_still_there._Look_at_-_panoramio.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                It looks like someone left a white wig on a log. Or a frozen
-                waterfall. Or a very confused Pomeranian. Lion&rsquo;s mane is
-                one of those mushrooms that stops you in your tracks because it
-                just doesn&rsquo;t look real,this cascading mass of
-                long, white, dangling spines growing from a wound on a dead
-                beech or oak.
-              </p>
-              <p>
-                You&rsquo;ll find them on dead and dying hardwoods throughout
-                the eastern US, the Pacific Northwest, and across Europe and
-                Asia. They&rsquo;re saprophytic and sometimes weakly parasitic.
-                Look for them in late summer through fall, usually higher up on
-                the trunk where a branch broke off or where the bark was
-                damaged.
-              </p>
-              <p>
-                The texture when cooked is remarkable,it shreds like
-                crab meat and has a similar sweetness and density. Slice it into
-                thick steaks, sear in butter until the edges brown, and I
-                promise you&rsquo;ll forget you&rsquo;re eating a fungus. It
-                soaks up flavors like a sponge but also has its own subtle
-                seafood-like character that&rsquo;s genuinely unique.
-              </p>
-              <p>
-                Lion&rsquo;s mane is also one of the few culinary mushrooms with
-                legitimate medicinal research behind it. Studies have shown it
-                stimulates nerve growth factor (NGF) production, which has
-                implications for neurological health. I&rsquo;m not making
-                health claims here,I&rsquo;m a hiker, not a doctor
-               ,but it&rsquo;s fascinating that something this delicious
-                might also be good for your brain.
-              </p>
-            </div>
-          </section>
-
-          {/* Hen of the Woods */}
-          <section className="mb-12">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              <Link
-                href="/mushrooms/grifola-frondosa"
-                className="hover:underline"
-              >
-                Hen of the Woods (Maitake)
-              </Link>
-            </h2>
-            <p className="mt-1 text-sm italic text-muted-foreground">
-              Grifola frondosa
-            </p>
-
-            <figure className="my-8">
-              <img
-                src="/guides/edible-wild-mushrooms-trail/10.jpg"
-                alt="Multiple large hen of the woods mushrooms (Grifola frondosa) with overlapping gray-brown fronds growing at the base of an oak tree"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Hen of the woods at the base of an oak — Photo: Keith Miklas / <a href="https://commons.wikimedia.org/wiki/File:Many_Grifola_frondosa_at_the_base_of_an_oak_tree.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
-              </figcaption>
-            </figure>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                The base of the oak looks like it&rsquo;s wearing a dress. A
-                massive, ruffled, gray-brown dress made of overlapping fronds
-                that cascades from the root flare out onto the ground. This is
-                hen of the woods, also called maitake, and finding a big one is
-                one of the most exciting things that can happen to you in the
-                fall woods.
-              </p>
-              <p>
-                These fruit at the base of oaks,almost always oaks
-               ,primarily in the eastern US. September through November.
-                They&rsquo;re parasitic on the tree&rsquo;s roots, so they come
-                back to the same spot year after year until the tree finally
-                gives out. A productive oak can produce maitake annually for
-                decades.
-              </p>
-              <p>
-                And they can be massive. I&rsquo;ve found specimens pushing
-                twenty pounds. You need a bag, sometimes two. The excitement of
-                finding a big hen is hard to describe,it&rsquo;s this
-                rush of disbelief and giddiness, like you just won some kind of
-                forest lottery that nobody else even knows is being played.
-              </p>
-              <p>
-                Tear the fronds apart along their natural seams, brush off any
-                dirt, and saute them hot and fast. The edges crisp up while the
-                centers stay tender and meaty. The flavor is deep and earthy
-                with a slight pepperiness. They also dehydrate beautifully if
-                you find more than you can eat, which with a twenty-pound
-                specimen is very likely.
-              </p>
-            </div>
-          </section>
-
-          {/* The Rules of Trail Eating */}
-          <section className="mb-12 border-l-2 border-primary pl-6">
-            <h2 className="font-heading text-2xl font-bold sm:text-3xl">
-              The Rules of Trail Eating
-            </h2>
-
-            <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                Before you go filling your pack with everything that looks
-                edible, here are the rules I live by. They&rsquo;re simple and
-                they&rsquo;re non-negotiable.
-              </p>
-
-              <ul className="list-disc space-y-3 pl-6">
-                <li>
-                  <strong className="text-foreground">
-                    Cook everything.
-                  </strong>{" "}
-                  Even safe species can upset your stomach if you eat them raw.
-                  Some, like morels, are outright toxic uncooked. There&rsquo;s
-                  no good reason to eat a wild mushroom raw. Heat breaks down
-                  the chitin in cell walls and makes them digestible.
-                </li>
-                <li>
-                  <strong className="text-foreground">
-                    Carry a mesh bag
-                  </strong>{" "}
-                  so spores drop as you hike. You&rsquo;re literally seeding the
-                  forest behind you as you walk. Give back to the forest.
-                </li>
-                <li>
-                  <strong className="text-foreground">
-                    Take only what you&rsquo;ll eat.
-                  </strong>{" "}
-                  Filling a garbage bag with chanterelles because you can is not
-                  foraging, it&rsquo;s hoarding. Take what you need for the next
-                  meal or two.
-                </li>
-                <li>
-                  <strong className="text-foreground">
-                    Leave the small ones.
-                  </strong>{" "}
-                  Let them mature, drop spores, and complete their cycle. The big
-                  ones are better eating anyway.
-                </li>
-                <li>
-                  <strong className="text-foreground">
-                    When in doubt, don&rsquo;t.
-                  </strong>{" "}
-                  No mushroom is worth a hospital visit. If your identification
-                  is even slightly uncertain, leave it in the ground and go home
-                  alive. For information on <a href="https://www.ncbi.nlm.nih.gov/books/NBK537111/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">mushroom poisoning symptoms and treatment</a>, see the NIH resource.
-                </li>
-              </ul>
-
-              <p className="mt-4 italic">
-                The forest remembers how you treat it.
-              </p>
-            </div>
-          </section>
-
-          {/* Closing */}
-          <section className="mb-16">
-            <div className="space-y-4 text-lg leading-relaxed text-muted-foreground">
-              <p>
-                The best meal I&rsquo;ve ever had was chanterelles fried in
-                butter on a camp stove, eaten with my hands, sitting on a wet
-                log in the Olympic rainforest. No restaurant has come close. Not
-                because the cooking was better,it was butter and garlic
-                in a titanium pot,but because everything around it was
-                real. The rain, the moss, the smell of woodsmoke mixing with the
-                smell of mushrooms hitting hot fat, the sound of the Hoh River
-                somewhere below the ridge.
-              </p>
-              <p>
-                That&rsquo;s what trail foraging gives you that no farmers
-                market or grocery store ever will. It&rsquo;s not just food.
-                It&rsquo;s a conversation with the place you&rsquo;re in, a
-                reminder that the forest has been feeding people for thousands
-                of years and it hasn&rsquo;t stopped offering.
-              </p>
-              <p>
-                You just have to know what you&rsquo;re looking at. And you have
-                to be willing to get down on your knees in the mud to find it.
-              </p>
-            </div>
-          </section>
-
-          {/* SEO Queries */}
-          <footer className="border-t border-border pt-8">
-            <div className="flex flex-wrap gap-2">
-              {seoQueries.map((q) => (
-                <span
-                  key={q}
-                  className="rounded-full border border-border bg-card px-3 py-1 text-xs text-muted-foreground"
-                >
-                  {q}
-                </span>
+            <div className="space-y-3 text-base leading-relaxed text-foreground/80">
+              <p>{k.look}</p>
+              <p><strong>Seen most:</strong> {k.seen}</p>
+              {k.watch.map((w, i) => (
+                <p key={i}>{i === 0 && <strong>Watch out: </strong>}{w}</p>
               ))}
             </div>
+          </section>
+        ))}
 
-            <p className="mt-6 text-xs text-muted-foreground">
-              Orangutany Team writes about wild mushrooms and trail foraging for{" "}
-              <a
-                href="https://orangutany.com"
-                className="text-primary hover:underline"
-              >
-                Orangutany
-              </a>
-              .
-            </p>
-          </footer>
-        </article>
-      </main>
+        <section className="mt-12 text-base leading-relaxed text-foreground/80">
+          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
+            Before you pick anything
+          </h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5">
+            <li>
+              <strong>Ask an expert.</strong> A local mushroom club is a good place to start. Show the whole mushroom, with the bottom of the stem.
+            </li>
+            <li>
+              <strong>Take care away from home.</strong> What you learned in one place <Src to="https://www.poison.org/articles/wild-mushroom-warning">may not be right in another</Src>. Different look-alikes grow there.
+            </li>
+            <li>
+              <strong>Cook it well, but do not trust cooking.</strong> Heat <Src to="https://www.poison.org/articles/wild-mushroom-warning">does not make a poisonous mushroom safe</Src>.
+            </li>
+            <li>
+              <strong>Check the rules.</strong> Some parks ban picking. In Ontario&rsquo;s provincial parks <Src to="https://blog.ontarioparks.ca/foraging/">you may not pick any mushroom</Src>.
+            </li>
+            <li>
+              <strong>Stay on the path where you can.</strong> In a ten-year Swiss test, picking did not change how many mushrooms came up. Walking on the ground <Src to="https://conservationevidencejournal.com/individual-study/230">cut the number by about 30 percent</Src>.
+            </li>
+          </ul>
+        </section>
+
+        <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
+          <strong>Where the months come from:</strong> sightings on{" "}
+          <Src to="https://www.inaturalist.org">iNaturalist</Src> that other people had confirmed, up to December 21, 2026. Each range is the
+          shortest run of months with two of every three sightings, so you can find some earlier or later. See{" "}
+          <a href="/guides/mushroom-foraging-by-season/sightings.json" className="text-primary underline">every count</a> and our{" "}
+          <Link href="/guides/mushroom-foraging-by-season" className="text-primary underline">month-by-month guide</Link>.
+        </p>
+      </article>
     </>
   );
 }
