@@ -13,9 +13,13 @@ const species: SpeciesRecord = {
     genus: "Cortinarius",
   },
   summary:
-    "The Fool's Webcap is a warm reddish-brown mushroom that quietly destroys your kidneys over the course of days or weeks. It shares the same devastating orellanine toxin as its conifer-loving cousin, the Deadly Webcap, but prefers the company of oaks and beeches.",
+    "The Fool's Webcap is a warm reddish-brown mushroom that can cause severe kidney damage. It contains orellanine, the same toxin as the Deadly Webcap, but usually grows with oaks and beeches. Call a poison centre immediately if someone may have eaten one, even if they feel well.",
   description:
-    "Cortinarius orellanus is the broadleaf counterpart to the Deadly Webcap, and it is every bit as lethal. This unassuming reddish-brown mushroom grows quietly in oak and beech forests across Europe, looking for all the world like just another forgettable little brown mushroom. But it packs the same orellanine toxin that has put so many foragers on dialysis machines, and its delayed symptom onset makes it uniquely treacherous.\n\nThe Fool's Webcap has a dry, matte, reddish-brown to orange-brown cap with a finely fibrous or scaly surface. It lacks the pointed umbo of its relative Cortinarius rubellus and tends to be flatter and more broadly convex. The gills are orangey-brown and widely spaced, and the stem is yellowish, often with a slight fibrous texture. Like all Cortinarius species, young specimens display the characteristic cortina, a cobweb-like partial veil that leaves rusty traces on the stem.\n\nIn the 1950s a doctor's team in Poland traced a mass poisoning to this mushroom, which many mycologists had listed as edible until then.",
+    "Cortinarius orellanus is the broadleaf counterpart to the Deadly Webcap, and it is just as dangerous. It grows in oak and beech forests across Europe and looks like many other small brown mushrooms. It contains orellanine, a toxin that can badly damage the kidneys. Symptoms can be delayed for days or longer. Call a poison centre immediately if someone may have eaten one, even if they feel well.\n\nThe Fool's Webcap has a dry, matte, reddish-brown to orange-brown cap with a finely fibrous or scaly surface. It lacks the pointed umbo of its relative Cortinarius rubellus and tends to be flatter and more broadly convex. The gills are orangey-brown and widely spaced, and the stem is yellowish, often with a slight fibrous texture. Like all Cortinarius species, young specimens display the characteristic cortina, a cobweb-like partial veil that leaves rusty traces on the stem.\n\nIn the 1950s a doctor's team in Poland traced a mass poisoning to this mushroom, which many mycologists had listed as edible until then.",
+  claimLinks: [
+    { text: "Symptoms can be delayed for days or longer", url: "https://pubmed.ncbi.nlm.nih.gov/26553321/" },
+    { text: "traced a mass poisoning to this mushroom", url: "https://pubmed.ncbi.nlm.nih.gov/26553321/" },
+  ],
   identification: {
     cap: "3-8 cm across. Convex, becoming broadly convex to nearly flat with age. Reddish-brown to orange-brown, with a dry, matte, finely fibrous to minutely scaly surface. No umbo or only a slight one.",
     gills: "Broadly attached to the stem. Orange-brown to rusty brown, widely spaced, thick. Cortina remnants may be visible on young specimens.",
@@ -51,7 +55,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "deadly",
   edibilityNote:
-    "Contains orellanine, which causes delayed-onset renal failure. Symptoms may not appear for 3 to 20 days, beginning with extreme thirst, fatigue, and nausea, progressing to acute kidney failure. Permanent kidney damage or death can result. No antidote exists. Treatment involves dialysis and, in many cases, kidney transplantation. Cooking does not neutralize the toxin.",
+    "Contains orellanine, which can cause severe and sometimes permanent kidney damage, and can be fatal. Symptoms can be delayed for days or longer and can include stomach upset, thirst, nausea and headache. There is no specific antidote. Treatment supports the kidneys and can include dialysis or a transplant. Cooking does not destroy the toxin.",
   gbifKey: 2528684,
   stories: [
     {
