@@ -174,12 +174,12 @@ export default function PsilocybinTherapyFdaApprovalPage() {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 <strong>First phase 3 trial:</strong> scores fell{" "}
-                <a href="https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-positive-phase-3-efficacy-data" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.6 points more</a>{" "}
+                <a href="https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.6 points more</a>{" "}
                 with one 25mg dose than with a placebo.
               </li>
               <li>
                 <strong>Second phase 3 trial:</strong> scores fell{" "}
-                <a href="https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-achieves-primary-endpoint-in-phase-3-trial" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.8 points more</a>{" "}
+                <a href="https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.8 points more</a>{" "}
                 with two 25mg doses than with two 1mg doses.
               </li>
             </ul>
@@ -205,7 +205,7 @@ export default function PsilocybinTherapyFdaApprovalPage() {
               </li>
               <li>
                 <strong>Until then:</strong> nothing changes for patients, and
-                psilocybin stays illegal under federal law.
+                outside approved research, psilocybin stays illegal under US federal law.
               </li>
             </ul>
             <p>
@@ -234,7 +234,7 @@ export default function PsilocybinTherapyFdaApprovalPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              State rules are separate from the FDA&apos;s decision, and psilocybin is still illegal under federal law.
+              State rules are separate from the FDA&apos;s decision, and outside approved research, psilocybin is still illegal under US federal law.
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
@@ -322,7 +322,8 @@ export default function PsilocybinTherapyFdaApprovalPage() {
             <p>
               If someone may have eaten a poisonous mushroom, do not wait for symptoms. In the US and Canada, call 911 if they collapse, have a seizure, have trouble breathing or cannot be woken. Otherwise call a poison centre now:{" "}
               <a href="tel:+18002221222" className="whitespace-nowrap text-primary underline">1-800-222-1222</a> in the US,{" "}
-              <a href="tel:+18447647669" className="whitespace-nowrap text-primary underline">1-844-764-7669</a> in Canada.
+              <a href="tel:+18447647669" className="whitespace-nowrap text-primary underline">1-844-764-7669</a> in Canada, or{" "}
+              <a href="tel:+18004635060" className="whitespace-nowrap text-primary underline">1-800-463-5060</a> in Quebec.
             </p>
           </div>
         </section>
