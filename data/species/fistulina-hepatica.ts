@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "A bracket fungus that looks and bleeds like a slab of raw meat. Fistulina hepatica grows on living oak and sweet chestnut trees, producing a tongue-shaped, blood-red fruiting body that oozes a red juice when cut. Edible with a pleasantly sour, tangy flavor, and paradoxically, the brown heartwood it creates in oak is some of the most valuable timber in the world.",
   description:
-    "The first time you see a Beefsteak Fungus, the name makes perfect sense. It juts out from an oak trunk like a thick, raw steak, the color of fresh liver or rare beef. Cut it, and it bleeds. Not metaphorically; it actually exudes a dark red juice that looks disturbingly like blood. Slice it open, and the interior is marbled with pale streaks running through deep red flesh, completing the uncanny resemblance to meat.\n\nFistulina hepatica is a weak parasite of living oaks and sweet chestnuts. It causes a brown rot in the heartwood, slowly breaking down the interior of the tree while the tree continues to grow. This might sound like bad news, but here is the twist: the brown-stained wood produced by Beefsteak Fungus infection is called 'brown oak,' and it is among the most sought-after decorative timbers in Europe. Furniture makers, luthiers, and woodturners will pay a premium for planks with the rich, warm brown coloring that Fistulina creates. A single infected oak can be worth significantly more as timber than a healthy one.\n\nAs an edible mushroom, the Beefsteak Fungus is divisive. The flesh is firm, slightly chewy, and distinctly acidic, with a sour, citrusy tang that some people love and others find off-putting. Young specimens are best; older ones become tough and overly acidic. It can be eaten raw in thin slices (it is one of the very few bracket fungi safe to eat uncooked), sauteed, or marinated. The texture and color make it a novelty at the dinner table.",
+    "The first time you see a Beefsteak Fungus, the name makes perfect sense. It juts out from an oak trunk like a thick, raw steak, the color of fresh liver or rare beef. Cut it, and it bleeds. Not metaphorically; it actually exudes a dark red juice that looks disturbingly like blood. Slice it open, and the interior is marbled with pale streaks running through deep red flesh, completing the uncanny resemblance to meat.\n\nFistulina hepatica is a weak parasite of living oaks and sweet chestnuts. It causes a brown rot in the heartwood, slowly breaking down the interior of the tree while the tree continues to grow. This might sound like bad news, but here is the twist: the brown-stained wood produced by Beefsteak Fungus infection is called 'brown oak,' and it is among the most sought-after decorative timbers in Europe. Furniture makers, luthiers, and woodturners will pay a premium for planks with the rich, warm brown coloring that Fistulina creates. A single infected oak can be worth significantly more as timber than a healthy one.\n\nAs an edible mushroom, the Beefsteak Fungus is divisive. The flesh is firm, slightly chewy, and distinctly acidic, with a sour, citrusy tang that some people love and others find off-putting. Young specimens are best; older ones become tough and overly acidic. Like other wild mushrooms, it should be checked by an expert and cooked before anyone eats it. The texture and color make it a novelty at the dinner table.",
   identification: {
     cap: "10-25 cm across, 3-6 cm thick. Tongue-shaped, fan-shaped, or roughly semicircular. Upper surface is rough, slightly bumpy, moist to sticky. Color ranges from orange-red when young to dark blood-red or liver-colored when mature. Margin is rounded and thick.",
     gills:
@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible, with a unique sour, tangy flavor. Best when young and fresh; older specimens become tough and excessively acidic. Can be eaten raw in thin slices, sauteed, or marinated. The acidic flavor pairs well with salads and vinaigrettes. Remove the pore layer before cooking, as it can become slimy. Some people experience mild gastrointestinal discomfort; try a small amount first.",
+    "Edible when young, fresh and cooked, with a sour, tangy flavor. Older specimens become tough and very acidic. The pore layer can become slimy, so some cooks remove it first. It upsets some people's stomachs. Do not eat it raw. Expert identification is required.",
   gbifKey: 2531012,
   stories: [
     {
@@ -59,11 +59,6 @@ const species: SpeciesRecord = {
       text: "English furniture makers have prized brown oak for centuries. The warm, chocolate-brown coloring caused by Fistulina hepatica infection transforms ordinary oak into a premium decorative timber. A brown oak plank can sell for several times the price of regular oak. Some woodland managers deliberately leave infected trees standing to increase their timber value.",
       location: "High Wycombe, England",
       source: "Woodland Heritage",
-    },
-    {
-      title: "The Raw Mushroom Steak",
-      text: "A London-based forager and chef gained attention by serving raw Beefsteak Fungus carpaccio at a supper club, sliced paper-thin with olive oil, lemon juice, and shaved parmesan. Guests who did not know it was mushroom reportedly asked what kind of beef it was. The red juice pooling on the plate completed the illusion.",
-      location: "London, England",
     },
     {
       title: "The Ancient Oak's Secret",
@@ -88,9 +83,9 @@ const species: SpeciesRecord = {
     "tongue shaped mushroom on tree",
   ],
   funFacts: [
-    "The individual tubes on the underside of Fistulina hepatica are not fused together like other polypores. You can separate them with your fingernail, a unique feature that makes this species unmistakable.",
+    "The individual tubes on the underside of Fistulina hepatica are not fused together like other polypores. You can separate them with your fingernail, which is unusual for a bracket fungus.",
     "Oak infected with Beefsteak Fungus produces 'brown oak,' a premium timber that can sell for 3-5 times the price of regular oak due to its rich chocolate-brown color.",
-    "Fistulina hepatica is one of the very few bracket fungi that can be safely eaten raw. The sour, citrusy flavor actually works well in salad preparations.",
+    "Cut a Beefsteak Fungus and pale streaks run through the deep red flesh, much like the fat in marbled meat.",
     "The red juice that oozes from cut Beefsteak Fungus contains pigments closely related to those found in red wine. The biochemistry is coincidental, not related.",
   ],
   images: [

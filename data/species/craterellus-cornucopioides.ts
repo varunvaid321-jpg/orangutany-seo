@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "craterellus-tubaeformis",
       image: "lookalike-yellowfoot.jpg",
       distinction:
-        "Similar trumpet shape but yellowish-brown cap and distinctive yellow-orange stem. Has visible veins or ridges on the underside rather than the smooth surface of the Black Trumpet. Also edible and delicious — no danger in mixing these up.",
+        "Similar trumpet shape but yellowish-brown cap and distinctive yellow-orange stem. Has visible veins or ridges on the underside rather than the smooth surface of the Black Trumpet. Also edible.",
       externalUrl:
         "https://www.inaturalist.org/taxa/350511-Craterellus-tubaeformis",
       externalSource: "iNaturalist",
@@ -60,7 +60,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the finest wild edible mushrooms. Rich, smoky, almost truffle-like flavor that intensifies when dried. No special preparation needed — just clean off debris and cook. Excellent sauteed in butter, in cream sauces, with pasta, or dried and ground into powder. Called \"black gold\" and \"poor man's truffle\" by foragers. No known toxic look-alikes in the Craterellus genus.",
+    "One of the finest wild edible mushrooms. Rich, smoky, almost truffle-like flavor that intensifies when dried. No special preparation needed — just clean off debris and cook. Excellent sauteed in butter, in cream sauces, with pasta, or dried and ground into powder. Called \"black gold\" and \"poor man's truffle\" by foragers. Expert identification of the whole mushroom is required before eating a wild one.",
   gbifKey: 2554662,
   stories: [
     {
@@ -116,7 +116,7 @@ const species: SpeciesRecord = {
     "Black Trumpets are so hard to spot that experienced foragers call finding the first one \"the click\" — once your brain recognizes the pattern, you suddenly see them everywhere around you.",
     "The French name \"trompette de la mort\" (trumpet of death) has nothing to do with toxicity — it refers to their jet-black funeral appearance and their habit of fruiting around All Saints' Day in November.",
     "Dried Black Trumpet powder is sometimes called \"poor man's truffle\" because it adds a similar deep, earthy, umami richness to dishes at a fraction of the cost.",
-    "Unlike most prized wild mushrooms, Black Trumpets have virtually no dangerous look-alikes — everything in their genus is edible, making them one of the safest mushrooms for beginner foragers to learn.",
+    "Black Trumpets have no gills. The outside of the trumpet is smooth or slightly wrinkled, and the spores form there.",
     "Black Trumpets are hollow all the way through from cap to base, like a tiny megaphone. Slugs love hiding inside them, so a quick soak in salt water before cooking is a forager's pro tip.",
   ],
   images: [

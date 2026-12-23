@@ -68,12 +68,6 @@ const species: SpeciesRecord = {
   gbifKey: 2525710,
   stories: [
     {
-      title: "The Chanterelle Hunter's Rite of Passage",
-      text: "Ask any experienced chanterelle forager about False Chanterelles and they'll smile knowingly. Getting fooled by Hygrophoropsis aurantiaca at least once is practically a rite of passage. The moment you get home, slice one open, see the thin gills and limp flesh, and realize you don't have chanterelles — that's the lesson that sticks. After that, you never confuse them again.",
-      location: "Foraging communities worldwide",
-      source: "Mushroom foraging folklore",
-    },
-    {
       title: "The Woodchip Garden Surprise",
       text: "False Chanterelles regularly appear in suburban gardens where conifer bark mulch has been spread. Homeowners who've never seen a mushroom before occasionally post excited photos on social media claiming to have found chanterelles in their front yard. The replies gently redirect them: chanterelles don't grow in woodchip mulch, but False Chanterelles love it.",
       location: "Suburban gardens worldwide",

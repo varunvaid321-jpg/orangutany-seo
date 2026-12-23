@@ -119,7 +119,7 @@ const species: SpeciesRecord = {
     "In rural Mexican markets, Lactarius indigo is sold fresh alongside tomatoes, chilis, and herbs. It has been part of indigenous cuisine for centuries, long before European mycologists gave it a scientific name in 1822.",
     "The blue color doesn't fully disappear when cooked. Sautéed Lactarius indigo retains a subtle blue-gray tint, making it one of the only mushrooms that can add a naturally blue element to a dish without food coloring.",
     "Lactarius indigo's range spans two continents — eastern North America and East Asia — with no populations in between. This disjunct distribution mirrors ancient plant connections and suggests the species dates back millions of years.",
-    "Despite its alien appearance, Lactarius indigo is completely edible with no toxic look-alikes that share its combination of blue color AND blue latex. If it's blue and bleeds blue, it's almost certainly this species.",
+    "Lactarius indigo is blue inside and out, and its milk is blue too. Other milk caps can have bluish caps, so expert identification is required before eating a wild one.",
   ],
   images: [
     {

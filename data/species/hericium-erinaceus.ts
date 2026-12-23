@@ -58,7 +58,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "A prized edible with a meaty texture often compared to lobster or crab when seared in butter. Widely eaten fresh, dried, or as a supplement. No known toxic look-alikes in the Hericium genus — all species are edible. Best harvested when young and white; older yellowed specimens can taste bitter.",
+    "A prized edible with a meaty texture often compared to lobster or crab when seared in butter. Widely eaten fresh, dried, or as a supplement. Expert identification is required before eating a wild one. Best harvested when young and white; older yellowed specimens can taste bitter.",
   gbifKey: 5248508,
   stories: [
     {

@@ -13,9 +13,12 @@ const species: SpeciesRecord = {
     genus: "Laetiporus",
   },
   summary:
-    "This one literally tastes like chicken — but some people get sick from it, especially if it's growing on the wrong tree. Stick to specimens from oak, cook it well, and try a small piece first. Get that right, and it's one of the most beginner-friendly wild edibles out there.",
+    "Chicken of the Woods is a bright orange and yellow shelf fungus that grows on trees, and many people say it tastes like chicken. It can make people ill even when it is cooked, and it has a poisonous look-alike, the Jack O'Lantern, so expert identification is required.",
   description:
-    "If you're new to foraging and want a confidence-boosting first find, this is it. Laetiporus sulphureus grows in big, impossible-to-miss shelves on the sides of hardwood trees — usually oaks, but also cherry, beech, and willow. The color screams at you: vivid orange on top fading to sulfur yellow at the edges and underneath. Young specimens are soft, moist, and almost rubbery. Old ones get chalky and crumbly. You want the young ones.\n\nThe taste and texture genuinely resemble chicken breast when sliced and sauteed. Some people bread and fry it, others shred it for tacos or stir-fries. A handful of restaurants have even served it as a \"vegan chicken\" substitute (technically accurate — it's a fungus, not a plant, but close enough). The flavor is mild and takes on whatever seasoning you throw at it.\n\nHere's the catch: a small percentage of people get gastrointestinal reactions — nausea, cramps, the works. This seems to happen more often with specimens growing on eucalyptus, conifers, or black locust. Some mycologists consider Chicken of the Woods from conifers to be a separate species entirely. The safe bet is to stick to specimens from oaks, try a small amount your first time, and cook it thoroughly. Raw Chicken of the Woods is a bad idea for everyone.",
+    "Laetiporus sulphureus grows in big, impossible-to-miss shelves on the sides of hardwood trees — usually oaks, but also cherry, beech, and willow. The color screams at you: vivid orange on top fading to sulfur yellow at the edges and underneath. Young specimens are soft, moist, and almost rubbery. Old ones get chalky and crumbly.\n\nThe taste and texture genuinely resemble chicken breast when sliced and sauteed. Some people bread and fry it, others shred it for tacos or stir-fries. A handful of restaurants have even served it as a \"vegan chicken\" substitute (technically accurate — it's a fungus, not a plant, but close enough). The flavor is mild and takes on whatever seasoning you throw at it.\n\nIt can also make people ill, even when it has been identified correctly and cooked. Reported symptoms include nausea, vomiting and stomach cramps. Several related species share the name. Some grow on hardwoods such as oak and others on conifers. The tree does not show that a mushroom is safe to eat, and trying a small piece is not a safety test. US Poison Control says it is never safe to eat a wild mushroom unless an expert has identified it.",
+  claimLinks: [
+    { text: "never safe to eat a wild mushroom unless an expert has identified it", url: "https://www.poison.org/articles/wild-mushroom-warning" },
+  ],
   identification: {
     cap: "No traditional cap — grows as overlapping shelf-like brackets, 5–60 cm across. Bright orange to salmon on top with a suede-like texture when young. Edges are rounded and wavy, often sulfur yellow. Fades to pale whitish-orange with age and becomes brittle.",
     gills: "No gills. The underside has tiny pores — small round holes that release spores. Pore surface is bright sulfur yellow when fresh, fading to white as it ages.",
@@ -58,7 +61,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Generally considered a choice edible when young, fresh, and collected from hardwoods (especially oak). Cook thoroughly — never eat raw. A small percentage of people experience nausea, vomiting, or other GI symptoms. Risk increases with specimens from eucalyptus, conifers, or black locust trees. Try a small portion your first time and wait 24 hours before eating more.",
+    "Some people eat it when it is young, fresh and well cooked, never raw. It can still cause nausea, vomiting and stomach cramps. The tree it grows on does not show that it is safe, and trying a small piece is not a safety test. Expert identification is required.",
   gbifKey: 9072021,
   stories: [
     {
@@ -73,19 +76,6 @@ const species: SpeciesRecord = {
       text: "A farm-to-table restaurant in Portland, Oregon briefly offered Chicken of the Woods as a \"forest chicken sandwich\" in 2021. They battered and fried thick slabs and served them on brioche buns. Diners who didn't know it was a mushroom reportedly couldn't tell the difference from actual chicken.",
       location: "Portland, Oregon, USA",
       source: "Portland Mercury",
-    },
-    {
-      title: "The Eucalyptus Lesson in the Bay Area",
-      text: "A Bay Area foraging group had three members get sick after eating Chicken of the Woods harvested from a eucalyptus tree in Golden Gate Park in 2018. All experienced nausea and cramping within a few hours. The group now explicitly warns members to avoid specimens from eucalyptus.",
-      location: "San Francisco, California, USA",
-      source: "Bay Area Mycological Society",
-    },
-    {
-      title: "First Foraging Find in the Catskills",
-      text: "A hiker on a trail near Woodstock, New York described finding her first-ever wild edible mushroom in 2020 — a massive Chicken of the Woods glowing orange on a fallen oak. She posted photos to iNaturalist and had the ID confirmed within minutes. She's been hooked on foraging ever since.",
-      location: "Woodstock, New York, USA",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/",
     },
     {
       title: "The TikTok That Got 8 Million Views",

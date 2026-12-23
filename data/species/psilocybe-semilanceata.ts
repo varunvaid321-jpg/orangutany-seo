@@ -15,7 +15,11 @@ const species: SpeciesRecord = {
   summary:
     "The most widespread naturally occurring psilocybin mushroom on Earth. Liberty Caps grow in wet grasslands across Europe, and they've been quietly driving autumn foraging culture in the UK and Northern Europe for decades.",
   description:
-    "Psilocybe semilanceata is a tiny, unassuming mushroom that most people would walk right past. It grows in sheep and cattle pastures — not on dung itself, but in the grass nearby — and fruits after the first cold autumn rains. It's never been commercially cultivated with any success, which means every Liberty Cap that's ever been consumed was picked from the wild.\n\nThe name 'Liberty Cap' comes from its resemblance to the Phrygian cap, a symbol of freedom during the French and American revolutions. The nipple-shaped peak on the cap is one of its most recognizable features — once you've seen it, you won't confuse it easily.\n\nIt's the most potent psilocybin mushroom by weight among common species. A single gram of dried Liberty Caps contains significantly more psilocybin than a gram of dried Psilocybe cubensis. This potency, combined with its tiny size, means people sometimes underestimate how much they've collected.\n\nIn the UK, Liberty Caps are deeply embedded in autumn culture. Every September and October, thousands of people head to hillside pastures in Wales, Scotland, and Northern England to pick them. It's technically illegal — psilocybin is a Class A substance in the UK — but enforcement in remote pastures is essentially nonexistent.",
+    "Psilocybe semilanceata is a tiny, unassuming mushroom that most people would walk right past. It grows in sheep and cattle pastures — not on dung itself, but in the grass nearby — and fruits after the first cold autumn rains. It's never been commercially cultivated with any success, which means every Liberty Cap that's ever been consumed was picked from the wild.\n\nThe name 'Liberty Cap' comes from its resemblance to the Phrygian cap, a symbol of freedom during the French and American revolutions. The nipple-shaped peak on the cap is one of its best-known features, but poisonous mushrooms can look similar. In 1996, doctors in Austria reported on a man whose kidneys failed for good after he mistook a webcap for a magic mushroom.\n\nIt's the most potent psilocybin mushroom by weight among common species. A single gram of dried Liberty Caps contains significantly more psilocybin than a gram of dried Psilocybe cubensis. This potency, combined with its tiny size, means people sometimes underestimate how much they've collected.\n\nHaving them is a crime in many countries. In the UK, magic mushrooms are a Class A drug.",
+  claimLinks: [
+    { text: "a man whose kidneys failed for good after he mistook a webcap for a magic mushroom", url: "https://pubmed.ncbi.nlm.nih.gov/8941602/" },
+    { text: "magic mushrooms are a Class A drug", url: "https://www.gov.uk/penalties-drug-possession-dealing" },
+  ],
   identification: {
     cap: "0.5–2.5 cm across. Distinctly conical to bell-shaped with a pointed nipple (umbo) at the top that persists even when the cap opens. Cream to light brown when dry, darker olive-brown when wet. The surface has a translucent, slightly sticky quality when moist — you can see the gills through the cap if you hold it up to light. Develops a wavy margin with age.",
     gills: "Narrowly attached to the stem (adnate). Start pale grey, mature to dark purple-brown as spores develop. Edges remain lighter — a white or pale fringe along the gill edge is a good diagnostic feature.",
@@ -80,19 +84,6 @@ const species: SpeciesRecord = {
       text: "The Netherlands banned dried magic mushrooms in 2008 but left fresh 'magic truffles' (sclerotia) legal — a loophole that persists today. Liberty Caps growing wild in Dutch pastures exist in a grey area: picking them is technically illegal, but they fruit abundantly in public grasslands every autumn.",
       location: "Netherlands",
       source: "Dutch Drug Policy Foundation",
-    },
-    {
-      title: "A Chemistry Student's Field Guide Goes Viral",
-      text: "In 2019, a postgrad chemistry student in Edinburgh published a free PDF field guide to identifying Liberty Caps safely, emphasizing the spore print test and Conocybe danger. It was downloaded over 200,000 times in two months. The university asked him to take it down.",
-      location: "Edinburgh, Scotland",
-      source: "Reddit r/Shrooms",
-      sourceUrl: "https://www.reddit.com/r/shrooms/",
-    },
-    {
-      title: "Sheep Farmer Notices Something Odd",
-      text: "A sheep farmer in Cumbria told The Guardian in 2017 that every October, strangers would show up in his fields at dawn, hunched over and staring at the grass. He eventually figured out what they were looking for. 'I don't mind as long as they shut the gate behind them,' he said.",
-      location: "Cumbria, England",
-      source: "The Guardian",
     },
     {
       title: "Albert Hofmann's Analysis",
