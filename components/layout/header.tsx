@@ -19,7 +19,7 @@ export function Header() {
     if (href === "/articles" && articleSubLinks.some((sub) => pathname === sub || pathname.startsWith(sub + "/"))) {
       active = false;
     }
-    return `text-xs sm:text-sm transition whitespace-nowrap shrink-0 ${active ? "text-foreground font-semibold" : "text-muted-foreground hover:text-foreground"}`;
+    return `py-2 text-xs sm:text-sm transition whitespace-nowrap shrink-0 ${active ? "text-foreground font-semibold" : "text-muted-foreground hover:text-foreground"}`;
   }
 
   return (
@@ -38,10 +38,10 @@ export function Header() {
       </div>
       {/* Row 2: Identify + nav links */}
       <div className="mx-auto max-w-5xl border-t border-border/30">
-        <nav className="flex items-center gap-3 sm:gap-5 py-2.5 overflow-x-auto">
+        <nav className="flex flex-wrap items-center gap-x-2.5 sm:gap-x-4 py-1">
           <a
             href="https://orangutany.com"
-            className="rounded-full bg-primary px-3 py-1 text-xs sm:px-4 sm:py-1.5 sm:text-sm font-medium text-background transition hover:bg-primary/90 whitespace-nowrap shrink-0"
+            className="rounded-full bg-primary px-2.5 py-1 text-xs sm:px-4 sm:py-1.5 sm:text-sm font-medium text-background transition hover:bg-primary/90 whitespace-nowrap shrink-0"
           >
             Scan Photo
           </a>
@@ -54,6 +54,12 @@ export function Header() {
           <Link href="/articles" className={navClass("/articles")}>
             Articles
           </Link>
+          <Link href="/articles/cooking-wild-mushrooms" className={navClass("/articles/cooking-wild-mushrooms")}>
+            Recipes
+          </Link>
+          <Link href="/compare" className={navClass("/compare")}>
+            Compare
+          </Link>
           <Link href="/guides" className={`hidden sm:block ${navClass("/guides")}`}>
             Guides
           </Link>
@@ -62,9 +68,6 @@ export function Header() {
           </Link>
           <Link href="/articles/best-edible-mushrooms" className={`hidden md:block ${navClass("/articles/best-edible-mushrooms")}`}>
             Best Edible
-          </Link>
-          <Link href="/articles/cooking-wild-mushrooms" className={`hidden md:block ${navClass("/articles/cooking-wild-mushrooms")}`}>
-            Recipes
           </Link>
         </nav>
       </div>
