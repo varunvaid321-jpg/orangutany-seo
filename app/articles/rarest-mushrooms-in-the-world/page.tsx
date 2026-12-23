@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { CtaBlock } from "@/components/shared/cta-block";
+import { WholePhoto } from "@/components/whole-photo";
 
 export const metadata: Metadata = {
   title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
@@ -85,6 +86,8 @@ type Rare = {
   status: string;
   text: string[];
   img: string;
+  /** Width and height of the photo file. */
+  size: [number, number];
   alt: string;
   caption: string;
   photo: { by: string; url: string; license: string; site: string };
@@ -120,6 +123,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "In Texas it grows on dead cedar elm. Texas made it the state mushroom in 2021.",
         ],
         img: "01-devils-cigar.jpg",
+        size: [810, 1440],
         alt: "Devil's cigar mushroom split open into a star on the forest floor",
         caption: "A devil's cigar after it has split into a star.",
         photo: commons("Human Bean", "Chorioactis_geaster_167775967.jpg", "CC BY 4.0"),
@@ -139,6 +143,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "It is confirmed from a single rainforest park in Sarawak. A second report from mainland Malaysia has not been confirmed. Nobody knows how many there are, but the forest around the park is being lost to logging and farming.",
         ],
         img: "05-spongebob-mushroom.jpg",
+        size: [1440, 1028],
         alt: "SpongeBob mushroom, an orange sponge-like mass, collected in Borneo",
         caption: "The SpongeBob mushroom, collected in Borneo.",
         photo: commons("Tom Bruns", "Spongiforma_squarepantsii_151595.jpg", "CC BY-SA 3.0"),
@@ -154,6 +159,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "In 2015 it was known from fewer than 30 places, with one or two brackets at each. The fungus itself also lives hidden inside some smaller trees, so it may be more widespread than its brackets show. Many of its old fir forests have been cut.",
         ],
         img: "11-noble-polypore.jpg",
+        size: [960, 1280],
         alt: "Noble polypore, a large pale bracket with green moss on top, at the base of an old tree",
         caption: "A noble polypore with moss growing on top.",
         photo: { by: "Chael Thomas", url: "https://www.inaturalist.org/photos/40313908", license: "CC BY-SA 4.0", site: "iNaturalist" },
@@ -169,6 +175,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "Heavy picking is its main threat, often before it has dropped its spores. A 2017 review estimated fewer than 150 mature mushrooms in Sicily, where picking is now restricted. If you see one, leave it in place.",
         ],
         img: "07-ferla-mushroom.jpg",
+        size: [1440, 960],
         alt: "Ferla mushroom growing in mountain grassland in Greece",
         caption: "A wild ferla mushroom in Greece.",
         photo: commons("Tasos266", "Pleurotus_nebrodensis_in_Chelmos_mountain.jpg", "CC BY-SA 4.0"),
@@ -193,6 +200,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "In 2019 about 20 places were known. Its numbers were thought to have fallen by more than half in 50 years, from picking, forest loss and fire.",
         ],
         img: "12-loyo.jpg",
+        size: [1440, 1253],
         alt: "Loyo, a large wine-red bolete with yellow pores, on a forest floor in Chile",
         caption: "A loyo in Chile.",
         photo: { by: "Pablo Silva", url: "https://www.inaturalist.org/photos/373208325", license: "CC BY 4.0", site: "iNaturalist" },
@@ -208,6 +216,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "It is found in North America, Europe, Asia and Morocco, but rarely in any of them. The Red List estimates a past fall of 70 to 75 percent, caused by the loss of old forests and by collecting it for traditional medicine.",
         ],
         img: "10-agarikon.jpg",
+        size: [1440, 1440],
         alt: "Agarikon, a large white bracket fungus on a conifer trunk",
         caption: "An agarikon on a conifer.",
         photo: commons("Nina Filippova", "Laricifomes_officinalis_502360207.jpg", "CC BY 4.0"),
@@ -224,6 +233,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "It is not rare in the way the devil's cigar is: many people earn money by collecting it. The worry is the speed of the decline. The Red List suspects a fall of more than 30 percent in 15 years.",
         ],
         img: "02-caterpillar-fungus.jpg",
+        size: [1080, 1440],
         alt: "Freshly dug caterpillar fungus showing caterpillar bodies and thin stalks",
         caption: "Freshly dug caterpillar fungus.",
         photo: commons("Fumikas Sagisavas", "Freshly_unearthed_Cordyceps_sinensis.jpg", "CC0"),
@@ -245,6 +255,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "It is considered fairly common in the United Kingdom and has been found at 170 places in the Netherlands, but Norway and Sweden each have 15 or fewer. Diseases that kill elm and ash are expected to leave it with less wood to grow on.",
         ],
         img: "03-wrinkled-peach.jpg",
+        size: [1440, 1080],
         alt: "Wrinkled peach mushroom with a pink, net-veined cap on dead wood",
         caption: "A wrinkled peach on dead wood.",
         photo: commons("Dan Molter", "Rhodotus_palmatus2.jpg", "CC BY-SA 3.0"),
@@ -261,6 +272,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "It looks like it should be rare, but in some places it is not. In December 2026 the GBIF database held about 17,000 records from Sweden and about 15 from the Czech Republic. Records show where people looked, not how many there are.",
         ],
         img: "06-bleeding-tooth.jpg",
+        size: [1440, 967],
         alt: "Bleeding tooth fungus with bright red drops on a white cap",
         caption: "A young bleeding tooth with red drops.",
         photo: commons("Holger Krisp", "Scharfer_Korkstacheling_Hydnellum_peckii.jpg", "CC BY 3.0"),
@@ -276,6 +288,7 @@ const groups: { title: string; intro: string; items: Rare[] }[] = [
           "It is a rare sight for the rest of the world, but not for New Zealand. In December 2026 the GBIF database held more than 2,400 records from there.",
         ],
         img: "04-blue-mushroom.jpg",
+        size: [1281, 1440],
         alt: "Sky blue mushroom growing on moss in a New Zealand forest",
         caption: "A sky blue mushroom in New Zealand.",
         photo: commons("Steve Olsen", "Entoloma_Hochstetteri.jpg", "CC BY 2.0"),
@@ -411,12 +424,7 @@ export default function RarestMushroomsPage() {
                   <em>{r.latin}</em>
                 </p>
                 <figure className="my-4">
-                  <img
-                    src={`${IMG}/${r.img}`}
-                    alt={r.alt}
-                    className="aspect-[4/3] w-full rounded-xl object-cover"
-                    loading={gi + i === 0 ? "eager" : "lazy"}
-                  />
+                  <WholePhoto src={`${IMG}/${r.img}`} alt={r.alt} size={r.size} eager={gi + i === 0} />
                   <figcaption className="mt-2 text-center text-xs text-muted-foreground">
                     {r.caption} Photo: {r.photo.by} /{" "}
                     <a href={r.photo.url} target="_blank" rel="noopener noreferrer" className={link}>
@@ -430,7 +438,7 @@ export default function RarestMushroomsPage() {
                     ) : (
                       r.photo.license
                     )}
-                    ), cropped to fit
+                    )
                   </figcaption>
                 </figure>
                 <div className="space-y-3 text-base leading-relaxed text-foreground/80">
