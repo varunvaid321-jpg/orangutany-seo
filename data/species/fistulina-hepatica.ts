@@ -13,7 +13,7 @@ const species: SpeciesRecord = {
     genus: "Fistulina",
   },
   summary:
-    "A bracket fungus that looks and bleeds like a slab of raw meat. Fistulina hepatica grows on living oak and sweet chestnut trees, producing a tongue-shaped, blood-red fruiting body that oozes a red juice when cut. Edible with a pleasantly sour, tangy flavor, and paradoxically, the brown heartwood it creates in oak is some of the most valuable timber in the world.",
+    "A bracket fungus that looks and bleeds like a slab of raw meat. Fistulina hepatica grows on living oak and sweet chestnut trees, producing a tongue-shaped, blood-red fruiting body that oozes a red juice when cut. It is eaten cooked and tastes sour. A small poisonous polypore has been mistaken for it, so expert identification is required. The brown heartwood it makes in oak is prized as timber.",
   description:
     "The first time you see a Beefsteak Fungus, the name makes perfect sense. It juts out from an oak trunk like a thick, raw steak, the color of fresh liver or rare beef. Cut it, and it bleeds. Not metaphorically; it actually exudes a dark red juice that looks disturbingly like blood. Slice it open, and the interior is marbled with pale streaks running through deep red flesh, completing the uncanny resemblance to meat.\n\nFistulina hepatica is a weak parasite of living oaks and sweet chestnuts. It causes a brown rot in the heartwood, slowly breaking down the interior of the tree while the tree continues to grow. This might sound like bad news, but here is the twist: the brown-stained wood produced by Beefsteak Fungus infection is called 'brown oak,' and it is among the most sought-after decorative timbers in Europe. Furniture makers, luthiers, and woodturners will pay a premium for planks with the rich, warm brown coloring that Fistulina creates. A single infected oak can be worth significantly more as timber than a healthy one.\n\nAs an edible mushroom, the Beefsteak Fungus is divisive. The flesh is firm, slightly chewy, and distinctly acidic, with a sour, citrusy tang that some people love and others find off-putting. Young specimens are best; older ones become tough and overly acidic. Like other wild mushrooms, it should be checked by an expert and cooked before anyone eats it. The texture and color make it a novelty at the dinner table.",
   identification: {
@@ -31,6 +31,13 @@ const species: SpeciesRecord = {
   range:
     "Widespread across Europe, from the Mediterranean to southern Scandinavia. Common throughout the UK and Ireland. Found in eastern North America, from the Great Lakes south to the Gulf Coast. Also reported from parts of Africa and Australia.",
   lookAlikes: [
+    {
+      name: "Purple Dye Polypore (Hapalopilus rutilans)",
+      distinction:
+        "Poisonous. A small bracket on dead wood, dull orange-brown, with no stem. In 2013 doctors reported a father and his 13-year-old daughter who ate some that had been taken for Beefsteak Fungus. They became ill, saw double, and their urine turned purple. Both were well again within a week.",
+      externalUrl: "https://pubmed.ncbi.nlm.nih.gov/23937526/",
+      externalSource: "PubMed",
+    },
     {
       name: "Liver-colored Polypore (Ganoderma species)",
       distinction:
@@ -51,7 +58,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible when young, fresh and cooked, with a sour, tangy flavor. Older specimens become tough and very acidic. The pore layer can become slimy, so some cooks remove it first. It upsets some people's stomachs. Do not eat it raw. Expert identification is required.",
+    "Edible when young, fresh and cooked, with a sour, tangy flavor. Older specimens become tough and very acidic. The pore layer can become slimy, so some cooks remove it first. It upsets some people's stomachs. Do not eat it raw. The poisonous Purple Dye Polypore has been eaten by mistake for it, so expert identification is required.",
   gbifKey: 2531012,
   stories: [
     {
