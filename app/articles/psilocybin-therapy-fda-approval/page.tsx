@@ -531,15 +531,14 @@ export default function PsilocybinTherapyFdaApprovalPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Psilocybin is physiologically one of the safest psychoactive
-              compounds known. It is not addictive, does not produce physical
-              dependence, and has an extremely wide safety margin &mdash; the
-              ratio between a psychoactive dose and a lethal dose is estimated
-              at roughly 1,000:1. No deaths from psilocybin toxicity alone
-              have been documented in clinical settings.
+              Psilocybin is not harmless. In trials, people take it with
+              trained staff beside them. A study in Australia counted{" "}
+              <a href="https://pubmed.ncbi.nlm.nih.gov/38771189/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">ten deaths linked to psilocybin</a>{" "}
+              from 2000 to 2023. Accidents were the most common cause, and most
+              of these people had taken other drugs too.
             </p>
             <p>
-              However, psilocybin is not without risks:
+              The known risks:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
