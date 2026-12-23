@@ -54,7 +54,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
 
   if (recipe.hold) {
     return (
-      <article className="mx-auto max-w-3xl px-6 py-10">
+      <article className="mx-auto max-w-3xl px-6 py-5 sm:py-10">
         <Breadcrumb
           items={[
             { label: "Articles", href: "/articles" },
@@ -62,13 +62,14 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
             { label: species.commonName },
           ]}
         />
-        <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+        <h1 className="font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
           {recipe.recipeName}
         </h1>
-        <p className="mt-4 text-base leading-relaxed text-foreground/90">
+        <p className="mt-2 text-base sm:mt-4 leading-relaxed text-foreground/90">
           <strong>We took this recipe down for safety.</strong> The earlier version gave safety advice that was wrong.
           Please do not follow a saved copy.
         </p>
+        <PoisonHelp />
         <h2 className="mt-8 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">Why</h2>
         <ul className="mt-3 list-disc space-y-3 pl-5 text-sm leading-relaxed text-foreground/90">
           {recipe.hold.reasons.map((reason) => (
@@ -85,9 +86,6 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
             </li>
           ))}
         </ul>
-        <div className="mt-8">
-          <PoisonHelp />
-        </div>
         <p className="mt-8 border-t border-border pt-6">
           <Link href="/articles/cooking-wild-mushrooms" className="text-sm text-primary hover:underline">
             &larr; All recipes
@@ -98,7 +96,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
   }
 
   return (
-    <article className="mx-auto max-w-3xl px-6 py-10">
+    <article className="mx-auto max-w-3xl px-6 py-5 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -127,10 +125,10 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         ]}
       />
 
-      <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+      <h1 className="font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
         {recipe.recipeName}
       </h1>
-      <p className="mt-2 mb-5 text-sm text-muted-foreground">
+      <p className="mt-1 mb-3 text-sm sm:mt-2 sm:mb-5 text-muted-foreground">
         About {recipe.totalTime} &middot; Serves {recipe.servings}
       </p>
 
