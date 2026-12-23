@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function CookingWildMushroomsPage() {
   return (
-    <article className="mx-auto max-w-4xl px-6 py-10">
+    <article className="mx-auto max-w-4xl px-6 py-5 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -50,11 +50,11 @@ export default function CookingWildMushroomsPage() {
       />
 
       {/* Header */}
-      <div className="mb-8">
-        <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
+      <div className="mb-3 sm:mb-8">
+        <h1 className="font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
           {title}
         </h1>
-        <p className="mt-2 text-xs text-muted-foreground">
+        <p className="mt-1 text-xs text-muted-foreground sm:mt-2">
           By{" "}
           <Link href="/authors/varun-vaid" className="text-primary hover:underline">
             Varun Vaid

@@ -80,6 +80,10 @@ export const RECIPES: RecipeEntry[] = [
       "Add drained pasta to the skillet with a splash of pasta water. Toss everything together, adding more pasta water as needed until you have a silky, glossy sauce.",
       "Finish with lemon juice, Pecorino, and flaky salt. Serve immediately.",
     ],
+    source: {
+      label: "GialloZafferano, pappardelle with fresh porcini (garlic butter and parsley instead of sage)",
+      url: "https://www.giallozafferano.com/social-bites/Homemade-Pappardelle-with-Porcini-Mushrooms",
+    },
     allergens: "Wheat (pasta) and milk (butter, Pecorino). Many pappardelle also contain egg.",
     kitchenTip:
       "Dried porcini work well here and are easy to buy. Strain the soaking liquid through a paper filter to catch the grit, then use some of it in place of the pasta water.",
@@ -122,7 +126,7 @@ export const RECIPES: RecipeEntry[] = [
     speciesSlug: "hericium-erinaceus",
     recipeName: "Lion's Mane 'Crab Cakes'",
     recipeIntro:
-      "Shred lion's mane and sauté it, and the fibers pull apart much like crabmeat. This recipe leans into that: cakes made entirely of lion's mane, with no crab in them.",
+      "Shred lion's mane and sauté it, and the fibers pull apart much like crabmeat. This recipe leans into that: cakes made with lion's mane instead of crab.",
     ingredients: [
       "350g lion's mane mushroom, shredded into thin strands by hand",
       "1 egg, beaten",
