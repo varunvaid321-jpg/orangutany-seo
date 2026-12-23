@@ -22,7 +22,7 @@ export function PoisonHelp({ australia = false }: { australia?: boolean }) {
       </p>
       <p className="mt-1 text-xs text-muted-foreground">
         Sources: <a href="https://www.poison.org/articles/wild-mushroom-warning" target="_blank" rel="noopener noreferrer" className={link}>Poison Control</a>, <a href="https://www.canada.ca/en/health-canada/news/2023/03/canada-launches-new-toll-free-1-844-poison-x-number-for-poison-centres.html" target="_blank" rel="noopener noreferrer" className={link}>Health Canada</a>{australia && (
-          <>, <a href="https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-in-victoria" target="_blank" rel="noopener noreferrer" className={link}>Victoria Department of Health</a></>
+          <>, <a href="https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-victoria" target="_blank" rel="noopener noreferrer" className={link}>Victoria Department of Health</a></>
         )}.
       </p>
     </div>
