@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "2-8 cm across. Convex when young, flattening with age, often with a slight central bump (umbo). Golden-brown to pale yellowish when dry, darker caramel-brown when wet. Surface is smooth and slightly sticky. Bruises blue when damaged — this is the key tell for psilocybin content.",
     gills: "Closely spaced, attached to the stem (adnate to adnexed). Start out pale gray, darken to deep purple-brown as spores mature. Edges may appear slightly lighter or mottled.",
     stem: "4-15 cm tall, 0.5-1.5 cm thick. White to off-white, often with a thin partial veil ring (annulus) that catches falling spores and turns purplish-black. Bruises blue when handled — a hallmark of psilocybin-containing species. Base may have whitish mycelial strands.",
-    sporePrint: "Dark purple-brown to nearly black. Always take a spore print when identifying — this rules out many lookalikes.",
+    sporePrint: "Dark purple-brown to nearly black. A spore print does not make a mushroom safe.",
     bruising: "Distinctive blue-green bruising on cap and stem within minutes of handling or cutting. Caused by oxidation of psilocin. Bluing does not show that a mushroom is safe.",
   },
   habitat:
