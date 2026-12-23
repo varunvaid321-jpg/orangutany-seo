@@ -214,7 +214,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
           <img
             src={heroSrc}
             alt={`${species.commonName} (${species.scientificName})`}
-            className="aspect-[3/2] w-full rounded-xl object-cover"
+            className="aspect-[3/2] w-full rounded-xl bg-black/40 object-contain"
             loading="lazy"
           />
           <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
