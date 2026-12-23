@@ -59,7 +59,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "deadly",
   edibilityNote:
-    "Contains amatoxins (primarily alpha-amanitin) that destroy liver and kidney cells. A single mushroom can contain enough toxin to kill an adult. Symptoms usually start 6 to 24 hours after the meal, with severe vomiting and diarrhea. Then the person may feel better, but the liver can fail 3 to 5 days after the meal, sometimes sooner. Of every 100 people with this poisoning, 10 to 20 die. Cooking does NOT destroy the toxins. There is no reliable antidote. Do not eat this mushroom under any circumstances.",
+    "Contains amatoxins (primarily alpha-amanitin) that destroy liver and kidney cells. A single mushroom can contain enough toxin to kill an adult. Symptoms usually start 6 to 24 hours after the meal, with severe vomiting and diarrhea. Then the person may feel better, but the liver can fail 3 to 5 days after the meal, sometimes sooner. A 2017 CDC report says that 10 to 20 of every 100 people with this poisoning die. Cooking does NOT destroy the toxins. There is no reliable antidote. Do not eat this mushroom under any circumstances.",
   gbifKey: 5240325,
   stories: [
     {
