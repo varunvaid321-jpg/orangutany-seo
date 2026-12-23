@@ -54,7 +54,7 @@ const species: SpeciesRecord = {
         licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
       },
       distinction:
-        "Also deadly. This is the common destroying angel of eastern North America. It looks almost the same as the European one, and they are told apart mainly by where they grow.",
+        "Also deadly. This is the common destroying angel of eastern North America. It looks almost the same as the European one. Different species occur in different regions, but location alone does not confirm a species.",
       externalUrl: "https://www.inaturalist.org/taxa/125390-Amanita-bisporigera",
       externalSource: "iNaturalist",
     },
