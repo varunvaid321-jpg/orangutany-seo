@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PoisonHelp } from "@/components/poison-help";
+import { WholePhoto } from "@/components/whole-photo";
 
 const title = "Mushroom Hunting Season: When to Find Morels, Chanterelles and Porcini";
 const description =
@@ -82,7 +83,7 @@ const dangers: [string, string, string, string][] = [
   ["Funeral bell", "galerina-marginata", "Oct–Jan", "Oct–Dec"],
 ];
 
-type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string; /** Show the whole photo (986 x 1187), not a crop. */ whole?: boolean };
+type Photo = { img: string; size: [number, number]; alt: string; caption: string; by: string; file: string; license: string };
 type Month = { name: string; photo?: Photo; text: React.ReactNode[] };
 const L = ({ to, children }: { to: string; children: React.ReactNode }) => (
   <Link href={sp(to)} className="text-primary underline hover:text-primary/80">
@@ -96,14 +97,14 @@ const parts: { title: string; months: Month[] }[] = [
     months: [
       {
         name: "March",
-        photo: { img: "/guides/mushroom-foraging-by-season/02.jpg", alt: "Scarlet elf cups on mossy sticks", caption: "Scarlet elf cups on mossy sticks in California.", by: "Ryane Snow", file: "Sarcoscypha_coccinea_74716.jpg", license: "CC BY-SA 3.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/02.jpg", size: [1280, 960], alt: "Scarlet elf cups on mossy sticks", caption: "Scarlet elf cups on mossy sticks in California.", by: "Ryane Snow", file: "Sarcoscypha_coccinea_74716.jpg", license: "CC BY-SA 3.0" },
         text: [
           <>Woods are still quiet. In Europe, bright red scarlet elf cups are <a href="https://www.first-nature.com/fungi/sarcoscypha-austriaca.php" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">most common in the colder months</a>. They grow on damp, mossy sticks.</>,
         ],
       },
       {
         name: "April",
-        photo: { img: "/images/species/morchella-esculenta/02-cluster.jpg", alt: "One tan morel with a honeycomb cap growing among leaves", caption: "A common morel in the Netherlands in April.", by: "Michel Langeveld", file: "Morchella_esculenta_8.jpg", license: "CC BY 4.0", whole: true },
+        photo: { img: "/images/species/morchella-esculenta/02-cluster.jpg", size: [986, 1187], alt: "One tan morel with a honeycomb cap growing among leaves", caption: "A common morel in the Netherlands in April.", by: "Michel Langeveld", file: "Morchella_esculenta_8.jpg", license: "CC BY 4.0" },
         text: [
           <><L to="morchella-esculenta">Morels</L>: sightings rise fast. Warm southern areas come first and cooler northern areas follow. Some kinds of morel grow in large numbers the spring after a forest fire.</>,
           <><strong>Watch out:</strong> poisonous <L to="gyromitra-esculenta">false morels</L> are seen most in the same two months. Cutting one open does not prove it is safe. Only an expert who has the mushroom in hand can name it. Even true morels, raw or cooked, have <a href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">made people sick</a>.</>,
@@ -112,7 +113,7 @@ const parts: { title: string; months: Month[] }[] = [
       },
       {
         name: "May",
-        photo: { img: "/guides/mushroom-foraging-by-season/04.jpg", alt: "Dryad's saddle with a scaly cap on dead wood", caption: "Dryad's saddle on dead wood.", by: "Dan Molter", file: "Polyporus_squamosus_Molter.jpg", license: "CC BY-SA 3.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/04.jpg", size: [1280, 960], alt: "Dryad's saddle with a scaly cap on dead wood", caption: "Dryad's saddle on dead wood.", by: "Dan Molter", file: "Polyporus_squamosus_Molter.jpg", license: "CC BY-SA 3.0" },
         text: [
           <>Morels reach their peak in cooler places. <L to="cerioporus-squamosus">Dryad&rsquo;s saddle</L>, a scaly fan-shaped mushroom, is easy to spot on dead elm and other hardwood trees.</>,
           <>In Europe, <L to="laetiporus-sulphureus">chicken of the woods</L> starts to show as bright orange and yellow shelves on trees.</>,
@@ -125,7 +126,7 @@ const parts: { title: string; months: Month[] }[] = [
     months: [
       {
         name: "June",
-        photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles in Austria in September. The small brown mushroom at the lower right is a different kind.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/05.jpg", size: [1280, 960], alt: "Golden chanterelles in a group on the forest floor", caption: "Chanterelles in Austria in September. The small brown mushroom at the lower right is a different kind.", by: "Tom", file: "Cantharellus_cibarius_forest_group.jpg", license: "CC BY 4.0" },
         text: [
           <>Some early <L to="cantharellus-cibarius">chanterelles</L> are seen, about 1 in 12 of the year&rsquo;s sightings in North America and 1 in 11 in Europe. Most come later. They grow near living trees.</>,
           <><strong>Watch out:</strong> the poisonous <L to="omphalotus-olearius">jack-o&rsquo;-lantern</L> is also orange and people mistake it for a chanterelle. Sightings of the eastern North American kind, <em>Omphalotus illudens</em>, rise in July. Our page is about the European kind, <em>Omphalotus olearius</em>.</>,
@@ -133,7 +134,7 @@ const parts: { title: string; months: Month[] }[] = [
       },
       {
         name: "July",
-        photo: { img: "/guides/mushroom-foraging-by-season/06.jpg", alt: "Black trumpet mushrooms among leaves", caption: "Black trumpets.", by: "Marko Vainu", file: "Craterellus_cornucopioides_Eestis.JPG", license: "CC BY-SA 3.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/06.jpg", size: [1280, 855], alt: "Black trumpet mushrooms among leaves", caption: "Black trumpets.", by: "Marko Vainu", file: "Craterellus_cornucopioides_Eestis.JPG", license: "CC BY-SA 3.0" },
         text: [
           <>Chanterelle sightings are high from July to October in North America and from July to September in Europe. <L to="craterellus-cornucopioides">Black trumpets</L> begin too, but their dark color hides them in old leaves.</>,
           <>In North America, <L to="hypomyces-lactifluorum">lobster mushrooms</L> run from July to September. They are really one fungus growing over another mushroom.</>,
@@ -142,7 +143,7 @@ const parts: { title: string; months: Month[] }[] = [
       },
       {
         name: "August",
-        photo: { img: "/guides/mushroom-foraging-by-season/07.jpg", alt: "Giant puffball in a green meadow", caption: "A giant puffball in a meadow.", by: "Holger Krisp", file: "Riesenbovist_Calvatia_gigantea.JPG", license: "CC BY 3.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/07.jpg", size: [1280, 853], alt: "Giant puffball in a green meadow", caption: "A giant puffball in a meadow.", by: "Holger Krisp", file: "Riesenbovist_Calvatia_gigantea.JPG", license: "CC BY 3.0" },
         text: [
           <><L to="boletus-edulis">Porcini</L> sightings rise. <L to="calvatia-gigantea">Giant puffballs</L> show up in European fields, and in North America mostly from September.</>,
           <><strong>Watch out:</strong> a young <L to="amanita-phalloides">death cap</L> or destroying angel can look like a small puffball. Cutting it open does not prove it is safe: the outline of a young deadly mushroom can be faint, and poisonous earthballs can be pale inside when young.</>,
@@ -155,7 +156,7 @@ const parts: { title: string; months: Month[] }[] = [
     months: [
       {
         name: "September",
-        photo: { img: "/guides/mushroom-foraging-by-season/08.jpg", alt: "Porcini with a brown cap and thick pale stem", caption: "Porcini.", by: "Bernard Spragg", file: "Boletus_edulis_(penny_bun,_cep,_porcino_or_porcini)_(40828913842).jpg", license: "CC0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/08.jpg", size: [1280, 871], alt: "Porcini with a brown cap and thick pale stem", caption: "Porcini.", by: "Bernard Spragg", file: "Boletus_edulis_(penny_bun,_cep,_porcino_or_porcini)_(40828913842).jpg", license: "CC0" },
         text: [
           <>This is one of the busiest months. Porcini, chanterelles, chicken of the woods and giant puffballs are all out. <L to="grifola-frondosa">Hen of the woods</L> begins at the foot of oak trees.</>,
           <><strong>Watch out:</strong> this is also a peak month for the death cap in Europe.</>,
@@ -163,7 +164,7 @@ const parts: { title: string; months: Month[] }[] = [
       },
       {
         name: "October",
-        photo: { img: "/guides/mushroom-foraging-by-season/09.jpg", alt: "Fly agaric with a red cap and white spots", caption: "Fly agaric, a poisonous mushroom seen most in fall.", by: "Bernard Spragg", file: "Amanita_muscaria_fly_agaric.jpg", license: "Public domain" },
+        photo: { img: "/guides/mushroom-foraging-by-season/09.jpg", size: [1280, 828], alt: "Fly agaric with a red cap and white spots", caption: "Fly agaric, a poisonous mushroom seen most in fall.", by: "Bernard Spragg", file: "Amanita_muscaria_fly_agaric.jpg", license: "Public domain" },
         text: [
           <>More than half of all hen of the woods sightings are in October. <L to="armillaria-mellea">Honey mushrooms</L> grow in clumps on trees and stumps, and <L to="coprinus-comatus">shaggy manes</L> come up in grass and beside paths.</>,
           <><strong>Watch out:</strong> the deadly <L to="galerina-marginata">funeral bell</L> is recorded most often from October, but it has been found in every month. It is small and brown, and it grows on wood, just like some mushrooms people pick.</>,
@@ -171,7 +172,7 @@ const parts: { title: string; months: Month[] }[] = [
       },
       {
         name: "November",
-        photo: { img: "/guides/mushroom-foraging-by-season/10.jpg", alt: "Oyster mushrooms in layers on a dead tree", caption: "Oyster mushrooms on dead wood.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_31-12-2020_(d.j.b.)_03.jpg", license: "CC BY-SA 4.0" },
+        photo: { img: "/guides/mushroom-foraging-by-season/10.jpg", size: [1280, 1600], alt: "Oyster mushrooms in layers on a dead tree", caption: "Oyster mushrooms on dead wood.", by: "Dominicus Johannes Bergsma", file: "Gewone_oesterzwam_(Pleurotus_ostreatus)_31-12-2020_(d.j.b.)_03.jpg", license: "CC BY-SA 4.0" },
         text: [
           <><L to="pleurotus-ostreatus">Oyster mushrooms</L> do well in the cold and grow on dead wood. Purple blewits are <a href="https://www.first-nature.com/fungi/lepista-nuda.php" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">most plentiful from August to December</a> in Britain and Ireland.</>,
           <><strong>Watch out:</strong> in North America the death cap is seen most from November to January, but it has been found in every month. No month is safe.</>,
@@ -184,7 +185,7 @@ const parts: { title: string; months: Month[] }[] = [
     months: [
       {
         name: "December, January and February",
-        photo: { img: "/images/species/flammulina-velutipes/03-field.jpg", alt: "Wild velvet foot mushrooms with orange caps growing on a dead stump", caption: "Wild velvet foot on a stump.", by: "František Šaržík, cropped by Ak ccm", file: "2009-11-19_Flammulina_velutipes_agg_biolib.cz_crop.jpg", license: "CC BY-SA 3.0" },
+        photo: { img: "/images/species/flammulina-velutipes/03-field.jpg", size: [600, 460], alt: "Wild velvet foot mushrooms with orange caps growing on a dead stump", caption: "Wild velvet foot on a stump.", by: "František Šaržík, cropped by Ak ccm", file: "2009-11-19_Flammulina_velutipes_agg_biolib.cz_crop.jpg", license: "CC BY-SA 3.0" },
         text: [
           <><L to="flammulina-velutipes">Velvet foot</L> can grow in near-freezing weather. Oyster mushrooms return in mild spells. In California, candy caps grow <a href="https://www.mykoweb.com/CAF/species/Lactarius_rubidus.html" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">from mid to late winter</a>.</>,
           <><strong>Watch out:</strong> the deadly funeral bell grows on wood in winter too and can be mistaken for velvet foot. See <Link href="/compare/flammulina-velutipes-vs-galerina-marginata" className="text-primary underline hover:text-primary/80">how they differ</Link>.</>,
@@ -260,15 +261,7 @@ export default function MushroomForagingBySeasonPage() {
                   </h3>
                   {m.photo && (
                     <figure className="my-4">
-                      {/* The limit sits on the div: globals.css sets max-width on every img. */}
-                      <div className={m.photo.whole ? "mx-auto max-w-[350px]" : undefined}>
-                        <img
-                          src={m.photo.img}
-                          alt={m.photo.alt}
-                          className={`${m.photo.whole ? "aspect-[986/1187]" : "aspect-[4/3]"} w-full rounded-xl object-cover`}
-                          loading="lazy"
-                        />
-                      </div>
+                      <WholePhoto src={m.photo.img} alt={m.photo.alt} size={m.photo.size} />
                       <figcaption className="mt-2 text-center text-xs text-muted-foreground">
                         {m.photo.caption} Photo: {m.photo.by} /{" "}
                         <a href={`https://commons.wikimedia.org/wiki/File:${m.photo.file}`} target="_blank" rel="noopener noreferrer" className="text-primary underline">
@@ -282,7 +275,7 @@ export default function MushroomForagingBySeasonPage() {
                         ) : (
                           m.photo.license
                         )}
-                        ){m.photo.whole ? "" : ", cropped to fit"}
+                        )
                       </figcaption>
                     </figure>
                   )}
