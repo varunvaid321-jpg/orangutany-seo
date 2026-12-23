@@ -1,17 +1,20 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { allSpecies } from "@/data/species";
+import { allSpecies, getSpeciesBySlug } from "@/data/species";
 import { getCardImage } from "@/lib/card-image";
+import { poisonousLookAlikes } from "@/lib/poison-lookalikes";
+import { PoisonHelp } from "@/components/poison-help";
+import type { SpeciesRecord } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Best Edible Wild Mushrooms, A Forager's Guide",
   description:
-    "The most prized edible wild mushrooms, Chanterelles, Morels, Porcini, and more. Identification tips, where to find them, and what to watch out for.",
+    "Ten wild mushrooms people love to eat, from chanterelles to matsutake, and the poisonous ones each of them gets mixed up with.",
   alternates: { canonical: "/articles/best-edible-mushrooms" },
   openGraph: {
     title: "Best Edible Wild Mushrooms, A Forager's Guide",
     description:
-      "The most prized edible wild mushrooms, Chanterelles, Morels, Porcini, and more. Identification tips, where to find them, and what to watch out for.",
+      "Ten wild mushrooms people love to eat, from chanterelles to matsutake, and the poisonous ones each of them gets mixed up with.",
   },
 };
 
@@ -27,6 +30,15 @@ const EDIBLE_SLUGS = [
   "macrolepiota-procera",
   "tricholoma-matsutake",
 ];
+
+/** "Death Cap (deadly), Yellow Stainer (poisonous) and others". Falls back to harmless look-alikes when no poisonous one is known to us. */
+function mixedUpWith(species: SpeciesRecord): string {
+  const bad = poisonousLookAlikes(species);
+  const short = (name: string) => name.replace(/\s*(\(.*\)|\/.*| Mushroom)$/, "");
+  if (!bad.length) return species.lookAlikes.slice(0, 2).map((l) => short((l.slug && getSpeciesBySlug(l.slug)?.commonName) || l.name)).join(", ");
+  const names = bad.slice(0, 3).map((b) => (b.name.startsWith("Deadly") ? b.name : `${short(b.name)} (${b.deadly ? "deadly" : "poisonous"})`));
+  return names.join(", ") + (bad.length > 3 ? " and others" : "");
+}
 
 export default function BestEdiblePage() {
   const edible = EDIBLE_SLUGS
@@ -46,20 +58,24 @@ export default function BestEdiblePage() {
         &middot; Orangutany
       </p>
       <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-        These are the mushrooms that foragers dream about. Some are worth hundreds of dollars per pound,
-        others grow in your backyard. All of them are delicious, if you know what you&apos;re looking for.
-        Accurate species identification is critical for safe foraging — resources like{" "}
-        <a href="https://www.mushroomexpert.com" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">MushroomExpert.com</a>{" "}
-        provide detailed field guides, and understanding{" "}
-        <a href="https://www.ncbi.nlm.nih.gov/books/NBK537111/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">mushroom toxicity</a>{" "}
-        is essential before eating any wild species.
+        People in many countries eat these ten wild mushrooms, and some cost a lot of money. But they
+        have look-alikes, and some of those are poisonous or deadly. Eat a wild mushroom only if an expert
+        has looked at that very mushroom and named it, and cook it well. Our{" "}
+        <Link href="/guides/edible-wild-mushrooms-trail" className="text-primary underline hover:text-primary/80">
+          trail guide
+        </Link>{" "}
+        shows what to look for.
       </p>
 
-      <figure className="my-8">
+      <PoisonHelp />
+
+      <figure className="mx-auto my-8 sm:max-w-md">
         <img
           src="/articles/best-edible-mushrooms/01.jpg"
           alt="Golden chanterelle mushrooms (Cantharellus cibarius) growing on a forest floor"
-          className="w-full rounded-xl"
+          width={1280}
+          height={1920}
+          className="h-auto w-full rounded-xl"
           loading="lazy"
         />
         <figcaption className="mt-2 text-center text-xs text-muted-foreground">
@@ -89,6 +105,9 @@ export default function BestEdiblePage() {
               </h2>
               <p className="text-sm italic text-muted-foreground">{species!.scientificName}</p>
               <p className="mt-1 line-clamp-2 text-sm text-foreground/70">{species!.summary}</p>
+              <p className="mt-2 text-sm text-foreground">
+                <strong>Mixed up with:</strong> {mixedUpWith(species!)}
+              </p>
             </div>
           </Link>
         ))}
@@ -97,7 +116,9 @@ export default function BestEdiblePage() {
           <img
             src="/articles/best-edible-mushrooms/02.jpg"
             alt="Porcini mushroom (Boletus edulis) growing in a Bavarian forest"
-            className="w-full rounded-xl"
+            width={1280}
+            height={853}
+            className="h-auto w-full rounded-xl"
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
@@ -116,7 +137,9 @@ export default function BestEdiblePage() {
         <img
           src="/articles/best-edible-mushrooms/03.jpg"
           alt="Morel mushroom (Morchella esculenta) with its distinctive honeycomb cap"
-          className="w-full rounded-xl"
+          width={1280}
+          height={943}
+          className="h-auto w-full rounded-xl"
           loading="lazy"
         />
         <figcaption className="mt-2 text-center text-xs text-muted-foreground">
