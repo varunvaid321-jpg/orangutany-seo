@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Deadly Galerina (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY POISONOUS — contains amatoxins. Grows in the same wood chip habitats and can fruit directly alongside P. stuntzii. Has a rusty-brown spore print (not purple-brown), a more prominent and persistent ring, and does NOT bruise blue. A spore print is essential to distinguish them safely.",
+        "DEADLY POISONOUS — contains amatoxins. Grows in the same wood chip habitats and can fruit directly alongside P. stuntzii. Has a rusty-brown spore print (not purple-brown) and a ring that can wear off. Galerina is not known to bruise blue, but the two can grow mixed together, so no check of colour, spores or bruising makes a brown mushroom safe.",
     },
     {
       name: "Wavy Cap (Psilocybe cyanescens)",

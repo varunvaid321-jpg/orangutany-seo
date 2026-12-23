@@ -20,8 +20,8 @@ const species: SpeciesRecord = {
     cap: "2-8 cm across. Convex when young, flattening with age, often with a slight central bump (umbo). Golden-brown to pale yellowish when dry, darker caramel-brown when wet. Surface is smooth and slightly sticky. Bruises blue when damaged — this is the key tell for psilocybin content.",
     gills: "Closely spaced, attached to the stem (adnate to adnexed). Start out pale gray, darken to deep purple-brown as spores mature. Edges may appear slightly lighter or mottled.",
     stem: "4-15 cm tall, 0.5-1.5 cm thick. White to off-white, often with a thin partial veil ring (annulus) that catches falling spores and turns purplish-black. Bruises blue when handled — a hallmark of psilocybin-containing species. Base may have whitish mycelial strands.",
-    sporePrint: "Dark purple-brown to nearly black. Always take a spore print when identifying — this rules out many lookalikes.",
-    bruising: "Distinctive blue-green bruising on cap and stem within minutes of handling or cutting. Caused by oxidation of psilocin. This is the single most important field identification feature.",
+    sporePrint: "Dark purple-brown to nearly black. A spore print does not make a mushroom safe.",
+    bruising: "Distinctive blue-green bruising on cap and stem within minutes of handling or cutting. Caused by oxidation of psilocin. Bluing does not show that a mushroom is safe.",
   },
   habitat:
     "Coprophilic — grows directly on or near cattle and horse dung in tropical and subtropical pastures. Also found in well-manured grasslands and occasionally on enriched soils. Prefers warm, humid conditions with temperatures above 20C (68F).",
@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-marginata.jpg",
       distinction:
-        "DEADLY. Contains amatoxins — the same liver-destroying compounds found in Death Caps. Similar brown cap and ring on the stem, but grows on decaying wood (not dung), has a rusty-brown spore print (not purple-brown), and does NOT bruise blue. Confusing these two is a potentially fatal mistake. Always check the spore print and substrate.",
+        "DEADLY. Contains amatoxins — the same liver-destroying compounds found in Death Caps. Similar brown cap and ring on the stem, but usually grows on decaying wood, with a rusty-brown spore print (not purple-brown). Confusing these two can be fatal. Galerina is not known to bruise blue, but no check of colour, spores or where it grows makes a brown mushroom safe.",
       externalUrl: "https://www.mushroomexpert.com/galerina_marginata.html",
       externalSource: "MushroomExpert",
     },
