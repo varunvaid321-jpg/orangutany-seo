@@ -143,6 +143,15 @@ if (laImageErrors === 0) {
   else pass("No <figure> nested inside <p>");
 }
 
+// Photos-whole guard: every content photo is shown whole, never cropped (Varun, December 19, 2026).
+{
+  const bad: string[] = [];
+  const walk = (d: string) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (p.endsWith(".tsx") && /\bobject-cover\b/.test(fs.readFileSync(p, "utf8"))) bad.push(path.relative(process.cwd(), p)); } };
+  walk(path.join(process.cwd(), "app")); walk(path.join(process.cwd(), "components"));
+  if (bad.length) fail(`Photos cropped with object-cover in: ${bad.join(", ")}. Show them whole.`);
+  else pass("Photos are shown whole (no object-cover)");
+}
+
 console.log(`\n${"=".repeat(40)}`);
 console.log(`Results: ${errors} errors, ${warnings} warnings`);
 if (errors > 0) {
