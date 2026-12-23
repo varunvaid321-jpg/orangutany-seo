@@ -118,7 +118,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Morels are one of the few mushrooms that reliably fruit after forest fires. Professional foragers track wildfire maps and return to burned areas the following spring, sometimes harvesting hundreds of pounds.",
-    "Despite decades of effort, nobody has successfully cultivated morels at commercial scale. A few companies claim partial success in China, but the vast majority of morels sold worldwide are still wild-harvested.",
+    "Morels are wild mushrooms, but farms grow them too. The ones in the 2023 Montana outbreak were farmed in China. So a farmed morel can make you ill as well.",
     "The honeycomb pattern on a morel cap isn't decoration — each pit is lined with microscopic sacs (asci) that shoot spores into the air. You can sometimes see a faint 'smoke' of spores if you tap a mature morel in sunlight.",
     "In some Midwest towns, morel hunting is so competitive that foragers refuse to reveal their spots even to family members. Secret patches are passed down in wills.",
     "Morels have been found growing in surprising urban locations — cracks in old sidewalks, abandoned lots, and even wood chip beds outside shopping malls. They seem to love disturbed, gravelly soil.",
