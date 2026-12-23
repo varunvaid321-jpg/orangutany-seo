@@ -123,16 +123,23 @@ export function speciesBreadcrumbSchema(species: { commonName: string; slug: str
   };
 }
 
-/** Truncate to first N sentences, max chars */
+/** The first whole sentences that fit. If not even one fits: whole words and "…". */
 function truncate(text: string, maxChars: number): string {
-  const sentences = text.match(/[^.!?]+[.!?]+/g) || [text];
+  // The full stop in "L. indigo" or "cf." does not end a sentence.
+  const sentences = text.split(/(?<=[.!?]["')]?)(?<!\b(?:[A-Z]|cf|var|sp|spp|subsp|vs|approx|e\.g|i\.e)\.)\s+/);
   let result = "";
   for (const s of sentences) {
-    if ((result + s).length > maxChars) break;
-    result += s;
+    const next = result ? `${result} ${s}` : s;
+    if (next.length > maxChars) break;
+    result = next;
   }
-  return result.trim() || text.slice(0, maxChars).trim();
+  if (result) return result;
+  const cut = text.slice(0, maxChars - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,;:(–—-]+$/, "")}…`;
 }
+
+/** A search engine may show an answer without the page, so the warning is part of the answer. */
+const EXPERT_LINE = "Never eat a wild mushroom unless an expert has identified it.";
 
 /** Auto-generate FAQPage schema from species data fields */
 export function speciesFaqSchema(species: SpeciesRecord) {
@@ -156,9 +163,11 @@ export function speciesFaqSchema(species: SpeciesRecord) {
       text: truncate(species.lookalikeWarning, 300),
     });
   } else {
+    const note = truncate(species.edibilityNote, 300);
+    const eaten = species.edibility === "edible" || species.edibility === "edible-with-caution";
     questions.push({
       name: `Is ${name} edible?`,
-      text: truncate(species.edibilityNote, 300),
+      text: eaten && !/expert identification/i.test(note) ? `${note} ${EXPERT_LINE}` : note,
     });
   }
 
@@ -176,8 +185,8 @@ export function speciesFaqSchema(species: SpeciesRecord) {
 
   // Q3: Look-alikes
   if (species.lookAlikes.length > 0) {
+    // All of them: the deadly one may be the last in the list.
     const laText = species.lookAlikes
-      .slice(0, 3)
       .map((la) => `${la.name}: ${truncate(la.distinction, 80)}`)
       .join(" ");
     questions.push({
