@@ -54,7 +54,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
 
   if (recipe.hold) {
     return (
-      <article className="mx-auto max-w-3xl px-6 py-5 sm:py-10">
+      <article className="mx-auto max-w-3xl px-6 pt-3 pb-8 sm:py-10">
         <Breadcrumb
           items={[
             { label: "Articles", href: "/articles" },
@@ -96,7 +96,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
   }
 
   return (
-    <article className="mx-auto max-w-3xl px-6 py-5 sm:py-10">
+    <article className="mx-auto max-w-3xl px-6 pt-3 pb-8 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
