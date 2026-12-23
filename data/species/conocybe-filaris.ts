@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "1-2.5 cm across. Conical to bell-shaped, sometimes flattening slightly with age. Tawny brown to ochre-brown, smooth, slightly sticky when moist. Hygrophanous, drying to a paler buff from the center outward. Surface often has fine radial striations when moist.",
     gills: "Attached (adnate to adnexed), fairly crowded. Pale cinnamon-brown when young, darkening to rusty brown as spores mature. Thin and fragile.",
     stem: "3-7 cm tall, 1-3 mm thick. Very slender and fragile, pale brownish, often with a thin, membranous ring (annulus) in the upper third. The ring is easily lost or collapsed against the stem. Base may be slightly enlarged.",
-    sporePrint: "Rusty brown to cinnamon-brown. Always take a spore print on any small brown lawn mushroom before making any identification.",
+    sporePrint: "Rusty brown to cinnamon-brown. No spore print makes a small brown lawn mushroom safe to eat.",
     odor: "Mild, not distinctive. Some report a faintly earthy or mealy smell.",
   },
   habitat:

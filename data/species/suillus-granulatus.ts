@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "4-12 cm across. Convex to broadly convex, sometimes flat with age. Color ranges from pale yellowish tan to cinnamon brown to dark brown. Surface is very slimy and viscid when wet, shiny when dry. The skin peels easily from the cap edge toward the center.",
     gills: "No gills. Has tubes ending in small, round, yellowish pores. Young specimens produce milky white to yellowish droplets from the pore surface ('weeping'). These droplets dry to brown granules. Pores are pale yellow, becoming more ochre with age. Do not bruise blue.",
-    stem: "3-8 cm tall, 1-2.5 cm thick. Solid, pale yellowish to whitish. No ring. Upper portion dotted with brownish granules (dried droplets), which is the most reliable field character after the weeping pores. No reticulation.",
+    stem: "3-8 cm tall, 1-2.5 cm thick. Solid, pale yellowish to whitish. No ring. Upper portion dotted with brownish granules (dried droplets). No reticulation.",
     sporePrint: "Brown to ochre-brown.",
     odor: "Mild, slightly fruity. Not particularly distinctive.",
   },

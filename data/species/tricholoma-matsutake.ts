@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
       name: "Smith's Amanita (Amanita smithiana)",
       image: "lookalike-smithiana.jpg",
       distinction:
-        "This is the dangerous one. White, sturdy mushroom found in the same Pacific Northwest conifer forests. Similar size and stature, but has a bulbous base with a volva (cup) and white universal veil remnants on the cap. TOXIC — causes kidney failure. Matsutake pickers in BC and Washington have been hospitalized after confusing the two. Always check for the matsutake's distinctive brown scales and spicy aroma.",
+        "This is the dangerous one. White, sturdy mushroom found in the same Pacific Northwest conifer forests. Similar size and stature, but has a bulbous base with a volva (cup) and white universal veil remnants on the cap. TOXIC — causes kidney failure. Matsutake pickers in BC and Washington have been hospitalized after confusing the two. The brown scales and the spicy smell of a matsutake are clues, not proof.",
       externalUrl:
         "https://www.mushroomexpert.com/amanita_smithiana.html",
       externalSource: "MushroomExpert",

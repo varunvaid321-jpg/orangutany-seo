@@ -41,7 +41,7 @@ const species: SpeciesRecord = {
       name: "Parasol Mushroom (Macrolepiota procera)",
       slug: "macrolepiota-procera",
       distinction:
-        "Much larger (cap 10-30 cm) with a snakeskin-patterned stem and movable double ring. Young specimens could theoretically be confused, but the size difference at maturity and the movable ring are distinctive. Edible and highly regarded.",
+        "Much larger (cap 10-30 cm) with a snakeskin-patterned stem and movable double ring. People eat it. But young ones of both can look alike, and small parasol-like mushrooms can be deadly, so nobody should eat one.",
     },
     {
       name: "White Dapperling (Leucocoprinus leucothites)",

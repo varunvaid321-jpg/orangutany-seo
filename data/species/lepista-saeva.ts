@@ -13,9 +13,12 @@ const species: SpeciesRecord = {
     genus: "Lepista",
   },
   summary:
-    "The Field Blewit is the grassland cousin of the Wood Blewit, with a tan cap but that same telltale violet-lilac stem. It fruits in pastures and meadows in late autumn, often in enormous fairy rings that can produce hundreds of mushrooms. One of the best edible species that most foragers never learn about.",
+    "The Field Blewit is the grassland cousin of the Wood Blewit, with a tan cap but that same telltale violet-lilac stem. It fruits in pastures and meadows in late autumn, often in enormous fairy rings that can produce hundreds of mushrooms. People eat it, but poisonous look-alikes can grow in the same places.",
   description:
-    "If the Wood Blewit is the woodland sibling, the Field Blewit is the open-country counterpart. Lepista saeva is a grassland mushroom, found in old pastures, churchyards, park lawns, and meadows rather than under trees. The cap lacks the dramatic all-over violet of its woodland relative; instead it is a sober buff, tan, or grayish-brown. But flip it over or look at the stem, and there it is: that unmistakable lilac-violet flush that says 'Blewit' to anyone who knows the family.\n\nField Blewits are saprobic, feeding on decomposing grass roots and thatch in old, undisturbed grasslands. They strongly favor permanent pastures that have not been plowed for decades, the kind of species-rich meadows that are increasingly rare in modern agriculture. When they fruit, they often do so spectacularly, forming fairy rings that can be 10 or 20 meters across and contain hundreds of individual mushrooms. A single good ring can fill a car boot with firm, meaty mushrooms in under an hour.\n\nThe eating quality is excellent, arguably better than the Wood Blewit because the flavor is milder and less perfumed. The flesh is thick, firm, and holds its shape well in cooking. In the English Midlands and parts of France, Field Blewits were historically sold in local markets and were a staple of rural autumn cooking. Today they are less well known, but those who do collect them guard their spots jealously. A productive fairy ring in an old pasture is a renewable resource that can produce year after year, sometimes for decades.",
+    "If the Wood Blewit is the woodland sibling, the Field Blewit is the open-country counterpart. Lepista saeva is a grassland mushroom, found in old pastures, churchyards, park lawns, and meadows rather than under trees. The cap lacks the dramatic all-over violet of its woodland relative; instead it is a sober buff, tan, or grayish-brown. But look at the stem, and there is a lilac-violet flush. Color alone is not enough: some of the most poisonous mushrooms are violet too.\n\nField Blewits are saprobic, feeding on decomposing grass roots and thatch in old, undisturbed grasslands. They strongly favor permanent pastures that have not been plowed for decades, the kind of species-rich meadows that are increasingly rare in modern agriculture. When they fruit, they often do so spectacularly, forming fairy rings that can be 10 or 20 meters across and contain hundreds of individual mushrooms. A single good ring can fill a car boot with firm, meaty mushrooms in under an hour.\n\nThe eating quality is excellent, arguably better than the Wood Blewit because the flavor is milder and less perfumed. The flesh is thick, firm, and holds its shape well in cooking. In the English Midlands and parts of France, Field Blewits were historically sold in local markets and were a staple of rural autumn cooking. Today they are less well known, but those who do collect them guard their spots jealously. A productive fairy ring in an old pasture is a renewable resource that can produce year after year, sometimes for decades.",
+  claimLinks: [
+    { text: "some of the most poisonous mushrooms are violet too", url: "https://www.first-nature.com/fungi/lepista-nuda.php" },
+  ],
   identification: {
     cap: "7-15 cm across. Convex when young, flattening or developing an irregular wavy margin at maturity. Color is buff, tan, pale grayish-brown, or dirty cream. NOT violet or lilac on the cap surface (unlike Wood Blewit). Surface is smooth, dry to slightly damp, sometimes developing fine cracks in dry weather.",
     gills: "Closely spaced, sinuate (notched at the stem). Pale cream to buff, sometimes with a very faint lilac tinge when young. The gills lack the obvious violet color seen in the Wood Blewit.",
@@ -34,26 +37,26 @@ const species: SpeciesRecord = {
       name: "Wood Blewit (Lepista nuda)",
       slug: "clitocybe-nuda",
       distinction:
-        "The most common confusion. Wood Blewit has a violet-lilac cap, violet gills, and grows in woodland leaf litter. Field Blewit has a buff-tan cap, pale cream gills, and grows in grassland. The violet is confined to the stem in the Field Blewit but covers the entire mushroom in the Wood Blewit. Both are edible, so the confusion is not dangerous, but habitat alone usually separates them.",
+        "The most common confusion. Wood Blewit has a violet-lilac cap, violet gills, and grows in woodland leaf litter. Field Blewit has a buff-tan cap, pale cream gills, and grows in grassland. The violet is confined to the stem in the Field Blewit but covers the entire mushroom in the Wood Blewit. People eat both, but poisonous webcaps can be violet too.",
     },
     {
       name: "Entoloma sinuatum (Livid Pinkgill)",
       distinction:
-        "A toxic grassland species with a similar buff to grayish cap. Key differences: Entoloma sinuatum has gills that turn distinctly pink as spores mature, a pink spore print, and lacks any violet coloration on the stem. It also fruits earlier (August-October) and is typically larger and more robust. Causes severe gastric poisoning. Always check for the lilac stem.",
+        "A toxic grassland species with a similar buff to grayish cap. Key differences: Entoloma sinuatum has gills that turn distinctly pink as spores mature, a pink spore print, and lacks any violet coloration on the stem. It also fruits earlier (August-October) and is typically larger and more robust. Causes severe gastric poisoning. The lilac of a stem can be faint, so it is a clue, not proof.",
       externalUrl: "https://en.wikipedia.org/wiki/Entoloma_sinuatum",
       externalSource: "Wikipedia",
     },
     {
       name: "Clitocybe rivulosa (Fool's Funnel)",
       distinction:
-        "A small, white to buff grassland mushroom that contains muscarine and is genuinely dangerous. Much smaller than the Field Blewit (cap under 5 cm), with decurrent gills (running down the stem) and no violet coloration anywhere. The size difference and absence of any lilac color should prevent confusion, but beginners should be aware of it since both grow in grassland.",
+        "A small, white to buff grassland mushroom that contains muscarine and is genuinely dangerous. Much smaller than the Field Blewit (cap under 5 cm), with decurrent gills (running down the stem) and no violet coloration anywhere. Both grow in grassland.",
       externalUrl: "https://en.wikipedia.org/wiki/Clitocybe_rivulosa",
       externalSource: "Wikipedia",
     },
   ],
   edibility: "edible",
   edibilityNote:
-    "An excellent edible mushroom with firm, meaty flesh and a mild, pleasant flavor. Less perfumed than the Wood Blewit. Should be cooked thoroughly before eating, as with all Blewit species. Traditionally sold in markets in parts of England and France. Excellent sauteed, in stews, or as a meat substitute in pies. The firm texture holds up well in longer cooking.",
+    "People eat it for its firm, meaty flesh and mild flavor. Less perfumed than the Wood Blewit. Cook it thoroughly, as with all blewits. Expert identification is required before eating a wild one. Traditionally sold in markets in parts of England and France. Excellent sauteed, in stews, or as a meat substitute in pies. The firm texture holds up well in longer cooking.",
   gbifKey: 5242070,
   stories: [
     {

@@ -40,7 +40,7 @@ const species: SpeciesRecord = {
       name: "Galerina marginata (Deadly Galerina)",
       slug: "galerina-marginata",
       distinction:
-        "A critical distinction. Galerina marginata also grows on rotting wood in clusters and has a brownish cap, but it has a ring on the stem, brown spores (not white), and a more brown rather than golden-orange color. Contains deadly amatoxins. If in doubt, check for a ring and take a spore print. This is why golden trumpets should never be eaten even if you think you have identified them correctly.",
+        "A critical distinction. Galerina marginata also grows on rotting wood in clusters and has a brownish cap, but it has a ring on the stem, brown spores (not white), and a more brown rather than golden-orange color. Contains deadly amatoxins. The ring can fall off. This is why nobody should eat golden trumpets.",
     },
   ],
   edibility: "inedible",

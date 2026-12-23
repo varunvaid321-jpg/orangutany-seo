@@ -60,7 +60,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Delicious and highly prized — but must be thoroughly cooked before eating. Raw morels contain hydrazine-related toxins that cause vomiting, cramps, and diarrhea. Even cooked, some people react poorly, especially when consuming alcohol alongside. Start with a small amount your first time. Never eat morels raw, and always cook them for at least 5 minutes at high heat.",
+    "Highly prized, but never eat it raw. Raw or undercooked morels can cause vomiting, cramps and diarrhea. Cooking them well may lower the risk, but does not take it away. Expert identification is required before eating a wild one. Some people react badly to cooked ones too, especially with alcohol.",
   gbifKey: 2594602,
   stories: [
     {

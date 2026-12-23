@@ -22,7 +22,7 @@ const species: SpeciesRecord = {
       "Not true gills — this is a critical identification feature. The underside has blunt, forking ridges (false gills) that run down the stem. They are the same golden-orange color as the cap and feel waxy, not blade-like. If you see thin, blade-like true gills, you don't have a chanterelle.",
     stem: "3–8 cm tall, 1–3 cm thick, solid (not hollow), tapering downward. Same golden-orange color as the cap, sometimes paler. Smooth to slightly fibrous surface. The false gills run down onto the upper portion of the stem (decurrent).",
     sporePrint: "White to pale yellowish.",
-    odor: "Distinctly fruity — often described as apricot or peach. This aroma is one of the most reliable field identification features and develops especially strongly in fresh, mature specimens.",
+    odor: "Distinctly fruity — often described as apricot or peach. It is strongest in fresh, mature ones. Smell alone does not identify a mushroom.",
   },
   habitat:
     "Mycorrhizal with conifers of the Pacific Northwest, especially Douglas fir (Pseudotsuga menziesii), Sitka spruce (Picea sitchensis), and western hemlock (Tsuga heterophylla). Found in old-growth and second-growth coniferous and mixed forests, often in thick moss, duff, and needle litter. Prefers moist, well-drained slopes and forest edges. Frequently fruits in the same patches year after year.",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "omphalotus-olearius",
       image: "lookalike-omphalotus.jpg",
       distinction:
-        "The most dangerous chanterelle look-alike. Jack O'Lanterns have TRUE gills — thin, blade-like, closely spaced — not the blunt, forking ridges of chanterelles. They grow in dense clusters on wood (stumps, buried roots), not singly from soil. The flesh is orange throughout (chanterelle flesh is pale inside). Bioluminescent — the gills glow faint green in total darkness. Causes severe gastrointestinal distress but is not lethal.",
+        "A poisonous chanterelle look-alike. Jack O'Lanterns have TRUE gills — thin, blade-like, closely spaced — not the blunt, forking ridges of chanterelles. They grow in dense clusters on wood (stumps, buried roots), not singly from soil. The flesh is orange throughout (chanterelle flesh is pale inside). Bioluminescent — the gills glow faint green in total darkness. Causes severe gastrointestinal distress but is not lethal.",
       externalUrl:
         "https://www.inaturalist.org/taxa/64021-Omphalotus-olearius",
       externalSource: "iNaturalist",
@@ -56,7 +56,7 @@ const species: SpeciesRecord = {
       slug: "cantharellus-cibarius",
       image: "lookalike-cibarius.jpg",
       distinction:
-        "The European counterpart — extremely similar and historically confused with C. formosus before molecular work separated them. C. cibarius is primarily European and associates with hardwoods (beech, oak, birch) rather than Pacific conifers. In practice, if you're foraging in the Pacific Northwest, you almost certainly have C. formosus, not C. cibarius. Both are excellent edibles.",
+        "The European counterpart — extremely similar and historically confused with C. formosus before molecular work separated them. C. cibarius is primarily European and associates with hardwoods (beech, oak, birch) rather than Pacific conifers. In the Pacific Northwest, C. formosus is the common one. The place alone does not identify a mushroom.",
       externalUrl:
         "https://www.inaturalist.org/taxa/47347-Cantharellus-cibarius",
       externalSource: "iNaturalist",
@@ -64,7 +64,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "A superb edible mushroom, considered among the finest wild mushrooms in North America. Excellent sautéed in butter, in cream sauces, with eggs, or in risotto. The fruity aroma holds up well in cooking. Dries reasonably well but loses some of its delicate texture — many foragers prefer to sauté and freeze. No special preparation needed beyond cleaning debris from the ridges.",
+    "A superb edible mushroom, considered among the finest wild mushrooms in North America. Excellent sautéed in butter, in cream sauces, with eggs, or in risotto. The fruity aroma holds up well in cooking. Dries reasonably well but loses some of its delicate texture — many foragers prefer to sauté and freeze. Expert identification is required before eating a wild one.",
   gbifKey: 5466954,
   stories: [
     {

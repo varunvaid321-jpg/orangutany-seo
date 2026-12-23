@@ -49,7 +49,7 @@ const species: SpeciesRecord = {
       name: "Deadly Galerina (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "A critically dangerous look-alike that also grows in clusters on dead wood. Galerina marginata contains amatoxins and is potentially lethal. Key differences: Galerina is smaller, has a brown spore print (not rusty orange), thinner flesh, and a more fragile stem. Always check the spore print when identifying wood-inhabiting brown mushrooms.",
+        "A critically dangerous look-alike that also grows in clusters on dead wood. Galerina marginata contains amatoxins and is potentially lethal. Key differences: Galerina is smaller, has a brown spore print (not rusty orange), thinner flesh, and a more fragile stem. A spore print alone does not rule it out.",
     },
   ],
   edibility: "toxic",

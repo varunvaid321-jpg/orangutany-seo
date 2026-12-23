@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "morchella-esculenta",
       image: "lookalike-morchella.jpg",
       distinction:
-        "This is THE critical confusion. True morels have a neat, honeycomb-like pattern of pits and ridges — not brain-like wrinkles. When sliced vertically, morels are completely hollow from cap to stem base. False morels have chambered, cottony interiors. If it looks like a sponge, it's a morel. If it looks like a brain, it's not.",
+        "The mix-up that can kill. True morels have a honeycomb of pits and ridges, and are hollow from the cap down to the foot of the stem. False morels have folds like a brain, with chambers or cottony fibers inside. Some false morels have hollow parts too, so cutting one open does not settle it.",
       externalUrl: "https://www.inaturalist.org/taxa/58682-Morchella-esculenta",
       externalSource: "iNaturalist",
     },

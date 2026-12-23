@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "7–30 cm across, sometimes larger. Convex when young, flattening with age. Color ranges from pale tan to dark brown, often with a slightly sticky surface when wet. The edge is sometimes lighter than the center. Young caps feel firm and almost bread-like — hence the English name 'penny bun.'",
     gills:
       "No gills. Instead, the underside has a dense sponge-like layer of pores (tubes). White when very young, turning yellowish then olive-green as spores mature. The pore surface doesn't bruise blue when pressed — this is a key identification feature.",
-    stem: "Thick and bulbous — 8–25 cm tall and up to 10 cm wide, often wider at the base. White to pale brown, covered with a fine raised network pattern (reticulation) especially near the top. This net pattern is one of the most reliable ways to confirm you've got a real porcini.",
+    stem: "Thick and bulbous — 8–25 cm tall and up to 10 cm wide, often wider at the base. White to pale brown, covered with a fine raised network pattern (reticulation) especially near the top. Some poisonous boletes have a net pattern too.",
     sporePrint: "Olive-brown to dark brown.",
     odor: "Pleasant, nutty, slightly yeasty — often described as 'the smell of a good bakery.'",
   },
@@ -63,7 +63,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the finest edible mushrooms in the world, prized across virtually every cuisine. Excellent fresh (sauteed, grilled, in risotto, pasta, soups) and arguably even better dried — drying concentrates the umami flavor dramatically. No special preparation needed beyond basic cleaning. Maggot larvae love porcini as much as humans do, so check for worm holes and slice them open before cooking.",
+    "One of the finest edible mushrooms in the world, prized across virtually every cuisine. Excellent fresh (sauteed, grilled, in risotto, pasta, soups) and arguably even better dried — drying concentrates the umami flavor dramatically. Expert identification is required before eating a wild one. Maggot larvae love porcini as much as humans do, so check for worm holes and slice them open before cooking.",
   gbifKey: 5954958,
   stories: [
     {

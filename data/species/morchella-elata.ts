@@ -15,7 +15,10 @@ const species: SpeciesRecord = {
   summary:
     "The dark, smoky cousin of the common morel. Black morels are among the first mushrooms to emerge in spring, and their association with forest fires has created an entire subculture of burn-site foragers who chase last year's wildfires across the western landscape.",
   description:
-    "Black morels are one of the most sought-after wild mushrooms in North America, and their connection to fire has turned morel hunting into something between a sport and a treasure hunt. The year after a forest fire, black morels can erupt in staggering quantities across the burned landscape, drawing commercial pickers who set up camp for weeks and fill truck beds with mushrooms worth more per pound than most cuts of steak.\n\nEven outside burn sites, black morels appear reliably in spring across conifer forests, riparian areas, and disturbed ground. They are typically the first morel species to emerge each season, sometimes pushing through soil while patches of snow still linger nearby. The dark honeycomb cap, ridged and pitted like a tiny cathedral, is unmistakable once you have seen one.\n\nThe flavor of black morels is deeper and smokier than yellow morels, with an earthy intensity that stands up to bold preparations. They are spectacular stuffed with cream cheese and herbs, sauteed with wild ramps, or dried and ground into a powder that transforms any dish it touches. In the Pacific Northwest, burn morel season draws thousands of foragers each spring, creating a transient community of pickers, buyers, and camp cooks.",
+    "Black morels are one of the most sought-after wild mushrooms in North America, and their connection to fire has turned morel hunting into something between a sport and a treasure hunt. The year after a forest fire, black morels can erupt in staggering quantities across the burned landscape, drawing commercial pickers who set up camp for weeks and fill truck beds with mushrooms worth more per pound than most cuts of steak.\n\nEven outside burn sites, black morels appear reliably in spring across conifer forests, riparian areas, and disturbed ground. They are typically the first morel species to emerge each season, sometimes pushing through soil while patches of snow still linger nearby. The dark cap is ridged and pitted like a honeycomb. Poisonous false morels come up in the same season.\n\nThe flavor of black morels is deeper and smokier than yellow morels, with an earthy intensity that stands up to bold preparations. They are spectacular stuffed with cream cheese and herbs, sauteed with wild ramps, or dried and ground into a powder that transforms any dish it touches. But true morels can make people ill as well. In 2023, 51 people became ill and two died after eating at one restaurant in Montana, and the illness was linked to morels, most strongly to raw ones. In the Pacific Northwest, burn morel season draws thousands of foragers each spring, creating a transient community of pickers, buyers, and camp cooks.",
+  claimLinks: [
+    { text: "the illness was linked to morels", url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm" },
+  ],
   identification: {
     cap: "3-10 cm tall, conical to elongated-conical. Surface covered in a honeycomb pattern of pits and ridges. Ridges are dark brown to black, pits are lighter brown to grayish. The cap is attached directly to the stem at the base (not hanging free like a Verpa). Completely hollow inside.",
     gills: "None. Morels are ascomycetes, not gilled mushrooms. Spores are produced on the inner surfaces of the pits.",
@@ -33,7 +36,7 @@ const species: SpeciesRecord = {
       name: "Gyromitra esculenta (False Morel)",
       slug: "gyromitra-esculenta",
       distinction:
-        "Brain-like, wrinkled surface rather than a honeycomb pattern of pits and ridges. The cap looks crumpled and irregular, not neatly pitted. Interior is chambered and cotton-like rather than cleanly hollow. Contains gyromitrin, a potentially deadly toxin. The distinction is clear once you know what to look for.",
+        "Brain-like, wrinkled surface rather than a honeycomb pattern of pits and ridges. The cap looks crumpled and irregular, not neatly pitted. Interior is chambered and cotton-like rather than cleanly hollow. Contains gyromitrin, a potentially deadly toxin. Some false morels have hollow parts too, so cutting one open does not settle it.",
     },
     {
       name: "Verpa bohemica (Early Morel)",
@@ -50,7 +53,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "A premier edible mushroom with deep, smoky, earthy flavor. Must be thoroughly cooked before eating; raw morels contain hydrazine compounds that are destroyed by heat. Never eat raw. Excellent sauteed, stuffed, dried, or in cream sauces. Pairs beautifully with asparagus, ramps, and spring onions.",
+    "Highly prized for its deep, smoky, earthy flavor. Never eat it raw. Cooking it well may lower the risk of illness, but does not take it away. Expert identification is required before eating a wild one. Good sauteed, stuffed, dried, or in cream sauces. Pairs beautifully with asparagus, ramps, and spring onions.",
   gbifKey: 2594626,
   stories: [
     {

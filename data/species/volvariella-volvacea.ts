@@ -40,7 +40,7 @@ const species: SpeciesRecord = {
       name: "Destroying Angel (Amanita virosa)",
       slug: "amanita-virosa",
       distinction:
-        "Another deadly Amanita with a prominent volva. Pure white throughout, with white gills and white spore print. V. volvacea has a dark gray-brown cap and gills that mature to pink. A. virosa grows in temperate woodlands, not on compost in tropical settings. The habitat difference should prevent confusion, but immigrants unfamiliar with local species have made this mistake.",
+        "Another deadly Amanita with a prominent volva. Pure white throughout, with white gills and white spore print. V. volvacea has a dark gray-brown cap and gills that mature to pink. A. virosa grows in temperate woodlands, not on compost in tropical settings. Young ones of both start inside a sac, like an egg, and can look the same. People who knew the straw mushroom from home have been poisoned by look-alikes in a new country.",
     },
     {
       name: "Volvopluteus gloiocephalus (Stubble Rosegill)",

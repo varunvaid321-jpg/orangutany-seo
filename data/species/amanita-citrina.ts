@@ -15,13 +15,13 @@ const species: SpeciesRecord = {
   summary:
     "The False Death Cap earns its name by mimicking the world's deadliest mushroom just enough to cause panic. While not lethal, it is considered toxic and inedible, with a raw potato smell that should put off any sensible forager.",
   description:
-    "Amanita citrina occupies an uncomfortable middle ground in the mushroom world. It is not going to kill you like its notorious cousin Amanita phalloides, but it is not exactly a welcome find in your basket either. The mushroom contains bufotenine and trace amounts of other compounds that can cause gastrointestinal distress, and its resemblance to the actual Death Cap makes any encounter with it a high-stakes identification exercise.\n\nThe False Death Cap is extremely common across European woodlands, often fruiting in large numbers under oaks and beeches from late summer through autumn. Its pale lemon-yellow to greenish-white cap, covered in irregular patches of veil remnants, creates an appearance that overlaps uncomfortably with pale forms of Amanita phalloides. The most reliable way to tell them apart is the smell: the False Death Cap has a strong, distinctive odor of raw potatoes, while the Death Cap smells faintly sweet or honey-like.\n\nDespite being relatively harmless compared to other Amanitas, the False Death Cap serves an important educational role. It is the mushroom that teaches beginners to never, ever assume a pale Amanita is safe. Every experienced forager has a story about pausing over an Amanita citrina, double-checking the smell, examining the volva, and reminding themselves why the Amanita genus demands absolute certainty.",
+    "Amanita citrina occupies an uncomfortable middle ground in the mushroom world. It is not going to kill you like its notorious cousin Amanita phalloides, but it is not exactly a welcome find in your basket either. The mushroom contains bufotenine and trace amounts of other compounds that can cause gastrointestinal distress, and its resemblance to the actual Death Cap makes any encounter with it a high-stakes identification exercise.\n\nThe False Death Cap is extremely common across European woodlands, often fruiting in large numbers under oaks and beeches from late summer through autumn. Its pale lemon-yellow to greenish-white cap, covered in irregular patches of veil remnants, creates an appearance that overlaps uncomfortably with pale forms of Amanita phalloides. The False Death Cap often smells strongly of raw potatoes, while the Death Cap can smell faintly sweet, like honey. But smell is not a safety test.\n\nDespite being relatively harmless compared to other Amanitas, the False Death Cap serves an important educational role. It is the mushroom that teaches beginners to never, ever assume a pale Amanita is safe. Every experienced forager has a story about pausing over an Amanita citrina, double-checking the smell, examining the volva, and reminding themselves why the Amanita genus demands absolute certainty.",
   identification: {
     cap: "4-10 cm across. Convex, flattening with age. Pale lemon-yellow to greenish-white, sometimes almost white. Surface covered with large, irregular patches of white to pale yellow veil remnants. These patches are flat and map-like, not wart-like.",
     gills: "White to pale cream, free from the stem, closely spaced. Remain pale throughout the mushroom's life.",
     stem: "6-10 cm tall, white to pale yellow, with a persistent hanging ring near the top. Base has a large, rounded bulb with a gutter-like rim (marginate bulb), not a sack-like volva.",
     sporePrint: "White.",
-    odor: "Strong smell of raw potatoes. This is the single most useful identification feature and is immediately obvious when the flesh is crushed.",
+    odor: "Often a strong smell of raw potatoes. No smell shows that a mushroom is not a Death Cap.",
   },
   habitat:
     "Mycorrhizal with broadleaf and coniferous trees, especially oak, beech, and birch. Common in deciduous and mixed woodlands, parklands, and mature gardens. Prefers acidic to neutral soils.",
@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
       name: "Destroying Angel (Amanita virosa)",
       slug: "amanita-virosa",
       distinction:
-        "Pure white all over, with a shaggy stem, sack-like volva, and no potato smell. Deadly poisonous. White forms of Amanita citrina can overlap in appearance, so always check the volva shape and odor.",
+        "Pure white all over, with a shaggy stem, sack-like volva, and no potato smell. Deadly poisonous. White forms of the False Death Cap can look much the same, so neither the cup nor the smell settles it.",
     },
     {
       name: "The Blusher (Amanita rubescens)",

@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "6-20 cm across, making it one of the larger toxic mushrooms. Convex at first, becoming broadly convex to irregular with wavy edges. Ivory white to pale grayish or slightly yellowish. Surface smooth and slightly greasy when wet.",
     gills: "Sinuate (notched where they meet the stem). Initially pale yellow, gradually turning salmon-pink as spores mature. This pink tinge is the critical warning sign.",
     stem: "6-15 cm tall, stout and solid, white to pale gray. No ring. Often slightly off-center. Firm and fibrous.",
-    sporePrint: "Salmon pink. This is the definitive identification feature.",
+    sporePrint: "Salmon pink. Young ones still have pale gills, so they look harmless.",
     odor: "Mealy or cucumber-like, described as similar to fresh flour. Can be pleasant, which adds to the deception.",
   },
   habitat:

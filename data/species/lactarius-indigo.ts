@@ -54,7 +54,7 @@ const species: SpeciesRecord = {
       name: "Lactarius paradoxus",
       image: "lookalike-paradoxus.jpg",
       distinction:
-        "Blue-silver cap similar to an aged L. indigo, but the latex is pinkish to reddish — not blue. Found in eastern North America under conifers. The pinkish milk is an immediate giveaway once you break the flesh.",
+        "Blue-silver cap similar to an aged L. indigo, but the latex is pinkish to reddish — not blue. Found in eastern North America under conifers. Its milk is pinkish.",
       externalUrl:
         "https://www.mushroomexpert.com/lactarius_paradoxus.html",
       externalSource: "MushroomExpert",
