@@ -205,9 +205,9 @@ export const RECIPES: RecipeEntry[] = [
   {
     slug: "lions-mane-crab-cakes",
     speciesSlug: "hericium-erinaceus",
-    recipeName: "Lion's Mane 'Crab Cakes'",
+    recipeName: "Lion's Mane 'Crab Cake' Sandwich",
     recipeIntro:
-      "Shred lion's mane and sauté it, and the fibers pull apart much like crabmeat. This recipe leans into that: cakes made with lion's mane instead of crab.",
+      "Shred lion's mane and sauté it, and the fibers pull apart much like crabmeat. Here they become crisp golden cakes, stacked in toasted bread with tomato, arugula and tartar sauce.",
     ingredients: [
       "350g lion's mane mushroom, shredded into thin strands by hand",
       "1 egg, beaten",
@@ -218,14 +218,17 @@ export const RECIPES: RecipeEntry[] = [
       "2 green onions, thinly sliced",
       "50g panko breadcrumbs (plus more for coating)",
       "2 tbsp butter or oil for frying",
-      "Lemon wedges and tartar sauce for serving",
+      "8 slices of seeded bread, toasted",
+      "1 large tomato, sliced",
+      "A handful of arugula",
+      "Tartar sauce and lemon wedges",
     ],
     steps: [
       "Shred the lion's mane by pulling it apart with your hands into thin, crab-like strands. Sauté in a dry pan over medium-high heat for 5-6 minutes until moisture evaporates and edges turn golden. Let cool.",
       "In a bowl, combine the cooled lion's mane with egg, mayonnaise, mustard, Old Bay, lemon juice, green onions, and panko. Mix gently (don't compress it; you want a loose texture like crab cakes).",
       "Form into 6-8 patties, about 2cm thick. If the mixture is too wet, add more panko. Lightly coat the outside in additional panko.",
       "Heat butter in a skillet over medium heat. Cook the patties for 3-4 minutes per side until golden brown and 74°C (165°F) in the center.",
-      "Serve hot with lemon wedges and tartar sauce, or in toasted bread with tomato and arugula.",
+      "Spread the toast with tartar sauce and stack it with a hot cake or two, tomato and arugula. Serve with lemon wedges. The cakes are just as good without the bread.",
     ],
     source: {
       label: "Mushroom Council",
@@ -244,7 +247,7 @@ export const RECIPES: RecipeEntry[] = [
         width: 683,
         height: 1024,
         alt: "Golden fried lion's mane with tomato and arugula between two slices of toasted seeded bread",
-        caption: "Fried lion's mane in toasted bread with tomato and arugula.",
+        caption: "Fried lion's mane with tomato and arugula in toasted bread.",
         by: "Diana Klimovich, Kurman Communications",
         url: "https://www.flickr.com/photos/kurmanphotos/52800477448/",
         licence: "CC BY 2.0",
