@@ -44,10 +44,10 @@ const species: SpeciesRecord = {
         "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, rusty-brown gills, and does NOT bruise blue. Can fruit alongside Psilocybe species — the most dangerous misidentification risk in this habitat.",
     },
     {
-      name: "Blue-ringed Webcap (Psilocybe stuntzii)",
+      name: "Blue Ringer / Stuntz's Blue Legs (Psilocybe stuntzii)",
       slug: "psilocybe-stuntzii",
       distinction:
-        "Another Pacific Northwest wood-chip Psilocybe. Generally smaller, with a more persistent annulus and slightly darker olive-brown cap. Bruises blue but is considered less potent. Shares the same urban wood-chip habitat.",
+        "Another Psilocybe that grows in wood chips in the Pacific Northwest. Usually smaller, with a ring that lasts longer and a slightly darker, olive-brown cap. It bruises blue too, and it is also toxic.",
     },
     {
       name: "Redlead Roundhead (Leratiomyces ceres)",
