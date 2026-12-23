@@ -82,11 +82,10 @@ const species: SpeciesRecord = {
       source: "BBC News",
     },
     {
-      title: "A Family's Breakfast in 1799",
-      text: "A father picked mushrooms in Green Park, London, and cooked them for his family. He and his four children fell ill: their pupils grew wide, they laughed without a reason, and they became confused. Their case was printed in a medical journal in 1800 as a poisoning. Later writers named the mushroom as the Liberty Cap.",
-      location: "London, England",
-      source: "The Medical and Physical Journal, 1800",
-      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/30490162/",
+      title: "The Dutch Tightrope",
+      text: "The Netherlands banned dried magic mushrooms in 2008 but left fresh 'magic truffles' (sclerotia) legal — a loophole that persists today. Liberty Caps growing wild in Dutch pastures exist in a grey area: picking them is technically illegal, but they fruit abundantly in public grasslands every autumn.",
+      location: "Netherlands",
+      source: "Dutch Drug Policy Foundation",
     },
     {
       title: "Albert Hofmann's Analysis",
