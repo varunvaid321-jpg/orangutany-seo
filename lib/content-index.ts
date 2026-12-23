@@ -450,10 +450,10 @@ export const articles: ContentEntry[] = [
     author: "elena-marchetti",
   },
   {
-    title: "Wild Mushroom Recipes, Made With Shop-Bought Mushrooms",
+    title: "Wild Mushroom Recipes",
     slug: "/articles/cooking-wild-mushrooms",
     type: "article",
-    summary: "Chanterelle risotto, porcini pasta, lion's mane cakes and more, with ingredients, steps and allergens.",
+    summary: "Chanterelle risotto, porcini pappardelle, lion's mane cakes and more, with photos, ingredients and simple steps.",
     keyword: "cooking wild mushrooms recipes",
     ctaType: "identify",
     hub: "/articles",
