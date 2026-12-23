@@ -70,11 +70,9 @@ export default function VarunVaidPage() {
           know what it is right now, not three days later when someone maybe replies.
         </p>
         <p className="text-sm leading-relaxed text-foreground/80">
-          Eventually, as I got more confident, I started to understand which mushrooms are clearly
-          safe to eat and which ones need more work. That&apos;s when I became comfortable enough to
-          actually eat things like giant puffballs and chicken of the woods. I feel pretty confident
-          now in identifying what I can safely eat versus what I still need to study further, and I
-          continue to learn.
+          Over time I learned a few kinds well, and I have eaten giant puffballs and chicken of the
+          woods. That is my own story, not advice. Never eat a wild mushroom because of a photo, an
+          app or this website. An expert has to check it in person first. I am still learning myself.
         </p>
         <p className="text-sm leading-relaxed text-foreground/80">
           I also noticed there wasn&apos;t a premium, well-designed mushroom ID app on the market.
@@ -186,7 +184,7 @@ export default function VarunVaidPage() {
               loading="lazy"
             />
             <p className="px-3 py-2 text-xs text-muted-foreground">
-              Tiny orange Hygrocybe in moss. These wax caps are indicators of old, undisturbed grassland; finding them means the ecosystem is healthy.
+              Tiny orange mushrooms in moss, probably waxcaps (Hygrocybe).
             </p>
           </div>
         </div>
@@ -198,8 +196,8 @@ export default function VarunVaidPage() {
           Family Foraging
         </h2>
         <p className="mb-4 text-sm leading-relaxed text-foreground/80">
-          My kids have been coming on foraging walks since before they knew what foraging meant. My son can
-          identify a chanterelle at ten paces now. My daughter mostly likes kicking puffballs, which is also
+          My kids have been coming on foraging walks since before they knew what foraging meant. My son
+          sometimes spots a mushroom before I do. My daughter mostly likes kicking puffballs, which is also
           a valid contribution to spore dispersal.
         </p>
         <div className="grid gap-3 sm:grid-cols-3">
@@ -248,11 +246,11 @@ export default function VarunVaidPage() {
           <div className="overflow-hidden rounded-lg border border-border">
             <img
               src={`${imgBase}/bracket-fungi-log.jpg`}
-              alt="Turkey tail bracket fungi growing along a fallen log"
+              alt="Bracket fungi growing along a fallen log"
               className="w-full rounded-t-lg object-contain bg-black/20 max-h-80"
               loading="lazy"
             />
-            <p className="px-3 py-2 text-xs text-muted-foreground">Bracket fungi (likely Trametes) colonizing a fallen log. Not edible but medicinal research on turkey tail is actually promising.</p>
+            <p className="px-3 py-2 text-xs text-muted-foreground">Bracket fungi, probably a kind of Trametes, growing along a fallen log.</p>
           </div>
           <div className="overflow-hidden rounded-lg border border-border">
             <img
@@ -261,7 +259,7 @@ export default function VarunVaidPage() {
               className="w-full rounded-t-lg object-contain bg-black/20 max-h-80"
               loading="lazy"
             />
-            <p className="px-3 py-2 text-xs text-muted-foreground">Field mushroom pushing through grass, probably Agaricus campestris. The ones you find in your yard.</p>
+            <p className="px-3 py-2 text-xs text-muted-foreground">A white mushroom pushing through grass. This photo doesn&apos;t show enough to name it, and some deadly mushrooms are white too.</p>
           </div>
         </div>
       </section>
