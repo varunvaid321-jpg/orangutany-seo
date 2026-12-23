@@ -82,7 +82,7 @@ const dangers: [string, string, string, string][] = [
   ["Funeral bell", "galerina-marginata", "Oct–Jan", "Oct–Dec"],
 ];
 
-type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string; /** Show the whole photo, not a crop. */ whole?: boolean };
+type Photo = { img: string; alt: string; caption: string; by: string; file: string; license: string; /** Show the whole photo (986 x 1187), not a crop. */ whole?: boolean };
 type Month = { name: string; photo?: Photo; text: React.ReactNode[] };
 const L = ({ to, children }: { to: string; children: React.ReactNode }) => (
   <Link href={sp(to)} className="text-primary underline hover:text-primary/80">
@@ -260,12 +260,15 @@ export default function MushroomForagingBySeasonPage() {
                   </h3>
                   {m.photo && (
                     <figure className="my-4">
-                      <img
-                        src={m.photo.img}
-                        alt={m.photo.alt}
-                        className={m.photo.whole ? "mx-auto max-h-[420px] w-auto max-w-full rounded-xl" : "aspect-[4/3] w-full rounded-xl object-cover"}
-                        loading="lazy"
-                      />
+                      {/* The limit sits on the div: globals.css sets max-width on every img. */}
+                      <div className={m.photo.whole ? "mx-auto max-w-[350px]" : undefined}>
+                        <img
+                          src={m.photo.img}
+                          alt={m.photo.alt}
+                          className={`${m.photo.whole ? "aspect-[986/1187]" : "aspect-[4/3]"} w-full rounded-xl object-cover`}
+                          loading="lazy"
+                        />
+                      </div>
                       <figcaption className="mt-2 text-center text-xs text-muted-foreground">
                         {m.photo.caption} Photo: {m.photo.by} /{" "}
                         <a href={`https://commons.wikimedia.org/wiki/File:${m.photo.file}`} target="_blank" rel="noopener noreferrer" className="text-primary underline">
@@ -323,7 +326,8 @@ export default function MushroomForagingBySeasonPage() {
 function SeasonTable({ caption, head, rows }: { caption: string; head: string; rows: [string, string, string, string][] }) {
   return (
     <div className="mt-6 overflow-hidden rounded-xl border border-border">
-      <table className="w-full text-left text-[13px] sm:text-sm">
+      {/* break-normal: the site lets words break anywhere, which splits them in narrow columns. */}
+      <table className="w-full text-left text-[13px] break-normal sm:text-sm">
         <caption className="sr-only">{caption}</caption>
         <thead className="bg-muted/50 text-foreground">
           <tr>
