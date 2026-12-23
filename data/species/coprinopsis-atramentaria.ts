@@ -17,6 +17,7 @@ const species: SpeciesRecord = {
   description:
     "Coprinopsis atramentaria looks harmless: clusters of smooth gray-brown caps in parks, gardens and along roadsides. But it contains coprine, which stops the body from breaking down alcohol. Drinking within three days before or after the meal can bring flushing, nausea, vomiting and a racing heart, and some cases are severe. Nobody can promise that a later drink is safe. Doctors call it a disulfiram-like reaction, after the drug Antabuse, which works in much the same way.\n\nThe cap also digests itself. Once it has released its spores, it melts from the edge inward into a black, inky liquid. This is not rot. The ink drips down and carries spores with it.\n\nSome people eat it without alcohol. That does not make a mushroom you find yourself safe.",
   claimLinks: [
+    { text: "stops the body from breaking down alcohol", url: "https://www.wapc.org/insights/mushroom-psa/" },
     { text: "three days before or after the meal", url: "https://www.first-nature.com/fungi/coprinopsis-atramentaria.php" },
   ],
   identification: {
