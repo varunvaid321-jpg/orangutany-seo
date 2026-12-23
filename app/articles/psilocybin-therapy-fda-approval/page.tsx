@@ -4,12 +4,12 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Psilocybin Therapy: The Race for FDA Approval",
   description:
-    "Compass Pathways expects an FDA decision on psilocybin therapy for severe depression by late 2026 or early 2027. Five phase 3 trials are underway. Oregon, Colorado, and other states are building legal frameworks. Here is where psilocybin therapy stands in 2026.",
+    "The FDA is reviewing a psilocybin drug for hard-to-treat depression, with a target date of July 4, 2027. It is not approved yet. What the trials found and what happens next.",
   alternates: { canonical: "/articles/psilocybin-therapy-fda-approval" },
   openGraph: {
     title: "Psilocybin Therapy: The Race for FDA Approval",
     description:
-      "Compass Pathways expects an FDA decision on psilocybin therapy for severe depression by late 2026 or early 2027. Five phase 3 trials are underway. Here is where psilocybin therapy stands.",
+      "The FDA is reviewing a psilocybin drug for hard-to-treat depression. It is not approved yet. What the trials found and what happens next.",
   },
 };
 
@@ -18,7 +18,7 @@ const jsonLd = {
   "@type": "Article",
   headline: "Psilocybin Therapy: The Race for FDA Approval",
   description:
-    "Compass Pathways expects an FDA decision on psilocybin therapy for severe depression by late 2026 or early 2027. Five phase 3 trials are underway.",
+    "The FDA is reviewing a psilocybin drug for hard-to-treat depression, with a target date of July 4, 2027. It is not approved yet.",
   author: {
     "@type": "Person",
     name: "Mei Lin Chen",
@@ -29,7 +29,7 @@ const jsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2026-03-09",
-  dateModified: "2026-03-09",
+  dateModified: "2026-12-23",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://guide.orangutany.com/articles/psilocybin-therapy-fda-approval",
@@ -55,9 +55,24 @@ export default function PsilocybinTherapyFdaApprovalPage() {
             <Link href="/authors/mei-lin-chen" className="text-primary hover:underline">
               Mei Lin Chen
             </Link>{" "}
-            &middot; Orangutany &middot; March 2026
+            &middot; Orangutany &middot; March 2026, updated December 23, 2026
           </p>
         </header>
+
+                <section className="mt-6 rounded-xl border border-primary/30 bg-primary/5 p-5 text-sm leading-relaxed text-foreground/90 sm:text-base sm:leading-relaxed">
+          <h2 className="font-semibold text-foreground">Update, December 23, 2026</h2>
+          <p className="mt-2">
+            The FDA has accepted Compass Pathways&apos; application for COMP360,
+            a lab-made psilocybin drug, and will review it faster than usual,{" "}
+            <a href="https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">the company said on December 23</a>. The target date for a decision
+            is July 4, 2027. The company says the FDA plans to act earlier.
+          </p>
+          <p className="mt-2">
+            <strong>This is not an approval.</strong> It means the FDA will now
+            review the evidence. We also corrected the trial numbers and the
+            state information from our March version.
+          </p>
+        </section>
 
         {/* Opening */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
@@ -65,16 +80,12 @@ export default function PsilocybinTherapyFdaApprovalPage() {
             For the first time in half a century, a psychedelic compound is on
             a plausible path to becoming a federally approved medicine in the
             United States. Compass Pathways, a UK-based biotechnology company,
-            is running five phase 3 clinical trials of synthetic psilocybin
-            for treatment-resistant depression, with an FDA decision expected
-            in late 2026 or early 2027.
+            has asked the FDA to approve a synthetic psilocybin drug for treatment-resistant depression, and the FDA is now reviewing it.
           </p>
           <p>
             Meanwhile, states are not waiting. Oregon launched the
             nation&apos;s first legal psilocybin therapy program in 2023.
-            Colorado followed with its own framework. New Mexico is set to
-            begin regulated access in December 2026. Washington state has
-            approved a pilot program. And dozens of cities have
+            Colorado followed with its own framework. New Mexico passed a medical psilocybin law in 2025. Washington state has a small pilot program in law. And dozens of cities have
             decriminalized psilocybin possession.
           </p>
           <p>
@@ -283,41 +294,55 @@ export default function PsilocybinTherapyFdaApprovalPage() {
               substantial improvement over existing treatments.
             </p>
             <p>
-              Compass Pathways is the furthest along in the regulatory
-              process. The company is running five phase 3 trials across the
-              United States, enrolling patients with treatment-resistant
-              depression who have failed at least two adequate courses of
-              antidepressant therapy. The trials are testing COMP360, a
-              synthetic formulation of psilocybin, administered in a
-              single 25mg dose under clinical supervision.
+              Compass Pathways is the furthest along. It finished sending its
+              application in November 2026, and the FDA accepted it for review
+              in December. The drug, COMP360, is synthetic psilocybin given
+              under supervision to people whose depression did not improve
+              after at least two antidepressants.
             </p>
             <p>
-              The phase 3 program was designed in consultation with the FDA
-              and includes:
+              The application rests on two phase 3 trials and one phase 2b
+              study, with more than 1,000 participants in total. The company
+              reports these main results, measured on a 60-point depression
+              scale after six weeks:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Two pivotal efficacy trials comparing psilocybin 25mg to a 1mg
-                active control (the 1mg dose is intended to produce minimal
-                psychoactive effects while maintaining blinding)
+                <strong>First phase 3 trial:</strong> scores fell{" "}
+                <a href="https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-positive-phase-3-efficacy-data" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.6 points more</a>{" "}
+                with one 25mg dose than with a placebo.
               </li>
               <li>
-                A long-term safety trial tracking outcomes over 12 months
-              </li>
-              <li>
-                An open-label extension study for non-responders
-              </li>
-              <li>
-                A study examining repeat dosing in patients who initially
-                respond but later relapse
+                <strong>Second phase 3 trial:</strong> scores fell{" "}
+                <a href="https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-achieves-primary-endpoint-in-phase-3-trial" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.8 points more</a>{" "}
+                with two 25mg doses than with two 1mg doses.
               </li>
             </ul>
             <p>
-              Compass expects to submit its New Drug Application (NDA) in
-              2026, with an FDA decision potentially in late 2026 or early
-              2027. If approved, psilocybin would become the first
-              psychedelic compound to receive FDA marketing authorization.
+              These are the company&apos;s own findings, not the FDA&apos;s
+              conclusions. The FDA now checks the data on benefits and risks
+              itself.
             </p>
+            <h3 className="text-base font-semibold text-foreground">What happens next</h3>
+            <ul className="list-disc space-y-2 pl-6">
+              <li>
+                <strong>The decision:</strong> July 4, 2027 is a target, not a
+                promise. Compass holds an FDA voucher meant to shorten the
+                review, and some people had{" "}
+                <a href="https://apnews.com/article/psilocybin-fda-psychedelic-trump-compass-0dacb9435e033dd12be53dc57f7e5d71" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">expected an answer sooner</a>, the Associated Press
+                reports.
+              </li>
+              <li>
+                <strong>If the answer is yes:</strong> the Drug Enforcement
+                Administration (DEA) must still move the drug out of Schedule I
+                before doctors can use it. It would be the first psychedelic
+                medicine the FDA has approved.
+              </li>
+              <li>
+                <strong>Until then:</strong> nothing changes for patients, and
+                psilocybin stays illegal under federal law.
+              </li>
+            </ul>
             <p>
               The FDA&apos;s August 2024 rejection of MDMA-assisted therapy
               for PTSD (Lykos Therapeutics, formerly MAPS) cast a shadow over
@@ -429,8 +454,7 @@ export default function PsilocybinTherapyFdaApprovalPage() {
                 framework for regulated &ldquo;healing centers.&rdquo; The
                 state&apos;s Natural Medicine Division has been developing
                 rules for licensed facilitator training and service center
-                operations. The first healing centers are expected to open in
-                2025&ndash;2026. Colorado&apos;s law also decriminalized
+                operations. The first healing centers were licensed in 2025. Colorado&apos;s law also decriminalized
                 possession of several other natural psychedelics including
                 DMT, ibogaine, and mescaline (excluding peyote).
               </p>
@@ -439,10 +463,7 @@ export default function PsilocybinTherapyFdaApprovalPage() {
                 New Mexico
               </h3>
               <p>
-                New Mexico passed legislation in 2024 creating a regulated
-                psilocybin therapy program, with the state health department
-                tasked with developing regulations. Licensed access is expected
-                to begin in December 2026. New Mexico has a long history of
+                New Mexico&apos;s governor signed the Medical Psilocybin Act in April 2025. The state health department is writing the rules and{" "} <a href="https://www.nmhealth.org/about/mcpp/mpp/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">aims to have the program in place by December 31, 2026</a>. We have not found confirmation that patients are being treated yet. New Mexico has a long history of
                 psychedelic research &mdash; the University of New Mexico hosted
                 some of the earliest modern psilocybin studies.
               </p>
@@ -451,11 +472,7 @@ export default function PsilocybinTherapyFdaApprovalPage() {
                 Washington
               </h3>
               <p>
-                Washington state approved a psilocybin therapy pilot program
-                in 2024, allowing a limited number of licensed providers to
-                offer supervised psilocybin sessions. The pilot is designed to
-                generate data on safety and efficacy in a real-world clinical
-                setting before the state considers broader legalization.
+                A 2023 Washington law set up a small psilocybin pilot program at the University of Washington for veterans and first responders with conditions such as PTSD and substance use disorder.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -514,15 +531,14 @@ export default function PsilocybinTherapyFdaApprovalPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Psilocybin is physiologically one of the safest psychoactive
-              compounds known. It is not addictive, does not produce physical
-              dependence, and has an extremely wide safety margin &mdash; the
-              ratio between a psychoactive dose and a lethal dose is estimated
-              at roughly 1,000:1. No deaths from psilocybin toxicity alone
-              have been documented in clinical settings.
+              Psilocybin is not harmless. In trials, people take it with
+              trained staff beside them. A study in Australia counted{" "}
+              <a href="https://pubmed.ncbi.nlm.nih.gov/38771189/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">ten deaths linked to psilocybin</a>{" "}
+              from 2000 to 2023. Accidents were the most common cause, and most
+              of these people had taken other drugs too.
             </p>
             <p>
-              However, psilocybin is not without risks:
+              The known risks:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
@@ -647,10 +663,7 @@ export default function PsilocybinTherapyFdaApprovalPage() {
                 out-of-pocket cost of state-level programs.
               </li>
               <li>
-                <strong>Rescheduling:</strong> FDA approval would likely trigger
-                DEA rescheduling of psilocybin from Schedule I (no accepted
-                medical use) to Schedule II or III (accepted medical use with
-                restrictions). This would ease research barriers and resolve
+                <strong>Rescheduling:</strong> After an approval, the DEA would have to move the drug from Schedule I (no accepted medical use) to a lower schedule (accepted medical use with restrictions). This would ease research barriers and resolve
                 some of the federal-state legal conflicts.
               </li>
               <li>
