@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Deadly Galerina (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY POISONOUS. Similar small brown appearance but grows on decaying wood, has a ring on the stem, and produces rusty-brown spores (not purple-brown). Always verify with a spore print.",
+        "DEADLY POISONOUS. Similar small brown appearance but grows on decaying wood, has a ring on the stem, and produces rusty-brown spores (not purple-brown). No single feature, and no spore print, shows that a small brown mushroom is safe.",
     },
   ],
   edibility: "toxic",

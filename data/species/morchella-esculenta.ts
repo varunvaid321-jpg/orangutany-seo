@@ -13,9 +13,12 @@ const species: SpeciesRecord = {
     genus: "Morchella",
   },
   summary:
-    "The morel is the mushroom that turns normal people into obsessive treasure hunters every spring — but eat one raw and you'll spend the night in the bathroom. Cook it properly, though, and you've got one of the most prized ingredients in fine dining.",
+    "A spring mushroom with a honeycomb cap that is hollow inside. Many people eat it, but it can make you very ill, above all raw. The False Morel, which can kill, looks similar, so expert identification is required.",
   description:
-    "Every April, something strange happens across North America and Europe: otherwise rational adults start sneaking into forests at dawn, guarding GPS coordinates like state secrets, and lying to their neighbors about where they've been. The common morel does this to people. It's one of the most prized wild mushrooms on the planet, with a honeycomb-like cap that looks like something designed by an architect on a fever dream. French cuisine has been obsessed with them for centuries — morilles a la creme is a classic — and dried morels sell for $20-50 per ounce at specialty stores.\n\nMorels have a fascinating relationship with fire. They famously fruit in huge numbers the spring after a forest fire, which has led to an entire subculture of 'burn morel' hunters who chase wildfires across the Pacific Northwest. The science behind it isn't fully understood, but the theory is that fire stress triggers the underground mycelium to fruit aggressively before it dies. Some of the biggest commercial harvests in history have come from burned forests in British Columbia and Idaho.\n\nHere's the catch: you absolutely must cook morels before eating them. Raw morels contain hydrazine-related compounds that can make you seriously ill. Even cooked, a small percentage of people have adverse reactions, especially when paired with alcohol. But properly sauteed in butter with a pinch of salt? Few things in the culinary world come close.",
+    "Every April, something strange happens across North America and Europe: otherwise rational adults start sneaking into forests at dawn, guarding GPS coordinates like state secrets, and lying to their neighbors about where they've been. The common morel does this to people. It's one of the most prized wild mushrooms on the planet, with a honeycomb-like cap that looks like something designed by an architect on a fever dream. French cuisine has been obsessed with them for centuries — morilles a la creme is a classic — and dried morels sell for $20-50 per ounce at specialty stores.\n\nMorels have a fascinating relationship with fire. They famously fruit in huge numbers the spring after a forest fire, which has led to an entire subculture of 'burn morel' hunters who chase wildfires across the Pacific Northwest. The science behind it isn't fully understood, but the theory is that fire stress triggers the underground mycelium to fruit aggressively before it dies. Some of the biggest commercial harvests in history have come from burned forests in British Columbia and Idaho.\n\nMorels can make people very ill, above all raw ones. In 2023, 51 people became ill and two died after eating at one restaurant in Montana, and the illness was linked to morels. Cooking them well may lower the risk, but it does not take it away. Some people react badly to cooked ones too, especially with alcohol.",
+  claimLinks: [
+    { text: "the illness was linked to morels", url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm" },
+  ],
   identification: {
     cap: "3-8 cm tall, 3-6 cm wide. Honeycomb-like surface covered in irregular pits and ridges. Ranges from pale cream to yellowish-brown to dark tan. The cap is completely hollow inside — slice one in half lengthwise to confirm. The pits are rounded and the ridges are lighter in color.",
     gills: "No gills at all — morels have a pitted, sponge-like cap surface instead. The exterior is covered in ridges and pits (the pits are where the spores are produced). This is one of the easiest ways to tell a true morel from most other mushrooms.",
@@ -60,7 +63,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Delicious and highly prized — but must be thoroughly cooked before eating. Raw morels contain hydrazine-related toxins that cause vomiting, cramps, and diarrhea. Even cooked, some people react poorly, especially when consuming alcohol alongside. Start with a small amount your first time. Never eat morels raw, and always cook them for at least 5 minutes at high heat.",
+    "Highly prized, but never eat it raw. Raw or undercooked morels can cause vomiting, cramps and diarrhea. Cooking them well may lower the risk, but does not take it away. Expert identification is required before eating a wild one. Some people react badly to cooked ones too, especially with alcohol.",
   gbifKey: 2594602,
   stories: [
     {
@@ -115,7 +118,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Morels are one of the few mushrooms that reliably fruit after forest fires. Professional foragers track wildfire maps and return to burned areas the following spring, sometimes harvesting hundreds of pounds.",
-    "Despite decades of effort, nobody has successfully cultivated morels at commercial scale. A few companies claim partial success in China, but the vast majority of morels sold worldwide are still wild-harvested.",
+    "Morels are wild mushrooms, but farms grow them too. The ones in the 2023 Montana outbreak were farmed in China. So a farmed morel can make you ill as well.",
     "The honeycomb pattern on a morel cap isn't decoration — each pit is lined with microscopic sacs (asci) that shoot spores into the air. You can sometimes see a faint 'smoke' of spores if you tap a mature morel in sunlight.",
     "In some Midwest towns, morel hunting is so competitive that foragers refuse to reveal their spots even to family members. Secret patches are passed down in wills.",
     "Morels have been found growing in surprising urban locations — cracks in old sidewalks, abandoned lots, and even wood chip beds outside shopping malls. They seem to love disturbed, gravelly soil.",

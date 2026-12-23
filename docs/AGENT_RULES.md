@@ -29,6 +29,13 @@ Always read these files before making changes:
 17. Every image on a species page must pass this test: "Can a forager look at this image and identify the species?" If no, reject it.
 18. For detail images (cap-detail, gills-detail, stem-detail): the image MUST show a close-up of the specific anatomical feature. A landscape, market photo, or distant shot is never acceptable.
 
+## Safety wording
+- A look-alike text gives clues, never proof. No "definitive test", "unmistakable" or "always take a spore print".
+- Trying a small amount is not a safety test. Never suggest it.
+- A page about a mushroom people eat says: "Expert identification is required before eating a wild one."
+- Never give the method for a mushroom that is poisonous without special preparation.
+- A study, a death or a story needs a link that supports it. No link, no story.
+
 ## Required workflow
 
 1. Load manifests.

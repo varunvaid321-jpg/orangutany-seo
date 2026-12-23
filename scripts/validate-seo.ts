@@ -72,6 +72,14 @@ if (fs.existsSync(sitemapPath)) {
   warn("out/sitemap.xml not found (run npm run build first)");
 }
 
+// Safety wording: trying a little is never a test, and every wild mushroom needs an expert.
+const riskyWords = /no special preparation|small (amount|quantit)[^."]*(first|tolerance)/i;
+const riskyPages = fs.readdirSync(path.join(ROOT, "data/species")).filter((f) =>
+  fs.readFileSync(path.join(ROOT, "data/species", f), "utf8").split(/[."]/).some((s) => riskyWords.test(s) && !/not a safety test/.test(s)),
+);
+if (riskyPages.length) fail(`Species pages with unsafe advice: ${riskyPages.join(", ")}`);
+else pass("Safety wording: no \"try a little first\"");
+
 // 3. Check robots.txt
 console.log("\n[3] Robots.txt check");
 const robotsPath = path.join(OUT, "robots.txt");

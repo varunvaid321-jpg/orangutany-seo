@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       name: "Rubroboletus satanas (Satan's Bolete)",
       slug: "rubroboletus-satanas",
       distinction:
-        "Pale whitish cap but with vivid red pores and a red-orange reticulation on a swollen yellow and red stem. Flesh bruises blue when cut. Causes severe GI distress. The red pores and blue bruising are unmistakable warning signs.",
+        "Pale whitish cap but with vivid red pores and a red-orange reticulation on a swollen yellow and red stem. Flesh bruises blue when cut. Causes severe GI distress. Red pores and blue bruising are warning signs, but not every poisonous bolete shows them.",
     },
   ],
   edibility: "edible",

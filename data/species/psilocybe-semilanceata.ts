@@ -37,6 +37,13 @@ const species: SpeciesRecord = {
     "One of the most widely distributed psilocybin mushrooms. Native across temperate Europe (UK, Ireland, Scandinavia, Netherlands, France, Germany, and south to Spain and Italy). Also found in parts of North America (Pacific Northwest, northeastern states), Chile, New Zealand, and Tasmania. Most abundant in oceanic climates with cool, wet autumns.",
   lookAlikes: [
     {
+      name: "Webcaps (Cortinarius species)",
+      distinction:
+        "Some webcaps are DEADLY. Doctors have described four people whose kidneys failed after they took a webcap for a psychoactive mushroom. The illness can start 3 to 20 days later.",
+      externalUrl: "https://pubmed.ncbi.nlm.nih.gov/19473617/",
+      externalSource: "PubMed",
+    },
+    {
       name: "Protostropharia semiglobata (Dung Roundhead)",
       image: "lookalike-semiglobata.jpg",
       distinction:

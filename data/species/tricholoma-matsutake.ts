@@ -13,7 +13,7 @@ const species: SpeciesRecord = {
     genus: "Tricholoma",
   },
   summary:
-    "The matsutake is one of the most expensive mushrooms on Earth — fetching over $1,000 per kilogram in Japan — and nobody has figured out how to farm it. Its intoxicating spicy-cinnamon aroma has made it a cultural obsession in Japan for over a thousand years.",
+    "A thick mushroom with a strong, spicy smell that grows with pine trees. It has long been prized in Japan. In North America people have eaten Smith's Amanita by mistake for it, which can badly harm the kidneys, so expert identification is required.",
   description:
     "If you want to understand how deeply a single mushroom can embed itself into an entire culture, look at matsutake. In Japan, it's not just food — it's a seasonal event, a luxury gift, and a symbol of autumn itself. People spend small fortunes on pristine specimens to give to business partners, in-laws, and bosses. The best ones come wrapped in wooden boxes like jewelry. A single perfect matsutake from a prized Japanese forest can cost more than a bottle of Dom Perignon. And yet, this mushroom grows wild and refuses every attempt at cultivation.\n\nThe reason it can't be farmed is that matsutake forms an incredibly specific symbiotic relationship with the roots of certain trees — mainly Japanese red pine, but also other conifers. It needs old-growth forest conditions, specific soil chemistry, and decades-old root networks. When Japan's pine forests started dying from pine wilt nematode in the mid-20th century, matsutake harvests crashed from 12,000 tons in the 1940s to barely 30 tons today. Japan now imports most of its supply from China, Korea, Canada, and the Pacific Northwest.\n\nThe aroma is what makes matsutake matsutake. It's completely unique — a powerful, spicy-cinnamon-meets-pine scent that fills a room. In Japanese cuisine, the whole point is to showcase that aroma: matsutake gohan (rice), dobin mushi (clear soup steamed in a teapot), and simple grilled slices with a squeeze of sudachi citrus. Overcooking it is considered a crime. The IUCN listed it as Vulnerable in 2020, making it officially endangered — which, for a mushroom that already costs more than most people's weekly grocery bill, adds another layer of urgency to every autumn harvest.",
   identification: {
@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
       name: "Smith's Amanita (Amanita smithiana)",
       image: "lookalike-smithiana.jpg",
       distinction:
-        "This is the dangerous one. White, sturdy mushroom found in the same Pacific Northwest conifer forests. Similar size and stature, but has a bulbous base with a volva (cup) and white universal veil remnants on the cap. TOXIC — causes kidney failure. Matsutake pickers in BC and Washington have been hospitalized after confusing the two. Always check for the matsutake's distinctive brown scales and spicy aroma.",
+        "This is the dangerous one. White, sturdy mushroom found in the same Pacific Northwest conifer forests. Similar size and stature, but has a bulbous base with a volva (cup) and white universal veil remnants on the cap. TOXIC — causes kidney failure. Matsutake pickers in BC and Washington have been hospitalized after confusing the two. The brown scales and the spicy smell of a matsutake are clues, not proof.",
       externalUrl:
         "https://www.mushroomexpert.com/amanita_smithiana.html",
       externalSource: "MushroomExpert",

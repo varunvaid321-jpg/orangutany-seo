@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Cerioporus",
   },
   summary:
-    "One of spring's first mushrooms and one of the easiest to spot — a massive bracket fungus covered in pheasant-feather scales that smells like watermelon rind when fresh. Also called Pheasant Back, it's a gateway mushroom for beginner foragers.",
+    "One of spring's first mushrooms and one of the easiest to spot — a massive bracket fungus covered in pheasant-feather scales that smells like watermelon rind when fresh. It is also called Pheasant Back.",
   description:
-    "If you've ever walked past a dead elm or dying maple in April and noticed what looks like a dinner plate glued to the trunk, you've probably seen Dryad's Saddle. It's named from Greek mythology — dryads were tree nymphs, and the mushroom's saddle shape supposedly made a seat for them. The more practical common name, Pheasant Back, comes from the dark brown scales on the cap that look exactly like pheasant feathers.\n\nIt's one of the first mushrooms to fruit each spring, sometimes appearing as early as March in mild climates. That makes it a favorite of impatient foragers who've been stuck all winter. Young specimens — when the edges are still curled and the flesh is firm — are genuinely good eating. They have a mild, slightly nutty flavor and a satisfying crunch when sautéed. But they grow fast, and once a specimen is larger than your hand, it quickly becomes tough and leathery.\n\nThe watermelon-rind smell is the real party trick. Slice a fresh young one and hold it to your nose — it's unmistakable. Old-timers sometimes call it the 'cucumber mushroom' for the same reason. This smell fades as the mushroom ages, which is another clue to freshness.",
+    "If you've ever walked past a dead elm or dying maple in April and noticed what looks like a dinner plate glued to the trunk, you've probably seen Dryad's Saddle. It's named from Greek mythology — dryads were tree nymphs, and the mushroom's saddle shape supposedly made a seat for them. The more practical common name, Pheasant Back, comes from the dark brown scales on the cap that look exactly like pheasant feathers.\n\nIt's one of the first mushrooms to fruit each spring, sometimes appearing as early as March in mild climates. That makes it a favorite of impatient foragers who've been stuck all winter. Young specimens — when the edges are still curled and the flesh is firm — are genuinely good eating. They have a mild, slightly nutty flavor and a satisfying crunch when sautéed. But they grow fast, and once a specimen is larger than your hand, it quickly becomes tough and leathery.\n\nThe watermelon-rind smell is the real party trick. Slice a fresh young one and it smells like cucumber. Old-timers sometimes call it the 'cucumber mushroom' for the same reason. This smell fades as the mushroom ages, which is another clue to freshness.",
   identification: {
     cap: "10–60 cm across. Semicircular to kidney-shaped, often overlapping in shelving clusters. Cream to tan background covered with concentric dark brown scales arranged in a feather-like pattern. Surface is dry and slightly velvety when young.",
     gills: "No gills — this is a polypore. The underside has angular, cream-colored pores that are quite large (1–3 mm wide) and run partway down the stem.",
@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "laetiporus-sulphureus",
       image: "lookalike-laetiporus.jpg",
       distinction:
-        "Bright orange-yellow shelves with no scales — impossible to confuse once you know both. Laetiporus has tiny pores and a much more vivid color. No watermelon smell.",
+        "Bright orange-yellow shelves with no scales. Laetiporus has tiny pores and a much more vivid color. No watermelon smell.",
       externalUrl: "https://www.inaturalist.org/taxa/125751-Laetiporus-sulphureus",
       externalSource: "iNaturalist",
     },

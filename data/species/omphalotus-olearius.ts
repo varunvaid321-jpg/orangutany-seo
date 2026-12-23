@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "cantharellus-cibarius",
       image: "lookalike-chanterelle.jpg",
       distinction:
-        "This is the mix-up that sends people to the ER every year. Chanterelles have false gills — blunt, forked ridges that look like they're melted into the cap, not thin blade-like gills you can separate with a knife. Chanterelles grow individually from soil (never in dense clusters on wood), smell like apricots, and have solid, pale flesh inside. If it's growing in a big cluster from a stump, it's not a chanterelle.",
+        "A mix-up that makes people very ill. Chanterelles have false gills — blunt, forked ridges that look like they're melted into the cap, not thin blade-like gills you can separate with a knife. Chanterelles grow individually from soil (never in dense clusters on wood), smell like apricots, and have solid, pale flesh inside. The wood can be buried, so a Jack O'Lantern can look as if it grows from the soil.",
       externalUrl: "https://www.inaturalist.org/taxa/47347-Cantharellus-cibarius",
       externalSource: "iNaturalist",
     },

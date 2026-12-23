@@ -47,7 +47,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY — contains amatoxins. Much smaller (cap 1-4 cm), grows singly or in small groups not dense clusters, brown smooth cap without purplish tones, thin fragile stem. Always rule this out when collecting any rusty-spored wood mushroom.",
+        "DEADLY — contains amatoxins. Much smaller (cap 1-4 cm), grows singly or in small groups not dense clusters, brown smooth cap without purplish tones, thin fragile stem. No single feature rules it out.",
     },
     {
       name: "Shaggy Scalycap (Pholiota squarrosa)",

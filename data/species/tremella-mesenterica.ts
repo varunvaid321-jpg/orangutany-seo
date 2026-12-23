@@ -84,7 +84,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "The Winter Foraging Walk Staple",
-      text: "Guided winter foraging walks across the UK and Pacific Northwest almost always feature Tremella mesenterica as one of the most reliable finds. Because it fruits after rain in cool weather and is unmistakably bright yellow against dark bark, it serves as an excellent teaching fungus for beginners. Walk leaders report that participants remember it more than almost any other species.",
+      text: "Guided winter foraging walks across the UK and Pacific Northwest almost always feature Tremella mesenterica as one of the most reliable finds. It fruits after rain in cool weather, and its bright yellow stands out against dark bark.",
       location: "United Kingdom and Pacific Northwest, USA",
       source: "Various foraging guides",
     },

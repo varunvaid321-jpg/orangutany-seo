@@ -56,7 +56,7 @@ const species: SpeciesRecord = {
       externalSource: "MushroomExpert",
     },
   ],
-  edibility: "edible",
+  edibility: "edible-with-caution",
   edibilityNote:
     "Edible when young, fresh and cooked, with a sour, tangy flavor. Older specimens become tough and very acidic. The pore layer can become slimy, so some cooks remove it first. It upsets some people's stomachs. Do not eat it raw. The poisonous Purple Dye Polypore has been eaten by mistake for it, so expert identification is required.",
   gbifKey: 2531012,

@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       name: "False Parasol (Chlorophyllum molybdites)",
       slug: "chlorophyllum-molybdites",
       distinction:
-        "Toxic and very common in warm-climate lawns. Gills turn greyish-green with age and the spore print is green. Causes severe gastrointestinal poisoning. Always take a spore print.",
+        "Toxic and very common in warm-climate lawns. Gills turn greyish-green with age and the spore print is green. Causes severe gastrointestinal poisoning. Young ones still have white gills, so they look harmless.",
     },
     {
       name: "Parasol Mushroom (Macrolepiota procera)",

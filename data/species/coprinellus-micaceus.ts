@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
       name: "Shaggy Mane (Coprinus comatus)",
       slug: "coprinus-comatus",
       distinction:
-        "Much larger (cap 5–15 cm tall), white with shaggy recurved scales. Grows singly or in small groups in lawns and disturbed soil, not typically in dense clusters on stumps. Also deliquesces into black ink but is unmistakable due to its tall, cylindrical, scaly white cap.",
+        "Much larger (cap 5–15 cm tall), white with shaggy recurved scales. Grows singly or in small groups in lawns and disturbed soil, not typically in dense clusters on stumps. It also melts into black ink, but has a tall, cylindrical, scaly white cap.",
       externalUrl:
         "https://www.inaturalist.org/taxa/47392-Coprinus-comatus",
       externalSource: "iNaturalist",
@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY POISONOUS. A critical look-alike that also grows in clusters on dead wood. Smaller, with a brown cap that lacks mica granules and does NOT deliquesce. Has a distinct membranous ring on the stem and a brown (not black) spore print. Contains amatoxins identical to those in the Death Cap. Always check for the ring and spore print color if in any doubt.",
+        "DEADLY POISONOUS. A critical look-alike that also grows in clusters on dead wood. Smaller, with a brown cap that lacks mica granules and does NOT deliquesce. Has a distinct membranous ring on the stem and a brown (not black) spore print. Contains amatoxins identical to those in the Death Cap. The ring can fall off, so not seeing one does not make a mushroom safe.",
       externalUrl:
         "https://www.inaturalist.org/taxa/154735-Galerina-marginata",
       externalSource: "iNaturalist",
