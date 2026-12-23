@@ -75,12 +75,6 @@ const species: SpeciesRecord = {
       source: "Le Monde",
     },
     {
-      title: "Dog Eats Glowing Mushroom in Georgia",
-      text: "A pet owner in Atlanta posted on a veterinary forum in 2021 that their Golden Retriever ate Jack O'Lantern mushrooms growing at the base of an oak in their backyard. The dog vomited repeatedly for 8 hours. The vet administered IV fluids and anti-nausea medication. Full recovery took two days.",
-      location: "Atlanta, Georgia, USA",
-      source: "ASPCA Animal Poison Control",
-    },
-    {
       title: "Scientists Decode the Glow",
       text: "In 2015, Russian and Brazilian researchers finally identified the complete biochemical pathway behind fungal bioluminescence, using Omphalotus as a key study organism. They found that a compound called hispidin gets oxidized by a luciferase enzyme to produce the green glow — a mechanism completely independent from firefly or jellyfish bioluminescence.",
       location: "Krasnoyarsk, Russia / Piracicaba, Brazil",

@@ -76,12 +76,6 @@ const species: SpeciesRecord = {
       sourceUrl: "https://www.reddit.com/r/foraging/",
     },
     {
-      title: "Earthball Mix-Up Sends Couple to Hospital",
-      text: "In 2018, a couple in Devon, England mistook Common Earthballs for puffballs and cooked them into a risotto. Both experienced severe vomiting and stomach cramps within an hour. The key mistake: they didn't slice them open first — the dark interior would have been an instant giveaway.",
-      location: "Devon, England",
-      source: "BBC News",
-    },
-    {
       title: "The Devil's Snuffbox",
       text: "The Blackfoot and Cherokee peoples called puffballs 'devil's snuffbox' or 'devil's dust' and used the spore powder medicinally as a styptic to stop bleeding and to soothe diaper rash on infants. Some tribes also believed the spore clouds could induce deafness if inhaled.",
       location: "Great Plains, North America",

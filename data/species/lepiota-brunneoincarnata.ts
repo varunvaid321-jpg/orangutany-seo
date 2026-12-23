@@ -54,10 +54,11 @@ const species: SpeciesRecord = {
   gbifKey: 2535390,
   stories: [
     {
-      title: "Spanish Family Tragedy in Valencia",
-      text: "In 2014, a family in Valencia, Spain, collected small mushrooms from a park near their apartment block. The mother and two children ate them in a stir-fry. All three developed severe symptoms within 12 hours. The mother died of liver failure four days later. The children survived after intensive care treatment.",
-      location: "Valencia, Spain",
-      source: "Toxicon Journal",
+      title: "A Fatal Family Poisoning in Spain",
+      text: "In 2001, Spanish doctors described two members of one family who were poisoned by Deadly Dapperling. Both had organ damage, and one died of liver failure. The doctors noted how closely the illness resembled Death Cap poisoning.",
+      location: "Spain",
+      source: "Anales de Medicina Interna (2001)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/11715136/",
     },
     {
       title: "Iran's 2018 Mushroom Poisoning Outbreak",

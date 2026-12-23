@@ -57,9 +57,10 @@ const species: SpeciesRecord = {
   stories: [
     {
       title: "Fatal Confusion in Canberra",
-      text: "In 2012, a group of Chinese immigrants in Canberra, Australia collected young mushrooms near oak trees, believing them to be straw mushrooms similar to those they had eaten in China. The mushrooms were Amanita phalloides (Death Caps). Four people were hospitalized with acute liver failure, and two required emergency liver transplants. The incident prompted Australian health authorities to issue multilingual warnings about the dangers of foraging for mushrooms resembling V. volvacea in temperate Australia.",
+      text: "On New Year's Eve 2011, a chef in Canberra cooked Death Caps for friends. Friends believe he had mistaken them for the straw mushrooms used in Asian cooking. He and a 52-year-old woman died of liver failure in a Sydney hospital while waiting for transplants.",
       location: "Canberra, Australia",
-      source: "ABC News Australia",
+      source: "The Canberra Times",
+      sourceUrl: "https://www.canberratimes.com.au/story/6177829/deadly-mushroom-meal-was-made-in-a-restaurant-kitchen/",
     },
     {
       title: "Thai Village Straw Mushroom Cultivation",

@@ -63,23 +63,18 @@ const species: SpeciesRecord = {
   gbifKey: 5258510,
   stories: [
     {
-      title: "Finnish Market Shelves Stock Poison Every Spring",
-      text: "In Finland, Gyromitra esculenta (korvasieni) is sold fresh in supermarkets every April-May, legally required to carry preparation instructions and toxicity warnings. The Finnish Food Authority estimates that Finns consume tens of thousands of kilograms annually, making it one of the most popular wild mushrooms in the country despite its official toxic classification.",
+      title: "Boiling Does Not Remove All the Poison",
+      text: "False Morels are still eaten in Finland, where official advice is to boil them twice. In 2025 the Finnish Food Authority reported that about 18% of the original toxin remains on average even after double boiling, and that no method completely removes it.",
       location: "Finland",
       source: "Finnish Food Authority",
-      sourceUrl: "https://www.ruokavirasto.fi/en/",
+      sourceUrl: "https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/",
     },
     {
-      title: "German Couple Hospitalized After Foraging Mix-Up",
-      text: "In 2019, a couple near Munich collected what they believed were morels from a pine forest. Both developed severe vomiting and liver damage within 8 hours and spent several days in intensive care. Doctors identified the mushrooms as Gyromitra esculenta based on remaining specimens.",
-      location: "Munich, Germany",
-      source: "Deutsche Gesellschaft fur Mykologie",
-    },
-    {
-      title: "The Rocket Fuel Discovery",
-      text: "In 1967, Polish researchers List and Luft first identified that gyromitrin breaks down into monomethylhydrazine (MMH) in the body — the same compound used to fuel the Titan II rocket and Space Shuttle orbital maneuvering engines. This discovery finally explained why the mushroom caused such severe and sometimes fatal poisoning.",
-      location: "Poland",
-      source: "List & Luft, Archiv der Pharmazie (1968)",
+      title: "The Rocket Fuel Connection",
+      text: "In the late 1960s, the chemists List and Luft described gyromitrin, the main poison in False Morels. The body breaks it down into monomethylhydrazine, a chemical that has also been used as rocket fuel.",
+      location: "Germany",
+      source: "Archiv der Pharmazie (1968)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/5244383/",
     },
     {
       title: "Swedish Study Finds Toxin Varies Wildly Between Specimens",
@@ -106,7 +101,7 @@ const species: SpeciesRecord = {
     "brain shaped mushroom in forest",
   ],
   funFacts: [
-    "Your body converts gyromitrin into monomethylhydrazine (MMH) — the same compound used as rocket propellant in the Space Shuttle's orbital maneuvering system and the Titan II ICBM.",
+    "Your body converts gyromitrin into monomethylhydrazine (MMH) — the same compound used as rocket propellant in the Space Shuttle's orbital maneuvering system.",
     "In Finland, the False Morel is so popular that it has its own dedicated foraging season, and Finnish supermarkets legally sell it fresh with mandatory warning labels and cooking instructions.",
     "The gyromitrin content can vary by 10x between individual mushrooms growing right next to each other, which means preparation methods that work for one specimen might not be enough for the next.",
     "You can actually be poisoned just by inhaling the steam from cooking unprepared False Morels — the toxin is volatile enough to become airborne when heated.",

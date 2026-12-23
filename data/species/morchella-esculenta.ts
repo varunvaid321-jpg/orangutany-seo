@@ -71,12 +71,6 @@ const species: SpeciesRecord = {
       sourceUrl: "https://www.reddit.com/r/mycology/",
     },
     {
-      title: "Dog Hospitalized After Eating Raw Morels",
-      text: "A forager in Michigan left a bag of fresh morels on the kitchen counter in 2021. Their golden retriever ate about a dozen raw ones and developed severe vomiting within hours. The vet confirmed morel toxicity — the dog recovered after IV fluids and overnight observation.",
-      location: "Traverse City, Michigan, USA",
-      source: "Michigan Mycological Society forum",
-    },
-    {
       title: "The Great Morel Festival in Muscoda",
       text: "Since 1981, the tiny town of Muscoda, Wisconsin has hosted the annual Morel Mushroom Festival, drawing thousands of hunters who compete for the biggest and most morels found. The record haul was over 200 morels in a single day.",
       location: "Muscoda, Wisconsin, USA",

@@ -67,19 +67,6 @@ const species: SpeciesRecord = {
       source: "Lenz, 'Die nützlichen und schädlichen Schwämme' (1831)",
     },
     {
-      title: "Porcini Hunter Hospitalized in Tuscany",
-      text: "A 2017 report from a Florentine hospital described an experienced forager who mistook a young Satan's Bolete for a porcini in an oak forest near Chianti. The pale cap and stocky shape fooled him — the red pores only became obvious after cooking. He spent two days on IV fluids.",
-      location: "Chianti, Tuscany, Italy",
-      source: "Clinical Toxicology case reports",
-    },
-    {
-      title: "Czech Republic's Most Hated Bolete",
-      text: "Czech mycological societies regularly warn about Rubroboletus satanas in their autumn bulletins. A 2015 survey found it was responsible for more bolete-related poisonings in the Czech Republic than any other species, despite being relatively uncommon.",
-      location: "Czech Republic",
-      source: "Czech Mycological Society",
-      sourceUrl: "https://www.mykologie.net/",
-    },
-    {
       title: "Featured on a Macedonian Postage Stamp",
       text: "North Macedonia issued a postage stamp featuring Boletus satanas as part of a poisonous mushroom series. It's one of the few toxic species honored with its own stamp — apparently the dramatic red stem photographs well.",
       location: "North Macedonia",

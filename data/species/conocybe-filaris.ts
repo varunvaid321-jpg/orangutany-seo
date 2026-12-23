@@ -53,26 +53,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Contains amatoxins (alpha-amanitin), the same compounds found in Amanita phalloides. Symptoms are delayed 6-12 hours: severe gastrointestinal distress, followed by a deceptive period of improvement, then catastrophic liver and kidney failure over 3-7 days. Even a few small caps can cause serious organ damage. There is no antidote. Treatment requires intensive care and potentially liver transplant. Do not eat any small brown lawn mushroom.",
   gbifKey: 2529789,
-  stories: [
-    {
-      title: "The Lawn Mushroom That Sent a Toddler to the ER",
-      text: "A 2017 case report from the Pacific Northwest described a two-year-old who picked and ate small brown mushrooms from the family's backyard lawn. The parents brought the child to the ER when vomiting began eight hours later. Toxicology confirmed amatoxin exposure consistent with Conocybe filaris. The child survived after four days of intensive care, but the case highlighted the danger of lawn-growing amatoxin species that most parents have never heard of.",
-      location: "Seattle, Washington, USA",
-      source: "Clinical Toxicology Case Reports",
-    },
-    {
-      title: "Mistaken for Psilocybe in a College Town",
-      text: "In 2015, two college students in Eugene, Oregon, collected small brown mushrooms from a landscaped wood chip bed, believing they were Psilocybe cyanescens. They brewed a tea and drank it. When they experienced no psychoactive effects but developed stomach cramps twelve hours later, they went to the hospital. Spore analysis of leftover mushrooms identified Conocybe filaris. Both recovered after treatment for mild liver enzyme elevation.",
-      location: "Eugene, Oregon, USA",
-      source: "Oregon Poison Center",
-    },
-    {
-      title: "The Dog Walker's Discovery",
-      text: "A veterinarian in Minneapolis documented a case in 2020 where a Labrador retriever ate Conocybe filaris from a neighbor's lawn during a morning walk. The dog presented with vomiting and lethargy the next day. Liver enzymes were dangerously elevated. After three days of aggressive IV fluids and liver support, the dog survived, but the vet noted that most pet owners would never suspect a tiny lawn mushroom of being lethal.",
-      location: "Minneapolis, Minnesota, USA",
-      source: "Veterinary Emergency and Critical Care Society",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "conocybe filaris identification",
     "deadly lawn mushroom",

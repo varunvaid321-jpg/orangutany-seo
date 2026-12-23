@@ -56,10 +56,11 @@ const species: SpeciesRecord = {
   gbifKey: 3324883,
   stories: [
     {
-      title: "The Bordeaux Deaths That Changed Everything",
-      text: "Between 1992 and 2000, twelve people in the Bordeaux region of France developed severe rhabdomyolysis after eating Yellow Knights over multiple consecutive days. Three died from cardiac complications. The cases were investigated by toxicologists at Bordeaux University Hospital and published in the New England Journal of Medicine in 2001.",
-      location: "Bordeaux, Gironde, France",
-      source: "New England Journal of Medicine",
+      title: "The French Cases That Changed Everything",
+      text: "From 1992, doctors in France recorded 12 cases of severe muscle breakdown (rhabdomyolysis) in people who had eaten large amounts of Yellow Knights over several meals. Three of the 12 died. The cases were published in the New England Journal of Medicine in 2001.",
+      location: "France",
+      source: "New England Journal of Medicine (2001)",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/11556299/",
     },
     {
       title: "Polish Foragers Refuse to Give It Up",

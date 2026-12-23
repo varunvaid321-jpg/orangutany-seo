@@ -55,10 +55,10 @@ const species: SpeciesRecord = {
   stories: [
     {
       title: "The Horse Whisperer Author's Nightmare",
-      text: "In 2008, novelist Nicholas Evans, his wife, and her brother and sister-in-law ate Deadly Webcaps picked near their holiday home in the Scottish Highlands, mistaking them for chanterelles. All four were hospitalized with kidney failure. Evans and his wife eventually received kidney transplants, donated by their daughter and son-in-law.",
-      location: "Scottish Highlands, Scotland",
-      source: "The Guardian",
-      sourceUrl: "https://www.theguardian.com/books/2010/aug/08/nicholas-evans-horse-whisperer-mushroom",
+      text: "In 2008, novelist Nicholas Evans picked and fried wild mushrooms while staying with his wife's brother and sister-in-law in Scotland. Within 24 hours all four were in hospital, and one by one their kidneys failed. His daughter Lauren, then 29, later persuaded him to accept one of her kidneys.",
+      location: "Scotland",
+      source: "The Week",
+      sourceUrl: "https://theweek.com/articles/479906/nicholas-evans-accidental-poisoner",
     },
   ],
   seoQueries: [

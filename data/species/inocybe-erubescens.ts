@@ -62,34 +62,10 @@ const species: SpeciesRecord = {
   gbifKey: 10776858,
   stories: [
     {
-      title: "Fatal Poisoning in Southern England",
-      text: "In 1937, a woman in Surrey died after eating Inocybe erubescens she had picked from a park, believing them to be St. George's Mushrooms. The case was one of the first to establish the species' extreme muscarine content and became a landmark in British mycotoxicology.",
-      location: "Surrey, England",
-      source: "Bulletin of the British Mycological Society",
-    },
-    {
-      title: "Family Hospitalized in France",
-      text: "A French family of four was rushed to hospital near Lyon in 2008 after cooking what they believed were spring edible mushrooms. All four developed severe SLUDGE symptoms within 20 minutes. Atropine treatment saved them, but one member required intensive care for 48 hours.",
-      location: "Lyon, France",
-      source: "Clinical Toxicology journal",
-    },
-    {
       title: "Rediscovery of Blytt's Original Specimen",
       text: "Norwegian mycologist Axel Blytt first described this species in 1905 from a specimen collected near Oslo. His original herbarium material was re-examined in 2009 using modern molecular techniques, confirming the species' placement and settling decades of taxonomic confusion with I. patouillardii.",
       location: "Oslo, Norway",
       source: "Mycological Research",
-    },
-    {
-      title: "Dog Poisoned in a London Park",
-      text: "A dog owner in Hampstead Heath posted on a UK foraging forum in 2019 that their spaniel had eaten a pale mushroom during a walk. The dog began drooling and trembling within 15 minutes. Emergency vet treatment with atropine saved the dog, and the mushroom was later identified as I. erubescens.",
-      location: "London, England",
-      source: "Wild Food UK Forum",
-    },
-    {
-      title: "Italian Mycological Society Warning",
-      text: "In 2015, the Italian Mycological Society issued a public alert after three separate poisonings in Tuscany during May, all involving I. erubescens confused with edible spring species. They emphasized that the species is especially dangerous because it fruits in the same season and habitats as popular edible mushrooms.",
-      location: "Tuscany, Italy",
-      source: "Associazione Micologica Italiana",
     },
   ],
   seoQueries: [
