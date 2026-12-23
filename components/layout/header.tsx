@@ -13,13 +13,18 @@ export function Header() {
     "/articles/cooking-wild-mushrooms",
   ];
 
-  function navClass(href: string) {
+  /** Classes and aria-current for one link: a 44px cell in the phone grid, plain text in the desktop row. */
+  function navLink(href: string, show = "flex") {
     let active = pathname === href || pathname.startsWith(href + "/");
     // If this is the /articles hub link, don't highlight when a sub-article nav link is active
     if (href === "/articles" && articleSubLinks.some((sub) => pathname === sub || pathname.startsWith(sub + "/"))) {
       active = false;
     }
-    return `py-2 text-xs sm:text-sm transition whitespace-nowrap shrink-0 ${active ? "text-foreground font-semibold" : "text-muted-foreground hover:text-foreground"}`;
+    return {
+      href,
+      "aria-current": active ? (pathname === href ? ("page" as const) : ("true" as const)) : undefined,
+      className: `${show} h-11 items-center justify-center text-sm transition whitespace-nowrap shrink-0 sm:h-9 ${active ? "text-foreground font-semibold underline decoration-primary decoration-2 underline-offset-4" : "text-muted-foreground hover:text-foreground"}`,
+    };
   }
 
   return (
@@ -36,37 +41,39 @@ export function Header() {
           Go to Orangutany Mushroom ID &rarr;
         </a>
       </div>
-      {/* Row 2: Identify + nav links */}
+      {/* Row 2: Identify + nav links. Phones: two rows of three. */}
       <div className="mx-auto max-w-5xl border-t border-border/30">
-        <nav className="flex flex-wrap items-center gap-x-2.5 sm:gap-x-4 py-1">
+        <nav aria-label="Guide" className="grid grid-cols-3 items-center py-1 sm:flex sm:gap-x-4">
           <a
             href="https://orangutany.com"
-            className="rounded-full bg-primary px-2.5 py-1 text-xs sm:px-4 sm:py-1.5 sm:text-sm font-medium text-background transition hover:bg-primary/90 whitespace-nowrap shrink-0"
+            className="group flex h-11 items-center justify-center whitespace-nowrap shrink-0 sm:h-9"
           >
-            Scan Photo
+            <span className="rounded-full bg-primary px-2.5 py-1.5 text-sm font-medium text-background transition group-hover:bg-primary/90 sm:px-4">
+              Scan Photo
+            </span>
           </a>
-          <Link href="/news" className={navClass("/news")}>
+          <Link {...navLink("/news")}>
             News
           </Link>
-          <Link href="/mushrooms" className={navClass("/mushrooms")}>
+          <Link {...navLink("/mushrooms")}>
             Species
           </Link>
-          <Link href="/articles" className={navClass("/articles")}>
+          <Link {...navLink("/articles")}>
             Articles
           </Link>
-          <Link href="/articles/cooking-wild-mushrooms" className={navClass("/articles/cooking-wild-mushrooms")}>
+          <Link {...navLink("/articles/cooking-wild-mushrooms")}>
             Recipes
           </Link>
-          <Link href="/compare" className={navClass("/compare")}>
+          <Link {...navLink("/compare")}>
             Compare
           </Link>
-          <Link href="/guides" className={`hidden sm:block ${navClass("/guides")}`}>
+          <Link {...navLink("/guides", "hidden sm:flex")}>
             Guides
           </Link>
-          <Link href="/articles/most-dangerous-mushrooms" className={`hidden md:block ${navClass("/articles/most-dangerous-mushrooms")}`}>
+          <Link {...navLink("/articles/most-dangerous-mushrooms", "hidden md:flex")}>
             Most Dangerous
           </Link>
-          <Link href="/articles/best-edible-mushrooms" className={`hidden md:block ${navClass("/articles/best-edible-mushrooms")}`}>
+          <Link {...navLink("/articles/best-edible-mushrooms", "hidden md:flex")}>
             Best Edible
           </Link>
         </nav>
