@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function CookingWildMushroomsPage() {
   return (
-    <article className="mx-auto max-w-4xl px-6 py-5 sm:py-10">
+    <article className="mx-auto max-w-4xl px-6 pt-3 pb-8 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -65,11 +65,11 @@ export default function CookingWildMushroomsPage() {
 
       {/* Intro */}
       <div className="mb-10 space-y-3">
+        <RecipeSafetyNote />
         <p className="text-base leading-relaxed text-foreground/90">
           Chanterelles, porcini, lion&apos;s mane, maitake, black trumpets and oyster mushrooms are all sold as food,
           fresh or dried. Here is one dish for each.
         </p>
-        <RecipeSafetyNote />
       </div>
 
       <figure className="my-8">

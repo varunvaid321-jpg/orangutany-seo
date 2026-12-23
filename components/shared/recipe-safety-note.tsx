@@ -4,7 +4,7 @@ export function RecipeSafetyNote() {
     <div className="mb-6 rounded-lg border border-amber-500/20 bg-amber-500/5 p-3 text-sm leading-relaxed text-foreground/90">
       <p>
         <strong className="text-amber-300">Use mushrooms sold as food by a shop or market.</strong> Never use
-        this guide, a photo or a scan to decide that a mushroom you found is safe to eat. Cooking does not make a poisonous mushroom safe.
+        this guide, a photo or a scan to decide that a mushroom you found is safe to eat. Cooking does not make a poisonous one safe.
       </p>
       <p className="mt-1">
         Someone may have eaten a poisonous or unknown mushroom?{" "}
