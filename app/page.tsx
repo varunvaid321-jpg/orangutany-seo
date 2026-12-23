@@ -149,9 +149,9 @@ export default function Home() {
       <h2 className="mb-4 font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">
         Wild Mushroom Recipes
       </h2>
-      <div className="mb-10 columns-2 gap-3 sm:gap-4 lg:columns-4">
+      <div className="mb-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
         {ACTIVE_RECIPES.slice(0, 4).map((recipe) => (
-          <RecipeCard key={recipe.slug} recipe={recipe} heading="h3" small className="mb-3 break-inside-avoid sm:mb-4" />
+          <RecipeCard key={recipe.slug} recipe={recipe} heading="h3" small />
         ))}
       </div>
       <div className="-mt-8 mb-12 text-center">

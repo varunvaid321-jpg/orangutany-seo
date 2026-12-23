@@ -96,8 +96,8 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
     );
   }
 
-  const { dish, ingredient, cooking } = recipe.photos ?? {};
-  const credits = [dish, ingredient, cooking].filter((photo) => photo !== undefined);
+  const { ingredient, cooking = [], dish } = recipe.photos ?? {};
+  const credits = [ingredient, ...cooking, dish].filter((photo) => photo !== undefined);
   const url = `/articles/cooking-wild-mushrooms/${recipe.slug}`;
 
   return (
@@ -111,7 +111,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
               { name: "Wild Mushroom Recipes", url: "/articles/cooking-wild-mushrooms" },
               { name: recipe.recipeName, url },
             ]),
-            dish && !dish.caption
+            dish
               ? {
                   "@context": "https://schema.org",
                   "@type": "Recipe",
@@ -151,25 +151,20 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         About {recipe.totalTime} &middot; Serves {recipe.servings}
       </p>
 
-      {dish && <RecipeFigure photo={dish} first />}
+      {ingredient && <RecipeFigure photo={ingredient} first />}
 
       <p className="mt-5 text-base leading-relaxed text-foreground/90 sm:text-lg">{recipe.recipeIntro}</p>
 
       <section className="mt-8">
         <h2 className="mb-4 font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">Ingredients</h2>
-        <div className={ingredient ? "grid gap-6 sm:grid-cols-2" : undefined}>
-          {ingredient && <RecipeFigure photo={ingredient} />}
-          <div>
-            <ul className="space-y-2.5">
-              {recipe.ingredients.map((item) => (
-                <li key={item} className="flex gap-3 text-base leading-snug text-foreground/90">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
+        <ul className="space-y-2.5">
+          {recipe.ingredients.map((item) => (
+            <li key={item} className="flex gap-3 text-base leading-snug text-foreground/90">
+              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+              {item}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="mt-10">
@@ -182,15 +177,22 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
               </span>
               <div className="min-w-0 flex-1">
                 <p className="pt-0.5 text-base leading-relaxed text-foreground/90">{step}</p>
-                {cooking?.step === i + 1 && (
-                  <div className="mt-4">
-                    <RecipeFigure photo={cooking} />
-                  </div>
-                )}
+                {cooking
+                  .filter((photo) => photo.step === i + 1)
+                  .map((photo) => (
+                    <div key={photo.file} className="mt-4">
+                      <RecipeFigure photo={photo} />
+                    </div>
+                  ))}
               </div>
             </li>
           ))}
         </ol>
+        {dish && (
+          <div className="mt-8">
+            <RecipeFigure photo={dish} />
+          </div>
+        )}
       </section>
 
       <p className="mt-8 rounded-xl border border-primary/20 bg-primary/5 p-4 text-base leading-relaxed text-foreground/90">

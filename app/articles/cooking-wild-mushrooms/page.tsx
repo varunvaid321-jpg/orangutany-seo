@@ -8,7 +8,7 @@ import { ACTIVE_RECIPES } from "@/data/recipes";
 const slug = "/articles/cooking-wild-mushrooms";
 const title = "Wild Mushroom Recipes";
 const description =
-  "Chanterelle risotto, porcini pappardelle, a lion's mane sandwich, roasted maitake and more. Every recipe has photos, ingredients and simple steps.";
+  "Chanterelle risotto, porcini pappardelle, a crispy lion's mane sandwich, brown butter maitake and more. Every recipe has photos, ingredients and simple steps.";
 
 export const metadata: Metadata = {
   title,
@@ -61,12 +61,12 @@ export default function CookingWildMushroomsPage() {
       </div>
 
       <p className="mb-6 text-base leading-relaxed text-foreground/90 sm:text-lg">
-        One dish for each mushroom, from a golden chanterelle risotto to crisp oyster mushroom katsu.
+        One dish for each mushroom, from a golden chanterelle risotto to crisp pan-roasted oyster mushrooms.
       </p>
 
-      <div className="gap-5 sm:columns-2">
+      <div className="grid gap-5 sm:grid-cols-2">
         {ACTIVE_RECIPES.map((recipe) => (
-          <RecipeCard key={recipe.slug} recipe={recipe} className="mb-5 break-inside-avoid" />
+          <RecipeCard key={recipe.slug} recipe={recipe} />
         ))}
       </div>
     </article>
