@@ -450,10 +450,10 @@ export const articles: ContentEntry[] = [
     author: "elena-marchetti",
   },
   {
-    title: "Cooking Wild Mushrooms: 8 Recipes From the Forest to the Pan",
+    title: "Wild Mushroom Recipes",
     slug: "/articles/cooking-wild-mushrooms",
     type: "article",
-    summary: "Real recipes for real wild mushrooms. Chanterelle risotto, porcini pasta, morel cream sauce, and more, with foraging maps showing where each species grows.",
+    summary: "Chanterelle risotto, porcini pappardelle, a lion's mane sandwich and more, with photos, ingredients and simple steps.",
     keyword: "cooking wild mushrooms recipes",
     ctaType: "identify",
     hub: "/articles",
