@@ -3,7 +3,7 @@
  * Run: npx tsx scripts/test-poison-box.ts
  */
 import { allSpecies, getSpeciesBySlug } from "../data/species";
-import { hasPoisonousLookAlike, isListedAsPoisonous, pageOf, poisonousLookAlikes } from "../lib/poison-lookalikes";
+import { hasPoisonousLookAlike, isListedAsPoisonous, pageOf, poisonousLookAlikes, poisonousWithAlcohol } from "../lib/poison-lookalikes";
 import type { SpeciesRecord } from "../lib/types";
 
 let checks = 0;
@@ -39,6 +39,9 @@ for (const [what, name, slug] of [
   ok(hasPoisonousLookAlike(invented({ name, slug })), `should show: ${what} (${name})`);
 }
 ok(hasPoisonousLookAlike(invented({ name: "Porcini (Boletus edulis)" }, { name: "Entoloma species" })), "should show: one poisonous among harmless ones");
+
+// Not a look-alike, but poisonous with alcohol
+ok(allSpecies.filter(poisonousWithAlcohol).length === 1, "Common Ink Cap should show the numbers");
 
 // Not shown
 for (const [what, name, slug] of [

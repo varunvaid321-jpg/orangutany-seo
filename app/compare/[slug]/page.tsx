@@ -1,4 +1,5 @@
 import { PoisonHelp } from "@/components/poison-help";
+import { poisonousWithAlcohol } from "@/lib/poison-lookalikes";
 import { Fragment } from "react";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
@@ -140,7 +141,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
       </h1>
       <p className="mt-1 text-sm text-muted-foreground">
         <span className="italic">{a.scientificName}</span> compared with{" "}
-        <span className="italic">{b.scientificName}</span> — how to tell them apart in the field.
+        <span className="italic">{b.scientificName}</span>. These are clues, not proof.
       </p>
       {COMPARISON_UNDERSIDES[pair.slug] && (
         <a
@@ -163,7 +164,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         </div>
       )}
 
-      {dangerousMixup && <PoisonHelp />}
+      {(dangerousMixup || poisonousWithAlcohol(a) || poisonousWithAlcohol(b)) && <PoisonHelp />}
 
       <ComparisonDisclaimer className="mt-6" />
       <div className="grid gap-4 sm:grid-cols-2">

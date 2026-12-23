@@ -81,5 +81,8 @@ export function poisonousLookAlikes(species: SpeciesRecord): { name: string; dea
   return [...found.values()].sort((a, b) => Number(b.deadly) - Number(a.deadly));
 }
 
+/** People eat it, but together with alcohol it is poisonous. */
+export const poisonousWithAlcohol = (species: SpeciesRecord) => species.slug === "coprinopsis-atramentaria";
+
 /** Should a page show the emergency numbers because its mushroom gets mixed up with a poisonous one? */
 export const hasPoisonousLookAlike = (species: SpeciesRecord) => poisonousLookAlikes(species).length > 0;
