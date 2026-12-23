@@ -80,7 +80,7 @@ export default function Home() {
             Wild Mushroom Recipes
           </h2>
           <p className="mt-1 text-sm text-foreground/60">
-            {ACTIVE_RECIPES.length} dishes, from chanterelle risotto to lion&apos;s mane cakes.
+            {ACTIVE_RECIPES.length} dishes, from chanterelle risotto to a lion&apos;s mane sandwich.
           </p>
         </Link>
         <Link
