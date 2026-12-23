@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       name: "Deadly Webcap (Cortinarius rubellus)",
       slug: "cortinarius-rubellus",
       distinction:
-        "DEADLY. Cortinarius rubellus is a slender, dry, orange-brown to tawny European species that lacks the slimy cap and violet stem of C. vanduzerensis. Contains orellanine, causing irreversible kidney failure. Found primarily in Europe under conifers — extremely rare in the Pacific Northwest. Much smaller and drier than C. vanduzerensis.",
+        "DEADLY. Cortinarius rubellus is a slender, dry, orange-brown to tawny European species that lacks the slimy cap and violet stem of C. vanduzerensis. Contains orellanine, which can destroy the kidneys. Found primarily in Europe under conifers — extremely rare in the Pacific Northwest. Much smaller and drier than C. vanduzerensis.",
     },
     {
       name: "Fool's Webcap (Cortinarius orellanus)",

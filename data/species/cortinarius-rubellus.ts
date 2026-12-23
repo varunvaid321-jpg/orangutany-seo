@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Cortinarius",
   },
   summary:
-    "The Deadly Webcap is a small, plain, tawny-orange mushroom that destroys your kidneys. Symptoms can take up to three weeks to appear, by which point the damage is irreversible. It is one of the most insidious killers in the fungal kingdom.",
+    "The Deadly Webcap is a small, plain, tawny-orange mushroom that can destroy your kidneys. The first signs usually take days, and sometimes up to three weeks. If you think someone has eaten one, get medical help now, even if they feel fine.",
   description:
-    "Cortinarius rubellus is proof that the most dangerous mushrooms are not always the ones that look dangerous. This small, rust-orange mushroom with a pointed cap looks like nothing special. It could pass for a dozen harmless woodland species at a glance. But it contains orellanine, a toxin with a uniquely cruel mechanism: it attacks the kidneys slowly and silently, with symptoms sometimes not appearing for 2 to 20 days after ingestion. By the time you realize something is wrong, your kidneys may be beyond saving.\n\nThe Deadly Webcap grows in coniferous forests across northern Europe, favoring damp mossy ground under spruce and pine. It is most common in Scandinavia, Scotland, and the mountains of central Europe. The mushroom is small and unremarkable, with a conical to convex tawny-orange cap, rusty brown gills, and a fibrous stem. Like all Cortinarius species, young specimens have a cobweb-like partial veil (the cortina) stretching from cap to stem, which leaves faint rusty fibers on the upper stem.\n\nThe most infamous Deadly Webcap poisoning occurred in 1972 in Scotland, when author Nicholas Evans (who later wrote The Horse Whisperer) and three family members ate Webcaps they had mistaken for chanterelles. All four required kidney dialysis, and Evans and his wife eventually needed kidney transplants. The case brought the Deadly Webcap to public attention and remains a stark warning about the consequences of casual mushroom identification.",
+    "Cortinarius rubellus is proof that the most dangerous mushrooms are not always the ones that look dangerous. This small, rust-orange mushroom with a pointed cap looks like nothing special. It could pass for a dozen harmless woodland species at a glance. But it contains orellanine, a toxin that attacks the kidneys slowly and silently. The first signs can take 2 to 20 days. Some people recover fully and others need a new kidney, so getting to a hospital early matters.\n\nThe Deadly Webcap grows in coniferous forests across northern Europe, favoring damp mossy ground under spruce and pine. It is most common in Scandinavia, Scotland, and the mountains of central Europe. The mushroom is small and unremarkable, with a conical to convex tawny-orange cap, rusty brown gills, and a fibrous stem. Like all Cortinarius species, young specimens have a cobweb-like partial veil (the cortina) stretching from cap to stem, which leaves faint rusty fibers on the upper stem.\n\nIn 2008 the novelist Nicholas Evans, who wrote The Horse Whisperer, and three relatives were poisoned by this mushroom in Scotland. They had been told it was a cep. Other people have been poisoned after taking it for a chanterelle.",
   identification: {
     cap: "3-8 cm across. Conical to convex, often with a distinct pointed umbo (central bump). Tawny orange to rusty brown, with fine radial fibers on the surface. Slightly hygrophanous, becoming paler as it dries.",
     gills: "Broadly attached to the stem. Initially yellow-orange, becoming rusty brown with age as spores mature. Fairly widely spaced.",
@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Chanterelle (Cantharellus cibarius)",
       slug: "cantharellus-cibarius",
       distinction:
-        "The confusion that nearly killed Nicholas Evans. Chanterelles have thick, forking ridges (not true gills), a funnel-shaped cap, and fruity apricot smell. Webcaps have true blade-like gills and a pointed, conical cap. The color overlap is the danger zone.",
+        "People have been poisoned after taking webcaps for chanterelles, because both can be orange. Chanterelles have blunt, forking ridges instead of true gills, and often a fruity smell. Webcaps have blade-like gills that turn rusty brown, and usually a pointed cap. These are clues only, not a safety check.",
     },
     {
       name: "Fool's Webcap (Cortinarius orellanus)",
@@ -55,10 +55,10 @@ const species: SpeciesRecord = {
   stories: [
     {
       title: "The Horse Whisperer Author's Nightmare",
-      text: "In 2008, novelist Nicholas Evans picked and fried wild mushrooms while staying with his wife's brother and sister-in-law in Scotland. Within 24 hours all four were in hospital, and one by one their kidneys failed. His daughter Lauren, then 29, later persuaded him to accept one of her kidneys.",
+      text: "In 2008 novelist Nicholas Evans picked and cooked wild mushrooms while staying with his wife's family in Scotland. Someone there had told them the mushrooms were ceps, and each of two people thought the other knew. By the end of the next day all four adults were in hospital. About three years later Evans was given a kidney by his daughter.",
       location: "Scotland",
-      source: "The Week",
-      sourceUrl: "https://theweek.com/articles/479906/nicholas-evans-accidental-poisoner",
+      source: "The Naked Scientists, interview with Nicholas Evans",
+      sourceUrl: "https://www.thenakedscientists.com/articles/interviews/nicholas-evans-poisonous-mistake",
     },
   ],
   seoQueries: [
@@ -77,10 +77,9 @@ const species: SpeciesRecord = {
     "delayed mushroom poisoning symptoms",
   ],
   funFacts: [
-    "Orellanine has one of the longest delays between ingestion and symptoms of any natural toxin. You can eat a Deadly Webcap and feel perfectly fine for up to three weeks before your kidneys shut down.",
+    "The delay is part of the danger. In a review of webcap poisonings, stomach trouble typically began about 3 days after the meal, and kidney trouble after 8 or 9 days.",
     "The genus Cortinarius is the largest genus of mushrooms on Earth, with over 2,000 species. Only a handful contain orellanine, but they are enough to make the entire genus one that most foragers avoid.",
     "There is still no reliable antidote for orellanine poisoning. Treatment is entirely supportive: dialysis to keep patients alive while hoping the kidneys recover. Many do not.",
-    "Nicholas Evans later wrote about his poisoning experience, saying the mushrooms tasted 'perfectly pleasant' and that there was nothing about the flavor to suggest anything was wrong.",
   ],
   images: [
     {
