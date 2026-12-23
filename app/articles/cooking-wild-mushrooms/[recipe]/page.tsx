@@ -2,12 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allSpecies } from "@/data/species";
-import { getCardImage } from "@/lib/card-image";
 import { articleSchema } from "@/lib/schema";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/shared/breadcrumb";
-import { PoisonHelp } from "@/components/poison-help";
-import { RecipeSafetyNote } from "@/components/shared/recipe-safety-note";
+import { RecipeFigure, recipePhotoSrc } from "@/components/shared/recipe-photo";
 import { ACTIVE_RECIPES, RECIPES, getRecipeBySlug } from "@/data/recipes";
+
+/** "CC BY-SA 2.0" becomes the address of that licence. Pexels and public domain need none. */
+const licenceUrl = (licence: string) => {
+  const cc = licence.match(/^CC (BY(?:-SA)?) (\d\.\d)$/);
+  return cc ? `https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/` : undefined;
+};
 
 export function generateStaticParams() {
   return RECIPES.map((r) => ({ recipe: r.slug }));
@@ -34,6 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ recipe: s
     openGraph: {
       title: `${recipe.recipeName}${speciesName}`,
       description: recipe.tasteNote,
+      ...(recipe.photos?.dish && { images: [recipePhotoSrc(recipe.photos.dish)] }),
     },
   };
 }
@@ -46,9 +51,6 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
   const species = allSpecies.find((s) => s.slug === recipe.speciesSlug);
   if (!species) notFound();
 
-  const cardImage = getCardImage(species);
-  const heroSrc = cardImage?.src ?? `/images/species/${species.slug}/${species.images[0]?.filename ?? "01-field.jpg"}`;
-  const speciesPhoto = species.images.find((img) => heroSrc.endsWith(`/${img.filename}`)) ?? species.images[0];
   const activeIndex = ACTIVE_RECIPES.findIndex((r) => r.slug === recipe.slug);
   const next = activeIndex >= 0 ? ACTIVE_RECIPES[activeIndex + 1] : undefined;
 
@@ -69,7 +71,6 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
           <strong>We took this recipe down for safety.</strong> The earlier version gave safety advice that was wrong.
           Please do not follow a saved copy.
         </p>
-        <PoisonHelp />
         <h2 className="mt-8 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">Why</h2>
         <ul className="mt-3 list-disc space-y-3 pl-5 text-sm leading-relaxed text-foreground/90">
           {recipe.hold.reasons.map((reason) => (
@@ -95,6 +96,10 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
     );
   }
 
+  const { dish, ingredient, cooking } = recipe.photos ?? {};
+  const credits = [dish, ingredient, cooking].filter((photo) => photo !== undefined);
+  const url = `/articles/cooking-wild-mushrooms/${recipe.slug}`;
+
   return (
     <article className="mx-auto max-w-3xl px-6 pt-3 pb-8 sm:py-10">
       <script
@@ -103,16 +108,30 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
           __html: JSON.stringify([
             breadcrumbJsonLd([
               { name: "Articles", url: "/articles" },
-              { name: "Cooking Wild Mushrooms", url: "/articles/cooking-wild-mushrooms" },
-              { name: recipe.recipeName, url: `/articles/cooking-wild-mushrooms/${recipe.slug}` },
+              { name: "Wild Mushroom Recipes", url: "/articles/cooking-wild-mushrooms" },
+              { name: recipe.recipeName, url },
             ]),
-            articleSchema({
-              title: recipe.recipeName,
-              description: recipe.recipeIntro.slice(0, 155),
-              slug: `/articles/cooking-wild-mushrooms/${recipe.slug}`,
-              author: "Varun Vaid",
-              authorSlug: "varun-vaid",
-            }),
+            dish && !dish.caption
+              ? {
+                  "@context": "https://schema.org",
+                  "@type": "Recipe",
+                  name: recipe.recipeName,
+                  description: recipe.recipeIntro,
+                  image: `https://guide.orangutany.com${recipePhotoSrc(dish)}`,
+                  author: { "@type": "Organization", name: "Orangutany", url: "https://orangutany.com" },
+                  totalTime: `PT${recipe.minutes}M`,
+                  recipeYield: `${recipe.servings} servings`,
+                  recipeIngredient: recipe.ingredients,
+                  recipeInstructions: recipe.steps.map((text, i) => ({ "@type": "HowToStep", position: i + 1, text })),
+                  keywords: `${recipe.recipeName}, ${species.commonName} recipe`,
+                }
+              : articleSchema({
+                  title: recipe.recipeName,
+                  description: recipe.recipeIntro.slice(0, 155),
+                  slug: url,
+                  author: "Varun Vaid",
+                  authorSlug: "varun-vaid",
+                }),
           ]),
         }}
       />
@@ -125,142 +144,98 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
         ]}
       />
 
-      <h1 className="-mt-2 sm:mt-0 font-[family-name:var(--font-heading)] text-xl font-bold leading-snug text-foreground sm:text-3xl">
+      <h1 className="-mt-2 sm:mt-0 font-[family-name:var(--font-heading)] text-2xl font-bold leading-snug text-foreground sm:text-3xl">
         {recipe.recipeName}
       </h1>
-      <p className="mt-1 mb-3 text-sm sm:mt-2 sm:mb-5 text-muted-foreground">
+      <p className="mt-1 mb-4 text-sm text-muted-foreground sm:mt-2 sm:text-base">
         About {recipe.totalTime} &middot; Serves {recipe.servings}
       </p>
 
-      <RecipeSafetyNote />
+      {dish && <RecipeFigure photo={dish} first />}
 
-      {/* Intro */}
-      <p className="text-base leading-relaxed text-foreground/85 mb-8">
-        {recipe.recipeIntro}
-      </p>
+      <p className="mt-5 text-base leading-relaxed text-foreground/90 sm:text-lg">{recipe.recipeIntro}</p>
 
-      {/* Ingredients */}
-      <section className="mb-8">
-        <h2 className="text-xs font-semibold uppercase tracking-wider text-primary mb-3">
-          Ingredients
-        </h2>
-        <div className="rounded-xl border border-border bg-card p-4">
-          <ul className="space-y-2">
-            {recipe.ingredients.map((item, i) => (
-              <li key={i} className="text-sm text-foreground/80 flex gap-2.5">
-                <span className="shrink-0 mt-1 h-1.5 w-1.5 rounded-full bg-primary/40" />
-                {item}
-              </li>
-            ))}
-          </ul>
+      <section className="mt-8">
+        <h2 className="mb-4 font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">Ingredients</h2>
+        <div className={ingredient ? "grid gap-6 sm:grid-cols-2" : undefined}>
+          {ingredient && <RecipeFigure photo={ingredient} />}
+          <div>
+            <ul className="space-y-2.5">
+              {recipe.ingredients.map((item) => (
+                <li key={item} className="flex gap-3 text-base leading-snug text-foreground/90">
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
-        <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-          <strong>Allergens:</strong> {recipe.allergens}
-        </p>
       </section>
 
-      {/* Method */}
-      <section className="mb-8">
-        <h2 className="text-xs font-semibold uppercase tracking-wider text-primary mb-3">
-          Method
-        </h2>
-        <ol className="space-y-4">
+      <section className="mt-10">
+        <h2 className="mb-4 font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">Method</h2>
+        <ol className="space-y-5">
           {recipe.steps.map((step, i) => (
-            <li key={i} className="flex gap-3">
-              <span className="shrink-0 flex h-7 w-7 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">
+            <li key={step} className="flex gap-3">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-sm font-bold text-primary">
                 {i + 1}
               </span>
-              <p className="text-sm text-foreground/80 leading-relaxed pt-1">{step}</p>
+              <div className="min-w-0 flex-1">
+                <p className="pt-0.5 text-base leading-relaxed text-foreground/90">{step}</p>
+                {cooking?.step === i + 1 && (
+                  <div className="mt-4">
+                    <RecipeFigure photo={cooking} />
+                  </div>
+                )}
+              </div>
             </li>
           ))}
         </ol>
       </section>
 
-      {/* Kitchen tip */}
-      <div className="rounded-xl border border-primary/15 bg-primary/5 p-4 mb-6">
-        <p className="text-xs font-semibold text-primary mb-1">Kitchen tip</p>
-        <p className="text-sm text-foreground/70 leading-relaxed">{recipe.kitchenTip}</p>
-      </div>
+      <p className="mt-8 rounded-xl border border-primary/20 bg-primary/5 p-4 text-base leading-relaxed text-foreground/90">
+        <strong className="text-primary">Tip:</strong> {recipe.kitchenTip}
+      </p>
 
-      {/* What it tastes like */}
-      <div className="flex gap-3 items-start rounded-xl border border-border bg-muted/30 p-4 mb-8">
-        <span className="shrink-0 flex h-8 w-8 items-center justify-center rounded-full bg-amber-500/15 text-sm font-bold text-amber-400">
-          T
-        </span>
-        <div>
-          <p className="text-xs font-semibold text-foreground mb-0.5">What it tastes like</p>
-          <p className="text-sm text-foreground/70 leading-relaxed">{recipe.tasteNote}</p>
-        </div>
-      </div>
-
-      <p className="mb-8 text-sm leading-relaxed text-foreground/80">
-        We have not tested this recipe in a kitchen, so the time is an estimate.
+      <p className="mt-8 text-xs leading-relaxed text-muted-foreground">
         {recipe.source && (
           <>
-            {" "}For a similar published recipe or method, see{" "}
-            <a href={recipe.source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline">
+            Similar recipe:{" "}
+            <a href={recipe.source.url} target="_blank" rel="noopener noreferrer" className="underline">
               {recipe.source.label}
-            </a>.
+            </a>
+            .{" "}
+          </>
+        )}
+        {credits.length > 0 && (
+          <>
+            Photos:{" "}
+            {credits.map((photo, i) => (
+              <span key={photo.file}>
+                {i > 0 && ", "}
+                <a href={photo.url} target="_blank" rel="noopener noreferrer" className="underline">
+                  {photo.by}
+                </a>{" "}
+                ({licenceUrl(photo.licence) ? <a href={licenceUrl(photo.licence)} target="_blank" rel="noopener noreferrer" className="underline">{photo.licence}</a> : photo.licence})
+              </span>
+            ))}
+            .
           </>
         )}
       </p>
 
-      {/* About the mushroom, after the recipe */}
-      <section className="mb-8">
-        <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-          About {species.commonName}
-        </h2>
-        <figure>
-          <img
-            src={heroSrc}
-            alt={`${species.commonName} (${species.scientificName})`}
-            className="aspect-[3/2] w-full rounded-xl bg-black/40 object-contain"
-            loading="lazy"
-          />
-          <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
-            {species.scientificName}. This is not the cooked dish, and a photo cannot show that a mushroom you found is safe.
-            {speciesPhoto && (
-              <>
-                {" "}Photo: {speciesPhoto.author} /{" "}
-                <a href={speciesPhoto.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
-                  source
-                </a>{" "}
-                ({speciesPhoto.license})
-              </>
-            )}
-          </figcaption>
-        </figure>
-        <p className="mt-3 text-sm">
-          <Link href={`/mushrooms/${species.slug}`} className="text-primary hover:underline">
-            Read about {species.commonName} and its look-alikes &rarr;
-          </Link>
-        </p>
-      </section>
-
-      <div id="poison-help" className="mb-8 scroll-mt-4">
-        <PoisonHelp />
-      </div>
-
-      {/* Navigation */}
-      <div className="flex items-start justify-between gap-6 border-t border-border pt-6">
-        <Link
-          href="/articles/cooking-wild-mushrooms"
-          className="shrink-0 text-sm text-primary hover:underline"
-        >
+      <div className="mt-6 flex items-start justify-between gap-6 border-t border-border pt-6">
+        <Link href="/articles/cooking-wild-mushrooms" className="shrink-0 text-sm text-primary hover:underline">
           &larr; All recipes
         </Link>
         {next ? (
-          <Link
-            href={`/articles/cooking-wild-mushrooms/${next.slug}`}
-            className="text-right text-sm text-primary hover:underline"
-          >
-            Next: {next.recipeName} &rarr;
+          <Link href={`/articles/cooking-wild-mushrooms/${next.slug}`} className="text-right text-sm text-primary hover:underline">
+            Next: {next.recipeName}&nbsp;&rarr;
           </Link>
         ) : (
           <span />
         )}
       </div>
-
     </article>
   );
 }
