@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       name: "Conocybe filaris (Deadly Conocybe)",
       slug: "conocybe-filaris",
       distinction:
-        "DEADLY. Much smaller and more fragile than A. praecox, with a rusty cinnamon spore print (not dark brown). The stem is very thin (1-3 mm) compared to the sturdier A. praecox stem. Both can grow in lawns and wood chip beds. Always take a spore print.",
+        "DEADLY. Much smaller and more fragile than A. praecox, with a rusty cinnamon spore print (not dark brown). The stem is very thin (1-3 mm) compared to the sturdier A. praecox stem. Both can grow in lawns and wood chip beds. A spore print alone does not make a mushroom safe.",
     },
     {
       name: "Agrocybe pediades (Common Fieldcap)",
@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible and collected as a spring table mushroom in parts of Europe. The flavor is mild, mealy, and slightly nutty. Best sauteed or added to mixed mushroom dishes. Not a top-tier culinary mushroom, but a reliable early-season find. Identification must be confident, as several dangerous species share its habitat. Always take a spore print to rule out Conocybe and Inocybe species.",
+    "Edible and collected as a spring table mushroom in parts of Europe. The flavor is mild, mealy, and slightly nutty. Best sauteed or added to mixed mushroom dishes. Not a top-tier culinary mushroom, but a reliable early-season find. Deadly species share its habitat, and a spore print alone does not rule them out. Expert identification is required before eating a wild one.",
   gbifKey: 8997022,
   stories: [
     {

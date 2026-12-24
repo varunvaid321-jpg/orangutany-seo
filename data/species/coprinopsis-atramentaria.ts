@@ -13,9 +13,13 @@ const species: SpeciesRecord = {
     genus: "Coprinopsis",
   },
   summary:
-    "Meet the mushroom that hates drinking. The Common Ink Cap is perfectly edible on its own — but pair it with alcohol within a few days and you're in for nausea, heart palpitations, and a face that turns bright red. Its nickname 'Tippler's Bane' is well earned. It also dissolves itself into black ink when it's done spreading spores, which medieval monks actually used to write with.",
+    "A gray-brown ink cap that is poisonous with alcohol. Anyone who drinks within three days before or after eating it can become very ill, with nausea, a racing heart and a bright red face. Its nickname is 'Tippler's Bane'. Old ones melt into black ink.",
   description:
-    "Coprinopsis atramentaria is one of nature's most devious tricks. It looks harmless — clusters of smooth grey-brown caps popping up in parks, gardens, and along roadsides. You can even eat it if you want. But the moment you wash it down with a beer (or have a drink anytime in the next 2-3 days), a compound called coprine kicks in and blocks your body's ability to process alcohol. The result is an intensely unpleasant reaction: flushing, nausea, vomiting, heart racing, and a general feeling that your body is staging a revolt. Doctors call it a 'disulfiram-like reaction' because coprine works almost identically to the drug Antabuse, which is prescribed to discourage alcoholics from drinking.\n\nThe other party trick? Autodigestion. Once this mushroom has finished releasing its spores, the cap literally dissolves from the edges inward into a puddle of black, inky liquid. This isn't rot — it's a deliberate self-destruct mechanism called deliquescence. The ink drips down and carries spores with it. Medieval scribes collected this ink and used it for writing and drawing. Some mycologists have noted that documents written in ink cap ink can be identified centuries later by the presence of spores under a microscope — making it an accidental anti-forgery feature.\n\nDespite the alcohol drama, the Common Ink Cap has been eaten for centuries across Europe and Asia. Just... not with wine at dinner.",
+    "Coprinopsis atramentaria looks harmless: clusters of smooth gray-brown caps in parks, gardens and along roadsides. But it contains coprine, which stops the body from breaking down alcohol. Drinking within three days before or after the meal can bring flushing, nausea, vomiting and a racing heart, and some cases are severe. Nobody can promise that a later drink is safe. Doctors call it a disulfiram-like reaction, after the drug Antabuse, which works in much the same way.\n\nThe cap also digests itself. Once it has released its spores, it melts from the edge inward into a black, inky liquid. This is not rot. The ink drips down and carries spores with it.\n\nSome people eat it without alcohol. That does not make a mushroom you find yourself safe.",
+  claimLinks: [
+    { text: "stops the body from breaking down alcohol", url: "https://www.wapc.org/insights/mushroom-psa/" },
+    { text: "three days before or after the meal", url: "https://www.first-nature.com/fungi/coprinopsis-atramentaria.php" },
+  ],
   identification: {
     cap: "4-8 cm across, 3-8 cm tall. Starts as a smooth, egg-shaped grey-brown bell. Surface has fine radial grooves and sometimes tiny scales near the top. As it ages, the edges curl up and begin dissolving into black ink. Young caps are the only ones worth looking at — once the ink starts flowing, it's past its prime.",
     gills: "Packed tightly together, initially white, turning pink, then black as spores mature. Eventually liquefy into ink from the cap edge inward. Free from the stem.",
@@ -34,7 +38,7 @@ const species: SpeciesRecord = {
       slug: "coprinus-comatus",
       image: "lookalike-comatus.jpg",
       distinction:
-        "Taller and more cylindrical with shaggy, upturned white scales covering the cap — looks like a lawyer's wig. Does NOT contain coprine, so it's safe with alcohol. One of the best-known edible mushrooms. If the cap is shaggy and white, it's not the Common Ink Cap.",
+        "Taller, with shaggy white scales all over the cap, like a lawyer's wig. Rain can wash scales off, and old ones of both melt into black ink, so the two can be mixed up.",
       externalUrl: "https://www.inaturalist.org/taxa/47392-Coprinus-comatus",
       externalSource: "iNaturalist",
     },
@@ -43,7 +47,7 @@ const species: SpeciesRecord = {
       slug: "coprinellus-micaceus",
       image: "lookalike-micaceus.jpg",
       distinction:
-        "Smaller and more delicate with a tawny-brown cap covered in tiny glistening granules (like mica flakes) when young. Grows in similar clusters on buried wood. Edibility is debated — some sources say it may also cause mild alcohol reactions. If you see sparkly granules, think Mica Cap.",
+        "Smaller and more delicate with a tawny-brown cap covered in tiny glistening granules (like mica flakes) when young. Grows in similar clusters on buried wood. Some sources say it may cause a reaction with alcohol too. Rain can wash the granules off.",
       externalUrl: "https://www.inaturalist.org/taxa/56318-Coprinellus-micaceus",
       externalSource: "iNaturalist",
     },
@@ -51,14 +55,14 @@ const species: SpeciesRecord = {
       name: "Hare's Foot Ink Cap (Coprinopsis lagopus)",
       image: "lookalike-lagopus.jpg",
       distinction:
-        "Much more fragile and covered in dense white woolly fibers when young, giving it a fuzzy appearance. Grows singly or in small groups on wood chips and compost. Deliquesces rapidly — often gone within hours of appearing. If it looks furry, it's the Hare's Foot.",
+        "Much more fragile and covered in dense white woolly fibers when young, giving it a fuzzy appearance. Grows singly or in small groups on wood chips and compost. Deliquesces rapidly — often gone within hours of appearing. The fur wears off with age.",
       externalUrl: "https://www.inaturalist.org/taxa/55605-Coprinopsis-lagopus",
       externalSource: "iNaturalist",
     },
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Edible when cooked and eaten WITHOUT any alcohol. Contains coprine, which blocks acetaldehyde dehydrogenase — the enzyme your body uses to break down alcohol. If you drink alcohol within 2-3 days before or after eating this mushroom, you'll experience severe flushing, nausea, vomiting, heart palpitations, and chest tightness. The reaction can occur even from small amounts of alcohol. Eat only young specimens before the ink starts flowing, and stay completely sober for at least 72 hours.",
+    "Poisonous with alcohol. It contains coprine, which stops the body from breaking down alcohol. Anyone who drinks alcohol within three days before or after eating it can get severe flushing, nausea, vomiting, a racing heart and a tight chest. The reaction can occur even from small amounts of alcohol. Some people eat it without alcohol. Expert identification is required before eating a wild one.",
   gbifKey: 5242740,
   stories: [
     {
@@ -94,9 +98,8 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Coprine, the compound that causes the alcohol reaction, works almost identically to the prescription drug Antabuse (disulfiram), which is given to people trying to quit drinking.",
-    "The black ink produced by dissolving ink caps contains microscopic spores that can be identified centuries later — making ink cap ink one of the earliest accidental anti-forgery measures.",
-    "You don't even need to drink at the same meal. The alcohol sensitivity can last 2-3 days after eating the mushroom, because coprine irreversibly disables the enzyme — your body has to manufacture new copies.",
-    "Despite the dramatic name 'Tippler's Bane,' the mushroom-alcohol reaction is almost never fatal. It's extremely unpleasant, but healthy adults recover within a few hours.",
+    "You don't even need to drink at the same meal. Alcohol up to three days before or after it can cause the reaction, and nobody can promise that a later drink is safe.",
+    "The reaction can be severe. Anyone who has it should call a poison center or a doctor.",
     "Ink caps can appear seemingly overnight after rain and dissolve into mush within 24 hours. The entire lifecycle from fresh mushroom to puddle of black ink can happen faster than most mushrooms take to open their caps.",
   ],
   images: [

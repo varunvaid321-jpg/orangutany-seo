@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "amanita-caesarea",
       image: "lookalike-caesarea.jpg",
       distinction:
-        "Smooth orange cap (no white spots), bright yellow gills and stem. Hatches from a large white egg. If the gills are yellow, it's not a Fly Agaric.",
+        "Smooth orange cap (no white spots), bright yellow gills and stem. Hatches from a large white egg. Rain can wash the white spots off a Fly Agaric, and then the two are easy to mix up.",
       externalUrl: "https://www.inaturalist.org/taxa/204588-Amanita-caesarea",
       externalSource: "iNaturalist",
     },

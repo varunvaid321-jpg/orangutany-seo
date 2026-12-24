@@ -118,8 +118,8 @@ export default function HowToFindMorelsPage() {
               conical or egg-shaped, tapering to a point at the top.
             </p>
             <p>
-              Here&apos;s the single most important identification step: cut one in half lengthwise.
-              A true morel is completely hollow inside — confusing them with <Link href="/mushrooms/gyromitra-esculenta" className="text-primary underline hover:text-primary/80 transition">false morels</Link> can lead to serious{" "}
+              One check catches many mix-ups, but not all: cut one in half lengthwise.
+              A true morel is completely hollow inside. Some false morels have hollow parts too, so this is a clue, not proof. Confusing them with <Link href="/mushrooms/gyromitra-esculenta" className="text-primary underline hover:text-primary/80 transition">false morels</Link> can lead to serious{" "}
               <a href="https://www.ncbi.nlm.nih.gov/books/NBK537111/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">mushroom toxicity</a>. It is completely hollow inside, from the tip of the cap all the way down
               through the stem. It&apos;s like a little cave in there. The cap is also attached
               directly to the stem at its base, not hanging free like a skirt. If the inside is
@@ -136,7 +136,7 @@ export default function HowToFindMorelsPage() {
             <div className="border-l-4 border-primary/40 pl-4 text-foreground/70">
               <strong className="text-foreground">Quick ID check:</strong> Honeycomb cap with pits
               and ridges. Completely hollow when sliced lengthwise. Cap attached at the base, not
-              hanging free. If all three check out, you&apos;re probably holding a morel.
+              hanging free. These are clues, not proof. Expert identification is required before eating a wild one.
             </div>
           </div>
         </section>

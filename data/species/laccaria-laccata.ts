@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Inocybe species",
       image: "lookalike-inocybe.jpg",
       distinction:
-        "Some small brown Inocybe species can superficially resemble dried-out Deceivers. Critical differences: Inocybe species have a brown or dull brown spore print (not white), often have a radish-like or spermatic odor, and many are seriously poisonous. Always check the spore print and smell if in doubt.",
+        "Some small brown Inocybe species can superficially resemble dried-out Deceivers. Critical differences: Inocybe species have a brown or dull brown spore print (not white), often have a radish-like or spermatic odor, and many are seriously poisonous. Neither the print nor the smell makes a mushroom safe.",
       externalUrl:
         "https://www.inaturalist.org/taxa/58679-Inocybe",
       externalSource: "iNaturalist",

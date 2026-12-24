@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
       name: "Deadly Conocybe (Conocybe filaris)",
       slug: "conocybe-filaris",
       distinction:
-        "A dangerously toxic small brown mushroom found in lawns and wood chips. Much darker brown than the bright yellow Bolbitius, with a small but distinct ring on the stem. Contains amatoxins (same as death cap). Bolbitius titubans never has a ring and is bright yellow when fresh — but old, faded Bolbitius specimens could be confused with Conocybe if not carefully examined.",
+        "A dangerously toxic small brown mushroom found in lawns and wood chips. Much darker brown than the bright yellow Bolbitius, with a small but distinct ring on the stem. Contains amatoxins (same as death cap). Bolbitius titubans never has a ring and is bright yellow when fresh — but old, faded ones can look much like Conocybe, and a ring can fall off.",
       externalUrl:
         "https://www.inaturalist.org/taxa/1665287-Conocybe-filaris",
       externalSource: "iNaturalist",

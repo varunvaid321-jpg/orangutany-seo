@@ -60,7 +60,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Edible and popular when fresh, firm and bright with clean white flesh. Discard soft, mushy or mouldy specimens, or any with purple, white or grey patches. Because the host mushroom is hidden, eat it only where lobster mushrooms are well known and try a small amount first.",
+    "Edible and popular when fresh, firm and bright with clean white flesh. Discard soft, mushy or mouldy specimens, or any with purple, white or grey patches. The mushroom underneath is hidden, so nobody can see which kind it is. Trying a small amount is not a safety test. Expert identification is required before eating a wild one.",
   gbifKey: 2561802,
   stories: [
     {

@@ -13,14 +13,14 @@ const species: SpeciesRecord = {
     genus: "Boletus",
   },
   summary:
-    "The undisputed king of edible mushrooms. Porcini — also called King Bolete or Cep — is so outrageously delicious that Italians have built an entire economy around it, foragers guard their spots like state secrets, and despite centuries of trying, nobody has figured out how to farm it.",
+    "A thick-stemmed forest mushroom with a brown cap and pores instead of gills. Porcini, also called Cep or King Bolete, is widely eaten. Some boletes that look similar are poisonous, so expert identification is required.",
   description:
     "There's a reason every Italian nonna has a dried porcini stash hidden somewhere in her kitchen. These mushrooms have a depth of flavor that borders on unfair — nutty, earthy, almost meaty, with an aroma that can fill a room when you rehydrate a handful of dried slices. Fresh porcini are the crown jewels of autumn markets from Tuscany to the Pacific Northwest, and the global dried porcini trade is estimated to be worth over $3 billion annually. That's not a typo. Billions. For a mushroom.\n\nWhat makes porcini truly special — and truly maddening for commercial growers — is that they absolutely refuse to be cultivated. Boletus edulis forms a mycorrhizal partnership with living tree roots (spruce, pine, birch, beech, oak), and this relationship is so complex that no lab has cracked the code. Every single porcini you've ever eaten was picked wild by someone who trudged into a forest and found it. This is why foragers treat their porcini patches the way fishermen treat their honey holes: they'll take the secret to their grave.\n\nThe mushroom goes by different names across cultures — Steinpilz in Germany, cep in France, penny bun in England, belyy grib (\"white mushroom\") in Russia — and all of them consider it a national treasure. In parts of Italy, porcini season is basically a holiday. Entire villages shut down so everyone can head to the hills. Restaurants change their menus overnight. Arguments break out over whether the ones from Borgotaro are really better than the ones from Trentino (they are, say the people from Borgotaro).",
   identification: {
     cap: "7–30 cm across, sometimes larger. Convex when young, flattening with age. Color ranges from pale tan to dark brown, often with a slightly sticky surface when wet. The edge is sometimes lighter than the center. Young caps feel firm and almost bread-like — hence the English name 'penny bun.'",
     gills:
       "No gills. Instead, the underside has a dense sponge-like layer of pores (tubes). White when very young, turning yellowish then olive-green as spores mature. The pore surface doesn't bruise blue when pressed — this is a key identification feature.",
-    stem: "Thick and bulbous — 8–25 cm tall and up to 10 cm wide, often wider at the base. White to pale brown, covered with a fine raised network pattern (reticulation) especially near the top. This net pattern is one of the most reliable ways to confirm you've got a real porcini.",
+    stem: "Thick and bulbous — 8–25 cm tall and up to 10 cm wide, often wider at the base. White to pale brown, covered with a fine raised network pattern (reticulation) especially near the top. Some poisonous boletes have a net pattern too.",
     sporePrint: "Olive-brown to dark brown.",
     odor: "Pleasant, nutty, slightly yeasty — often described as 'the smell of a good bakery.'",
   },
@@ -63,7 +63,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "One of the finest edible mushrooms in the world, prized across virtually every cuisine. Excellent fresh (sauteed, grilled, in risotto, pasta, soups) and arguably even better dried — drying concentrates the umami flavor dramatically. No special preparation needed beyond basic cleaning. Maggot larvae love porcini as much as humans do, so check for worm holes and slice them open before cooking.",
+    "One of the finest edible mushrooms in the world, prized across virtually every cuisine. Excellent fresh (sauteed, grilled, in risotto, pasta, soups) and arguably even better dried — drying concentrates the umami flavor dramatically. Expert identification is required before eating a wild one. Maggot larvae love porcini as much as humans do, so check for worm holes and slice them open before cooking.",
   gbifKey: 5954958,
   stories: [
     {

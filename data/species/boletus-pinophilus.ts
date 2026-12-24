@@ -47,7 +47,7 @@ const species: SpeciesRecord = {
       name: "Rubroboletus satanas (Satan's Bolete)",
       slug: "rubroboletus-satanas",
       distinction:
-        "A toxic bolete with a pale grayish-white cap (not dark reddish-brown), blood-red pore surface, and red reticulation on the stem. Bruises blue instantly. Found under oaks on chalky soils, not under pines on acidic soils. The red pores and blue bruising immediately distinguish it from B. pinophilus.",
+        "A toxic bolete with a pale grayish-white cap (not dark reddish-brown), blood-red pore surface, and red reticulation on the stem. Bruises blue instantly. Found under oaks on chalky soils, not under pines on acidic soils.",
     },
   ],
   edibility: "edible",

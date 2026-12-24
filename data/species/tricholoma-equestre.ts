@@ -32,7 +32,7 @@ const species: SpeciesRecord = {
     {
       name: "Sulphur Knight (Tricholoma sulphureum)",
       distinction:
-        "Superficially similar yellow coloring but has a strong, unpleasant sulfurous or gaslight smell that is impossible to miss. The bad odor is a reliable separator. Sulphur Knight is also toxic.",
+        "Similar yellow coloring, with a strong, unpleasant smell of sulfur or gas. Both are toxic.",
       externalUrl: "https://www.inaturalist.org/taxa/408299-Tricholoma-sulphureum",
       externalSource: "iNaturalist",
     },

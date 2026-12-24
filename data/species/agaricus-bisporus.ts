@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       name: "Yellow-staining Mushroom (Agaricus xanthodermus)",
       slug: "agaricus-xanthodermus",
       distinction:
-        "Looks similar in the button stage. The critical test: cut the base of the stem or scratch the cap surface. If it stains bright chrome yellow and emits a strong chemical, ink-like (phenolic) smell, it is A. xanthodermus. Causes unpleasant gastrointestinal symptoms. A. bisporus does not stain yellow and smells pleasantly mushroomy.",
+        "Looks similar in the button stage. It makes many people ill. It often stains bright chrome yellow where it is cut or scratched, above all at the base of the stem, and can smell of ink or chemicals. The stain and the smell can be weak or missing, so not seeing them does not make a mushroom safe.",
       externalUrl: "https://en.wikipedia.org/wiki/Agaricus_xanthodermus",
       externalSource: "Wikipedia",
     },

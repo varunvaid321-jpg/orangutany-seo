@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
       name: "Amanita muscaria (Fly Agaric)",
       slug: "amanita-muscaria",
       distinction:
-        "Also has a red cap but is covered in white wart-like patches (remnants of universal veil). Has WHITE gills, not yellow. Has a prominent ring (annulus) on the stem. Stem is white, not yellow. Toxic. The white gills and white stem versus yellow gills and yellow stem is the most reliable field distinction.",
+        "Also has a red cap but is covered in white wart-like patches (remnants of universal veil). Has WHITE gills, not yellow. Has a prominent ring (annulus) on the stem. Stem is white, not yellow. Toxic. Rain can wash the white patches off.",
     },
     {
       name: "Amanita phalloides (Death Cap)",
@@ -84,7 +84,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Amanita jacksonii was only formally described as a distinct species from the European Amanita caesarea in 1984, despite being collected in North America for over a century.",
-    "The yellow gills and yellow stem are the single most important safety feature. No deadly Amanita in North America has yellow gills; the killers all have white.",
+    "Its gills and stem are yellow. That is a clue, not proof: the poisonous Jack-o'-lantern has yellow-orange gills too.",
     "Roman emperors prized Amanita caesarea so highly that they had special dishes called 'boletaria' specifically designed for serving them. Amanita jacksonii is its closest New World relative.",
     "The thick white volva at the base can be left behind in the soil if you are not careful when harvesting. Always dig around the base to expose it, as the volva is a critical identification feature.",
   ],

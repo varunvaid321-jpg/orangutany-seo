@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Angel Wings (Pleurocybella porrigens)",
       image: "lookalike-porrigens.jpg",
       distinction:
-        "Thinner and more delicate than any Pleurotus, pure white, with a translucent quality. Grows exclusively on dead conifer wood (not hardwood). Once considered edible but linked to fatal poisonings in Japan in 2004 among people with kidney problems. Avoid. The conifer substrate is the easiest way to distinguish it.",
+        "Thinner and more delicate than any Pleurotus, pure white, with a translucent quality. Grows exclusively on dead conifer wood (not hardwood). Once considered edible but linked to fatal poisonings in Japan in 2004 among people with kidney problems. Never eat it. The wood can be hard to name once it rots, so it does not settle which one you have.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Pleurocybella_porrigens",
       externalSource: "Wikipedia",

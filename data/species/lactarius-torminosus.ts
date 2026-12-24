@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Lactarius",
   },
   summary:
-    "A beautiful pink mushroom with a shaggy, woolly cap margin that will absolutely wreck your stomach if you eat it raw — but that Finns and Russians have been safely eating for centuries after prolonged salt-brining. The Woolly Milk Cap is one of the most striking members of the milk cap family, oozing white acrid latex when cut.",
+    "A pink mushroom with a shaggy, woolly cap margin. It is poisonous and causes severe stomach illness. In Finland and Russia people eat it only after a long preparation. The Woolly Milk Cap is one of the most striking members of the milk cap family, oozing white acrid latex when cut.",
   description:
-    "Lactarius torminosus is one of those mushrooms that immediately catches your eye. The cap is a gorgeous salmon-pink to pale orange, decorated with darker concentric zones, and the margin — here's the signature feature — is covered in a dense fringe of woolly, shaggy hairs that curl inward. It looks like someone took a perfectly normal mushroom cap and gave it a fur coat around the edges. Break the flesh or cut the gills and white latex oozes out immediately, and if you're foolish enough to taste it, you'll discover it's searingly acrid — a burning, peppery sensation that doesn't quit.\n\nEating this mushroom raw or insufficiently cooked will land you in misery. The species name 'torminosus' literally means 'causing colic,' and that's putting it mildly — raw consumption causes violent nausea, vomiting, and diarrhea that can last for days. And yet, in Finland and Russia, Woolly Milk Cap is one of the most popular wild mushrooms. The secret is salt-brining: the mushrooms are soaked in cold salted water for days, with the water changed repeatedly, then packed in salt and fermented for weeks. This process breaks down the acrid compounds completely, producing a tangy, firm-textured pickle that Finns eat with boiled potatoes and sour cream. In Finland, they're called 'karvarousku' and are sold in markets during autumn.\n\nLactarius torminosus is exclusively mycorrhizal with birch (Betula). If you're in a birch forest in late summer or autumn, especially in northern latitudes, you'll find these by the dozen. They're extremely common across Scandinavia, Russia, the UK, and boreal North America.",
+    "Lactarius torminosus is one of those mushrooms that immediately catches your eye. The cap is a gorgeous salmon-pink to pale orange, decorated with darker concentric zones, and the margin — here's the signature feature — is covered in a dense fringe of woolly, shaggy hairs that curl inward. It looks like someone took a perfectly normal mushroom cap and gave it a fur coat around the edges. Break the flesh or cut the gills and white latex oozes out immediately, and if you're foolish enough to taste it, you'll discover it's searingly acrid — a burning, peppery sensation that doesn't quit.\n\nEating this mushroom raw or insufficiently cooked will land you in misery. The species name 'torminosus' literally means 'causing colic,' and that's putting it mildly — raw consumption causes violent nausea, vomiting, and diarrhea that can last for days. And yet, in Finland and Russia, Woolly Milk Cap is one of the most popular wild mushrooms. People there soak and salt it for a long time first. This guide does not give the method, because a mistake makes people ill. In Finland it is called 'karvarousku' and is sold in markets in autumn.\n\nLactarius torminosus is exclusively mycorrhizal with birch (Betula). If you're in a birch forest in late summer or autumn, especially in northern latitudes, you'll find these by the dozen. They're extremely common across Scandinavia, Russia, the UK, and boreal North America.",
   identification: {
     cap: "4–12 cm across, convex becoming depressed in the center with age (often funnel-shaped). Color is salmon-pink to pale orange with darker concentric zones. The margin is distinctively shaggy with dense, woolly, inrolled hairs — this is the key identification feature. Surface is slightly sticky when wet.",
     gills:
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "lactarius-deliciosus",
       image: "lookalike-deliciosus.jpg",
       distinction:
-        "Orange rather than pink, and critically, exudes bright orange (not white) latex that stains green when exposed to air. The cap lacks the distinctive woolly/shaggy margin of L. torminosus. Mycorrhizal with pine, not birch. An excellent edible that needs no special preparation — unlike the toxic Woolly Milk Cap.",
+        "Orange rather than pink, and critically, exudes bright orange (not white) latex that stains green when exposed to air. The cap lacks the distinctive woolly/shaggy margin of L. torminosus. Mycorrhizal with pine, not birch. People eat it, but only an expert should decide which one it is.",
       externalUrl:
         "https://www.inaturalist.org/taxa/155197-Lactarius-deliciosus",
       externalSource: "iNaturalist",
@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Downy Milk Cap (Lactarius pubescens)",
       image: "lookalike-pubescens.jpg",
       distinction:
-        "Very similar to L. torminosus and also mycorrhizal with birch, but paler — cap is whitish to pale cream with minimal pink tones. The woolly margin is less pronounced and less shaggy. Also exudes white acrid latex. Some mycologists consider it a pale variety rather than a fully separate species. Equally toxic raw, same salt-brining treatment required.",
+        "Very similar to L. torminosus and also mycorrhizal with birch, but paler — cap is whitish to pale cream with minimal pink tones. The woolly margin is less pronounced and less shaggy. Also exudes white acrid latex. Some mycologists consider it a pale variety rather than a fully separate species. It is toxic too.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Lactarius_pubescens",
       externalSource: "Wikipedia",
@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   edibilityNote:
-    "Toxic when raw or insufficiently cooked — causes severe gastrointestinal distress including nausea, vomiting, and diarrhea lasting up to several days. The acrid white latex contains irritant sesquiterpenes. HOWEVER, in Finland and Russia, this mushroom has been safely eaten for centuries after prolonged preparation: soaking in cold salted water for 3–5 days (changing water daily), then packing in salt for 4–6 weeks. This salt-brining process destroys the toxic compounds. Do NOT attempt to eat this mushroom without extensive knowledge of the traditional preparation method.",
+    "Toxic when raw or insufficiently cooked — causes severe gastrointestinal distress including nausea, vomiting, and diarrhea lasting up to several days. The acrid white latex contains irritant sesquiterpenes. In Finland and Russia people eat it after a long traditional preparation. Do not try this yourself.",
   gbifKey: 8122710,
   stories: [
     {
@@ -83,12 +83,6 @@ const species: SpeciesRecord = {
       location: "Aviemore, Scottish Highlands",
       source: "Scottish Wild Mushroom Forum",
     },
-    {
-      title: "The Sesquiterpene Research Breakthrough",
-      text: "In 2015, researchers at the University of Bayreuth in Germany identified the specific sesquiterpene compounds in Lactarius torminosus latex responsible for its acrid taste and toxic effects. The study showed these compounds break down through hydrolysis during prolonged salt exposure — finally providing the biochemical explanation for why the centuries-old Finnish and Russian brining methods actually work.",
-      location: "Bayreuth, Germany",
-      source: "University of Bayreuth",
-    },
   ],
   seoQueries: [
     "woolly milk cap identification",
@@ -96,7 +90,6 @@ const species: SpeciesRecord = {
     "pink mushroom shaggy cap birch",
     "woolly milk cap poisonous",
     "lactarius torminosus preparation",
-    "how to salt brine milk caps",
     "pink milk cap mushroom identification",
     "woolly milk cap vs saffron milk cap",
     "lactarius torminosus toxic",
@@ -109,7 +102,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "The species name 'torminosus' comes from the Latin word for 'colic' — a direct reference to the severe stomach cramps you'll get if you eat it raw.",
-    "In Finland, salt-brined Woolly Milk Caps are so popular that they're sold commercially in supermarkets. Finns have been safely eating this 'toxic' mushroom for centuries using a multi-day brining process.",
+    "In Finland it is a food mushroom, but only after a long preparation. Raw or badly prepared, it makes people ill.",
     "Lactarius torminosus is exclusively mycorrhizal with birch trees — you will never find it growing without a birch nearby. This tight partnership means the mushroom's range perfectly mirrors the range of birch forests.",
     "The woolly, shaggy margin of the cap is so distinctive that experienced foragers can identify this species from several meters away, even before seeing the gills or latex.",
     "Russian foragers call it 'volnushka' and consider it one of the best mushrooms for salt-pickling — served as zakuska (appetizer) with vodka, it's a staple of the Russian winter table that predates written records.",

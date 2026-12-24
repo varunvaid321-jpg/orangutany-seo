@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "2–8 cm across. Convex when young, becoming flat then funnel-shaped (infundibuliform) with a wavy, often irregular margin. Orange to deep orange-yellow, sometimes with brownish tones toward the center. Surface is dry, finely felty or suede-like. Thinner and more flexible than a true chanterelle cap.",
     gills:
-      "TRUE gills — thin, crowded, blade-like, repeatedly forking. Deep orange, often darker than the cap. Decurrent (running down the stem). This is THE key distinction from chanterelles, which have thick, blunt, ridge-like false gills.",
+      "TRUE gills — thin, crowded, blade-like, repeatedly forking. Deep orange, often darker than the cap. Decurrent (running down the stem). Chanterelles have thick, blunt ridges instead.",
     stem: "3–6 cm tall, 0.5–1 cm thick. Slender, often curved or eccentric. Same color as cap or slightly paler. Solid becoming hollow. Often darkening toward the base. No ring.",
     sporePrint: "White to pale yellowish.",
     odor: "Faintly mushroomy, not fruity or apricot-like (chanterelles have a distinctive fruity aroma).",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "cantharellus-cibarius",
       image: "lookalike-cibarius.jpg",
       distinction:
-        "The prized original that the False Chanterelle imitates. Golden Chanterelle has thick, blunt, ridge-like FALSE gills (not thin blade gills), firmer and thicker flesh, a fruity apricot-like aroma, and grows from the ground via mycorrhizal roots — never on rotting wood. The false gills vs. true gills difference is the single most reliable field character.",
+        "The prized original that the False Chanterelle imitates. Golden Chanterelle has thick, blunt, ridge-like FALSE gills (not thin blade gills), firmer and thicker flesh, a fruity apricot-like aroma, and grows from the ground via mycorrhizal roots — never on rotting wood. Blunt ridges instead of thin gills are a clue, not proof.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Cantharellus_cibarius",
       externalSource: "Wikipedia",
@@ -115,7 +115,7 @@ const species: SpeciesRecord = {
     "The quickest way to tell a False Chanterelle from a real one: flip it over. True chanterelles have thick, blunt, ridge-like false gills that look sculpted from the cap flesh. The False Chanterelle has thin, crowded, blade-like true gills — the kind you'd see on a supermarket mushroom.",
     "False Chanterelles love woodchip mulch. If you find 'chanterelles' growing in your garden's bark mulch or near a decorative conifer, they're almost certainly Hygrophoropsis aurantiaca — real chanterelles grow from the ground via mycorrhizal tree roots, never on mulch.",
     "Field guides still disagree about the False Chanterelle: some call it edible but poor, others mildly toxic, and it upsets some people's stomachs for reasons nobody has pinned down.",
-    "Real chanterelles have a distinctive fruity, apricot-like smell. False Chanterelles smell like nothing special — just a generic mushroomy odor. Once you've learned the chanterelle's perfume, the absence of that scent in the False Chanterelle becomes immediately obvious.",
+    "Real chanterelles have a distinctive fruity, apricot-like smell. False Chanterelles smell like nothing special — just a generic mushroomy odor. Smell alone does not identify a mushroom.",
   ],
   images: [
     {

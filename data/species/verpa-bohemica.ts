@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "The impatient forager's morel. Verpa bohemica fruits weeks before true morels appear, teasing mushroom hunters with its morel-like silhouette. Edible with caution, it has a complicated reputation that divides the foraging community.",
   description:
-    "Every spring, as morel fever begins to build, Verpa bohemica shows up early to the party. It emerges in floodplains, cottonwood groves, and along river bottoms before true morels have even thought about fruiting, and it catches new foragers off guard with its superficial resemblance to the real thing. The common names tell the story: early morel, wrinkled thimble cap, half-free morel. Each name hints at what it is and what it is not.\n\nThe key distinction is in the cap attachment. On a true morel, the cap is fused to the stem along its entire length. On Verpa bohemica, the cap hangs from the very top of the stem like a thimble placed over a finger, attached only at the apex. Slice one lengthwise and you will see the cap dangling free, with the stem running up inside it like a column. The stem interior is stuffed with cottony, wispy fibers rather than being cleanly hollow.\n\nEdibility is where things get contentious. Many experienced foragers eat Verpa bohemica without any issues, treating it as a perfectly fine early-season mushroom. Others have experienced muscular incoordination, GI distress, and other symptoms after eating them, especially in large quantities or over consecutive days. The prudent approach: eat small amounts the first time, never eat them raw, and do not consume them multiple days in a row.",
+    "Every spring, as morel fever begins to build, Verpa bohemica shows up early to the party. It emerges in floodplains, cottonwood groves, and along river bottoms before true morels have even thought about fruiting, and it catches new foragers off guard with its superficial resemblance to the real thing. The common names tell the story: early morel, wrinkled thimble cap, half-free morel. Each name hints at what it is and what it is not.\n\nThe key distinction is in the cap attachment. On a true morel, the cap is fused to the stem along its entire length. On Verpa bohemica, the cap hangs from the very top of the stem like a thimble placed over a finger, attached only at the apex. Slice one lengthwise and you will see the cap dangling free, with the stem running up inside it like a column. The stem interior is stuffed with cottony, wispy fibers rather than being cleanly hollow.\n\nEdibility is where things get contentious. Many experienced foragers eat Verpa bohemica without any issues, treating it as a perfectly fine early-season mushroom. Others have experienced muscular incoordination, GI distress, and other symptoms after eating them, especially in large quantities or over consecutive days. Trying a small amount is not a safety test, and some guides say not to eat it at all.",
   identification: {
     cap: "2-4 cm tall and wide. Thimble-shaped to bell-shaped, with a wrinkled, brain-like surface of irregular ridges and furrows (not the neat honeycomb pits of true morels). Color is yellowish brown to dark brown. The cap hangs from the top of the stem, attached only at the apex.",
     gills: "None. This is an ascomycete, not a gilled mushroom. Spores form on the outer wrinkled surface of the cap.",
@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Morchella esculenta (Yellow Morel)",
       slug: "morchella-esculenta",
       distinction:
-        "True morels have a honeycomb pattern of distinct pits and ridges, not wrinkled brain-like folds. The cap is fused to the stem along its entire length, not hanging free. Stem is cleanly hollow inside, not stuffed with cottony fibers. Cut one in half lengthwise and the difference is immediately obvious.",
+        "True morels have a honeycomb pattern of distinct pits and ridges, not wrinkled brain-like folds. The cap is fused to the stem along its entire length, not hanging free. Stem is cleanly hollow inside, not stuffed with cottony fibers. Cut lengthwise, the two look different, but that does not make either one safe.",
     },
     {
       name: "Morchella elata (Black Morel)",
@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Eaten by many foragers without problems, but some individuals experience GI distress, muscular incoordination, or other symptoms. Cook thoroughly; never eat raw. Start with small quantities. Do not eat multiple days in a row. Some foraging guides advise against eating this species entirely. If you experience any neurological symptoms, stop consuming immediately.",
+    "Some people eat it without problems. Others get stomach illness or lose control of their muscles. Never eat it raw. Trying a small amount is not a safety test. Some guides say not to eat it at all. Expert identification is required.",
   gbifKey: 5259057,
   stories: [
     {
@@ -92,7 +92,7 @@ const species: SpeciesRecord = {
     "Verpa bohemica consistently fruits 2-4 weeks before true morels in the same area, making it a reliable signal that morel season is approaching.",
     "The common name 'wrinkled thimble cap' perfectly describes both the texture and the way the cap sits on the stem, like a loose thimble on a finger.",
     "Some commercial morel buyers refuse to purchase Verpa bohemica, while others accept them as 'early morels' at a lower price per pound.",
-    "The cottony-stuffed stem is one of the most reliable field ID features. Slicing a Verpa lengthwise reveals wispy white fibers inside, while a true morel is cleanly hollow.",
+    "Inside, the stem has wispy white fibers like cotton, while a true morel is hollow. That is a clue, not proof.",
   ],
   images: [
     {
