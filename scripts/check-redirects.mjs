@@ -45,7 +45,7 @@ export function check(out, redirectsFile, { min = 100 } = {}) {
     const markup = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
     for (const m of markup.matchAll(/<a\s[^>]*>/g)) { const a = attrs(m[0]); if (a.href) look(a.href, url, f); }
     let canonical = null, hidden = false;
-    for (const m of markup.matchAll(/<link\s[^>]*>/g)) { const a = attrs(m[0]); if ((a.rel || '').toLowerCase().split(/\s+/).includes('canonical')) { canonical = a.href; look(a.href, url, f); } }
+    for (const m of markup.matchAll(/<link\s[^>]*>/g)) { const a = attrs(m[0]); if ((a.rel || '').toLowerCase().split(/\s+/).includes('canonical')) { canonical = a.href; if (!a.href) fail('canonical link without an address', f); else if (!/^https:\/\//i.test(a.href)) fail(`canonical ${a.href} is not a full https address`, f); else look(a.href, url, f, true); } }
     for (const m of markup.matchAll(/<meta\s[^>]*>/g)) { const a = attrs(m[0]); if (/^(robots|googlebot)$/i.test(a.name || '') && /noindex|none/i.test(a.content || '')) hidden = true; }
     for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
       if (!/application\/ld\+json/.test(m[1])) continue;
@@ -58,12 +58,15 @@ export function check(out, redirectsFile, { min = 100 } = {}) {
   // 3. The sitemap: our own address, once each, a page that is there, that search engines may show, and that names itself.
   const map = [...fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8').matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((m) => text(m[1])), seen = new Set();
   for (const raw of map) {
+    // Only a full address counts here: Google does not accept "/a" or anything but https
+    let u; try { u = new URL(raw); } catch { fail(`"${raw}" is not a full address`, 'sitemap.xml'); continue; }
+    if (!/^https?:$/.test(u.protocol)) { fail(`${raw} is not a web address`, 'sitemap.xml'); continue; }
     look(raw, GUIDE, 'sitemap.xml', true);
-    let u; try { u = new URL(raw); } catch { continue; }
     if (seen.has(u.href)) fail(`${raw} is listed twice`, 'sitemap.xml'); seen.add(u.href);
     if (u.search || u.hash) fail(`${raw} has extras after the address`, 'sitemap.xml');
     if (u.origin !== GUIDE || moved(u.pathname)) continue;
-    const info = about.get(page(decodeURIComponent(u.pathname)));
+    let file; try { file = page(decodeURIComponent(u.pathname)); } catch { continue; } // look() has reported it
+    const info = about.get(file);
     if (!info) { fail(`${u.pathname} is not a page`, 'sitemap.xml'); continue; }
     if (info.hidden) fail(`${u.pathname} is hidden from search engines (noindex)`, 'sitemap.xml');
     if (info.canonical && new URL(info.canonical, GUIDE).href !== u.href) fail(`${u.pathname} names another page as the original, ${info.canonical}`, 'sitemap.xml');
