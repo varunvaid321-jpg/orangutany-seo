@@ -13,15 +13,15 @@ const species: SpeciesRecord = {
     genus: "Amanita",
   },
   summary:
-    "A common woodland Amanita that reveals its identity when you cut it: the flesh slowly turns pink, like it's blushing. Edible when thoroughly cooked, but raw specimens contain a hemolytic toxin that destroys red blood cells. Its resemblance to the deadly Panther Cap makes correct identification genuinely life-or-death.",
+    "A common woodland Amanita whose damaged flesh often turns pinkish-red. It is poisonous raw, and the poisonous Panther Cap can look very similar.",
   description:
-    "The Blusher is one of the most common Amanita species in European and North American forests, and one of the few in its genus that people actually eat. The catch is that it must be thoroughly cooked. Raw or undercooked Blusher contains rubescenslysin, a protein that ruptures red blood cells. Heat destroys it completely, but this is not a mushroom for sashimi.\n\nThe name tells you everything you need to know about identifying it. Cut the cap, nick the stem, or find a slug trail across the flesh, and within minutes you'll see a distinctive pinkish-red staining. No other common Amanita does this so reliably. The staining happens because damaged cells oxidize on contact with air, producing reddish pigments. Old specimens often show pinkish patches where insects have been feeding.\n\nThe cap starts rounded, almost egg-shaped when young, then flattens out to 5 to 15 centimeters across. The color runs from pinkish-brown to reddish-brown, sometimes with a warm coppery tone. Scattered across the surface are small greyish or pinkish warts, the remnants of the universal veil that once enclosed the whole mushroom. These warts wash off in rain, which is when the Blusher starts looking dangerously similar to its toxic cousins.\n\nUnderneath, the gills are white and crowded, free from the stem. They stain pink when bruised. The stem is stout, 7 to 15 cm tall, white above the ring and flushed pink below. The ring itself is prominent, grooved on top (striate), and hangs like a skirt. The base is bulbous but lacks the distinct volva sac you see on a Death Cap.\n\nThis mushroom forms mycorrhizal partnerships with both deciduous and coniferous trees, particularly oaks, beeches, and pines. It fruits from June through November across temperate regions of Europe, Asia, and eastern North America. In good years, you can find dozens under a single oak.",
+    "The Blusher is one of the most common Amanita species in European and North American forests, and one of the few in its genus that some people eat. It is poisonous raw: it contains rubescenslysin, a protein that ruptures red blood cells.\n\nThe name comes from the way damaged flesh slowly turns pinkish-red. The staining can be slow, faint or missing, and it does not show that a mushroom is safe. It happens because damaged cells oxidize on contact with air, producing reddish pigments. Old specimens often show pinkish patches where insects have been feeding.\n\nThe cap starts rounded, almost egg-shaped when young, then flattens out to 5 to 15 centimeters across. The color runs from pinkish-brown to reddish-brown, sometimes with a warm coppery tone. Scattered across the surface are small greyish or pinkish warts, the remnants of the universal veil that once enclosed the whole mushroom. These warts wash off in rain, which is when the Blusher starts looking dangerously similar to its toxic cousins.\n\nUnderneath, the gills are white and crowded, free from the stem. They stain pink when bruised. The stem is stout, 7 to 15 cm tall, white above the ring and flushed pink below. The ring itself is prominent, grooved on top (striate), and hangs like a skirt. The base is bulbous but lacks the distinct volva sac you see on a Death Cap.\n\nThis mushroom forms mycorrhizal partnerships with both deciduous and coniferous trees, particularly oaks, beeches, and pines. It fruits from June through November across temperate regions of Europe, Asia, and eastern North America. In good years, you can find dozens under a single oak.",
   identification: {
     cap: "5 to 15 cm across. Rounded when young, flattening with age. Pinkish-brown to reddish-brown with scattered greyish or pinkish wart-like patches (veil remnants). Warts wash off in rain. Flesh beneath the skin turns pink when damaged.",
     gills: "White, crowded, free from the stem. Stain pinkish-red where bruised or cut. Spore print is white.",
     stem: "5 to 15 cm tall, 1.5 to 3 cm thick. White above the ring, pinkish below. Bulbous base without a distinct sac-like volva. Ring is prominent, striate (grooved) on the upper surface.",
     sporePrint: "White.",
-    bruising: "The defining feature: all parts of the flesh slowly turn pink to reddish when cut, bruised, or damaged by insects. This reaction is unique among common Amanitas.",
+    bruising: "Flesh slowly turns pink to reddish when cut, bruised, or damaged by insects. The change can be slow, faint or missing. It is one clue, not proof.",
     odor: "Faint, not distinctive. Some describe a mild, pleasant mushroom smell.",
   },
   habitat:
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "amanita-pantherina",
       image: "lookalike-pantherina.jpg",
       distinction:
-        "The most dangerous confusion. Panther Cap has pure white warts arranged more evenly on a brown cap, and the flesh does NOT turn pink when cut. The volva at the base forms a distinct rim or collar. Contains ibotenic acid and muscimol, causing serious poisoning. If the flesh stays white when you cut it, do not eat it.",
+        "POISONOUS. The most dangerous confusion. Panther Cap has pure white warts arranged more evenly on a brown cap, and the flesh does NOT turn pink when cut. The volva at the base forms a distinct rim or collar. Contains ibotenic acid and muscimol, causing serious poisoning. Pink staining alone does not rule out a mix-up.",
       externalUrl: "https://en.wikipedia.org/wiki/Amanita_pantherina",
       externalSource: "Wikipedia",
     },
@@ -43,7 +43,7 @@ const species: SpeciesRecord = {
       name: "Grey Spotted Amanita (Amanita excelsa)",
       image: "lookalike-excelsa.jpg",
       distinction:
-        "Very similar overall shape and size. The key difference: Grey Spotted Amanita has a greyer cap and does NOT blush pink when cut. The warts are greyer and more angular. Generally considered inedible. Always do the cut test before committing to an identification.",
+        "Very similar overall shape and size. The key difference: Grey Spotted Amanita has a greyer cap and does NOT blush pink when cut. The warts are greyer and more angular. Color change alone does not identify either one.",
       externalUrl: "https://en.wikipedia.org/wiki/Amanita_excelsa",
       externalSource: "Wikipedia",
     },
@@ -64,21 +64,17 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible-with-caution",
+  lookalikeWarning:
+    "The poisonous Panther Cap can be mistaken for a Blusher, and other Amanitas are deadly. Pink staining, a cut, or a photo can't show that a find is safe to eat.",
   edibilityNote:
-    "Edible and good when thoroughly cooked, but MUST be cooked through completely. Raw or undercooked specimens contain rubescenslysin, a hemolytic toxin that destroys red blood cells. Parboiling for at least 15 minutes before frying is the traditional preparation. Never eat raw. The risk of confusion with the toxic Panther Cap makes this a mushroom only for experienced foragers who can reliably identify the pink blushing reaction.",
+    "Poisonous raw. Some people eat it cooked, but the poisonous Panther Cap can look very similar and other Amanitas are deadly, so expert identification of the whole mushroom is required. Do not decide whether to eat one from this page, a photo, pink staining or an app.",
   gbifKey: 7496350,
   stories: [
     {
       title: "A Hemolytic Toxin Nobody Expected",
-      text: "In the 1960s, French researchers isolated rubescenslysin from raw Blusher tissue and showed it could rupture red blood cells in vitro. The discovery explained why people occasionally became ill after eating undercooked Blushers, something folk wisdom had warned about for generations. The toxin is a protein, so heat denatures it completely during cooking. This made the Blusher one of the first mushrooms where science confirmed a specific mechanism behind the old rule of 'always cook it well.'",
+      text: "In the 1960s, French researchers isolated rubescenslysin from raw Blusher tissue and showed it could rupture red blood cells in vitro. The discovery explained why people occasionally became ill after eating undercooked Blushers, something folk wisdom had warned about for generations.",
       location: "France",
       source: "Mycological research, 1960s",
-    },
-    {
-      title: "Maggots That Gave It Away",
-      text: "Experienced foragers sometimes use insect damage as a secondary identification aid. Blushers are heavily targeted by fungus fly larvae, and wherever the maggots have tunneled, the flesh turns distinctly pink along the channels. Finding a Blusher riddled with pink-stained insect trails is actually reassuring from an identification standpoint, even if it makes that particular specimen less appetizing. Collectors call these 'self-identifying' specimens.",
-      location: "European woodlands",
-      source: "Foraging field guides",
     },
     {
       title: "Mistaken Identity at a Swiss Mushroom Control",
@@ -100,7 +96,6 @@ const species: SpeciesRecord = {
     "blushing mushroom identification",
     "amanita rubescens look alikes",
     "can you eat amanita rubescens",
-    "amanita rubescens cooking",
     "blusher mushroom poisonous raw",
     "mushroom with pink flesh bruising",
     "grey spotted amanita vs blusher",
@@ -108,10 +103,8 @@ const species: SpeciesRecord = {
     "common amanita edible species",
   ],
   funFacts: [
-    "The Blusher is one of the very few Amanita species that's considered safe to eat, in a genus mostly famous for containing the world's deadliest mushrooms.",
-    "The pink blushing reaction happens because damaged cells oxidize on contact with air, producing colored compounds. No other common Amanita does this.",
-    "Raw Blusher contains rubescenslysin, a protein that can burst red blood cells. Cooking at high heat destroys it completely.",
-    "In Poland and Czech Republic, Blushers are sold in autumn markets alongside porcini and chanterelles, treated as a perfectly ordinary edible mushroom.",
+    "The pink blushing reaction happens because damaged cells oxidize on contact with air, producing colored compounds.",
+    "Raw Blusher contains rubescenslysin, a protein that can burst red blood cells.",
     "Swiss mushroom inspection stations report that Blusher/Panther Cap confusion is one of the most common dangerous mix-ups brought in by foragers.",
   ],
   images: [
