@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "POISONOUS. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is purplish-black even when young — not white. They cause vomiting and stomach pain. A white inside does not show that a mushroom is a puffball or safe: deadly young Amanitas are white inside too.",
+        "POISONOUS. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is pale at first and soon turns purplish-black. They cause vomiting and stomach pain. A white inside does not show that a mushroom is a puffball or safe: deadly young Amanitas are white inside too.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -64,12 +64,6 @@ const species: SpeciesRecord = {
   gbifKey: 2536058,
   stories: [
     {
-      title: "Used as Surgical Dressing for Centuries",
-      text: "Before modern medicine, dried Giant Puffball slices were used to stop bleeding. The spore mass has mild hemostatic properties and was applied directly to wounds. This practice was documented as far back as the 1700s and continued in rural areas into the 20th century.",
-      location: "Europe",
-      source: "Rolfe & Rolfe, 'The Romance of the Fungus World' (1925)",
-    },
-    {
       title: "7 Trillion Spores From a Single Mushroom",
       text: "Mycologist David Arora calculated that a single mature Giant Puffball produces roughly 7 trillion spores. He noted that if each spore grew into a new puffball, the combined mass would exceed 800 times the volume of Earth. Thankfully, almost none of them germinate.",
       location: "Global",
@@ -98,7 +92,6 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "A single mature Giant Puffball can produce around 7 trillion spores. If every spore successfully grew into a new puffball, the resulting mass would be about 800 times the size of Earth.",
-    "Giant Puffballs have been used as wound dressings for centuries. The dried spore mass has mild blood-clotting properties and was applied directly to cuts and surgical wounds before modern bandages existed.",
     "They can appear seemingly overnight because most of the growth happens underground. The visible fruiting body is just the tip of the iceberg — the real organism is a vast network of mycelium in the soil.",
     "In parts of rural England, Giant Puffballs were once called 'Devil's snuffbox' because kicking a mature one sends up a dramatic cloud of brown spores.",
     "Some of the largest specimens on record have weighed over 20 kg (44 lbs) and measured over 150 cm (5 feet) in circumference.",

@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "A small white puffball covered in tiny spines. When mature it puffs out a cloud of brown spores. Young ones can be confused with deadly young Amanita mushrooms.",
   description:
-    "If you grew up anywhere near woods, you've probably stomped on one of these. Kids have been kicking puffballs since forever, watching the brown spore dust erupt like a tiny mushroom volcano. The Latin name \"perlatum\" means \"widespread,\" but it might as well mean \"covered in pearls\" — each young puffball is studded with tiny gem-like warts that give it a sparkly, almost bedazzled look. These little spines rub off easily, leaving a faint net-like pattern on the surface. It's like nature's own disco ball, but make it fungus.\n\nYoung ones are white and firm inside, and turn yellow, then olive-brown, as the spores mature. Deadly young Amanita mushrooms can look like a small puffball from the outside and are white inside too, so cutting one open does not show that it is safe.\n\nThey pop up everywhere — forest trails, lawns, mulched garden beds, even gravel paths. You'll often find them in clusters after autumn rains, sometimes in fairy-ring formations. In traditional medicine, the spore dust was used as a wound dressing to stop bleeding, and some Native American groups called them \"devil's snuffbox.\" Modern research has confirmed that puffball spore dust actually does have mild hemostatic (blood-stopping) properties. Not bad for something most people just kick.",
+    "If you grew up anywhere near woods, you've probably stomped on one of these. Kids have been kicking puffballs since forever, watching the brown spore dust erupt like a tiny mushroom volcano. The Latin name \"perlatum\" means \"widespread,\" but it might as well mean \"covered in pearls\" — each young puffball is studded with tiny gem-like warts that give it a sparkly, almost bedazzled look. These little spines rub off easily, leaving a faint net-like pattern on the surface. It's like nature's own disco ball, but make it fungus.\n\nYoung ones are white and firm inside, and turn yellow, then olive-brown, as the spores mature. Deadly young Amanita mushrooms can look like a small puffball from the outside and are white inside too, so cutting one open does not show that it is safe.\n\nThey pop up everywhere — forest trails, lawns, mulched garden beds, even gravel paths. You'll often find them in clusters after autumn rains, sometimes in fairy-ring formations.",
   identification: {
     cap: "2-6 cm across, 3-7 cm tall. Pear-shaped to club-shaped (wider on top, tapering to a stem-like base). White when young, aging to yellowish-brown. Surface covered with short conical spines or \"gems\" (tiny warts) that rub off easily, leaving a faint reticulated pattern underneath. Mature specimens develop an opening (ostiole) at the top where spores puff out.",
     gills: "No gills. The interior (gleba) is the spore-producing tissue. When young, it's solid white like a marshmallow. As spores mature, the interior turns yellow, then olive-green, then brown and powdery. A mature puffball is basically a bag of spore dust.",
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "POISONOUS. Earthballs are rounder, have a thick rubbery skin (not thin and papery), and the interior is dark purple-black even when young. They cause vomiting and stomach pain. A white inside does not show that a mushroom is safe.",
+        "POISONOUS. Earthballs are rounder, have a thick rubbery skin (not thin and papery), and the inside is pale at first and soon turns dark purple-black. They cause vomiting and stomach pain. A white inside does not show that a mushroom is safe.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -64,12 +64,6 @@ const species: SpeciesRecord = {
     "Eaten by some people when young. Deadly young Amanita mushrooms and poisonous Earthballs can look similar, so expert identification of the whole mushroom is required. Do not decide whether to eat one from this page, a photo, a cut through the middle or an app.",
   gbifKey: 5243258,
   stories: [
-    {
-      title: "The Battlefield Bandage",
-      text: "During the American Civil War, soldiers reportedly packed puffball spore dust into wounds to slow bleeding. The practice had been used by Indigenous peoples for centuries before that. Modern studies confirm the spores have mild hemostatic and antibacterial properties.",
-      location: "Eastern United States",
-      source: "Mycologia journal",
-    },
   ],
   seoQueries: [
     "common puffball edible",
@@ -88,7 +82,6 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "The tiny wart-like spines on the surface are called 'gems,' which is why it's also known as the Gem-studded Puffball. They rub off at the lightest touch, leaving behind a beautiful net-like pattern.",
-    "Native American groups used dried puffball spore dust as a wound dressing centuries before modern medicine confirmed its hemostatic (blood-clotting) properties.",
     "Raindrops hitting a mature puffball act as a natural bellows — each drop compresses the thin outer wall and shoots a jet of spores into the air. It's basically a self-operating spore cannon.",
     "In parts of rural England, puffballs were once called 'fuzzball' — and Shakespeare used the word as an insult in Henry IV Part 1, when Falstaff calls someone a 'fuzzball.'",
   ],

@@ -3,11 +3,12 @@ import Link from "next/link";
 import { articleSchema } from "@/lib/schema";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/shared/breadcrumb";
 import { CtaBlock } from "@/components/shared/cta-block";
+import { PoisonHelp } from "@/components/poison-help";
 
 const slug = "/articles/chicken-of-the-woods";
 const title = "Chicken of the Woods Identification: A Forager's Field Guide";
 const description =
-  "How to identify Chicken of the Woods (Laetiporus sulphureus) in the field. Where to find it, what trees matter, how to cook it, and what to watch out for.";
+  "How to identify Chicken of the Woods (Laetiporus sulphureus) in the field. What it looks like, where it grows, what it is confused with, and why it can make people ill.";
 
 export const metadata: Metadata = {
   title,
@@ -19,11 +20,8 @@ export const metadata: Metadata = {
 const SEO_TAGS = [
   "chicken of the woods identification",
   "Laetiporus sulphureus",
-  "chicken of the woods edible",
   "chicken mushroom on oak",
-  "how to cook chicken of the woods",
   "chicken of the woods look-alikes",
-  "wild edible polypore",
   "chicken of the woods allergic reaction",
   "foraging chicken of the woods",
   "sulfur shelf mushroom",
@@ -60,33 +58,21 @@ export default function ChickenOfTheWoodsPage() {
             Orangutany
           </a>
         </p>
+        <PoisonHelp />
       </div>
 
       <div className="space-y-8">
-        {/* Opening personal story */}
+        {/* Opening */}
         <section>
           <p className="text-base leading-relaxed text-foreground/90">
-            The first time I found <Link href="/mushrooms/laetiporus-sulphureus" className="text-primary underline hover:text-primary/80 transition">chicken of the woods</Link>, I genuinely thought
-            someone had stuck a painted shelf onto a fallen oak log. It was
-            mid-August, somewhere along the Bruce Trail north of Toronto, and
-            this thing was screaming orange. Not subtle orange, not
-            &ldquo;autumn leaves&rdquo; orange. Electric, almost fluorescent,
-            like someone had taken a highlighter to a tree stump. I crouched
-            down and just stared at it for a good thirty seconds before I even
-            touched it.
+            <Link href="/mushrooms/laetiporus-sulphureus" className="text-primary underline hover:text-primary/80 transition">Chicken of the woods</Link> is
+            an orange shelf fungus that grows on trees, stumps, and fallen
+            logs. Fresh brackets can be bright enough to spot from a distance.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            The edges were soft and pliable, almost like raw chicken breast. The
-            top surface faded from bright orange at the growing edge into a
-            muted yellow closer to where it attached to the wood. Underneath,
-            instead of gills, there were thousands of tiny pores, pale sulfur
-            yellow, smooth to the touch. I had been reading about this mushroom
-            for months. My PhD supervisor back in Lancaster, who first got me
-            into foraging, had told me &ldquo;when you find your first chicken
-            of the woods, you&apos;ll know.&rdquo; He was right. There is no
-            mistaking this thing once you&apos;ve seen it in person. I cut a
-            couple of the tender outer shelves with my knife, dropped them in my
-            bag, and practically jogged back to the car.
+            Young edges are soft. The top is orange, often paler or yellower at
+            the edge, and the underside has tiny pores instead of gills. It is a
+            striking mushroom, but color alone is not enough to identify it.
           </p>
         </section>
 
@@ -98,7 +84,7 @@ export default function ChickenOfTheWoodsPage() {
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Chicken of the woods (Laetiporus sulphureus) fruiting on a tree — the unmistakable bright orange brackets — Photo: Andreas Eichler / <a href="https://commons.wikimedia.org/wiki/File:2015.07.04.-06-Eilenburg_Ost--Gemeiner_Schwefelporling.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 4.0)
+            Chicken of the woods (Laetiporus sulphureus) fruiting on a tree — bright orange brackets — Photo: Andreas Eichler / <a href="https://commons.wikimedia.org/wiki/File:2015.07.04.-06-Eilenburg_Ost--Gemeiner_Schwefelporling.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 4.0)
           </figcaption>
         </figure>
 
@@ -123,14 +109,11 @@ export default function ChickenOfTheWoodsPage() {
             pinprick-sized holes. If you do a spore print (place the pore
             surface face-down on dark paper), you will get a white print. The
             flesh is white to pale yellow, firm and somewhat moist in young
-            specimens. Older specimens get dry, crumbly, and chalky. You do not
-            want those.
+            specimens. Older specimens get dry, crumbly, and chalky.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            One of the most useful field markers: there is no stem. Chicken of
-            the woods attaches directly to wood via a broad base. If you find
-            something with a stem that &ldquo;looks like&rdquo; chicken of the
-            woods, it is not chicken of the woods.
+            There is usually no obvious stem. Chicken of
+            the woods attaches directly to wood via a broad base. No single feature is enough to identify it.
           </p>
         </section>
 
@@ -151,16 +134,12 @@ export default function ChickenOfTheWoodsPage() {
             Look for it on standing dead trees, fallen logs, and large stumps.
             It tends to appear after a few days of rain followed by warm
             weather. The same log or stump will often produce flushes year after
-            year. My neighbor has a sugar maple in their front yard that
-            produces a beautiful cluster of chicken of the woods every September
-            like clockwork. I have been watching it for three years now. Same
-            spot on the trunk, same time of year, without fail.
+            year.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
             If you are on the west coast, be aware that the species situation is
             different. <em>Laetiporus conifericola</em> grows on conifers in the
-            Pacific Northwest. It looks very similar but the host tree matters
-            enormously for edibility, which brings us to the next section.
+            Pacific Northwest. It looks very similar.
           </p>
         </section>
 
@@ -170,25 +149,15 @@ export default function ChickenOfTheWoodsPage() {
             The Trees Matter
           </h2>
           <p className="text-sm leading-relaxed text-foreground/80">
-            This is something a lot of beginner foragers miss. Not all chicken
-            of the woods is equally safe to eat, and the host tree is the
-            variable that matters most. The general rule: stick to hardwoods,
-            especially oak.
+            Several related species share the name chicken of the woods. Some
+            grow mostly on hardwoods such as oak, others on conifers. The host
+            tree helps an expert tell them apart.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            Chicken of the woods growing on conifers (pine, spruce, hemlock) or
-            on eucalyptus has caused gastrointestinal upset in a significant
-            number of people. The exact mechanism is not fully understood, but
-            it likely has to do with compounds the fungus absorbs from the host
-            wood. Some people eat conifer-grown specimens with no issues. Others
-            get nausea, vomiting, and stomach cramps. It is not worth the
-            gamble.
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            If you cannot identify the host tree, that is a reason to pass.
-            Learn your trees. At minimum, learn to tell an oak from a conifer.
-            If you are picking from a stump where the bark is gone and you
-            cannot identify the species, leave it alone.
+            The tree does not show that a mushroom is safe to eat. People have
+            been ill after eating chicken of the woods, and a mushroom from an
+            oak is not proven safe. Ask a local expert to identify the whole
+            mushroom.
           </p>
         </section>
 
@@ -204,62 +173,14 @@ export default function ChickenOfTheWoodsPage() {
           </figcaption>
         </figure>
 
-        {/* Cooking It Right */}
-        <section>
-          <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-            Cooking It Right
-          </h2>
-          <p className="text-sm leading-relaxed text-foreground/80">
-            The nickname &ldquo;poor man&apos;s chicken&rdquo; exists for a
-            reason. When you get a young, tender specimen and cook it properly,
-            the texture is remarkably close to actual chicken breast. The key
-            word there is &ldquo;young.&rdquo; Only harvest the outer edges of
-            the brackets, the part that is still soft, pliable, and moist. If
-            it is dry, crumbly, or has started to fade to white, leave it. Old
-            chicken of the woods is like chewing on cork.
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            Slice the tender edges into strips about 1 cm thick. Get a pan hot
-            with butter (or olive oil if you prefer), and sautee the strips
-            until they are golden on both sides and cooked through. Salt,
-            pepper, maybe a squeeze of lemon. That is it. You do not need to do
-            anything fancy. Some people bread and fry it like actual chicken
-            cutlets, and honestly that works great too.
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            The first time I cooked it, I brought it home and sauteed it in
-            butter with garlic and a bit of salt. My mom was skeptical. She grew
-            up in India where wild mushroom foraging is not really a thing, and
-            the idea of her son bringing home fungus from a log in the woods did
-            not inspire confidence. But she tried a piece, paused, and said
-            &ldquo;this actually tastes like chicken.&rdquo; My dad had seconds.
-            That was the moment I knew this mushroom was special. Even my
-            parents, who have zero interest in foraging, were impressed.
-          </p>
-        </section>
-
-        <figure className="my-8">
-          <img
-            src="/articles/chicken-of-the-woods/02.jpg"
-            alt="Cooked chicken of the woods mushroom dish"
-            className="w-full rounded-xl"
-            loading="lazy"
-          />
-          <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Chicken of the woods prepared as a dish — when young and tender, the texture closely resembles actual chicken — Photo: George Chernilevsky / <a href="https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_dish_2010_G1.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (Public Domain)
-          </figcaption>
-        </figure>
-
         {/* Look-alikes */}
         <section>
           <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
             Look-alikes
           </h2>
           <p className="mb-4 text-sm leading-relaxed text-foreground/80">
-            Chicken of the woods is considered one of the safer mushrooms for
-            beginners precisely because it does not have many dangerous
-            look-alikes. That said, there are a couple of species that
-            occasionally cause confusion.
+            Other mushrooms can be mistaken for it, including the poisonous
+            Jack O&apos;Lantern.
           </p>
 
           <div className="space-y-4">
@@ -282,14 +203,12 @@ export default function ChickenOfTheWoodsPage() {
                 Jack O&apos;Lantern (<em>Omphalotus olearius</em>)
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                <Link href="/mushrooms/omphalotus-olearius" className="text-primary underline hover:text-primary/80 transition">Jack O&apos;Lanterns</Link> are orange and grow on wood, which is where
-                the similarity ends. They have true gills (not pores), they grow
+                <Link href="/mushrooms/omphalotus-olearius" className="text-primary underline hover:text-primary/80 transition">Jack O&apos;Lanterns</Link> are poisonous. They are also orange and grow on wood. They have true gills (not pores), they grow
                 in clusters of individual capped mushrooms with stems, and they
-                are shaped completely differently from the shelf-like brackets
-                of chicken of the woods. Jack O&apos;Lanterns will give you
-                serious GI distress but are not lethal. Still, if you look at
-                the underside and see gills instead of pores, walk away. Simple
-                as that.
+                have a different shape from the shelf-like brackets of
+                chicken of the woods. They cause severe vomiting and stomach
+                cramps. Seeing pores instead of gills does not show that a
+                mushroom is safe to eat.
               </p>
             </div>
           </div>
@@ -298,22 +217,17 @@ export default function ChickenOfTheWoodsPage() {
         {/* Allergic Reactions */}
         <section className="rounded-xl border border-orange-800/30 bg-orange-950/20 p-6">
           <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-orange-300">
-            Allergic Reactions and Sensitivities
+            It Can Make People Ill
           </h2>
           <p className="text-sm leading-relaxed text-foreground/90">
-            Here is something that catches people off guard: even when properly
-            identified and properly cooked, chicken of the woods causes GI
-            distress in roughly 10% of people who eat it, a reaction consistent with individual sensitivity patterns described in the{" "}
-            <a href="https://www.ncbi.nlm.nih.gov/books/NBK537111/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">NIH mushroom toxicity reference</a>. Nausea, stomach
-            cramps, sometimes vomiting. The reaction seems to be individual
-            sensitivity rather than anything wrong with the mushroom itself.
+            Chicken of the woods can make people ill, even when it has been
+            identified correctly and cooked. Reported symptoms include nausea,
+            vomiting and stomach cramps.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/90">
             Trying a small piece is not a safety test. It cannot show that a
             mushroom was identified correctly, and poisoning symptoms can take
-            many hours to start. If someone may have eaten a poisonous or
-            unknown mushroom, call a poison centre right away. Do not wait
-            for symptoms.
+            many hours to start.
           </p>
         </section>
 

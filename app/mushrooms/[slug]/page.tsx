@@ -470,7 +470,14 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
               </div>
               <div className="border-t border-border pt-2">
                 <dt className="text-muted-foreground">Range</dt>
-                <dd className="text-foreground/90">{species.range}</dd>
+                <dd className="text-foreground/90">
+                  {species.range}
+                  {species.rangeSource && (
+                    <a href={species.rangeSource.url} target="_blank" rel="noopener noreferrer" className="mt-1 block py-1 text-primary underline hover:text-primary/80">
+                      Source: {species.rangeSource.label}
+                    </a>
+                  )}
+                </dd>
               </div>
             </dl>
 
