@@ -54,19 +54,19 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
           <img
             src={img.src}
             alt={img.alt}
-            className="aspect-[3/2] w-full object-contain bg-black/40 object-center transition group-hover:scale-105"
+            className="aspect-square w-full object-contain bg-black/40 object-center sm:aspect-[3/2] transition group-hover:scale-105"
             loading="eager"
           />
         )}
         <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
       </div>
-      <div className="p-4">
-        <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
+      <div className="p-2 sm:p-4">
+        <h2 className="font-[family-name:var(--font-heading)] text-base font-semibold leading-snug text-foreground sm:text-lg">
           {s.commonName}
         </h2>
-        <p className="text-sm italic text-muted-foreground">{s.scientificName}</p>
+        <p className="text-xs italic text-muted-foreground sm:text-sm">{s.scientificName}</p>
         <div className="mt-2">
-          <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
+          <EdibilityBadge compact edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
         </div>
       </div>
     </Link>
@@ -161,14 +161,14 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             This is a dangerous confusion.
           </p>
           <p className="mt-1 text-sm text-foreground/80">
-            At least one of these species is {DANGEROUS.has(a.edibility) && DANGEROUS.has(b.edibility) ? "toxic" : a.edibility === "deadly" || b.edibility === "deadly" ? "potentially deadly" : "toxic"}.
+            At least one of these species is {a.edibility === "deadly" || b.edibility === "deadly" ? "deadly" : "toxic"}.
             Never eat a wild mushroom based on a photo comparison alone — verify with local experts.
           </p>
         </div>
       )}
 
       <ComparisonDisclaimer className="mt-6" />
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-2 gap-2 sm:gap-4">
         <SpeciesCard s={a} />
         <SpeciesCard s={b} />
       </div>
