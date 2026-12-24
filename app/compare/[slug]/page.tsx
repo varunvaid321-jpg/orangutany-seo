@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
+import { ScanLink } from "@/components/species/scan-link";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
@@ -80,8 +81,8 @@ function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
         <p className="text-base font-semibold text-foreground">{name}: {p.caption}</p>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           Photo: {p.author},{" "}
-          <a href={p.source} className="underline hover:text-primary" rel="noopener">Wikimedia Commons</a>,{" "}
-          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.resized ? "Resized, otherwise not modified." : "Not modified."}
+          <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
+          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.resized ? "Resized, otherwise not modified." : "Not modified."}
         </p>
       </figcaption>
     </figure>
@@ -185,6 +186,11 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
       )}
+
+      {/* Right under the photos: the only other scan offer on the page is near the very end */}
+      <div className="mt-8">
+        <ScanLink campaign={`compare-${pair.slug}`} />
+      </div>
 
       {(pair.aboutB || pair.aboutA) && (
         <section className="mt-8">

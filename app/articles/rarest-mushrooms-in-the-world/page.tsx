@@ -1,16 +1,19 @@
 import { Metadata } from "next";
+import { ScanLine } from "@/components/conversion/scan-line";
 import Link from "next/link";
+import { Breadcrumb } from "@/components/shared/breadcrumb";
 import { CtaBlock } from "@/components/shared/cta-block";
+import { WholePhoto } from "@/components/whole-photo";
 
 export const metadata: Metadata = {
-  title: "10 Rarest Mushrooms in the World (Photos + Where They Grow)",
+  title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
   description:
-    "The rarest mushroom in the world? The devil's cigar, found wild only in Texas and Japan. See 10 rare mushrooms with photos, including the rarest edible one, Sicily's endangered Ferla mushroom.",
+    "There is no official rarest mushroom. The devil's cigar is one candidate, recorded in Texas, Oklahoma, Japan and Taiwan. See 10 remarkable mushrooms with photos, where they grow and their Red List status.",
   alternates: { canonical: "/articles/rarest-mushrooms-in-the-world" },
   openGraph: {
-    title: "10 Rarest Mushrooms in the World (Photos + Where They Grow)",
+    title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
     description:
-      "From a fungus that exists only in Texas and Japan to a glowing mushroom used in ancient spirit lore. Meet the ten rarest mushrooms on Earth.",
+      "Mushrooms known from a handful of places, mushrooms in serious decline, and a few that are only rare in some countries. With photos and Red List status.",
     images: [
       {
         url: "/articles/rarest-mushrooms-in-the-world/03-wrinkled-peach.jpg",
@@ -50,9 +53,9 @@ const breadcrumbJsonLd = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "The 10 Rarest Mushrooms in the World (With Photos)",
+  headline: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
   description:
-    "From a fungus that exists only in Texas and Japan to a glowing mushroom used in ancient spirit lore. Meet the ten rarest mushrooms on Earth.",
+    "Mushrooms known from a handful of places, mushrooms in serious decline, and a few that are only rare in some countries. With photos and Red List status.",
   author: {
     "@type": "Person",
     name: "Elena Marchetti",
@@ -64,6 +67,7 @@ const articleJsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2026-03-10",
+  dateModified: "2026-12-22",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id":
@@ -74,6 +78,233 @@ const articleJsonLd = {
 };
 
 const IMG = "/articles/rarest-mushrooms-in-the-world";
+const RED = "https://redlist.info/iucn/species_view";
+
+type Rare = {
+  name: string;
+  latin: string;
+  href?: string;
+  where: string;
+  status: string;
+  text: string[];
+  img: string;
+  /** Width and height of the photo file. */
+  size: [number, number];
+  alt: string;
+  caption: string;
+  photo: { by: string; url: string; license: string; site: string };
+  sources: { label: string; url: string }[];
+};
+
+/** "CC BY-SA 4.0" becomes the address of that licence. Anything else gets no link. */
+const licenseLink = (license: string) => {
+  const m = /^CC (BY|BY-SA) (\d\.\d)$/.exec(license);
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : undefined;
+};
+
+const commons = (by: string, file: string, license: string) => ({
+  by,
+  url: `https://commons.wikimedia.org/wiki/File:${file}`,
+  license,
+  site: "Wikimedia Commons",
+});
+
+const groups: { title: string; intro: string; items: Rare[] }[] = [
+  {
+    title: "Known from very few places",
+    intro: "These have been recorded in only a few parts of the world, or in one.",
+    items: [
+      {
+        name: "Devil's Cigar (Texas Star)",
+        latin: "Chorioactis geaster",
+        where: "Texas, Oklahoma, Japan and Taiwan",
+        status: "Not yet assessed",
+        text: [
+          "It starts as a dark brown, cigar-shaped pod. When it is ready, the pod splits into a star and lets out a puff of spores, sometimes with a hiss you can hear.",
+          "For more than a century its only American records came from Texas. In January 2017 it was collected in Oklahoma too. It is also known from Japan, and a museum in Taiwan now holds a specimen collected there in 2025. DNA work suggests the American and Japanese lines separated about 19 million years ago.",
+          "In Texas it grows on dead cedar elm. Texas made it the state mushroom in 2021.",
+        ],
+        img: "01-devils-cigar.jpg",
+        size: [810, 1440],
+        alt: "Devil's cigar mushroom split open into a star on the forest floor",
+        caption: "A devil's cigar after it has split into a star.",
+        photo: commons("Human Bean", "Chorioactis_geaster_167775967.jpg", "CC BY 4.0"),
+        sources: [
+          { label: "First Oklahoma record", url: "https://ojs.library.okstate.edu/osu/index.php/ONPR/article/view/7401" },
+          { label: "Fort Worth Botanic Garden", url: "https://fwbg.org/2021/06/07/texas-star-mushroom/" },
+          { label: "Taiwan museum specimen", url: "https://www.nmns.edu.tw/collect/catalog/detail/?id=1741545" },
+        ],
+      },
+      {
+        name: "SpongeBob Mushroom",
+        latin: "Spongiforma squarepantsii",
+        where: "One national park in Malaysian Borneo",
+        status: "Endangered",
+        text: [
+          "An orange, sponge-like mushroom with no cap or stem. Scientists named it after SpongeBob SquarePants in 2011.",
+          "It is confirmed from a single rainforest park in Sarawak. A second report from mainland Malaysia has not been confirmed. Nobody knows how many there are, but the forest around the park is being lost to logging and farming.",
+        ],
+        img: "05-spongebob-mushroom.jpg",
+        size: [1440, 1028],
+        alt: "SpongeBob mushroom, an orange sponge-like mass, collected in Borneo",
+        caption: "The SpongeBob mushroom, collected in Borneo.",
+        photo: commons("Tom Bruns", "Spongiforma_squarepantsii_151595.jpg", "CC BY-SA 3.0"),
+        sources: [{ label: "Red List assessment, 2019", url: `${RED}/519524/` }],
+      },
+      {
+        name: "Noble Polypore",
+        latin: "Bridgeoporus nobilissimus",
+        where: "Washington, Oregon and northern California",
+        status: "Critically Endangered",
+        text: [
+          "A huge, shaggy bracket that grows at the base of very old fir trees and lives for many years. Moss and small plants often grow on top.",
+          "In 2015 it was known from fewer than 30 places, with one or two brackets at each. The fungus itself also lives hidden inside some smaller trees, so it may be more widespread than its brackets show. Many of its old fir forests have been cut.",
+        ],
+        img: "11-noble-polypore.jpg",
+        size: [960, 1280],
+        alt: "Noble polypore, a large pale bracket with green moss on top, at the base of an old tree",
+        caption: "A noble polypore with moss growing on top.",
+        photo: { by: "Chael Thomas", url: "https://www.inaturalist.org/photos/40313908", license: "CC BY-SA 4.0", site: "iNaturalist" },
+        sources: [{ label: "Red List assessment, 2015", url: `${RED}/436295/` }],
+      },
+      {
+        name: "Ferla Mushroom",
+        latin: "Pleurotus nebrodensis",
+        where: "Sicily and mainland Greece",
+        status: "Endangered (first listed as Critically Endangered)",
+        text: [
+          "A pale oyster mushroom relative from high mountain pastures. It was long thought to live only in Sicily. It has since been confirmed on a few mountains in Greece.",
+          "Heavy picking is its main threat, often before it has dropped its spores. A 2017 review estimated fewer than 150 mature mushrooms in Sicily, where picking is now restricted. If you see one, leave it in place.",
+        ],
+        img: "07-ferla-mushroom.jpg",
+        size: [1440, 960],
+        alt: "Ferla mushroom growing in mountain grassland in Greece",
+        caption: "A wild ferla mushroom in Greece.",
+        photo: commons("Tasos266", "Pleurotus_nebrodensis_in_Chelmos_mountain.jpg", "CC BY-SA 4.0"),
+        sources: [
+          { label: "IUCN Mediterranean plant specialists", url: "https://iucn-mpsg.org/species/39" },
+          { label: "Conservation review, 2022", url: "https://www.mdpi.com/2673-9976/15/1/14" },
+        ],
+      },
+    ],
+  },
+  {
+    title: "Found more widely, but in serious decline",
+    intro: "These live across larger areas, but their numbers are falling fast enough to be on the global Red List of threatened species.",
+    items: [
+      {
+        name: "Loyo",
+        latin: "Butyriboletus loyo",
+        where: "South-central and southern Chile",
+        status: "Endangered",
+        text: [
+          "A big, wine-red bolete with yellow pores that can weigh up to 5 kilograms. It grows with southern beech trees. People in Chile have long gathered it, and heavy picking is one reason it is now endangered. If you see one, leave it in place.",
+          "In 2019 about 20 places were known. Its numbers were thought to have fallen by more than half in 50 years, from picking, forest loss and fire.",
+        ],
+        img: "12-loyo.jpg",
+        size: [1440, 1253],
+        alt: "Loyo, a large wine-red bolete with yellow pores, on a forest floor in Chile",
+        caption: "A loyo in Chile.",
+        photo: { by: "Pablo Silva", url: "https://www.inaturalist.org/photos/373208325", license: "CC BY 4.0", site: "iNaturalist" },
+        sources: [{ label: "Red List assessment, 2019", url: `${RED}/247671/` }],
+      },
+      {
+        name: "Agarikon",
+        latin: "Laricifomes officinalis, also called Fomitopsis officinalis",
+        where: "Old conifer forests across the Northern Hemisphere",
+        status: "Endangered",
+        text: [
+          "A chalky white bracket that can grow more than 50 centimetres long on old larch and other conifers.",
+          "It is found in North America, Europe, Asia and Morocco, but rarely in any of them. The Red List estimates a past fall of 70 to 75 percent, caused by the loss of old forests and by collecting it for traditional medicine.",
+        ],
+        img: "10-agarikon.jpg",
+        size: [1440, 1440],
+        alt: "Agarikon, a large white bracket fungus on a conifer trunk",
+        caption: "An agarikon on a conifer.",
+        photo: commons("Nina Filippova", "Laricifomes_officinalis_502360207.jpg", "CC BY 4.0"),
+        sources: [{ label: "Red List assessment, 2019", url: `${RED}/297501` }],
+      },
+      {
+        name: "Caterpillar Fungus",
+        latin: "Ophiocordyceps sinensis",
+        href: "/mushrooms/ophiocordyceps-sinensis",
+        where: "Bhutan, southwestern China, northern India and Nepal",
+        status: "Vulnerable",
+        text: [
+          "It infects ghost moth caterpillars underground, then sends up a thin brown stalk. It lives in high grassland, about 3,000 to 5,000 metres up.",
+          "It is not rare in the way the devil's cigar is: many people earn money by collecting it. The worry is the speed of the decline. The Red List suspects a fall of more than 30 percent in 15 years.",
+        ],
+        img: "02-caterpillar-fungus.jpg",
+        size: [1080, 1440],
+        alt: "Freshly dug caterpillar fungus showing caterpillar bodies and thin stalks",
+        caption: "Freshly dug caterpillar fungus.",
+        photo: commons("Fumikas Sagisavas", "Freshly_unearthed_Cordyceps_sinensis.jpg", "CC0"),
+        sources: [{ label: "Red List assessment, 2019", url: `${RED}/504340` }],
+      },
+    ],
+  },
+  {
+    title: "Rare in some places, common in others",
+    intro: "These appear on many rarest-mushroom lists. Whether they are rare depends on where you live.",
+    items: [
+      {
+        name: "Wrinkled Peach",
+        latin: "Rhodotus palmatus",
+        where: "Europe, North America, North Africa and parts of Asia",
+        status: "Near Threatened",
+        text: [
+          "A pink mushroom with a net of raised wrinkles, found on fallen elm and other hardwoods.",
+          "It is considered fairly common in the United Kingdom and has been found at 170 places in the Netherlands, but Norway and Sweden each have 15 or fewer. Diseases that kill elm and ash are expected to leave it with less wood to grow on.",
+        ],
+        img: "03-wrinkled-peach.jpg",
+        size: [1440, 1080],
+        alt: "Wrinkled peach mushroom with a pink, net-veined cap on dead wood",
+        caption: "A wrinkled peach on dead wood.",
+        photo: commons("Dan Molter", "Rhodotus_palmatus2.jpg", "CC BY-SA 3.0"),
+        sources: [{ label: "Red List assessment, 2019", url: `${RED}/200961/` }],
+      },
+      {
+        name: "Bleeding Tooth",
+        latin: "Hydnellum peckii",
+        href: "/mushrooms/hydnellum-peckii",
+        where: "North America, Europe and parts of Asia",
+        status: "Not yet assessed",
+        text: [
+          "Young ones push out drops of thick red liquid, which is how it got its name.",
+          "It looks like it should be rare, but in some places it is not. In December 2026 the GBIF database held about 17,000 records from Sweden and about 15 from the Czech Republic. Records show where people looked, not how many there are.",
+        ],
+        img: "06-bleeding-tooth.jpg",
+        size: [1440, 967],
+        alt: "Bleeding tooth fungus with bright red drops on a white cap",
+        caption: "A young bleeding tooth with red drops.",
+        photo: commons("Holger Krisp", "Scharfer_Korkstacheling_Hydnellum_peckii.jpg", "CC BY 3.0"),
+        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2522210" }],
+      },
+      {
+        name: "Sky Blue Mushroom",
+        latin: "Entoloma hochstetteri",
+        where: "New Zealand",
+        status: "Not yet assessed",
+        text: [
+          "A small, bright blue mushroom from New Zealand forests. It is pictured on the country's $50 note.",
+          "It is a rare sight for the rest of the world, but not for New Zealand. In December 2026 the GBIF database held more than 2,400 records from there.",
+        ],
+        img: "04-blue-mushroom.jpg",
+        size: [1281, 1440],
+        alt: "Sky blue mushroom growing on moss in a New Zealand forest",
+        caption: "A sky blue mushroom in New Zealand.",
+        photo: commons("Steve Olsen", "Entoloma_Hochstetteri.jpg", "CC BY 2.0"),
+        sources: [{ label: "GBIF records", url: "https://www.gbif.org/species/2539706" }, { label: "Reserve Bank of New Zealand", url: "https://www.rbnz.govt.nz/money-and-cash/banknotes-and-coins/banknotes-in-circulation/50-banknote" }],
+      },
+    ],
+  },
+];
+
+const link = "text-primary underline hover:text-primary/80";
+const slugOf = (r: Rare) => r.img.replace(/^\d+-|\.jpg$/g, "");
+const starts = groups.map((_, i) =>
+  groups.slice(0, i).reduce((n, g) => n + g.items.length, 0)
+);
 
 export default function RarestMushroomsPage() {
   return (
@@ -92,33 +323,11 @@ export default function RarestMushroomsPage() {
       />
 
       <article className="mx-auto max-w-3xl px-6 py-8">
-        {/* ── Breadcrumb ── */}
-        <nav
-          className="mb-6 text-xs text-muted-foreground"
-          aria-label="Breadcrumb"
-        >
-          <ol className="flex items-center gap-1">
-            <li>
-              <Link href="/" className="hover:text-foreground">
-                Home
-              </Link>
-            </li>
-            <li>/</li>
-            <li>
-              <Link href="/articles" className="hover:text-foreground">
-                Articles
-              </Link>
-            </li>
-            <li>/</li>
-            <li className="text-foreground/60">
-              Rarest Mushrooms in the World
-            </li>
-          </ol>
-        </nav>
+        <Breadcrumb items={[{ label: "Articles", href: "/articles" }, { label: "Rarest Mushrooms in the World" }]} />
 
         <header>
           <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
-            The 10 Rarest Mushrooms in the World
+            What Is the Rarest Mushroom in the World? 10 Remarkable Fungi
           </h1>
           <p className="mt-2 text-xs text-muted-foreground">
             By{" "}
@@ -128,629 +337,157 @@ export default function RarestMushroomsPage() {
             >
               Elena Marchetti
             </Link>{" "}
-            &middot; March 10, 2026
+            &middot; March 10, 2026 &middot; Facts rechecked December 22, 2026
           </p>
         </header>
 
-        {/* ── Opening ── */}
-        <section className="mt-8 space-y-4 text-lg leading-loose text-foreground/80">
-          <p>
-            Most people who go looking for mushrooms are hoping to find one. The
-            species on this list are the opposite — mushrooms so rare that some
-            mycologists spend entire careers without ever seeing them in the
-            wild. A fungus that exists only in Texas and Japan, separated by
-            11,000 kilometers of ocean with no explanation. A mushroom so
-            valuable it has restructured entire Himalayan economies and sparked
-            violent territorial wars. A glowing species that ancient Japanese
-            villagers mistook for fox spirits drifting through the forest at
-            night.
-          </p>
-          <p>
-            These are the ten rarest mushrooms on Earth — and the remarkable
-            stories of how they have shaped science, culture, and human lives.
-          </p>
+        {/* ── Short answer ── */}
+        <section className="mt-6 space-y-4 text-base leading-relaxed text-foreground/80">
           <p className="rounded-lg border border-primary/30 bg-primary/5 p-3">
-            <strong>Short answer:</strong> there is no single official &ldquo;rarest
-            mushroom&rdquo;, because most fungi have never been surveyed. Two strong
-            candidates are the devil&apos;s cigar (<em>Chorioactis geaster</em>), known
-            only from Texas and Japan, and the Ferla mushroom (<em>Pleurotus
-            nebrodensis</em>), listed as critically endangered by the IUCN and found
-            only in the mountains of Sicily.
+            <strong>Short answer:</strong> nobody can name one rarest mushroom,
+            because most fungi have never been counted. One candidate is the
+            devil&apos;s cigar (<em>Chorioactis geaster</em>), recorded in Texas,
+            Oklahoma, Japan and, more recently, Taiwan. The noble polypore (
+            <em>Bridgeoporus nobilissimus</em>) of the American west coast is
+            Critically Endangered, the highest risk level for a living wild
+            species.
+          </p>
+          <ScanLine campaign="rarest-mushrooms-in-the-world">Seen an unusual mushroom?</ScanLine>
+          <p>
+            Here are ten remarkable mushrooms often called rare, grouped by why. The
+            numbers are for finding your place, not a ranking.
           </p>
         </section>
 
-        {/* ── Hero image: Wrinkled Peach ── */}
-        <figure className="my-8">
-          <img
-            src={`${IMG}/03-wrinkled-peach.jpg`}
-            alt="Rhodotus palmatus, the Wrinkled Peach mushroom, with its stunning translucent pink net-veined cap growing on deadwood"
-            className="w-full rounded-xl"
-          />
-          <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Rhodotus palmatus, the Wrinkled Peach — one of the most visually
-            striking rare fungi on Earth. Photo: Dan Molter /{" "}
+        <div className="mt-6 overflow-hidden rounded-xl border border-border">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-muted/50 text-foreground">
+              <tr>
+                <th className="p-2 font-semibold sm:p-3">Mushroom</th>
+                <th className="p-2 font-semibold sm:p-3">Where, and Red List status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {groups.flatMap((g) => g.items).map((r) => (
+                <tr key={r.latin} className="border-t border-border align-top">
+                  <td className="p-2 sm:p-3">
+                    <a href={`#${slugOf(r)}`} className={link}>
+                      {r.name.replace(/ \(.*/, "")}
+                    </a>
+                  </td>
+                  <td className="p-2 text-foreground/80 sm:p-3">
+                    {r.where}
+                    <br />
+                    <span className="text-muted-foreground">
+                      {r.status.replace(/ \(.*/, "")}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {groups.map((g, gi) => (
+          <section key={g.title} className="mt-12">
+            <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
+              {g.title}
+            </h2>
+            <p className="mt-2 text-base leading-relaxed text-foreground/80">
+              {g.intro}
+            </p>
+            {g.items.map((r, i) => (
+              <section key={r.latin} id={slugOf(r)} className="mt-8 scroll-mt-28">
+                <h3 className="font-[family-name:var(--font-heading)] text-lg font-bold text-foreground">
+                  {starts[gi] + i + 1}. {r.name}
+                </h3>
+                <p className="text-sm text-muted-foreground">
+                  <em>{r.latin}</em>
+                </p>
+                <figure className="my-4">
+                  <WholePhoto src={`${IMG}/${r.img}`} alt={r.alt} size={r.size} eager={gi + i === 0} />
+                  <figcaption className="mt-2 text-center text-xs text-muted-foreground">
+                    {r.caption} Photo: {r.photo.by} /{" "}
+                    <a href={r.photo.url} target="_blank" rel="noopener noreferrer" className={link}>
+                      {r.photo.site}
+                    </a>{" "}
+                    (
+                    {licenseLink(r.photo.license) ? (
+                      <a href={licenseLink(r.photo.license)} target="_blank" rel="noopener noreferrer" className={link}>
+                        {r.photo.license}
+                      </a>
+                    ) : (
+                      r.photo.license
+                    )}
+                    )
+                  </figcaption>
+                </figure>
+                <div className="space-y-3 text-base leading-relaxed text-foreground/80">
+                  <p>
+                    <strong>Where:</strong> {r.where}
+                    <br />
+                    <strong>Red List:</strong> {r.status}
+                  </p>
+                  {r.text.map((t) => (
+                    <p key={t}>{t}</p>
+                  ))}
+                  <p className="text-sm text-muted-foreground">
+                    {r.href && (
+                      <>
+                        <Link href={r.href} className={link}>
+                          {r.name} guide
+                        </Link>
+                        {" · "}
+                      </>
+                    )}
+                    {r.sources.length > 1 ? "Sources: " : "Source: "}
+                    {r.sources.map((x, n) => (
+                      <span key={x.url}>
+                        {n > 0 && ", "}
+                        <a href={x.url} target="_blank" rel="noopener noreferrer" className={link}>
+                          {x.label}
+                        </a>
+                      </span>
+                    ))}
+                  </p>
+                </div>
+              </section>
+            ))}
+          </section>
+        ))}
+
+        <section className="mt-12 space-y-4 text-base leading-relaxed text-foreground/80">
+          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
+            Why nobody can name the rarest one
+          </h2>
+          <p>
+            About 155,000 kinds of fungi have names, out of an estimated 2.5
+            million. By March 2025 only 1,300 had been checked for the{" "}
             <a
-              href="https://commons.wikimedia.org/wiki/File:Rhodotus_palmatus2.jpg"
+              href="https://iucn.org/press-release/202503/first-1000-fungi-iucn-red-list-reveal-growing-threats-iucn-red-list"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
+              className={link}
             >
-              Wikimedia Commons
-            </a>{" "}
-            (CC BY-SA 3.0)
-          </figcaption>
-        </figure>
-
-        {/* ── 1. Devil's Cigar ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            1. Devil&apos;s Cigar (<em>Chorioactis geaster</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              There are exactly two places on Earth where you can find this
-              mushroom: central Texas and a handful of mountain sites in Nara
-              Prefecture, Japan. That is it. Eleven thousand kilometers of ocean
-              separate the two populations, and despite decades of searching,
-              nobody has found it anywhere in between.
-            </p>
-            <p>
-              Before it opens, Devil&apos;s Cigar looks exactly like a dark
-              brown cigar stub lying on the ground. Then it splits — the leathery
-              exterior peels back into a star shape with four to six pointed
-              rays, releasing a faint hissing sound and a visible puff of
-              spores. It is one of the only fungi known to be audible.
-            </p>
-            <p>
-              Molecular analysis revealed that the Texas and Japanese populations
-              diverged over 19 million years ago, making this mushroom a living
-              biogeographic relic from when North America and Asia shared ancient
-              land connections. In 2021, Texas made it the official state
-              mushroom. In Japan, where it is called kirinomitake, mountain
-              communities historically considered it a sign of spiritual power.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/01-devils-cigar.jpg`}
-              alt="Chorioactis geaster (Devil's Cigar) split open into a star shape on the forest floor in Texas"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Devil&apos;s Cigar split open into its characteristic star shape.
-              Photo: Human Bean /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Chorioactis_geaster_167775967.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY 4.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 2. Caterpillar Fungus ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            2. Caterpillar Fungus (
-            <em>
-              <Link
-                href="/mushrooms/ophiocordyceps-sinensis"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                Ophiocordyceps sinensis
-              </Link>
-            </em>
-            )
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              The most expensive biological material on Earth by weight —
-              exceeding gold at up to $63,000 per pound in peak years. It grows
-              only in alpine grasslands of the Tibetan Plateau and Himalayas
-              above 3,500 meters, where it parasitizes ghost moth larvae
-              underground, mummifying the caterpillar and sprouting a single
-              thin fruiting body from its head. It cannot be commercially
-              cultivated. Nobody has figured out how.
-            </p>
-            <p>
-              Known as yartsa gunbu in Tibetan, it has fueled a modern gold
-              rush across the Himalayas. In parts of Tibet, Nepal, and Bhutan,
-              caterpillar fungus collection accounts for up to 80 percent of
-              household income. Harvesting season triggers mass migrations of
-              tens of thousands of pickers into alpine meadows, leading to
-              violent territorial conflicts — and in some cases, killings. In
-              traditional Chinese medicine, it has been prized for over 1,500
-              years as a tonic for vitality and endurance.
-            </p>
-            <p>
-              Wild populations have declined 30 to 50 percent since the 1990s.
-              Climate change is pushing its viable habitat higher up mountains
-              that are running out of altitude.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/02-caterpillar-fungus.jpg`}
-              alt="Freshly unearthed Ophiocordyceps sinensis specimens with soil still attached, showing caterpillar bodies and emerging fruiting stalks"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Freshly unearthed Caterpillar Fungus specimens showing the
-              mummified larvae and emerging stalks. Photo: Fumikas Sagisavas /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Freshly_unearthed_Cordyceps_sinensis.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 3. Wrinkled Peach ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            3. Wrinkled Peach (<em>Rhodotus palmatus</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              The sole species in its entire genus, and one of the most visually
-              otherworldly fungi in existence. Its translucent pink cap is
-              covered with a deeply wrinkled, net-like surface that looks almost
-              artificial — like something grown in a laboratory rather than on a
-              rotting log.
-            </p>
-            <p>
-              Rhodotus palmatus is classified as critically endangered or
-              extinct across more than a dozen European countries. It grows
-              exclusively on decaying hardwood, particularly elm. When Dutch elm
-              disease swept across Europe and North America, killing hundreds of
-              millions of trees, it paradoxically both created and then
-              destroyed the Wrinkled Peach&apos;s habitat — dead elms provided
-              substrate, but as the wood was cleared, the fungus lost its home.
-            </p>
-            <p>
-              This mushroom became the poster child of fungal conservation in
-              Europe, helping drive the first legal protections for fungi.
-              Historically, conservation law covered only animals and plants.
-              When Rhodotus was rediscovered in parts of England after years of
-              presumed local extinction, it made national news.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/03-wrinkled-peach.jpg`}
-              alt="Rhodotus palmatus, the Wrinkled Peach, showing its translucent pink cap with deeply wrinkled net-like surface"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              The Wrinkled Peach — sole species in its genus, critically
-              endangered across Europe. Photo: Dan Molter /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Rhodotus_palmatus2.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY-SA 3.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 4. Sky Blue Mushroom ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            4. Sky Blue Mushroom (<em>Entoloma hochstetteri</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              A small, entirely blue mushroom found only in the native podocarp
-              and broadleaf forests of New Zealand and a few sites in India. Its
-              vivid indigo color, caused by azulene pigments chemically
-              identical to compounds found in chamomile, makes it instantly
-              recognizable, but it fruits so unpredictably and sparingly that sightings remain genuinely rare.
-            </p>
-            <p>
-              In 2002, New Zealand placed this mushroom on the $50 banknote
-              alongside the kokako bird — making it one of the only fungi ever
-              depicted on legal currency anywhere in the world. For New
-              Zealanders, the blue mushroom has become a symbol of the
-              country&apos;s extraordinary endemic biodiversity, appearing on
-              stamps, souvenirs, and conservation campaigns. It was named after
-              Ferdinand von Hochstetter, an Austrian geologist who surveyed New
-              Zealand in 1858.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/04-blue-mushroom.jpg`}
-              alt="Entoloma hochstetteri, the vivid blue Sky Blue Mushroom, growing on moss in a New Zealand forest"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              The Sky Blue Mushroom in its native New Zealand forest. Photo:
-              Steve Olsen /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Entoloma_Hochstetteri.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY 2.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 5. SpongeBob Mushroom ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            5. SpongeBob Mushroom (<em>Spongiforma squarepantsii</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              Known from a single location on Earth: the old-growth dipterocarp
-              forests of Lambir Hills National Park in Sarawak, Malaysian
-              Borneo. Discovered in 2010 and formally described in 2011, it has
-              no cap and no stem — instead it forms a rubbery, orange, sponge-like
-              mass on the forest floor that springs back to shape when squeezed.
-            </p>
-            <p>
-              When mycologists Dennis Desjardin, Kabir Peay, and Tom Bruns
-              examined it under electron microscopy, they found the
-              spore-producing surface looked remarkably like a sea sponge. They
-              named it squarepantsii as a formal Linnaean tribute to SpongeBob
-              SquarePants. Taxonomic reviewers initially questioned the
-              dignity of the name, but the authors argued it would draw public
-              attention to fungal biodiversity — and they were right. The paper
-              generated more media coverage for tropical mycology than perhaps
-              any other species description this century.
-            </p>
-            <p>
-              Its entire existence depends on old-growth tropical rainforest, an
-              ecosystem under massive logging pressure in Borneo, where
-              deforestation rates are among the highest globally.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/05-spongebob-mushroom.jpg`}
-              alt="Spongiforma squarepantsii, the SpongeBob Mushroom, a rubbery orange mass on the forest floor in Borneo"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              The only known specimen of the SpongeBob Mushroom, photographed in
-              Borneo. Photo: Tom Bruns /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Spongiforma_squarepantsii_151595.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY-SA 3.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 6. Bleeding Tooth Fungus ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            6. Bleeding Tooth Fungus (<em>Hydnellum peckii</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              Young specimens ooze thick droplets of bright red liquid through
-              their pale, tooth-covered surface — a process called guttation
-              that makes it look like the mushroom is actively bleeding. It is
-              one of the most viscerally unsettling sights in the fungal
-              kingdom, and one of the most viral fungi on the internet.
-            </p>
-            <p>
-              Despite its horrifying appearance, Hydnellum peckii is not toxic,
-              just extremely bitter and thoroughly inedible. The pigments responsible for the red droplets have been studied
-              for potential anticoagulant properties, which has attracted
-              pharmaceutical research interest. In the Pacific Northwest, Indigenous peoples reportedly
-              used related species as textile dye sources.
-            </p>
-            <p>
-              While historically widespread in coniferous forests of North
-              America and Europe, it has become rare across most of its European
-              range and is now Red Listed in multiple countries. Its decline
-              tracks directly with the loss of old-growth conifer forests — it
-              forms ectomycorrhizal bonds with living tree roots and cannot be
-              cultivated.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/06-bleeding-tooth.jpg`}
-              alt="Hydnellum peckii, the Bleeding Tooth Fungus, oozing bright red droplets on a white fruiting body"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              The Bleeding Tooth Fungus oozing its characteristic red guttation
-              droplets. Photo: Holger Krisp /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Scharfer_Korkstacheling_Hydnellum_peckii.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY 3.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 7. Ferla Mushroom ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            7. Ferla Mushroom (<em>Pleurotus nebrodensis</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              One of only a handful of fungi on the IUCN Red List, classified
-              as critically endangered. Its entire known wild range is limited
-              to the Madonie Mountains of Sicily, a few sites in Greece, and
-              scattered populations in Central Asia. It grows exclusively in
-              association with Cachrys ferulacea, a wild fennel relative, in
-              limestone grasslands above 1,500 meters.
-            </p>
-            <p>
-              In Sicily, the fungo di ferla is considered the most prized
-              edible mushroom — historically more valued than truffles by the
-              shepherds of the Madonie Mountains, who ate it for centuries as a
-              staple food during long seasons in the high pastures. As word of
-              its exceptional flavor spread beyond the mountains, commercial
-              collectors stripped the hillsides. Within a generation, a
-              mushroom that had sustained a pastoral culture for centuries was
-              pushed to the edge of extinction.
-            </p>
-            <p>
-              This triggered one of the first conservation programs
-              specifically for a mushroom. The Madonie Regional Natural Park now
-              patrols harvesting areas, and Italian mycologists have developed
-              limited cultivation techniques. A kilogram of wild specimens still
-              sells for over 100 euros.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/07-ferla-mushroom.jpg`}
-              alt="Pleurotus nebrodensis, the Ferla Mushroom, growing wild in alpine grassland on Chelmos mountain, Greece"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Wild Ferla Mushroom in its natural alpine grassland habitat,
-              Chelmos mountain, Greece. Photo: Tasos266 /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Pleurotus_nebrodensis_in_Chelmos_mountain.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY-SA 4.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 8. Devil's Fingers ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            8. Devil&apos;s Fingers (<em>Clathrus archeri</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              It erupts from a gelatinous white egg on the forest floor — four
-              to eight blood-red tentacle-like arms unfurling like an alien
-              hatching, each one coated in dark olive stinking slime. The smell
-              is rotting flesh, and that is the point. Blowflies and carrion
-              beetles arrive within minutes, crawl over the gleba, and fly
-              away covered in spores.
-            </p>
-            <p>
-              Native to Australia and New Zealand, where it is uncommon enough
-              that finding one is an event. Its European fame began during World
-              War I — first recorded in France in 1914, possibly arriving in
-              wool shipments from the Southern Hemisphere. French villagers who
-              encountered blood-red, foul-smelling fingers erupting from the
-              earth reportedly believed they were connected to the carnage of
-              the trenches. The nickname stuck.
-            </p>
-            <p>
-              Its time-lapse emergence — from white egg to full alien glory in
-              just a few hours — has made it one of the most filmed fungi on
-              YouTube and the only well-documented case of an invasive
-              macrofungus colonizing an entire continent.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/08-devils-fingers.jpg`}
-              alt="Clathrus archeri, Devil's Fingers, with four blood-red arms erupting from the forest floor"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Devil&apos;s Fingers fully emerged with its characteristic red
-              tentacles. Photo: Holger Krisp /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Tintenfischpilz-Clathrus_archeri.JPG"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY 3.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 9. Bioluminescent Mycena ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            9. Bioluminescent Mycena (<em>Mycena chlorophos</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              One of the brightest bioluminescent mushrooms known. Its pale
-              green glow is visible to the naked eye in darkness and can last up
-              to 72 hours. Found only in scattered pockets of subtropical and
-              tropical Asia — Japan, Taiwan, Indonesia, Polynesia, Sri Lanka,
-              and parts of Australia — growing on fallen woody debris during
-              brief warm, wet windows.
-            </p>
-            <p>
-              In Japanese folklore, glowing forest mushrooms were called shii no
-              tomobishi-dake — luminous mushrooms of the chinquapin tree — and
-              were considered spirit lights or kitsune-bi (fox fire). Villagers
-              avoided the forests at night when the glow appeared, believing fox
-              spirits were using the lights to lure travelers astray.
-            </p>
-            <p>
-              Modern research published in 2015 showed the bioluminescence
-              peaks at precisely 530 nanometers and attracts nocturnal insects
-              that disperse spores. This confirmed an adaptive function,
-              overturning decades of assumption that fungal glow was vestigial.
-              The chemistry — a luciferin-luciferase reaction — is the same
-              basic system used by fireflies, but evolved entirely
-              independently.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/09-bioluminescent.jpg`}
-              alt="Mycena chlorophos, pale green bioluminescent mushroom growing on fallen wood"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Mycena chlorophos showing its characteristic green
-              bioluminescence. Photo: Sam/Ctoan /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:2012-06-13_Mycena_chlorophos_(Berk._%26_M.A._Curtis)_Sacc_227390.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY-SA 3.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── 10. Agarikon ── */}
-        <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            10. Agarikon (<em>Laricifomes officinalis</em>)
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
-            <p>
-              A massive, chalky white conk that grows on old-growth conifers —
-              larch, fir, Douglas fir — and can take decades to reach full
-              size, eventually weighing over 30 kilograms. It requires trees
-              that are 200 years old or more. The systematic logging of
-              old-growth forests across the Northern Hemisphere over the past
-              two centuries has made it functionally extinct in most of Europe
-              and increasingly scarce in the Pacific Northwest of North
-              America.
-            </p>
-            <p>
-              Agarikon has the longest documented history of medicinal use of
-              any mushroom. The ancient Greek physician Dioscorides referenced it
-              in De Materia Medica around 65 AD, and medieval European
-              physicians later called it elixirium ad longam vitam — the
-              elixir of long life. For over 2,000 years it was a staple of
-              European pharmacopoeias, prescribed for tuberculosis, fevers, and
-              chronic infections. Indigenous peoples of the Pacific Northwest
-              carved agarikon conks into spirit figures and placed them outside
-              homes to ward off evil.
-            </p>
-            <p>
-              Paul Stamets, the mycologist whose work inspired a character in
-              Star Trek: Discovery, has championed agarikon research. His lab
-              found that extracts show promising activity against poxviruses,
-              tuberculosis bacteria, and H5N1 influenza in bioassays — making
-              it a candidate for biodefense applications. The irony is that by
-              the time modern science confirmed its millennia-old medicinal
-              reputation, we had already destroyed most of the old-growth
-              forests it needs to survive.
-            </p>
-          </div>
-          <figure className="my-6">
-            <img
-              src={`${IMG}/10-agarikon.jpg`}
-              alt="Laricifomes officinalis, the Agarikon conk, a large white bracket fungus growing on an old-growth conifer trunk"
-              className="w-full rounded-xl"
-              loading="lazy"
-            />
-            <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              An Agarikon conk on old-growth conifer. Photo: Nina Filippova /{" "}
-              <a
-                href="https://commons.wikimedia.org/wiki/File:Laricifomes_officinalis_502360207.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                Wikimedia Commons
-              </a>{" "}
-              (CC BY 4.0)
-            </figcaption>
-          </figure>
-        </section>
-
-        {/* ── Closing ── */}
-        <section className="mt-12 space-y-4 text-sm leading-relaxed text-foreground/80">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
-            What Rarity Tells Us
-          </h2>
-          <p>
-            The thread connecting these ten species is not just scarcity. It is
-            the collision between an organism&apos;s extreme specialization and
-            a world that is changing faster than evolution can keep up.
-            Devil&apos;s Cigar has been waiting 19 million years in two
-            locations. Agarikon needs centuries-old trees that we have spent
-            centuries cutting down. The Ferla Mushroom survived in Sicilian
-            mountains for millennia until its reputation for flavor traveled
-            beyond the shepherd communities that had always known it.
+              global Red List
+            </a>
+            , and at least 411 of those were at risk of extinction. The rarest
+            mushroom may be one that nobody has described yet.
           </p>
           <p>
-            Fungi occupy a strange space in conservation. They are not cute.
-            They do not have eyes. Most legal frameworks still do not protect
-            them. Yet they underpin the ecosystems that everything else depends
-            on. If these ten species are any indication, we are losing fungal
-            diversity before we have even finished cataloging it.
+            Read more about{" "}
+            <Link href="/articles/what-makes-mushroom-rare" className={link}>
+              what makes a mushroom rare
+            </Link>
+            , or see{" "}
+            <Link href="/articles/most-expensive-mushrooms" className={link}>
+              the most expensive mushrooms
+            </Link>
+            , which are not always the rarest.
           </p>
           <p>
-            The next time you walk through a forest, remember: the rarest
-            mushrooms on Earth are not in a museum. They are under your feet,
-            in the rotting wood beside the trail, in the soil between the
-            roots. Most of them have never been photographed. Some of them
-            have never been named.
+            If you think you have found a rare mushroom, take photos and leave it
+            where it is. Never eat a wild mushroom because it matches a photo.
           </p>
         </section>
 
