@@ -81,7 +81,7 @@ Hub: `/guides`
 Source of truth: `lib/content-index.ts` → `authors` array
 Hub: `/authors`
 
-varun-vaid, elena-marchetti, james-whitfield, priya-sharma, daniel-okafor, mei-lin-chen, sofia-andersson, arjun-mehra
+varun-vaid, elena-marchetti, james-whitfield, priya-sharma, daniel-okafor, mei-lin-chen, sofia-andersson
 
 ## Static Pages (not in content arrays)
 

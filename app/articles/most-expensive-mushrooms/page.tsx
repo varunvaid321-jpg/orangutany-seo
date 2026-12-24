@@ -28,13 +28,13 @@ const breadcrumbJsonLd = {
       "@type": "ListItem",
       position: 2,
       name: "Articles",
-      item: "https://orangutany.com/articles",
+      item: "https://guide.orangutany.com/articles",
     },
     {
       "@type": "ListItem",
       position: 3,
       name: "Most Expensive Mushrooms",
-      item: "https://orangutany.com/articles/most-expensive-mushrooms",
+      item: "https://guide.orangutany.com/articles/most-expensive-mushrooms",
     },
   ],
 };
@@ -48,7 +48,7 @@ const articleJsonLd = {
   author: {
     "@type": "Organization",
     name: "Orangutany Team",
-    url: "https://orangutany.com/authors/orangutany-team",
+    url: "https://guide.orangutany.com/authors/orangutany-team",
   },
   publisher: {
     "@type": "Organization",
