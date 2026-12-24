@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ScanLine } from "@/components/conversion/scan-line";
 import Link from "next/link";
 import { CtaBlock } from "@/components/shared/cta-block";
 import { WholePhoto } from "@/components/whole-photo";
@@ -406,6 +407,8 @@ export default function RarestMushroomsPage() {
             </tbody>
           </table>
         </div>
+
+        <ScanLine campaign="rarest-mushrooms-in-the-world">Seen an unusual mushroom?</ScanLine>
 
         {groups.map((g, gi) => (
           <section key={g.title} className="mt-12">
