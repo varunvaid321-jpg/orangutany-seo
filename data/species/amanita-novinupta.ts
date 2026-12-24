@@ -70,12 +70,6 @@ const species: SpeciesRecord = {
       source: "Mushrooms Demystified, David Arora, 1986",
     },
     {
-      title: "The Deadliest Neighbor in the Forest",
-      text: "The Blushing Bride shares its habitat and season with Amanita ocreata, the Western Destroying Angel, which is responsible for the majority of mushroom poisoning deaths in California. Both are white Amanitas that fruit under coast live oaks during the rainy season. The California Poison Control Center has documented cases where foragers collected both species in the same basket, believing all white Amanitas in their patch were Blushing Brides. The blushing test saved those who checked; those who did not check every specimen risked their lives.",
-      location: "California, USA",
-      source: "California Poison Control Center",
-    },
-    {
       title: "Tulloss and the Amanita Empire",
       text: "Rodham Tulloss, who described A. novinupta, is the world's foremost authority on the genus Amanita. He maintains amanitaceae.org, the definitive online reference for the entire genus. His decades-long project to untangle the 'rubescens complex' worldwide has revealed that what was once considered a single widespread species is actually a group of distinct species on different continents. A 2024 study in Mycologia titled 'Downfall of an empire' confirmed this, showing hidden diversity across the complex.",
       location: "United States",

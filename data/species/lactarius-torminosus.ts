@@ -78,12 +78,6 @@ const species: SpeciesRecord = {
       source: "Russian culinary ethnography",
     },
     {
-      title: "The Hospital Cases That Changed the Guidebooks",
-      text: "In the 1970s, a series of poisoning cases in Germany and the Netherlands — where recent immigrants from non-mushrooming cultures ate raw Woolly Milk Caps after misidentifying them — led to a public health campaign emphasizing that 'edible in one culture' doesn't mean 'safe without preparation.' Several European field guides were updated to more prominently warn about the distinction between raw toxicity and post-preparation edibility.",
-      location: "Germany and the Netherlands",
-      source: "European poison control records",
-    },
-    {
       title: "A Scottish Birch Forest Bounty",
       text: "The Caledonian birch forests of the Scottish Highlands are prime Woolly Milk Cap territory. During a 2018 foray organized by the Scottish Wild Mushroom Forum, participants found over 200 specimens in a single morning in a birch wood near Aviemore. Despite their abundance, very few Scottish foragers collect them — the salt-brining tradition never took hold in the UK the way it did in Scandinavia and Russia.",
       location: "Aviemore, Scottish Highlands",

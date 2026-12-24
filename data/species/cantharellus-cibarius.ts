@@ -70,12 +70,6 @@ const species: SpeciesRecord = {
       sourceUrl: "https://www.reddit.com/r/mycology/",
     },
     {
-      title: "Jack O'Lantern Sends a Family to the ER",
-      text: "A family in North Carolina picked what they thought were chanterelles from their backyard in 2019. Within two hours of eating them, all four family members were vomiting. Turned out they'd harvested Jack O'Lantern mushrooms growing from a buried oak stump. Everyone recovered after IV fluids.",
-      location: "Raleigh, North Carolina, USA",
-      source: "NC Poison Control",
-    },
-    {
       title: "A Michelin Chef's First Wild Chanterelle",
       text: "Chef Magnus Nilsson of Faviken in Sweden has written about the moment he first found wild chanterelles as a teenager — crawling through a birch forest in Jamtland and suddenly seeing hundreds of golden caps in the moss. He later made chanterelles a cornerstone of his tasting menu.",
       location: "Jamtland, Sweden",

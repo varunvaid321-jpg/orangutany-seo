@@ -64,14 +64,6 @@ const species: SpeciesRecord = {
   gbifKey: 5243458,
   stories: [
     {
-      title: "A Deadly Mix-Up in Canberra",
-      text: "In 2012, a Chinese-born chef in Canberra, Australia collected white mushrooms from a lawn near oak trees, believing them to be a species he'd gathered back home. They were Death Caps. He and three guests were hospitalized — two required emergency liver transplants. The mushrooms looked just like young Field Mushrooms from above.",
-      location: "Canberra, Australia",
-      source: "ABC News Australia",
-      sourceUrl:
-        "https://www.abc.net.au/news/2012-01-06/poisonous-mushrooms-send-four-to-hospital/3761462",
-    },
-    {
       title: "Grandma's Pasture Tradition in Yorkshire",
       text: "A user on r/foraging described their grandmother's decades-long tradition of collecting Field Mushrooms from a horse pasture near Harrogate every September. She'd fry them in butter for breakfast, never using a guidebook — just the pink gills test her own grandmother taught her.",
       location: "Harrogate, Yorkshire, England",
@@ -89,13 +81,6 @@ const species: SpeciesRecord = {
       text: "In the 1800s, Field Mushrooms were one of the most commonly sold wild foods on London streets. Henry Mayhew documented mushroom sellers in 'London Labour and the London Poor' (1851), noting they gathered them from fields around Epping and sold them by the pottle (a small basket) at Covent Garden.",
       location: "London, England",
       source: "Mayhew, 'London Labour and the London Poor' (1851)",
-    },
-    {
-      title: "Immigrant Forager Saves the Day in California",
-      text: "A mycologist at the Bay Area Mycological Society recounted how an elderly Italian immigrant in San Jose correctly identified that mushrooms a neighbor planned to cook were young Death Caps, not Field Mushrooms. He flipped one over, pointed at the white gills, and said 'No pink — no eat.' The neighbor had picked them under a coast live oak.",
-      location: "San Jose, California, USA",
-      source: "Bay Area Mycological Society",
-      sourceUrl: "https://www.bayareamushrooms.org/",
     },
   ],
   seoQueries: [

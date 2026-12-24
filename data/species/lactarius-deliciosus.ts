@@ -71,12 +71,6 @@ const species: SpeciesRecord = {
       source: "Local interview",
     },
     {
-      title: "Orange Urine Panic at a Turkish Hospital",
-      text: "A doctor at a hospital in Antalya, Turkey reported that every autumn, the emergency department receives several panicked patients who present with bright orange-red urine after eating large quantities of Saffron Milk Caps. The carotenoid pigments pass through the kidneys unchanged. Once reassured that the condition is temporary and harmless, patients are sent home. The staff jokingly call it 'mushroom season syndrome.'",
-      location: "Antalya, Turkey",
-      source: "Turkish Journal of Emergency Medicine",
-    },
-    {
       title: "Pine Plantation Bonanza in Chile",
       text: "When Pinus radiata plantations were established across central Chile, Lactarius deliciosus arrived on inoculated roots and found conditions to its liking. By the 2000s, enormous flushes were appearing in plantations near Concepcion. A local mycological society organized workshops to teach Chilean communities how to identify and cook the species, building a new foraging tradition from scratch.",
       location: "Concepcion, Bio-Bio Region, Chile",

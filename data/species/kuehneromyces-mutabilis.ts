@@ -98,10 +98,11 @@ const species: SpeciesRecord = {
       source: "Mycological Progress (2019)",
     },
     {
-      title: "Deadly Confusion in Finnish Forests",
-      text: "Between 1978 and 1995, fatal amatoxin poisonings in Finland were attributed to Galerina marginata being mistaken for the edible Kuehneromyces mutabilis. These cases contributed to documented Galerina poisoning incidents reported in the medical literature, underscoring why many mycological societies advise against foraging for the Sheathed Woodtuft.",
+      title: "Finland's Poison Centre Names the Look-Alike",
+      text: "Finland's Poison Information Center lists the deadly Funeral Bell (Galerina marginata) among five mushrooms that can cause life-threatening poisoning even in small amounts. It warns that the Funeral Bell can be mistaken for the Sheathed Woodtuft.",
       location: "Finland",
-      source: "Wilderness & Environmental Medicine (2018)",
+      source: "HUS Poison Information Center",
+      sourceUrl: "https://www.hus.fi/en/patient/how-get-help/poison-information-center/most-poisonous-mushrooms-finland",
     },
     {
       title: "A Genus Named for a French Mycologist",
