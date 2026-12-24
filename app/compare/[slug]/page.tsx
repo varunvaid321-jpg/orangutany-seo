@@ -6,7 +6,6 @@ import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
-import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { ZoomPhoto } from "@/components/species/zoom-photo";
 import { getCardImage } from "@/lib/card-image";
@@ -56,9 +55,10 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
           </Link>
         </h2>
         <p className="text-xs italic text-muted-foreground sm:text-sm">{s.scientificName}</p>
-        <div className="mt-2">
-          <EdibilityBadge compact edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
-        </div>
+        {/* The safety label is right under the photo; only what it does not say goes here */}
+        {s.psychoactive && (
+          <p className="mt-2 inline-block rounded-full bg-purple-900/50 px-2 py-1 text-xs font-medium text-purple-300 sm:px-3 sm:text-sm">Psychoactive</p>
+        )}
       </div>
     </div>
   );
@@ -163,6 +163,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <SpeciesCard s={a} />
         <SpeciesCard s={b} />
       </div>
+      <p className="mt-2 text-center text-sm text-muted-foreground">Tap a photo to enlarge it</p>
 
       {COMPARISON_UNDERSIDES[pair.slug] && (
         <section id="photo-pair" className="mt-8 scroll-mt-20">

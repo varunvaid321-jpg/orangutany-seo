@@ -7,19 +7,18 @@ const styles: Record<string, { bg: string; text: string; label: string }> = {
   psychoactive: { bg: "bg-purple-900/50", text: "text-purple-300", label: "Psychoactive" },
 };
 
-export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning, compact }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string; /** Smaller on phones, for two cards side by side */ compact?: boolean }) {
+export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string }) {
   const s = lookalikeWarning ? { bg: "bg-amber-500", text: "text-black", label: "Deadly look-alike" } : styles[edibility] ?? { bg: "bg-gray-800/50", text: "text-gray-300", label: "Edibility Unknown" };
   const p = psychoactive ? styles.psychoactive : null;
-  const size = compact ? "px-2 text-xs sm:px-3 sm:text-sm" : "px-3 text-sm";
   return (
-    <span className="inline-flex flex-wrap items-center gap-2">
-      <span className={`inline-flex items-center gap-1.5 rounded-full ${size} py-1 font-medium ${s.bg} ${s.text}`}>
-        <span className="inline-block h-2 w-2 shrink-0 rounded-full bg-current" />
+    <span className="inline-flex items-center gap-2">
+      <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium ${s.bg} ${s.text}`}>
+        <span className="inline-block h-2 w-2 rounded-full bg-current" />
         {s.label}
       </span>
       {p && (
-        <span className={`inline-flex items-center gap-1.5 rounded-full ${size} py-1 font-medium ${p.bg} ${p.text}`}>
-          <span className="inline-block h-2 w-2 shrink-0 rounded-full bg-current" />
+        <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium ${p.bg} ${p.text}`}>
+          <span className="inline-block h-2 w-2 rounded-full bg-current" />
           {p.label}
         </span>
       )}
