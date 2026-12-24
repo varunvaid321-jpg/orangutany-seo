@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Honey Fungus (Armillaria mellea)",
       slug: "armillaria-mellea",
       distinction:
-        "Also grows in clusters on wood, but has a white spore print, a prominent ring on the stem, and honey-brown coloring. No greenish gill tinge. Honey Fungus is a parasite of living trees, while Sulphur Tuft prefers dead wood.",
+        "Also grows in clusters on wood, but has a white spore print, a prominent ring on the stem, and honey-brown coloring. No greenish gill tinge. Both can grow on dead wood, so where a cluster grows does not tell them apart.",
     },
   ],
   edibility: "toxic",

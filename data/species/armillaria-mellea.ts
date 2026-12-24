@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Armillaria",
   },
   summary:
-    "The honey fungus is edible when thoroughly cooked — but eat it raw or undercooked and you're in for serious stomach cramps, nausea, and regret. Oh, and the largest living organism on Earth? It's one of these. A single honey fungus clone in Oregon covers 2,385 acres.",
+    "Honey fungus is reported as a food in some places, but it has toxic and deadly look-alikes and can make people ill, especially raw or undercooked. Oregon's famous 2,385-acre \"Humongous Fungus\" is a relative, Armillaria ostoyae, not this species.",
   description:
-    "Here's a mushroom with a serious identity crisis. On one hand, it's a devastating tree parasite — foresters and gardeners despise it because it can silently kill oaks, fruit trees, and hedges through its underground network of black, bootlace-like rhizomorphs. On the other hand, it's a perfectly decent edible mushroom that shows up in Eastern European and Asian kitchens regularly. Just make sure you cook it thoroughly, because raw or undercooked honey fungus will wreck your digestive system.\n\nThe real claim to fame is the Humongous Fungus in Oregon's Malheur National Forest. Discovered in 1998, a single Armillaria ostoyae (a close relative, sometimes lumped with A. mellea in casual conversation) spans roughly 2,385 acres underground and is estimated to be somewhere between 2,400 and 8,650 years old. It kills trees from below, and the only visible sign is the clusters of honey-colored mushrooms that pop up at the base of dying trees each autumn.\n\nForagers love finding big flushes of honey mushrooms on stumps and fallen logs — they fruit in dense clusters and you can fill a basket fast. But there's a critical catch: Galerina marginata, one of the deadliest mushrooms in North America, can grow right alongside honeys on the same log. If you're not checking every single cap for a ring and spore color, you're gambling with your life.",
+    "Here's a mushroom with a serious identity crisis. On one hand, it's a devastating tree parasite — foresters and gardeners despise it because it can silently kill oaks, fruit trees, and hedges through its underground network of black, bootlace-like rhizomorphs. On the other hand, it is reported as a food in Eastern Europe and Asia, though it has toxic and deadly look-alikes and can cause illness.\n\nThe Humongous Fungus in Oregon's Malheur National Forest is often credited to this mushroom, but it is a related species, Armillaria ostoyae. That single clone spans roughly 2,385 acres and may be thousands of years old. It kills trees from below, and the only visible sign is the clusters of honey-colored mushrooms that pop up at the base of dying trees each autumn.\n\nHoney mushrooms fruit in dense clusters on stumps and fallen logs. Galerina marginata, one of the deadliest mushrooms in North America, can grow on the same log, and it can also have a ring. Checking the ring and spore color does not make a cluster safe to gather. Never eat a find based on this page or a photo; have it examined in person by a qualified mushroom expert.",
   identification: {
     cap: "3–15 cm across. Convex when young, flattening with age. Honey-yellow to tawny brown, sometimes with an olive tinge. Surface has fine dark scales or hairs concentrated at the center. Sticky when wet.",
     gills: "White to pale cream when young, developing pinkish-brown spots with age. Slightly decurrent (running down the stem). Moderately spaced.",
@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-galerina.jpg",
       distinction:
-        "This is the dangerous one. Galerina marginata contains the same amatoxins as death caps and can grow on the same logs as honey fungus. Key differences: Galerina has a brown spore print (honey fungus is white), smaller and thinner overall, grows in small clusters or singly rather than massive clumps, and the ring is fragile and often disappears. Always do a spore print.",
+        "This is the dangerous one. Galerina marginata contains the same amatoxins as death caps and can grow on the same logs as honey fungus. Key differences: Galerina has a brown spore print (honey fungus is white), smaller and thinner overall, grows in small clusters or singly rather than massive clumps, and the ring is fragile and often disappears. These are clues only, not a safety check.",
       externalUrl: "https://www.inaturalist.org/taxa/154735-Galerina-marginata",
       externalSource: "iNaturalist",
     },
@@ -50,19 +50,19 @@ const species: SpeciesRecord = {
       name: "Ringless Honey Mushroom (Desarmillaria tabescens)",
       image: "lookalike-tabescens.jpg",
       distinction:
-        "Very similar to the honey fungus and also edible when cooked. The key difference is right in the name — it lacks a ring on the stem. Cap tends to be smoother with fewer scales. Same clustered growth habit on wood. Previously classified as Armillaria tabescens.",
+        "Very similar to the honey fungus. The key difference is right in the name — it lacks a ring on the stem. Cap tends to be smoother with fewer scales. Same clustered growth habit on wood. Previously classified as Armillaria tabescens.",
       externalUrl: "https://en.wikipedia.org/wiki/Desarmillaria_tabescens",
       externalSource: "Wikipedia",
     },
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Edible and widely eaten in parts of Europe and Asia, but MUST be thoroughly cooked — at least 15–20 minutes of boiling or sauteing. Raw or undercooked honey fungus contains heat-labile toxins that cause nausea, vomiting, and diarrhea. Even well-cooked, some individuals are simply intolerant and get GI upset regardless. First-timers should try a small portion. Always discard tough stems and cooking water if boiling.",
+    "Reported as a food in parts of Europe and Asia, but it can be confused with toxic and deadly mushrooms. Cooking does not make a misidentified mushroom safe, raw or undercooked honey fungus causes illness, and some people react even when it is well cooked.",
   gbifKey: 2536891,
   stories: [
     {
       title: "The Humongous Fungus of Oregon",
-      text: "In 1998, researchers at the US Forest Service discovered that a massive die-off of trees in Malheur National Forest was caused by a single Armillaria clone covering 2,385 acres — roughly 1,665 football fields. DNA testing confirmed it was one organism, estimated at 2,400–8,650 years old, making it the largest known living organism on Earth.",
+      text: "In Malheur National Forest, genetic testing showed that a single clone of Armillaria ostoyae, a relative of this species, covers 2,385 acres. It may be thousands of years old and is among the largest known organisms on Earth.",
       location: "Malheur National Forest, Oregon, USA",
       source: "US Forest Service",
       sourceUrl: "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf",
@@ -114,7 +114,7 @@ const species: SpeciesRecord = {
     "humongous fungus oregon",
   ],
   funFacts: [
-    "The largest living organism on Earth is an Armillaria clone in Oregon's Malheur National Forest, covering 2,385 acres — bigger than 1,600 football fields and potentially 8,650 years old.",
+    "Oregon's Humongous Fungus covers 2,385 acres and is among the largest known organisms on Earth, but it is Armillaria ostoyae, a relative of this species.",
     "Honey fungus spreads underground through black, bootlace-like structures called rhizomorphs that can travel several meters through soil to find new trees to infect.",
     "Some Armillaria species are bioluminescent — their underground rhizomorphs glow faintly in the dark, a phenomenon called \"foxfire\" that has been reported since ancient Greece.",
     "In Eastern Europe, honey mushrooms are one of the most commonly collected wild mushrooms. In Russia, they're called opyata and are pickled, fried, and added to soups.",
