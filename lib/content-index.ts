@@ -636,10 +636,10 @@ export const guides: ContentEntry[] = [
     author: "priya-sharma",
   },
   {
-    title: "Mushrooms You Can Eat Right Off the Trail",
+    title: "9 Edible Wild Mushrooms and Their Look-Alikes",
     slug: "/guides/edible-wild-mushrooms-trail",
     type: "guide",
-    summary: "Each mushroom introduced as a trail encounter. Vivid, sensory, practical.",
+    summary: "What nine wild mushrooms look like, when they grow, and the poisonous ones they get mixed up with.",
     keyword: "edible wild mushrooms",
     ctaType: "identify",
     hub: "/guides",
