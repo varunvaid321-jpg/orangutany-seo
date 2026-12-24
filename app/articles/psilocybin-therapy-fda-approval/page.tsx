@@ -4,12 +4,12 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Psilocybin Therapy: The Race for FDA Approval",
   description:
-    "Compass Pathways expects an FDA decision on psilocybin therapy for severe depression by late 2026 or early 2027. Five phase 3 trials are underway. Oregon, Colorado, and other states are building legal frameworks. Here is where psilocybin therapy stands in 2026.",
+    "The FDA is reviewing a psilocybin drug for hard-to-treat depression, with a target date of July 4, 2027. It is not approved yet. What the trials found and what happens next.",
   alternates: { canonical: "/articles/psilocybin-therapy-fda-approval" },
   openGraph: {
     title: "Psilocybin Therapy: The Race for FDA Approval",
     description:
-      "Compass Pathways expects an FDA decision on psilocybin therapy for severe depression by late 2026 or early 2027. Five phase 3 trials are underway. Here is where psilocybin therapy stands.",
+      "The FDA is reviewing a psilocybin drug for hard-to-treat depression. It is not approved yet. What the trials found and what happens next.",
   },
 };
 
@@ -18,7 +18,7 @@ const jsonLd = {
   "@type": "Article",
   headline: "Psilocybin Therapy: The Race for FDA Approval",
   description:
-    "Compass Pathways expects an FDA decision on psilocybin therapy for severe depression by late 2026 or early 2027. Five phase 3 trials are underway.",
+    "The FDA is reviewing a psilocybin drug for hard-to-treat depression, with a target date of July 4, 2027. It is not approved yet.",
   author: {
     "@type": "Person",
     name: "Mei Lin Chen",
@@ -28,8 +28,9 @@ const jsonLd = {
     name: "Orangutany",
     url: "https://orangutany.com",
   },
+  image: "https://guide.orangutany.com/articles/psilocybin-therapy-fda-approval/fda-campus.jpg",
   datePublished: "2026-03-09",
-  dateModified: "2026-03-09",
+  dateModified: "2026-12-23",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://guide.orangutany.com/articles/psilocybin-therapy-fda-approval",
@@ -55,474 +56,220 @@ export default function PsilocybinTherapyFdaApprovalPage() {
             <Link href="/authors/mei-lin-chen" className="text-primary hover:underline">
               Mei Lin Chen
             </Link>{" "}
-            &middot; Orangutany &middot; March 2026
+            &middot; Orangutany &middot; March 2026, updated December 23, 2026
           </p>
         </header>
 
-        {/* Opening */}
-        <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-          <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
-            For the first time in half a century, a psychedelic compound is on
-            a plausible path to becoming a federally approved medicine in the
-            United States. Compass Pathways, a UK-based biotechnology company,
-            is running five phase 3 clinical trials of synthetic psilocybin
-            for treatment-resistant depression, with an FDA decision expected
-            in late 2026 or early 2027.
+                <section className="mt-6 rounded-xl border border-primary/30 bg-primary/5 p-5 text-sm leading-relaxed text-foreground/90 sm:text-base sm:leading-relaxed">
+          <h2 className="font-semibold text-foreground">Update, December 23, 2026</h2>
+          <p className="mt-2">
+            The FDA has accepted Compass Pathways&apos; application for COMP360,
+            a lab-made psilocybin drug, and will review it faster than usual,{" "}
+            <a href="https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">the company said on December 23</a>. The target date for a decision
+            is July 4, 2027. The company says the FDA plans to act earlier.
           </p>
-          <p>
-            Meanwhile, states are not waiting. Oregon launched the
-            nation&apos;s first legal psilocybin therapy program in 2023.
-            Colorado followed with its own framework. New Mexico is set to
-            begin regulated access in December 2026. Washington state has
-            approved a pilot program. And dozens of cities have
-            decriminalized psilocybin possession.
-          </p>
-          <p>
-            The compound at the center of all this comes from a group of
-            mushrooms that humans have been consuming for thousands of years:{" "}
-            <Link
-              href="/mushrooms/psilocybe-cubensis"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              <em>Psilocybe cubensis</em>
-            </Link>
-            ,{" "}
-            <Link
-              href="/mushrooms/psilocybe-semilanceata"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              <em>Psilocybe semilanceata</em>
-            </Link>
-            , and more than 200 other psilocybin-producing species found on
-            every inhabited continent.
-          </p>
-          <p>
-            This article covers where the science stands, what the clinical
-            trials have found, how therapy sessions work, the state-level
-            landscape, and what FDA approval would actually mean.
+          <p className="mt-2">
+            <strong>This is not an approval.</strong> It means the FDA will now
+            review the evidence. We also corrected study results, trial numbers
+            and state information from our March version, and added sources.
           </p>
         </section>
 
         <figure className="my-8">
           <img
-            src="/articles/psilocybin-therapy-fda-approval/01.jpg"
-            alt="Psilocybe cubensis mushrooms growing from cow dung in Zimbabwe, showing golden-brown caps and white stems"
-            className="w-full rounded-xl"
-            loading="lazy"
+            src="/articles/psilocybin-therapy-fda-approval/fda-campus.jpg"
+            alt="The FDA sign in front of a brick and glass building at the agency's campus in Silver Spring, Maryland"
+            width={1400}
+            height={1030}
+            className="h-auto w-full rounded-xl"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Psilocybe cubensis, the most commonly known psilocybin mushroom, growing in its natural habitat — Photo: Robert van der Horst / Wikimedia Commons (CC BY-SA 4.0)
+            The FDA campus in Silver Spring, Maryland, in 2010. Photo:{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:FDA_Sign_%26_Bldg_21_at_Entrance_(5204602349).jpg" className="underline" target="_blank" rel="noopener noreferrer">U.S. Food and Drug Administration</a>
+            , public domain
           </figcaption>
         </figure>
 
-        {/* What Is Psilocybin */}
+        {/* Opening */}
+        <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
+          <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
+            Psilocybin is the substance that makes some mushrooms
+            psychedelic. A company called Compass Pathways makes it in a lab
+            and has tested it on people with depression that other medicines
+            did not help. Now the FDA must decide if it works well enough,
+            and safely enough, to become a medicine.
+          </p>
+          <p>
+            Here is what the studies found, what they could not show, and what
+            still has to happen.
+          </p>
+        </section>
+
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
             What Is Psilocybin?
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Psilocybin is a naturally occurring psychedelic compound produced
-              by more than 200 species of fungi, most belonging to the genus{" "}
-              <em>Psilocybe</em>. When ingested, psilocybin is rapidly
-              converted by the body into psilocin, which binds to serotonin
-              5-HT2A receptors in the brain. This triggers a cascade of
-              neurological effects including altered perception, profound
-              changes in mood and cognition, and what researchers describe as
-              increased neural connectivity &mdash; brain regions that do not
-              normally communicate begin to interact.
+              Psilocybin is made by certain mushrooms. The body turns it into psilocin, which acts on serotonin receptors in the brain and changes mood, thinking and what a person sees and hears.
             </p>
             <p>
-              The most commonly known psilocybin mushroom is{" "}
-              <Link
-                href="/mushrooms/psilocybe-cubensis"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Psilocybe cubensis</em>
-              </Link>
-              , a tropical and subtropical species found across the Americas,
-              Southeast Asia, and Australia. In temperate climates, the
-              liberty cap (
-              <Link
-                href="/mushrooms/psilocybe-semilanceata"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Psilocybe semilanceata</em>
-              </Link>
-              ) is the most widespread species. The Pacific Northwest is home
-              to several potent species including{" "}
-              <Link
-                href="/mushrooms/psilocybe-cyanescens"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Psilocybe cyanescens</em>
-              </Link>{" "}
-              and{" "}
-              <Link
-                href="/mushrooms/psilocybe-azurescens"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Psilocybe azurescens</em>
-              </Link>
-              , the latter considered the most potent psilocybin mushroom known.
-            </p>
-            <p>
-              Psilocybin was first isolated in 1958 by Albert Hofmann, the
-              Swiss chemist who had also discovered LSD. It was classified as a
-              Schedule I controlled substance in the United States in 1970 under
-              the Controlled Substances Act, effectively halting research for
-              decades.
+              The chemist Albert Hofmann first isolated it in 1958. In 1970 the United States put it in Schedule I, the strictest group of controlled drugs, and research nearly stopped for decades. The drug the FDA is reviewing is made in a lab, not taken from mushrooms.
             </p>
           </div>
         </section>
 
-        {/* Clinical Evidence */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            The Clinical Evidence
+            What the Studies Found
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
+            <h3 className="text-base font-semibold text-foreground">Depression that other medicines did not help</h3>
             <p>
-              Modern psilocybin research restarted in the early 2000s, led by
-              Roland Griffiths at Johns Hopkins University and Stephen Ross at
-              NYU. Since then, a substantial body of clinical evidence has
-              accumulated across multiple conditions.
+              Before the two large trials below, Compass ran a study with 233 people, <a href="https://pubmed.ncbi.nlm.nih.gov/36322843/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">published in 2022</a>. After three weeks, scores on a 60-point depression scale had fallen 6.6 points more on the highest dose than on a very low dose. By 12 weeks the benefit was less clear.
             </p>
-
-            <div className="rounded-xl border border-border bg-card p-5 space-y-4">
-              <h3 className="text-base font-semibold text-foreground">
-                Treatment-Resistant Depression
-              </h3>
-              <p>
-                The most advanced indication. Compass Pathways&apos; phase 2b
-                trial (published in <em>The New England Journal of
-                Medicine</em> in 2022) enrolled 233 patients with
-                treatment-resistant depression who had failed at least two
-                prior antidepressant treatments. A single 25mg dose of
-                synthetic psilocybin, administered with psychological support,
-                produced rapid and significant reductions in depression scores
-                at three weeks. The response rate (50% reduction in MADRS
-                score) was 37% for the 25mg group versus 18% for the 1mg
-                control.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                Major Depressive Disorder
-              </h3>
-              <p>
-                A 2023 Johns Hopkins study found that two sessions of psilocybin
-                therapy produced antidepressant effects lasting at least 12
-                months in patients with major depression. The study, published
-                in the <em>Journal of Psychopharmacology</em>, reported that
-                75% of participants showed clinically significant response at
-                12 months, and 58% were in remission.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                End-of-Life Anxiety
-              </h3>
-              <p>
-                Some of the most compelling evidence comes from studies of
-                patients with terminal cancer diagnoses. A landmark 2016 NYU
-                trial found that a single dose of psilocybin produced
-                immediate, substantial, and sustained decreases in anxiety and
-                depression in patients with life-threatening cancer. At
-                six-month follow-up, approximately 80% of participants showed
-                clinically significant reductions in distress. These effects
-                were still present at 4.5-year follow-up.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                Addiction
-              </h3>
-              <p>
-                A 2022 Johns Hopkins trial of psilocybin for alcohol use
-                disorder found that participants who received psilocybin
-                therapy had an 83% reduction in heavy drinking days compared to
-                51% for active placebo, with effects sustained at 8 months.
-                Separate pilot studies have shown promising results for tobacco
-                cessation, with an 80% abstinence rate at six months (compared
-                to ~35% for the best available pharmacotherapy).
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                PTSD and Other Conditions
-              </h3>
-              <p>
-                Early-stage trials are underway for PTSD, obsessive-compulsive
-                disorder, anorexia nervosa, cluster headaches, and chronic pain.
-                Results are preliminary but have been sufficiently promising to
-                attract significant research funding.
-              </p>
-            </div>
+            <p>
+              Side effects were common: 77% of people had at least one, such as headache, nausea or dizziness. Some people in every dose group had suicidal thoughts or hurt themselves. If you are having thoughts like that, call or text 988 in the US or Canada, any time.
+            </p>
+            <h3 className="text-base font-semibold text-foreground">Major depression</h3>
+            <p>
+              In a small Johns Hopkins study, <a href="https://pubmed.ncbi.nlm.nih.gov/35166158/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">published in 2022</a>, 24 people were followed for a year. At 12 months, 75% still had a much lower depression score. But by then everyone had been given psilocybin, so there was no untreated group to compare them with.
+            </p>
+            <h3 className="text-base font-semibold text-foreground">Fear and low mood in people with cancer</h3>
+            <p>
+              A 2016 trial at New York University had <a href="https://pubmed.ncbi.nlm.nih.gov/27909164/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">29 patients</a>. About 60 to 80% still felt clearly better after six and a half months. A <a href="https://pubmed.ncbi.nlm.nih.gov/31916890/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">later follow-up</a> reached 15 of them. The researchers said only limited conclusions can be drawn, because everyone had received the drug by then.
+            </p>
+            <h3 className="text-base font-semibold text-foreground">Alcohol</h3>
+            <p>
+              In a <a href="https://pubmed.ncbi.nlm.nih.gov/36001306/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">2022 trial with 95 people</a>, all of them had talking therapy. Over 32 weeks, those given psilocybin drank heavily on about 10% of days. Those given a different drug as a comparison did so on about 24% of days.
+            </p>
+            <h3 className="text-base font-semibold text-foreground">Smoking</h3>
+            <p>
+              A <a href="https://pubmed.ncbi.nlm.nih.gov/25213996/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">2014 pilot study</a> had only 15 people and no comparison group, so it cannot show whether psilocybin was the reason people quit.
+            </p>
           </div>
         </section>
 
-        <figure className="my-8">
-          <img
-            src="/articles/psilocybin-therapy-fda-approval/02.jpg"
-            alt="Psilocybe semilanceata liberty cap mushroom with its distinctive pointed conical cap and slender stem"
-            className="w-full rounded-xl"
-            loading="lazy"
-          />
-          <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            Psilocybe semilanceata (liberty cap), the most widespread psilocybin mushroom in temperate climates — Photo: Alan Rockefeller / Wikimedia Commons (CC BY-SA 3.0)
-          </figcaption>
-        </figure>
-
-        {/* The FDA Path */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
             The Path to FDA Approval
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              The FDA designated psilocybin a &ldquo;Breakthrough
-              Therapy&rdquo; for treatment-resistant depression in 2018, a
-              status that accelerates the review process for drugs that show
-              substantial improvement over existing treatments.
+              In 2018 the FDA gave Compass&apos;s drug &ldquo;Breakthrough Therapy&rdquo; status for treatment-resistant depression. That status speeds up the work on a drug. It does not mean the drug is approved.
             </p>
             <p>
-              Compass Pathways is the furthest along in the regulatory
-              process. The company is running five phase 3 trials across the
-              United States, enrolling patients with treatment-resistant
-              depression who have failed at least two adequate courses of
-              antidepressant therapy. The trials are testing COMP360, a
-              synthetic formulation of psilocybin, administered in a
-              single 25mg dose under clinical supervision.
+              Compass Pathways is the furthest along. It finished sending its
+              application in November 2026, and the FDA accepted it for review
+              in December. The drug, COMP360, is synthetic psilocybin given
+              under supervision to people whose depression did not improve
+              after at least two antidepressants.
             </p>
             <p>
-              The phase 3 program was designed in consultation with the FDA
-              and includes:
+              The application rests on two phase 3 trials and one phase 2b
+              study, with more than 1,000 participants in total. The company
+              reports these main results, measured on a 60-point depression
+              scale after six weeks:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Two pivotal efficacy trials comparing psilocybin 25mg to a 1mg
-                active control (the 1mg dose is intended to produce minimal
-                psychoactive effects while maintaining blinding)
+                <strong>First phase 3 trial:</strong> scores fell{" "}
+                <a href="https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.6 points more</a>{" "}
+                with one 25mg dose than with a placebo.
               </li>
               <li>
-                A long-term safety trial tracking outcomes over 12 months
-              </li>
-              <li>
-                An open-label extension study for non-responders
-              </li>
-              <li>
-                A study examining repeat dosing in patients who initially
-                respond but later relapse
+                <strong>Second phase 3 trial:</strong> scores fell{" "}
+                <a href="https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">3.8 points more</a>{" "}
+                with two 25mg doses than with two 1mg doses.
               </li>
             </ul>
             <p>
-              Compass expects to submit its New Drug Application (NDA) in
-              2026, with an FDA decision potentially in late 2026 or early
-              2027. If approved, psilocybin would become the first
-              psychedelic compound to receive FDA marketing authorization.
+              These are the company&apos;s own findings, not the FDA&apos;s
+              conclusions. The FDA now checks the data on benefits and risks
+              itself.
             </p>
+            <h3 className="text-base font-semibold text-foreground">What happens next</h3>
+            <ul className="list-disc space-y-2 pl-6">
+              <li>
+                <strong>The decision:</strong> July 4, 2027 is a target, not a
+                promise. Compass holds an FDA voucher meant to shorten the
+                review, and some people had{" "}
+                <a href="https://apnews.com/article/psilocybin-fda-psychedelic-trump-compass-0dacb9435e033dd12be53dc57f7e5d71" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">expected an answer sooner</a>, the Associated Press
+                reports.
+              </li>
+              <li>
+                <strong>If the answer is yes:</strong> the Drug Enforcement
+                Administration (DEA) must still move the drug out of Schedule I
+                before doctors can use it. It would be the first
+                psilocybin drug the FDA has approved.
+              </li>
+              <li>
+                <strong>Until then:</strong> nothing changes for patients, and
+                outside approved research, psilocybin stays illegal under US federal law.
+              </li>
+            </ul>
             <p>
-              The FDA&apos;s August 2024 rejection of MDMA-assisted therapy
-              for PTSD (Lykos Therapeutics, formerly MAPS) cast a shadow over
-              the psychedelic medicine field. The agency cited concerns about
-              trial methodology, functional unblinding (patients could tell
-              whether they received MDMA or placebo), and the difficulty of
-              separating drug effects from therapy effects. Compass has stated
-              that its trial design accounts for these concerns, but the MDMA
-              rejection raised the bar for all psychedelic drug applications.
-            </p>
-          </div>
-        </section>
-
-        {/* How Therapy Sessions Work */}
-        <section className="mt-10">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            How Psilocybin Therapy Sessions Work
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>
-              Psilocybin therapy is not &ldquo;take a pill and go home.&rdquo;
-              It is a structured process involving preparation, a guided
-              psychedelic experience, and integration. This model has been
-              consistent across virtually all clinical trials and state-level
-              programs.
-            </p>
-            <div className="rounded-xl border border-border bg-card p-5 space-y-4">
-              <h3 className="text-base font-semibold text-foreground">
-                Preparation (1&ndash;2 sessions before dosing)
-              </h3>
-              <p>
-                The patient meets with a trained therapist or facilitator to
-                discuss their mental health history, set intentions for the
-                experience, and learn what to expect. The therapist establishes
-                a relationship of trust that will be crucial during the dosing
-                session. Patients are screened for contraindications including
-                personal or family history of psychotic disorders, certain
-                cardiac conditions, and current use of serotonergic medications.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                The Dosing Session (6&ndash;8 hours)
-              </h3>
-              <p>
-                The patient takes a capsule containing a measured dose of
-                synthetic psilocybin (typically 25mg in clinical trials) in a
-                comfortable, controlled setting, often a room designed to feel
-                more like a living room than a clinic. One or two trained
-                facilitators remain present throughout the session. Patients
-                typically wear an eye mask and listen to a curated music
-                playlist. The experience lasts 4&ndash;6 hours, during which
-                the facilitators provide supportive presence but minimal
-                direction. The effects peak at approximately 2&ndash;3 hours
-                and gradually subside.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                Integration (1&ndash;3 sessions after dosing)
-              </h3>
-              <p>
-                In the days and weeks following the dosing session, the patient
-                meets with the therapist to process the experience, discuss
-                insights that emerged, and work on translating any
-                psychological shifts into lasting changes. Integration is
-                considered by researchers to be a critical component of the
-                therapeutic process.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* State-Level Landscape */}
-        <section className="mt-10">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            The State-Level Landscape
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>
-              While federal approval remains pending, several states have
-              created their own legal frameworks for psilocybin access.
-            </p>
-
-            <div className="rounded-xl border border-border bg-card p-5 space-y-4">
-              <h3 className="text-base font-semibold text-foreground">
-                Oregon (Measure 109)
-              </h3>
-              <p>
-                Oregon became the first state to legalize regulated psilocybin
-                therapy when voters passed Measure 109 in November 2020. The
-                Oregon Health Authority spent two years developing the
-                regulatory framework, and the first licensed psilocybin
-                service centers opened in mid-2023. The program allows adults
-                21 and older to receive psilocybin in supervised sessions at
-                licensed facilities. No diagnosis or prescription is required.
-                As of early 2026, approximately 30 licensed service centers are
-                operating statewide. Sessions typically cost $1,500&ndash;$3,500,
-                which is not covered by insurance. Facilitators complete a
-                state-mandated training program. Early reports indicate strong
-                demand, particularly from people with depression, anxiety, and
-                end-of-life distress.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                Colorado (Proposition 122)
-              </h3>
-              <p>
-                Colorado voters passed Proposition 122 in November 2022,
-                decriminalizing psilocybin possession and establishing a
-                framework for regulated &ldquo;healing centers.&rdquo; The
-                state&apos;s Natural Medicine Division has been developing
-                rules for licensed facilitator training and service center
-                operations. The first healing centers are expected to open in
-                2025&ndash;2026. Colorado&apos;s law also decriminalized
-                possession of several other natural psychedelics including
-                DMT, ibogaine, and mescaline (excluding peyote).
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                New Mexico
-              </h3>
-              <p>
-                New Mexico passed legislation in 2024 creating a regulated
-                psilocybin therapy program, with the state health department
-                tasked with developing regulations. Licensed access is expected
-                to begin in December 2026. New Mexico has a long history of
-                psychedelic research &mdash; the University of New Mexico hosted
-                some of the earliest modern psilocybin studies.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                Washington
-              </h3>
-              <p>
-                Washington state approved a psilocybin therapy pilot program
-                in 2024, allowing a limited number of licensed providers to
-                offer supervised psilocybin sessions. The pilot is designed to
-                generate data on safety and efficacy in a real-world clinical
-                setting before the state considers broader legalization.
-              </p>
-
-              <h3 className="text-base font-semibold text-foreground">
-                Other States
-              </h3>
-              <p>
-                Psilocybin legislation has been introduced in more than 20
-                states. Connecticut, Hawaii, Maryland, New York, and Texas have
-                all considered bills related to psilocybin research, therapy
-                programs, or decriminalization. Most have not advanced to a
-                vote, but the legislative momentum is notable.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Current Legal Status */}
-        <section className="mt-10">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            Current Legal Status
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>
-              Psilocybin remains a Schedule I controlled substance under
-              federal law in the United States, meaning it is classified as
-              having &ldquo;no currently accepted medical use&rdquo; and a
-              &ldquo;high potential for abuse.&rdquo; This classification
-              creates a legal tension with state programs: Oregon&apos;s
-              psilocybin service centers operate legally under state law while
-              technically violating federal law, similar to the situation with
-              state-legal cannabis.
-            </p>
-            <p>
-              The Department of Justice has not signaled an intent to enforce
-              federal law against state-licensed psilocybin programs. However,
-              the Schedule I status complicates research funding, banking for
-              psilocybin businesses, and insurance coverage.
-            </p>
-            <p>
-              Internationally, psilocybin&apos;s legal status varies widely.
-              It is legal for therapeutic use in Jamaica and the Netherlands
-              (where psilocybin-containing truffles are sold openly). It is
-              decriminalized in Portugal and parts of Brazil. Australia
-              rescheduled psilocybin for therapeutic use in July 2023, making
-              it available by prescription from specially authorized
-              psychiatrists. Canada has granted individual exemptions for
-              psilocybin therapy in palliative care settings.
+              In August 2024 the FDA turned down a different psychedelic treatment, MDMA for PTSD. One worry was that patients could tell whether they had been given the real drug, which makes a trial harder to trust. Psilocybin trials face the same problem.
             </p>
           </div>
         </section>
 
-        {/* Risks and Contraindications */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            Risks and Contraindications
+            What Happens in a Trial
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Psilocybin is physiologically one of the safest psychoactive
-              compounds known. It is not addictive, does not produce physical
-              dependence, and has an extremely wide safety margin &mdash; the
-              ratio between a psychoactive dose and a lethal dose is estimated
-              at roughly 1,000:1. No deaths from psilocybin toxicity alone
-              have been documented in clinical settings.
+              People in these trials do not take a capsule home. They are checked first for health problems that would make it unsafe. They meet trained staff before the session, the staff stay with them for the several hours it lasts, and they talk about it together afterwards.
             </p>
             <p>
-              However, psilocybin is not without risks:
+              This matters when reading the results. The studies tested the drug together with that care, not the drug alone.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-10">
+          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
+            What Some States Allow
+          </h2>
+          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
+            <p>
+              State rules are separate from the FDA&apos;s decision, and outside approved research, psilocybin is still illegal under US federal law.
+            </p>
+            <ul className="list-disc space-y-2 pl-6">
+              <li>
+                <strong>Oregon:</strong> voters passed Measure 109 in November 2020. The state <a href="https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">licenses and regulates</a> psilocybin services.
+              </li>
+              <li>
+                <strong>Colorado:</strong> voters passed Proposition 122 in 2022. The state licenses healing centers, and <a href="https://coloradosun.com/2025/05/29/psilocybin-healing-industry-colorado-regulations/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">five had a licence by May 2025</a>. State law also allows <a href="https://leg.colorado.gov/bills/sb23-290" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">some personal use</a>, but not sales outside the licensed system.
+              </li>
+              <li>
+                <strong>New Mexico:</strong> the governor signed the Medical Psilocybin Act in April 2025. The health department <a href="https://www.nmhealth.org/about/mcpp/mpp/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">aims to have the program in place by December 31, 2026</a>. We have not found confirmation that patients are being treated yet.
+              </li>
+              <li>
+                <strong>Washington:</strong> a 2023 law set up <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=19.410.010" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">a small pilot program</a> at the University of Washington, for people including veterans and first responders.
+              </li>
+            </ul>
+            <p>
+              Checked on December 23, 2026. These rules change, so look at the state&apos;s own website for the latest.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-10">
+          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
+            Risks
+          </h2>
+          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
+            <p>
+              Psilocybin is not harmless. In trials, people take it with
+              trained staff beside them. A study in Australia counted{" "}
+              <a href="https://pubmed.ncbi.nlm.nih.gov/38771189/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">ten deaths linked to psilocybin</a>{" "}
+              from 2000 to 2023. Accidents were the most common cause, and most
+              of these people had taken other drugs too.
+            </p>
+            <p>
+              The known risks:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
@@ -544,189 +291,68 @@ export default function PsilocybinTherapyFdaApprovalPage() {
               <li>
                 <strong>Cardiovascular effects:</strong> Psilocybin causes
                 modest, transient increases in heart rate and blood pressure.
-                This is generally not dangerous in healthy individuals but may
-                be a concern for people with uncontrolled hypertension or
-                certain cardiac conditions.
+                This can be a danger for people with high blood pressure or heart problems.
               </li>
               <li>
                 <strong>Drug interactions:</strong> Psilocybin interacts with
-                serotonergic medications, particularly SSRIs and MAOIs. Most
-                clinical trials require patients to taper off antidepressants
-                before receiving psilocybin, which itself carries risks.
+                serotonergic medications, particularly SSRIs and MAOIs. Nobody should
+                stop a prescribed medicine without talking to their doctor.
               </li>
               <li>
                 <strong>Hallucinogen persisting perception disorder
                 (HPPD):</strong> A rare condition in which visual disturbances
                 (trailing images, halos, geometric patterns) persist long after
-                the psychedelic experience has ended. Incidence in clinical
-                trials has been extremely low but not zero.
+                the psychedelic experience has ended.
               </li>
             </ul>
+          </div>
+        </section>
+
+        <section className="mt-10">
+          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
+            Wild Mushrooms Are Not This Medicine
+          </h2>
+          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              The risk profile of psilocybin in controlled clinical settings is
-              markedly different from unsupervised use. Almost all serious
-              adverse events in the literature have occurred outside clinical
-              contexts, often involving unknown doses, pre-existing psychiatric
-              conditions, or concurrent substance use.
+              The trials use a lab-made drug in an exact amount. A wild mushroom is different: nobody can tell by looking how strong it is, or be sure from a photo what it is.
+            </p>
+            <p>
+              Some deadly mushrooms look like ones that contain psilocybin.{" "}<Link href="/mushrooms/galerina-marginata" className="text-primary underline hover:text-primary/80 transition"><em>Galerina marginata</em></Link>, the funeral bell, is small and brown and has the same poisons as the death cap. They can destroy the liver.
+            </p>
+            <p>
+              If someone may have eaten a poisonous mushroom, do not wait for symptoms. In the US and Canada, call 911 if they collapse, have a seizure, have trouble breathing or cannot be woken. Otherwise call a poison centre now:{" "}
+              <a href="tel:+18002221222" className="whitespace-nowrap text-primary underline">1-800-222-1222</a> in the US,{" "}
+              <a href="tel:+18447647669" className="whitespace-nowrap text-primary underline">1-844-764-7669</a> in Canada, or{" "}
+              <a href="tel:+18004635060" className="whitespace-nowrap text-primary underline">1-800-463-5060</a> in Quebec.
             </p>
           </div>
         </section>
 
-        <figure className="my-8">
-          <img
-            src="/articles/psilocybin-therapy-fda-approval/03.jpg"
-            alt="A single Psilocybe semilanceata liberty cap mushroom growing in a grassy field"
-            className="w-full rounded-xl"
-            loading="lazy"
-          />
-          <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            A liberty cap in its natural grassland habitat — clinical psilocybin therapy uses synthetic compounds, not wild mushrooms — Photo: Dohduhdah / Wikimedia Commons (Public Domain)
-          </figcaption>
-        </figure>
-
-        {/* Wild Psilocybin Mushrooms */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            A Note on Wild Psilocybin Mushrooms
+            What an Approval Would Change
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>
-              Clinical psilocybin therapy uses synthetically produced,
-              precisely dosed psilocybin in capsule form. This is different
-              from consuming wild psilocybin mushrooms, which carry additional
-              risks including variable potency, species misidentification, and
-              contamination.
-            </p>
-            <p>
-              The most serious risk of foraging for psilocybin mushrooms is
-              misidentification. Several deadly species resemble psilocybin
-              mushrooms, most notably{" "}
-              <Link
-                href="/mushrooms/galerina-marginata"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Galerina marginata</em>
-              </Link>
-              , a small brown mushroom that contains the same lethal amatoxins
-              as the death cap and frequently grows in the same habitats as{" "}
-              <Link
-                href="/mushrooms/psilocybe-cyanescens"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Psilocybe cyanescens</em>
-              </Link>
-              . Multiple fatalities have been attributed to foragers confusing
-              <em> Galerina</em> with <em>Psilocybe</em> species.
-            </p>
-            <p>
-              The legalization of psilocybin therapy does not make foraging for
-              wild psilocybin mushrooms legal or safe. Even in Oregon and
-              Colorado, possession of psilocybin mushrooms outside of licensed
-              settings remains restricted.
-            </p>
-          </div>
-        </section>
-
-        {/* What Approval Would Mean */}
-        <section className="mt-10">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            What FDA Approval Would Mean
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>
-              If the FDA approves Compass Pathways&apos; psilocybin therapy
-              for treatment-resistant depression, it would represent a
-              watershed moment for psychedelic medicine and for mental health
-              treatment more broadly.
-            </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                <strong>Insurance coverage:</strong> FDA-approved treatments
-                can be covered by insurance. This would make psilocybin therapy
-                accessible to patients who cannot afford the $1,500&ndash;$3,500
-                out-of-pocket cost of state-level programs.
+                <strong>Doctors:</strong> after the DEA step, doctors could use this one drug for the illness it was approved for, under the rules the FDA sets.
               </li>
               <li>
-                <strong>Rescheduling:</strong> FDA approval would likely trigger
-                DEA rescheduling of psilocybin from Schedule I (no accepted
-                medical use) to Schedule II or III (accepted medical use with
-                restrictions). This would ease research barriers and resolve
-                some of the federal-state legal conflicts.
+                <strong>Cost:</strong> insurers would decide for themselves whether to pay. An approval does not promise that.
               </li>
               <li>
-                <strong>Clinical access:</strong> Psychiatrists and other
-                qualified prescribers could offer psilocybin therapy under FDA
-                guidelines, dramatically expanding access beyond the handful of
-                states with their own programs.
+                <strong>Research:</strong> moving the drug out of Schedule I could make studies easier to run.
               </li>
               <li>
-                <strong>Research acceleration:</strong> Rescheduling would
-                simplify the regulatory burden on researchers, enabling larger,
-                more diverse trials for additional indications including PTSD,
-                addiction, and eating disorders.
-              </li>
-              <li>
-                <strong>Precedent:</strong> Approval of psilocybin would
-                establish a regulatory pathway for other psychedelic compounds,
-                including MDMA (pending resubmission), LSD (in early-stage
-                trials for anxiety), and DMT (being studied for depression).
+                <strong>Mushrooms:</strong> an approval would cover Compass&apos;s drug. It would not make psilocybin mushrooms legal.
               </li>
             </ul>
             <p>
-              FDA approval would not make psilocybin available over the counter
-              or for unsupervised use. The drug would almost certainly be
-              approved under a Risk Evaluation and Mitigation Strategy (REMS),
-              requiring administration in certified clinical settings by trained
-              healthcare providers. Patients would not take psilocybin home.
+              If the FDA says no, it would explain why, and the company could run more studies and apply again. We will update this page when there is a decision.
             </p>
           </div>
         </section>
 
-        {/* Closing */}
-        <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-          <p>
-            The path from a mushroom growing in a cow pasture to an
-            FDA-approved medicine has taken decades, involved thousands of
-            patients in clinical trials, and navigated one of the most complex
-            regulatory and cultural landscapes in modern medicine. Whether the
-            FDA says yes or no to Compass Pathways&apos; application, the
-            science of psilocybin therapy has already fundamentally changed the
-            conversation about how we treat depression, addiction, and
-            existential distress.
-          </p>
-          <p>
-            For species profiles of psilocybin-producing mushrooms, including
-            identification characteristics and distribution, see our pages on{" "}
-            <Link
-              href="/mushrooms/psilocybe-cubensis"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              <em>Psilocybe cubensis</em>
-            </Link>
-            ,{" "}
-            <Link
-              href="/mushrooms/psilocybe-semilanceata"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              <em>Psilocybe semilanceata</em>
-            </Link>
-            ,{" "}
-            <Link
-              href="/mushrooms/psilocybe-cyanescens"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              <em>Psilocybe cyanescens</em>
-            </Link>
-            , and{" "}
-            <Link
-              href="/mushrooms/psilocybe-azurescens"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              <em>Psilocybe azurescens</em>
-            </Link>
-            .
-          </p>
-        </section>
       </article>
     </>
   );
