@@ -13,6 +13,8 @@ export interface UndersidePhoto {
   licenseUrl: string;
   /** Served at a smaller size than the original (Wikimedia rescale); the credit line says so. */
   resized?: boolean;
+  /** Said in place of the standard line when someone changed the photo before we got it. */
+  changes?: string;
 }
 
 export interface UndersidePair {
@@ -76,6 +78,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_collection.jpg",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      changes: "Cropped on Wikimedia Commons, not changed by us.",
     },
   },
   // Batch: Funeral Bell (Doof DOOF-COMPARE-IMAGES-211). Stems compared directly.
@@ -133,6 +136,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_collection.jpg",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      changes: "Cropped on Wikimedia Commons, not changed by us.",
     },
   },
 };
