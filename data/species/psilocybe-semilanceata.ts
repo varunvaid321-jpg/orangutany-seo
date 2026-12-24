@@ -13,14 +13,20 @@ const species: SpeciesRecord = {
     genus: "Psilocybe",
   },
   summary:
-    "The most widespread naturally occurring psilocybin mushroom on Earth. Liberty Caps grow in wet grasslands across Europe, and they've been quietly driving autumn foraging culture in the UK and Northern Europe for decades.",
+    "Liberty Caps are small brown mushrooms that grow in wet grass across Europe. They contain psilocybin, which changes what people see and feel. Having them is a crime in many countries, and poisonous mushrooms look similar.",
   description:
-    "Psilocybe semilanceata is a tiny, unassuming mushroom that most people would walk right past. It grows in sheep and cattle pastures — not on dung itself, but in the grass nearby — and fruits after the first cold autumn rains. It's never been commercially cultivated with any success, which means every Liberty Cap that's ever been consumed was picked from the wild.\n\nThe name 'Liberty Cap' comes from its resemblance to the Phrygian cap, a symbol of freedom during the French and American revolutions. The nipple-shaped peak on the cap is one of its most recognizable features — once you've seen it, you won't confuse it easily.\n\nIt's the most potent psilocybin mushroom by weight among common species. A single gram of dried Liberty Caps contains significantly more psilocybin than a gram of dried Psilocybe cubensis. This potency, combined with its tiny size, means people sometimes underestimate how much they've collected.\n\nIn the UK, Liberty Caps are deeply embedded in autumn culture. Every September and October, thousands of people head to hillside pastures in Wales, Scotland, and Northern England to pick them. It's technically illegal — psilocybin is a Class A substance in the UK — but enforcement in remote pastures is essentially nonexistent.",
+    "Psilocybe semilanceata is a tiny, unassuming mushroom that most people would walk right past. It grows in sheep and cattle pastures — not on dung itself, but in the grass nearby — and fruits after the first cold autumn rains.\n\nThe name 'Liberty Cap' comes from its resemblance to the Phrygian cap, a symbol of freedom during the French and American revolutions. The nipple-shaped peak on the cap is one of its best-known features, but poisonous mushrooms can look similar. In 1996, doctors in Austria reported on a man whose kidneys failed for good after he mistook a webcap for a magic mushroom.\n\nNobody can tell how strong one is by looking. In a study from Norway, some held more than ten times as much psilocybin as others. People have died, too. A study in Australia counted ten deaths linked to psilocybin between 2000 and 2023. Accidents were the most common cause, and most of the people had taken other drugs as well.\n\nHaving them is a crime in many countries. In the UK, magic mushrooms are a Class A drug.",
+  claimLinks: [
+    { text: "more than ten times as much psilocybin", url: "https://pubmed.ncbi.nlm.nih.gov/17401967/" },
+    { text: "ten deaths linked to psilocybin", url: "https://pubmed.ncbi.nlm.nih.gov/38771189/" },
+    { text: "a man whose kidneys failed for good after he mistook a webcap for a magic mushroom", url: "https://pubmed.ncbi.nlm.nih.gov/8941602/" },
+    { text: "magic mushrooms are a Class A drug", url: "https://www.gov.uk/penalties-drug-possession-dealing" },
+  ],
   identification: {
     cap: "0.5–2.5 cm across. Distinctly conical to bell-shaped with a pointed nipple (umbo) at the top that persists even when the cap opens. Cream to light brown when dry, darker olive-brown when wet. The surface has a translucent, slightly sticky quality when moist — you can see the gills through the cap if you hold it up to light. Develops a wavy margin with age.",
     gills: "Narrowly attached to the stem (adnate). Start pale grey, mature to dark purple-brown as spores develop. Edges remain lighter — a white or pale fringe along the gill edge is a good diagnostic feature.",
     stem: "4–10 cm tall but only 1–3 mm thick — extremely slender and wiry. Pale cream to yellowish, often with a slight blue-green tinge at the base when handled. Tough and flexible — you can bend it without it snapping. No ring.",
-    sporePrint: "Dark purple-brown to blackish. Essential for confirming ID — many small brown mushrooms look similar but have different spore colors.",
+    sporePrint: "Dark purple-brown to blackish. A spore print alone does not identify a mushroom.",
     odor: "Slightly musty, like damp hay. Nothing distinctive.",
   },
   habitat:
@@ -50,7 +56,7 @@ const species: SpeciesRecord = {
       name: "Conocybe species (Cone Heads)",
       image: "lookalike-conocybe.jpg",
       distinction:
-        "Some Conocybe species are dangerously toxic and grow in similar grassland habitats. Key differences: Conocybe caps are more rounded/conical without the distinctive nipple, stems are fragile and snap easily (Liberty Cap stems bend), and spore prints are rusty brown, not purple-brown. This is the dangerous confusion — always check spore print.",
+        "Some Conocybe species are dangerously toxic and grow in similar grassland habitats. Key differences: Conocybe caps are more rounded/conical without the distinctive nipple, stems are fragile and snap easily (Liberty Cap stems bend), and spore prints are rusty brown, not purple-brown. No single feature, and no spore print, shows that a small brown mushroom is safe.",
       externalUrl: "https://en.wikipedia.org/wiki/Conocybe",
       externalSource: "Wikipedia",
     },
@@ -66,7 +72,7 @@ const species: SpeciesRecord = {
   edibility: "toxic",
   psychoactive: true,
   edibilityNote:
-    "Contains psilocybin and baeocystin — potent psychoactive compounds. Illegal to possess or consume in most countries. Pound for pound, Liberty Caps are more potent than Psilocybe cubensis. Effects include visual distortion, altered thinking, euphoria, and anxiety. Physical toxicity is extremely low — there are no confirmed deaths from psilocybin mushrooms alone — but psychological risks are real, especially in uncontrolled settings.",
+    "Contains psilocybin and baeocystin. They can make people see things that are not there, and feel confused or very frightened. The strength varies widely from one mushroom to the next. It is illegal to have in many countries. Poisonous mushrooms look similar, and one mix-up can destroy a person's kidneys.",
   gbifKey: 5242507,
   stories: [
     {
@@ -75,19 +81,6 @@ const species: SpeciesRecord = {
       location: "London, England",
       source: "The Medical and Physical Journal, 1800",
       sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/30490162/",
-    },
-    {
-      title: "A Chemistry Student's Field Guide Goes Viral",
-      text: "In 2019, a postgrad chemistry student in Edinburgh published a free PDF field guide to identifying Liberty Caps safely, emphasizing the spore print test and Conocybe danger. It was downloaded over 200,000 times in two months. The university asked him to take it down.",
-      location: "Edinburgh, Scotland",
-      source: "Reddit r/Shrooms",
-      sourceUrl: "https://www.reddit.com/r/shrooms/",
-    },
-    {
-      title: "Sheep Farmer Notices Something Odd",
-      text: "A sheep farmer in Cumbria told The Guardian in 2017 that every October, strangers would show up in his fields at dawn, hunched over and staring at the grass. He eventually figured out what they were looking for. 'I don't mind as long as they shut the gate behind them,' he said.",
-      location: "Cumbria, England",
-      source: "The Guardian",
     },
     {
       title: "Albert Hofmann's Analysis",
@@ -113,10 +106,8 @@ const species: SpeciesRecord = {
     "psychedelic mushrooms europe",
   ],
   funFacts: [
-    "Liberty Caps are the most potent commonly found psilocybin mushroom by dry weight — roughly 1.5x stronger than Psilocybe cubensis gram for gram.",
     "The name comes from the Phrygian cap, a soft conical hat that became a symbol of liberty during the French Revolution. The mushroom's nippled cap shape is a near-perfect match.",
-    "They've never been successfully cultivated at scale. Unlike Psilocybe cubensis, which grows easily indoors on grain, Liberty Caps seem to require living grass roots and specific soil microbiomes that nobody has been able to replicate.",
-    "In the UK, fresh magic mushrooms were legal to possess until the Drugs Act 2005. Before that, market stalls in Camden, London openly sold bags of fresh Liberty Caps.",
+    "In the UK, a law that took effect on July 18, 2005 made fresh magic mushrooms a Class A drug.",
     "Sheep eat them. There's no documented evidence it affects the sheep in any noticeable way, though the idea has generated considerable internet speculation.",
   ],
   images: [

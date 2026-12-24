@@ -64,7 +64,7 @@ const species: SpeciesRecord = {
   funFacts: [
     "The name 'luteofolius' literally means 'yellow-leaved' in Latin — a nod to the vivid yellow gills that make young specimens instantly recognizable.",
     "Gymnopilus luteofolius can produce clusters of 30+ mushrooms from a single stump, creating dramatic cascading displays that are among the most photogenic of wood-decay fungi.",
-    "The bitter styrylpyrone compounds are so intensely unpleasant that even a small taste test will pucker the mouth — nature's own 'do not eat' sign.",
+    "Its very bitter taste comes from compounds called styrylpyrones. Taste does not show whether a mushroom is safe, so never taste one to check.",
     "As a white-rot fungus, it selectively breaks down lignin (the compound that makes wood rigid), leaving behind bleached, spongy cellulose — essentially turning a stump into a natural sponge.",
     "Some collections test positive for psilocybin while others from the same geographic area test completely negative, making it one of the most chemically unpredictable mushrooms known.",
   ],
