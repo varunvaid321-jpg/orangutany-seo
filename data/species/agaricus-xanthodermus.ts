@@ -25,11 +25,11 @@ const species: SpeciesRecord = {
     odor: "Unpleasant chemical smell — described as ink, phenol, carbolic acid, or Indian ink. It can be faint or missing, and a pleasant smell does not make a mushroom safe.",
   },
   habitat:
-    "Extremely common in disturbed, nutrient-rich ground. Gardens, lawns, parks, playing fields, roadsides, hedgerows, churchyards, wood chip mulch, compost heaps. Also found in mixed woodland edges and under cypresses. Thrives in urban and suburban environments — which is exactly why so many people encounter it.",
+    "Disturbed ground, lawns and grassy places. Gardens, lawns, parks, playing fields, roadsides, hedgerows, churchyards, wood chip mulch, compost heaps. Also found in mixed woodland edges and under cypresses. Common in towns and suburbs.",
   season:
-    "Summer through autumn, typically July to November. Peak fruiting in September and October. Can appear earlier after warm rain. Often fruits in large troops or fairy rings.",
+    "About June to October in Britain and Ireland, and in autumn in southern Australia. In warm climates it can fruit over winter. Often grows in groups or fairy rings.",
   range:
-    "Widespread across Europe (extremely common in the UK, Ireland, France, Germany, Netherlands), very common in Australia and New Zealand (it causes most wild mushroom poisonings in the state of Victoria), found across temperate North America, and reported from South Africa and parts of South America.",
+    "Widespread in Europe and North America, and also found in North Africa and southern Africa. It was introduced to Australia, where it causes most wild mushroom poisonings in the state of Victoria.",
   lookAlikes: [
     {
       name: "Horse Mushroom (Agaricus arvensis)",
@@ -56,15 +56,23 @@ const species: SpeciesRecord = {
       slug: "agaricus-bisporus",
       image: "lookalike-bisporus.jpg",
       distinction:
-        "The cultivated supermarket mushroom. No yellow staining. Mild, pleasant smell. In the wild it's rarely encountered because it's almost entirely a commercially grown species. If you're finding white Agaricus mushrooms in your garden, assume Yellow Stainer until proven otherwise.",
+        "The cultivated supermarket mushroom. No yellow staining. Mild, pleasant smell. In the wild it's rarely encountered because it's almost entirely a commercially grown species. A white mushroom in a garden is not a shop mushroom, even if it looks the same.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Agaricus_bisporus",
       externalSource: "Wikipedia",
     },
+    {
+      name: "Destroying Angel (Amanita virosa)",
+      slug: "amanita-virosa",
+      distinction:
+        "Deadly. An all-white mushroom that can be mistaken for a white Agaricus, above all when young. Its gills stay white, its spore print is white, and it has a cup (volva) at the base that can be hidden in the soil. A mushroom that is not a Yellow Stainer could be something far worse.",
+      externalUrl: "https://www.inaturalist.org/taxa/58685-Amanita-virosa",
+      externalSource: "iNaturalist",
+    },
   ],
   edibility: "toxic",
   edibilityNote:
-    "TOXIC. Can cause nausea, vomiting, diarrhea and stomach cramps. Do not eat it. It is easily confused with edible species, and the absence of a yellow stain or chemical smell does not make a mushroom safe.",
+    "TOXIC. Can cause nausea, vomiting, diarrhea and stomach cramps, usually within 30 minutes to 2 hours. Do not eat it. If someone has eaten a wild mushroom and may be ill, call your poison centre now. Do not wait for symptoms. It is easily confused with edible species, and the absence of a yellow stain or chemical smell does not make a mushroom safe.",
   gbifKey: 5243412,
   stories: [
     {
@@ -82,8 +90,7 @@ const species: SpeciesRecord = {
     "how to tell yellow stainer from field mushroom",
     "mushroom turns yellow when scratched",
     "yellow stainer vs horse mushroom",
-    "most common poisonous mushroom UK",
-    "agaricus xanthodermus edible",
+    "is agaricus xanthodermus poisonous",
     "white mushroom yellow base toxic",
     "yellow stainer mushroom symptoms",
     "poisonous mushroom that looks like button mushroom",
@@ -94,24 +101,13 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Agaricus xanthodermus causes most poisonings from eating wild fungi in the Australian state of Victoria, according to the state health department.",
-    "The yellow staining reaction is caused by phenol and related compounds in the flesh. These same chemicals give the mushroom its distinctive ink-like smell and are thought to cause the illness.",
-    "Some people can eat Yellow Stainers without any symptoms at all, which creates a dangerous false confidence. Sensitivity varies hugely between individuals, and even tolerant people can suddenly react after multiple exposures.",
+    "Its smell is often compared to ink, iodine or disinfectant. Not everyone can smell it, so no smell does not mean safe.",
     "The species name 'xanthodermus' literally means 'yellow skin' in Greek (xanthos = yellow, derma = skin).",
-    "Yellow Stainers are so common in suburban Australian gardens that mycologists in Melbourne have described them as 'the most frequently encountered Agaricus species in the city' — outnumbering even the deliberately planted commercial strains.",
   ],
   images: [
     {
-      filename: "inat-144785717.jpg",
-      alt: "Yellow Stainer in the field",
-      source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/photos/144785717",
-      author: "Anisha Kumra",
-      license: "CC BY 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
-    },
-    {
       filename: "inat-29713843.jpg",
-      alt: "Yellow Stainer in the field",
+      alt: "Five Yellow Stainers on wood chips, with white caps, dark gills, a wide ring and small yellow stains",
       source: "iNaturalist",
       sourceUrl: "https://www.inaturalist.org/photos/29713843",
       author: "Cindy Trubovitz",
