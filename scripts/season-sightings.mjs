@@ -10,6 +10,9 @@ const taxa = [
   ["Destroying angels, Europe", "Amanita virosa", "species"], ["Destroying angel, eastern North America", "Amanita bisporigera", "species"],
   ["Destroying angel, western North America", "Amanita ocreata", "species"], ["Death cap", "Amanita phalloides", "species"],
   ["Funeral bell", "Galerina marginata", "species"], ["Jack-o'-lantern, eastern North America", "Omphalotus illudens", "species"], ["Jack-o'-lantern, Europe", "Omphalotus olearius", "species"],
+  // Used by app/guides/edible-wild-mushrooms-trail:
+  ["Black trumpet, eastern North America", "Craterellus fallax", "species"], ["Black trumpet, western North America", "Craterellus calicornucopioides", "species"],
+  ["Black trumpet, Europe", "Craterellus cornucopioides", "species"], ["Hedgehog mushrooms", "Hydnum", "genus"], ["Lion's mane", "Hericium erinaceus", "species"],
 ];
 const places = { "North America": 97394, Europe: 97391 };
 const get = async (u) => { for (let i = 0; i < 5; i++) { const r = await fetch("https://api.inaturalist.org/v1/" + u); if (r.ok) return r.json(); await new Promise((d) => setTimeout(d, 4000)); } throw new Error("failed " + u); };
