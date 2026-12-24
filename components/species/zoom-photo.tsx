@@ -3,7 +3,7 @@
 import { useRef } from "react";
 
 /** A photo shown whole. Tap it to see it as large as the screen allows; pinch still works there. */
-export function ZoomPhoto({ src, width, height, alt, name }: { src: string; width: number; height: number; alt: string; name: string }) {
+export function ZoomPhoto({ src, width, height, alt, name, eager = false, className = "sm:aspect-[4/3]" }: { src: string; width?: number; height?: number; alt: string; name: string; eager?: boolean; className?: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   return (
     <>
@@ -13,7 +13,7 @@ export function ZoomPhoto({ src, width, height, alt, name }: { src: string; widt
         onClick={() => dialog.current?.showModal()}
         className="block w-full cursor-zoom-in focus-visible:outline-3 focus-visible:-outline-offset-3 focus-visible:outline-primary"
       >
-        <img src={src} width={width} height={height} alt={alt} loading="lazy" className="aspect-square w-full bg-black/40 object-contain sm:aspect-[4/3]" />
+        <img src={src} width={width} height={height} alt={alt} loading={eager ? "eager" : "lazy"} className={`aspect-square w-full bg-black/40 object-contain ${className}`} />
       </button>
       {/* The browser's own dialog: Escape closes it and the focus goes back to the photo */}
       <dialog

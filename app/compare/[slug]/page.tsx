@@ -44,32 +44,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 function SpeciesCard({ s }: { s: SpeciesRecord }) {
   const img = getCardImage(s);
+  // Tapping the photo makes it larger; the name is the link to the species page. Two separate controls, never nested.
   return (
-    <Link
-      href={`/mushrooms/${s.slug}`}
-      className="group overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/50"
-    >
-      <div className="relative">
-        {img && (
-          <img
-            src={img.src}
-            alt={img.alt}
-            className="aspect-square w-full object-contain bg-black/40 object-center sm:aspect-[3/2] transition group-hover:scale-105"
-            loading="eager"
-          />
-        )}
-        <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
-      </div>
+    <div className="overflow-hidden rounded-xl border border-border bg-card">
+      {img && <ZoomPhoto src={img.src} alt={img.alt} name={shortName(s.commonName)} eager className="sm:aspect-[3/2]" />}
+      <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
       <div className="p-2 sm:p-4">
         <h2 className="font-[family-name:var(--font-heading)] text-base font-semibold leading-snug text-foreground sm:text-lg">
-          {s.commonName}
+          <Link href={`/mushrooms/${s.slug}`} className="flex min-h-11 items-center underline decoration-primary/50 underline-offset-4 hover:text-primary">
+            {s.commonName}
+          </Link>
         </h2>
         <p className="text-xs italic text-muted-foreground sm:text-sm">{s.scientificName}</p>
         <div className="mt-2">
           <EdibilityBadge compact edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
         </div>
       </div>
-    </Link>
+    </div>
   );
 }
 
