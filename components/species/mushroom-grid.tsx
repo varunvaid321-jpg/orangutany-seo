@@ -7,12 +7,12 @@ import { EdibilityBadge } from "./edibility-badge";
 import { shapeOf, habitatsOf, seasonsOf, SHAPE_LABEL, type Shape, type Habitat, type Season } from "@/lib/traits";
 import cardImageIndex from "@/data/images/card-image-index.json";
 import { articles, guides, authors, type ContentEntry } from "@/lib/content-index";
-import { RECIPES } from "@/data/recipes";
+import { ACTIVE_RECIPES } from "@/data/recipes";
 
 const cardIdx = cardImageIndex as Record<string, number>;
 
 // Recipe entries as ContentEntry for unified search
-const recipeContentItems: ContentEntry[] = RECIPES.map((r) => ({
+const recipeContentItems: ContentEntry[] = ACTIVE_RECIPES.map((r) => ({
   title: r.recipeName,
   slug: `/articles/cooking-wild-mushrooms/${r.slug}`,
   type: "article" as const,
