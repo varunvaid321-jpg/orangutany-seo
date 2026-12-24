@@ -55,25 +55,10 @@ const species: SpeciesRecord = {
   gbifKey: 8961574,
   stories: [
     {
-      title: "A Forager's Close Call in the Black Forest",
-      text: "In 2018, a German amateur mycologist picked what he believed were Blushers near Freiburg. He fried them for dinner and within an hour was hallucinating violently. His wife called an ambulance. He spent two days in the hospital and later said the white warts should have tipped him off.",
-      location: "Freiburg, Baden-Wurttemberg, Germany",
-    },
-    {
       title: "Pacific Northwest Poison Control Spike",
       text: "Oregon Poison Center reported a cluster of five Panther Cap poisonings in a single week during October 2019, all from the Portland metro area. Three involved children who handled mushrooms in backyards. All recovered after hospital observation.",
       location: "Portland, Oregon, USA",
       source: "Oregon Poison Center",
-    },
-    {
-      title: "The Italian Grandmother Who Knew Better",
-      text: "Near Bolzano in the Italian Alps, a retired schoolteacher collected what she thought were edible mushrooms from her usual spot in 2015. She had foraged for decades, but a wet autumn had washed the caps nearly clean of warts. She recognized the rimmed volva at the last moment while cleaning them and threw the entire batch away.",
-      location: "Bolzano, South Tyrol, Italy",
-    },
-    {
-      title: "Dog Poisoning at a Vancouver Park",
-      text: "In September 2020, a Labrador retriever ate a Panther Cap growing under a Douglas fir in Stanley Park, Vancouver. The dog began trembling and drooling within 45 minutes. Emergency veterinary treatment saved the dog, but the vet bill exceeded $4,000.",
-      location: "Vancouver, British Columbia, Canada",
     },
   ],
   seoQueries: [

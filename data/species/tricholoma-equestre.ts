@@ -66,11 +66,6 @@ const species: SpeciesRecord = {
       text: "When French research suggested the Yellow Knight was dangerous, the reaction in Poland was disbelief. The mushroom, known locally as 'gaska zoltobruna,' had been a beloved foraged species for generations. Some Polish mycologists initially questioned the findings, though the species is now officially listed as toxic in Polish mushroom guides.",
       location: "Warsaw, Poland",
     },
-    {
-      title: "The Spanish Pine Forest Tradition",
-      text: "In the sandy pine forests of Castile, foragers had collected Yellow Knights for autumn feasts going back to medieval times. After the French poisoning reports, the Spanish Mycological Society issued advisories in 2003, but enforcement was difficult. Some rural communities continued harvesting for years, arguing that moderate consumption was safe.",
-      location: "Valladolid, Castile and Leon, Spain",
-    },
   ],
   seoQueries: [
     "yellow knight mushroom",
