@@ -1,6 +1,6 @@
 // Underside photos for comparison pages (Varun via Doof DOOF-CHANTERELLE-UNDERSIDE, Dec 21 2026).
-// Only pairs listed here get an underside section. Each photo is served unmodified from Wikimedia Commons
-// (SHA-1 checked against Commons at download), with its author, source and licence shown under it.
+// Only pairs listed here get an underside section. Photos come from Wikimedia Commons and are
+// unmodified unless marked resized or cropped; colours are never changed. Author, source and licence are shown under each.
 export interface UndersidePhoto {
   src: string;
   width: number;
@@ -13,6 +13,8 @@ export interface UndersidePhoto {
   licenseUrl: string;
   /** Served at a smaller size than the original (Wikimedia rescale); the credit line says so. */
   resized?: boolean;
+  /** Cropped to the part being compared (colours untouched); the credit line says so. */
+  cropped?: boolean;
 }
 
 export interface UndersidePair {
@@ -132,6 +134,91 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       source: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_collection.jpg",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+  },
+  // Batch 6 (DOOF-0005, DOOF-0033, DOOF-0204): same body part in both photos, close up.
+  "armillaria-mellea-vs-hypholoma-fasciculare": {
+    heading: "Look at the gills and the stem",
+    intro: "Start with the gills, then look for a ring on the stem. The photos are not to the same scale, gills change colour with age and a ring can fall off, so these are clues, not proof.",
+    a: {
+      src: "/compare/undersides/armillaria-mellea-underside.jpg",
+      width: 1280,
+      height: 1109,
+      alt: "Underside of a Honey Fungus: pale cream to pinkish gills and a thick whitish ring high on the stem",
+      caption: "Gills reach the stem and show no green tint; ring just below them",
+      author: "Michel Langeveld",
+      source: "https://commons.wikimedia.org/wiki/File:Armillaria_mellea_168217981.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      cropped: true,
+    },
+    b: {
+      src: "/compare/undersides/hypholoma-fasciculare-underside.jpg",
+      width: 1211,
+      height: 908,
+      alt: "Undersides of several Sulphur Tufts on pine needles: greenish-yellow gills and slender yellow stems",
+      caption: "Greenish-yellow gills; slender yellow stems",
+      author: "Alan Rockefeller",
+      source: "https://commons.wikimedia.org/wiki/File:Hypholoma_fasciculare_Queteraro.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      cropped: true,
+    },
+  },
+  "lycoperdon-perlatum-vs-scleroderma-citrinum": {
+    heading: "Cut in half, top to bottom",
+    intro: "These are different ages: a young puffball and a ripe earthball. The inside of both changes with age, and a white inside does not make any mushroom safe.",
+    a: {
+      src: "/compare/undersides/lycoperdon-perlatum-cut.jpg",
+      width: 1280,
+      height: 1126,
+      alt: "Common Puffball, 5 cm high, shown whole on the left and cut in half on the right: a thin skin and solid white inside",
+      caption: "Young: thin skin, white inside (whole at left, cut at right)",
+      author: "Dwergenpaartje",
+      source: "https://commons.wikimedia.org/wiki/File:Lycoperdon_perlatum_sideview_and_cross_section.JPG",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      cropped: true,
+    },
+    b: {
+      src: "/compare/undersides/scleroderma-citrinum-cut.jpg",
+      width: 1280,
+      height: 817,
+      alt: "Common Earthball cut into two halves on moss: a thick pale rind around a purple-black inside",
+      caption: "Ripe: thick pale rind, purple-black inside",
+      author: "Hans-Martin Scheibner",
+      source: "https://commons.wikimedia.org/wiki/File:Dickschaliger_Kartoffelbovist_(Scleroderma_citrinum).jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      cropped: true,
+    },
+  },
+  "galerina-marginata-vs-kuehneromyces-mutabilis": {
+    heading: "Look at the ring and the stem",
+    intro: "Funeral Bell is deadly, and the two look very alike: both have brownish gills and a ring. Stem scales can wear off, so neither photo can rule out Funeral Bell.",
+    a: {
+      src: "/compare/undersides/galerina-marginata-underside.jpg",
+      width: 1280,
+      height: 960,
+      alt: "Funeral Bell lying on moss: tan gills, a ring near the cap and a stem with fine pale fibres",
+      caption: "Tan gills, a ring, fine pale fibres on the stem",
+      author: "Dan Molter",
+      source: "https://commons.wikimedia.org/wiki/File:Galerina_marginata_61108.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      cropped: true,
+    },
+    b: {
+      src: "/compare/undersides/kuehneromyces-mutabilis-underside.jpg",
+      width: 979,
+      height: 733,
+      alt: "Underside of a Sheathed Woodtuft: tan gills, a ragged ring and small scales on the stem below the ring",
+      caption: "Tan gills, a ragged ring, small scales below it",
+      author: "Björn S...",
+      source: "https://commons.wikimedia.org/wiki/File:Sheathed_Woodtuft_-_Kuehneromyces_mutabilis_(24115500478).jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      cropped: true,
     },
   },
 };
