@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ScanLine } from "@/components/conversion/scan-line";
 import Link from "next/link";
 import { PoisonHelp } from "@/components/poison-help";
 import { WholePhoto } from "@/components/whole-photo";
@@ -232,6 +233,8 @@ export default function MushroomForagingBySeasonPage() {
             tell you that a wild mushroom is safe to eat.
           </p>
           <SeasonTable caption="Months when dangerous mushrooms are seen most" head="Dangerous" rows={dangers} />
+
+          <ScanLine campaign="mushroom-foraging-by-season">Found one outside already?</ScanLine>
 
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
             <strong>Where the months come from:</strong> we counted sightings on{" "}
