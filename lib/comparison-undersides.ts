@@ -1,6 +1,6 @@
 // Underside photos for comparison pages (Varun via Doof DOOF-CHANTERELLE-UNDERSIDE, Dec 21 2026).
-// Only pairs listed here get an underside section. Each photo is served unmodified from Wikimedia Commons
-// (SHA-1 checked against Commons at download), with its author, source and licence shown under it.
+// Only pairs listed here get an underside section, with each photo's author, source and licence under it.
+// Check the licence at the photographer's own page, not only on Wikimedia Commons: a re-upload can be wrong.
 export interface UndersidePhoto {
   src: string;
   width: number;
@@ -55,15 +55,16 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
     heading: "Look at the gills and the base",
     intro: "Look at the gills and the base in these photos. A cup can be hidden in soil, so not seeing one proves nothing.",
     a: {
-      src: "/compare/undersides/agaricus-campestris-collection.jpg",
-      width: 1024,
-      height: 683,
-      alt: "Field Mushroom collection in grass: white caps, pink gills, plain stems with no cup at the base",
-      caption: "Pink to brown gills, no cup at the base",
-      author: "Konrad Schultz",
-      source: "https://commons.wikimedia.org/wiki/File:Agaricus_campestris_collection_2.jpg",
-      license: "CC BY 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      src: "/compare/undersides/agaricus-campestris-whole-and-gills.jpg",
+      width: 1600,
+      height: 1066,
+      alt: "Five Field Mushrooms laid on grass: whitish caps, pinkish-brown gills, and short white stems with soil on the base and no cup in view",
+      caption: "Pinkish-brown gills, no cup in view",
+      author: "Björn Sothmann",
+      source: "https://www.inaturalist.org/photos/52860147",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      resized: true,
     },
     b: {
       src: "/compare/undersides/amanita-phalloides-collection.jpg",
