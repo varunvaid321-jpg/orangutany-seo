@@ -65,12 +65,6 @@ const species: SpeciesRecord = {
       location: "Shenandoah Valley, Virginia, USA",
       source: "Mycological Association of Virginia",
     },
-    {
-      title: "A Roman Emperor's Mushroom in Georgia",
-      text: "During a foray in northern Georgia, a group found several perfect Amanita jacksonii specimens and discussed the history of Amanita caesarea in ancient Rome. The trip leader noted that Emperor Claudius was supposedly murdered with a dish of poisoned Amanitas, served by his wife Agrippina. 'The irony,' she said, 'is that the mushroom itself was probably delicious. It was the added ingredient that was the problem.'",
-      location: "Chattahoochee National Forest, Georgia, USA",
-      source: "Georgia Mycological Society",
-    },
   ],
   seoQueries: [
     "amanita jacksonii identification",

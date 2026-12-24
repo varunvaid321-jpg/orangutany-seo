@@ -414,8 +414,7 @@ export default function DeathCapsSpreadingNorthAmericaPage() {
               >
                 2023 Leongatha case
               </Link>{" "}
-              in which three people died after being served death caps at a
-              family lunch.
+              in which three people died.
             </p>
             <p>
               Like North America, Australia&apos;s death cap problem is
