@@ -23,6 +23,8 @@ export type SpeciesRecord = {
   habitat: string;
   season: string;
   range: string;
+  /** Published source for the range text, shown as a link under it. */
+  rangeSource?: { label: string; url: string };
   lookAlikes: {
     name: string;
     slug?: string;
