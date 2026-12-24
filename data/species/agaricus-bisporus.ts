@@ -141,6 +141,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 2.5",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5",
     },
+    {
+      filename: "06-whole.jpg",
+      alt: "Three Button Mushrooms (Agaricus bisporus) growing wild: a brown scaly cap, pinkish-brown gills and a white stem with a ring",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/6464471",
+      author: "Alan Rockefeller",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 

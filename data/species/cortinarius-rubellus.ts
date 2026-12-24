@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Honey Fungus (Armillaria mellea)",
       slug: "armillaria-mellea",
       distinction:
-        "Grows in clusters on wood (not from soil), has a white spore print, and a prominent ring on the stem. Color can overlap with Webcaps, but the clustered growth on dead wood is distinctive.",
+        "Usually grows in clusters on wood, with a ring on the stem and a white spore print. But the wood can be buried, so it can look as if it grows from the soil, and the ring can fall off. The colors of the two overlap. These are clues, not proof.",
     },
   ],
   edibility: "deadly",

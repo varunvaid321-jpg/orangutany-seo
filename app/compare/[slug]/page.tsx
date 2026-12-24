@@ -6,8 +6,8 @@ import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
-import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { ZoomPhoto } from "@/components/species/zoom-photo";
 import { getCardImage } from "@/lib/card-image";
 import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
 import type { SpeciesRecord } from "@/lib/types";
@@ -43,49 +43,44 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 function SpeciesCard({ s }: { s: SpeciesRecord }) {
   const img = getCardImage(s);
+  // Tapping the photo makes it larger; the name is the link to the species page. Two separate controls, never nested.
   return (
-    <Link
-      href={`/mushrooms/${s.slug}`}
-      className="group overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/50"
-    >
-      <div className="relative">
-        {img && (
-          <img
-            src={img.src}
-            alt={img.alt}
-            className="aspect-[3/2] w-full object-contain bg-black/40 object-center transition group-hover:scale-105"
-            loading="eager"
-          />
-        )}
-        <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
-      </div>
-      <div className="p-4">
-        <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
-          {s.commonName}
+    <div className="overflow-hidden rounded-xl border border-border bg-card">
+      {img && <ZoomPhoto src={img.src} alt={img.alt} name={shortName(s.commonName)} eager className="sm:aspect-[3/2]" />}
+      <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
+      <div className="p-2 sm:p-4">
+        <h2 className="font-[family-name:var(--font-heading)] text-base font-semibold leading-snug text-foreground sm:text-lg">
+          <Link href={`/mushrooms/${s.slug}`} className="flex min-h-11 items-center underline decoration-primary/50 underline-offset-4 hover:text-primary">
+            {s.commonName}
+          </Link>
         </h2>
-        <p className="text-sm italic text-muted-foreground">{s.scientificName}</p>
-        <div className="mt-2">
-          <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
-        </div>
+        <p className="text-xs italic text-muted-foreground sm:text-sm">{s.scientificName}</p>
+        {/* The safety label is right under the photo; only what it does not say goes here */}
+        {s.psychoactive && (
+          <p className="mt-2 inline-block rounded-full bg-purple-900/50 px-2 py-1 text-xs font-medium text-purple-300 sm:px-3 sm:text-sm">Psychoactive</p>
+        )}
       </div>
-    </Link>
+    </div>
   );
 }
 
 function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-border bg-card">
-      {/* Unmodified source photo, shown whole (object-contain) so no detail is cropped away */}
-      <img src={p.src} width={p.width} height={p.height} alt={p.alt} loading="lazy" className="aspect-[4/3] w-full bg-black/40 object-contain" />
-      <figcaption className="p-4">
-        <p className="text-base font-semibold text-foreground">{name}: {p.caption}</p>
-        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-          Photo: {p.author},{" "}
-          <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
-          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.resized ? "Resized, otherwise not modified." : "Not modified."}
-        </p>
-      </figcaption>
+      {/* Shown whole (object-contain); any crop was made in the file itself and is stated in the credit */}
+      <ZoomPhoto src={p.src} width={p.width} height={p.height} alt={p.alt} name={name} />
+      <figcaption className="p-3 text-sm font-semibold leading-snug text-foreground sm:p-4 sm:text-base">{name}: {p.caption}</figcaption>
     </figure>
+  );
+}
+
+function UndersideCredit({ name, p }: { name: string; p: UndersidePhoto }) {
+  return (
+    <p>
+      {name} photo: {p.author},{" "}
+      <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
+      <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
+    </p>
   );
 }
 
@@ -157,17 +152,18 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             This is a dangerous confusion.
           </p>
           <p className="mt-1 text-sm text-foreground/80">
-            At least one of these species is {DANGEROUS.has(a.edibility) && DANGEROUS.has(b.edibility) ? "toxic" : a.edibility === "deadly" || b.edibility === "deadly" ? "potentially deadly" : "toxic"}.
+            At least one of these species is {a.edibility === "deadly" || b.edibility === "deadly" ? "deadly" : "toxic"}.
             Never eat a wild mushroom based on a photo comparison alone — verify with local experts.
           </p>
         </div>
       )}
 
       <ComparisonDisclaimer className="mt-6" />
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-2 gap-2 sm:gap-4">
         <SpeciesCard s={a} />
         <SpeciesCard s={b} />
       </div>
+      <p className="mt-2 text-center text-sm text-muted-foreground">Tap a photo to enlarge it</p>
 
       {COMPARISON_UNDERSIDES[pair.slug] && (
         <section id="photo-pair" className="mt-8 scroll-mt-20">
@@ -180,9 +176,13 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           <p role="note" className="mb-3 rounded-lg border border-red-500/40 bg-red-500/10 px-3 py-2 text-sm font-semibold text-red-400">
             Don&apos;t use photos to decide what to eat.
           </p>
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-2 gap-2 sm:gap-4">
             <UndersideFigure name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
             <UndersideFigure name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
+          </div>
+          <div className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">
+            <UndersideCredit name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
+            <UndersideCredit name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
           </div>
         </section>
       )}
