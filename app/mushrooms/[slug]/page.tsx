@@ -264,8 +264,17 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">{titleName(species.commonName)}</figcaption>
                         </figure>
                         <figure className="m-0">
-                          <MarkedPhoto src={laImage} alt={la.name} edibility={linkedSpecies?.edibility} label={linkedSpecies?.lookalikeWarning ? "Deadly look-alike" : undefined} className="aspect-square" />
-                          <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
+                          <MarkedPhoto src={laImage} alt={la.name} edibility={linkedSpecies?.edibility ?? (laImage ? la.edibility : undefined)} label={linkedSpecies?.lookalikeWarning ? "Deadly look-alike" : undefined} className="aspect-square" />
+                          <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">
+                            Look-alike
+                            {!linkedSpecies && laImage && la.imageCredit && (
+                              <>
+                                . Photo:{" "}
+                                <a href={la.imageCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">{la.imageCredit.author}</a>,{" "}
+                                <a href={la.imageCredit.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">{la.imageCredit.license}</a>, cropped to fit
+                              </>
+                            )}
+                          </figcaption>
                         </figure>
                       </div>
                       <div className="flex flex-col justify-center p-3">
