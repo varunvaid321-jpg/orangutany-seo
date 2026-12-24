@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "The Common Earthball looks like a puffball to the untrained eye, but cut one open and the dense, dark purple-black interior tells a very different story. Eating it causes nausea, vomiting, and diarrhea, and its resemblance to edible puffballs makes it one of the most frequent causes of accidental mushroom poisoning.",
   description:
-    "Scleroderma citrinum is the forager's puffball trap. From the outside, it looks like a rough, warty ball sitting on the ground, not unlike a Common Puffball or Giant Puffball in its early stages. But slice it open and the difference is immediately obvious: where edible puffballs have pure white, marshmallow-like flesh inside, the Common Earthball reveals a dense, hard, marbled interior that is dark purple to black, often with white veining. It looks like a tiny geode filled with dark marble. It also smells unpleasant, with a rubbery, chemical odor that most people find off-putting.\n\nThe toxins in the Common Earthball are not fully characterized, but ingestion causes nausea, vomiting, diarrhea, and sometimes dizziness and visual disturbances. The symptoms are typically unpleasant rather than dangerous, but cases of more severe reactions have been reported, particularly when large quantities are consumed. There are unconfirmed reports of the Common Earthball being used historically as a cheap substitute for truffles in sausages and pates; the dark interior does look vaguely truffle-like, though the taste is nothing alike.\n\nThe Common Earthball is one of the most abundant woodland fungi in temperate regions. It fruits from summer through autumn in a wide range of habitats, particularly along woodland paths, in parks, and in gardens with acid soils. It forms mycorrhizal relationships with birch, oak, and pine, and often appears in large groups.",
+    "Scleroderma citrinum is the forager's puffball trap. From the outside, it looks like a rough, warty ball sitting on the ground, not unlike a Common Puffball or Giant Puffball in its early stages. But slice it open and the difference is immediately obvious: where young puffballs are white inside, the Common Earthball reveals a dense, hard, marbled interior that is dark purple to black, often with white veining. It looks like a tiny geode filled with dark marble. It also smells unpleasant, with a rubbery, chemical odor that most people find off-putting.\n\nThe toxins in the Common Earthball are not fully characterized, but ingestion causes nausea, vomiting, diarrhea, and sometimes dizziness and visual disturbances. The symptoms are typically unpleasant rather than dangerous, but cases of more severe reactions have been reported, particularly when large quantities are consumed. There are unconfirmed reports of the Common Earthball being used historically as a cheap substitute for truffles in sausages and pates; the dark interior does look vaguely truffle-like, though the taste is nothing alike.\n\nThe Common Earthball is one of the most abundant woodland fungi in temperate regions. It fruits from summer through autumn in a wide range of habitats, particularly along woodland paths, in parks, and in gardens with acid soils. It forms mycorrhizal relationships with birch, oak, and pine, and often appears in large groups.",
   identification: {
     cap: "3-10 cm across, roughly spherical, with no true cap or stem structure. Surface is thick (2-3 mm), tough, and leathery, covered in coarse, irregular warts or scales. Color is dirty yellow to ochre-brown. There is no opening at the top like a true puffball; the skin simply cracks irregularly when mature.",
     gills: "None. Interior (gleba) is initially firm and marbled purple-black with white veins, becoming powdery dark brown-olive spore mass at maturity.",
@@ -33,13 +33,13 @@ const species: SpeciesRecord = {
       name: "Common Puffball (Lycoperdon perlatum)",
       slug: "lycoperdon-perlatum",
       distinction:
-        "The key confusion species. Common Puffballs have thin, papery skin, a white interior that stays white until it turns to olive-brown spore dust, and a distinct pore at the top for spore release. Earthballs have thick, tough skin and a dark purple-black interior from the start. Always cut open before eating.",
+        "The key confusion species. Common Puffballs have thin, papery skin, a white interior that stays white until it turns to olive-brown spore dust, and a distinct pore at the top for spore release. Earthballs have thick, tough skin and a dark purple-black interior from the start. Cutting one open does not show that it is safe: deadly young Amanita mushrooms are white inside.",
     },
     {
       name: "Giant Puffball (Calvatia gigantea)",
       slug: "calvatia-gigantea",
       distinction:
-        "Much larger (often football-sized or bigger), with smooth white skin and pure white interior. No scales or warts on the surface. Young specimens are unmistakable, but very small Giant Puffballs could theoretically be confused with large Earthballs. The interior color is always the definitive test.",
+        "Much larger (often football-sized or bigger), with smooth white skin and pure white interior. No scales or warts on the surface. Small young ones can be confused with Earthballs. No single feature, including the color inside, shows that a mushroom is safe to eat.",
     },
     {
       name: "Dyeball (Pisolithus arhizus)",
@@ -86,7 +86,7 @@ const species: SpeciesRecord = {
   funFacts: [
     "The Common Earthball has historically been used as a cheap truffle substitute, sliced thinly and mixed into sausages and pates. This practice is now illegal in most European countries due to the mushroom's toxicity.",
     "When mature, a Common Earthball's skin cracks open irregularly and the dark olive-brown spore mass puffs out in clouds when disturbed. A single earthball can release billions of spores.",
-    "The thick, tough skin of the Common Earthball (2-3 mm thick) is one of the easiest ways to distinguish it from true puffballs, which have thin, papery skin. Just squeeze it: if it feels like a hard rubber ball, it is an earthball.",
+    "The thick, tough skin of the Common Earthball (2-3 mm thick) is one difference from true puffballs, which have thin, papery skin. A firm feel alone does not identify it.",
     "Common Earthballs are sometimes parasitized by the Parasitic Bolete (Pseudoboletus parasiticus), a small brownish bolete mushroom that grows directly out of the earthball's surface.",
   ],
   images: [

@@ -271,10 +271,9 @@ export default function ChickenOfTheWoodsPage() {
                 This is probably the most common mix-up. <em>Meripilus</em>{" "}
                 grows in large overlapping rosettes at the base of trees,
                 similar to chicken of the woods. But the color is different:
-                brown to tan on top, not orange. And here is the definitive
-                test. Press or cut the flesh and it stains black within minutes.
-                Chicken of the woods does not stain black. If it bruises dark,
-                it is not what you want.
+                brown to tan on top, not orange, and the flesh stains black when
+                pressed or cut. Neither feature on its own is enough to
+                identify a mushroom.
               </p>
             </div>
 
@@ -310,19 +309,11 @@ export default function ChickenOfTheWoodsPage() {
             sensitivity rather than anything wrong with the mushroom itself.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-foreground/90">
-            The standard advice, and I follow this myself, is to try a very
-            small amount the first time. Cook a single strip, eat it, and wait
-            24 hours. If you feel fine, go ahead and eat a full portion next
-            time. Do not serve a big batch to a dinner party the first time you
-            find it. You do not want to discover that three of your guests are
-            in the unlucky 10% all at once.
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-foreground/90">
-            Also worth noting: some people who react to specimens from one tree
-            are fine with specimens from a different tree. The host wood and the
-            age of the mushroom both seem to play a role. If you have reacted
-            before, it might be worth trying again with a specimen from a
-            different hardwood, in a small amount.
+            Trying a small piece is not a safety test. It cannot show that a
+            mushroom was identified correctly, and poisoning symptoms can take
+            many hours to start. If someone may have eaten a poisonous or
+            unknown mushroom, call a poison centre right away. Do not wait
+            for symptoms.
           </p>
         </section>
 
