@@ -410,10 +410,10 @@ export default function DogAteMushroomPage() {
         {/* What the Vet Will Do */}
         <section>
           <h2 className="mb-4 font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">
-            What the Vet Will Do
+            What the Vet May Do
           </h2>
           <p className="mb-4 text-sm leading-relaxed text-foreground/80">
-            Knowing what to expect helps. Here&apos;s the standard protocol:
+            It depends on your dog&apos;s condition. The vet may:
           </p>
 
           <div className="space-y-3">
@@ -422,8 +422,8 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Induce vomiting</strong> if the mushroom was eaten
-                recently (usually within 1&ndash;2 hours).
+                <strong>Make your dog vomit</strong> if the mushroom was eaten
+                recently. Never try this at home unless a vet tells you to.
               </p>
             </div>
 
@@ -432,7 +432,7 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Activated charcoal</strong> to absorb remaining toxins
+                <strong>Give activated charcoal</strong> to absorb remaining toxins
                 in the GI tract.
               </p>
             </div>
@@ -442,8 +442,8 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Blood work</strong> for liver and kidney function.
-                They&apos;ll likely recheck at 24 and 48 hours.
+                <strong>Test the blood</strong> for liver and kidney function.
+                They may test again over the next days.
               </p>
             </div>
 
@@ -452,7 +452,7 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>IV fluids</strong> to support organ function and flush
+                <strong>Give fluids into a vein</strong> to support organ function and flush
                 toxins.
               </p>
             </div>
@@ -462,16 +462,14 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>For suspected amatoxin poisoning:</strong> silibinin
-                (milk thistle extract), n-acetylcysteine, and aggressive liver
-                support. This is the heavy protocol.
+                <strong>Treat suspected amatoxin poisoning</strong> with medicines
+                and close care to support the liver. There is no proven antidote.
               </p>
             </div>
           </div>
 
           <p className="mt-4 text-sm font-medium text-foreground/90">
-            Treatment is most effective in the first 6 hours. After 24 hours
-            with amatoxins, options get limited.
+            The sooner treatment starts, the better.
           </p>
         </section>
 
