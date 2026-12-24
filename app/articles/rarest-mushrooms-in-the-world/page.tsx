@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { ScanLine } from "@/components/conversion/scan-line";
 import Link from "next/link";
+import { Breadcrumb } from "@/components/shared/breadcrumb";
 import { CtaBlock } from "@/components/shared/cta-block";
 import { WholePhoto } from "@/components/whole-photo";
 
@@ -322,29 +323,7 @@ export default function RarestMushroomsPage() {
       />
 
       <article className="mx-auto max-w-3xl px-6 py-8">
-        {/* ── Breadcrumb ── */}
-        <nav
-          className="mb-6 text-xs text-muted-foreground"
-          aria-label="Breadcrumb"
-        >
-          <ol className="flex items-center gap-1">
-            <li>
-              <Link href="/" className="hover:text-foreground">
-                Home
-              </Link>
-            </li>
-            <li>/</li>
-            <li>
-              <Link href="/articles" className="hover:text-foreground">
-                Articles
-              </Link>
-            </li>
-            <li>/</li>
-            <li className="text-foreground/60">
-              Rarest Mushrooms in the World
-            </li>
-          </ol>
-        </nav>
+        <Breadcrumb items={[{ label: "Articles", href: "/articles" }, { label: "Rarest Mushrooms in the World" }]} />
 
         <header>
           <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-foreground sm:text-3xl">
@@ -373,6 +352,7 @@ export default function RarestMushroomsPage() {
             Critically Endangered, the highest risk level for a living wild
             species.
           </p>
+          <ScanLine campaign="rarest-mushrooms-in-the-world">Seen an unusual mushroom?</ScanLine>
           <p>
             Here are ten remarkable mushrooms often called rare, grouped by why. The
             numbers are for finding your place, not a ranking.
@@ -407,8 +387,6 @@ export default function RarestMushroomsPage() {
             </tbody>
           </table>
         </div>
-
-        <ScanLine campaign="rarest-mushrooms-in-the-world">Seen an unusual mushroom?</ScanLine>
 
         {groups.map((g, gi) => (
           <section key={g.title} className="mt-12">
