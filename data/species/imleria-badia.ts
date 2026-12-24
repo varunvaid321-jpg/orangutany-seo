@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       slug: "tylopilus-felleus",
       image: "lookalike-felleus.jpg",
       distinction:
-        "The bolete that ruins dinners. Similar brown cap and general shape, but the pore surface turns pinkish with age (not olive-yellow), and the stem has a dark brownish net pattern. The definitive test: a tiny taste reveals intense, lingering bitterness. One piece can make an entire pot of soup inedible. Bay bolete has a mild, pleasant flavor.",
+        "The bolete that ruins dinners. Similar brown cap and general shape, but the pore surface turns pinkish with age (not olive-yellow), and the stem has a dark brownish net pattern. One piece can make an entire pot of soup inedible. Bay bolete has a mild, pleasant flavor.",
       externalUrl:
         "https://www.inaturalist.org/taxa/63489-Tylopilus-felleus",
       externalSource: "iNaturalist",
