@@ -1,5 +1,5 @@
 // Underside photos for comparison pages (Varun via Doof DOOF-CHANTERELLE-UNDERSIDE, Dec 21 2026).
-// Only pairs listed here get an underside section. Photos come from Wikimedia Commons and are
+// Only pairs listed here get an underside section. Photos come from Wikimedia Commons or iNaturalist and are
 // unmodified unless marked resized or cropped; colours are never changed. Author, source and licence are shown under each.
 export interface UndersidePhoto {
   src: string;
@@ -191,6 +191,63 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
       cropped: true,
+    },
+  },
+  // Batch 10: both seen from below, two or three caps, same scale.
+  "galerina-marginata-vs-psilocybe-cyanescens": {
+    heading: "Look at the gills, the ring and the stem",
+    intro: "Funeral Bell is deadly, and the two can grow in the same place. Its stem can also be pale, and its ring can wear off, so neither photo can rule out Funeral Bell.",
+    a: {
+      src: "/compare/undersides/galerina-marginata-gills.jpg",
+      width: 1280,
+      height: 938,
+      alt: "Three Funeral Bells seen from below: tan gills, a thin ring near the cap and dark brown stems with white fibres",
+      caption: "Tan gills, a thin ring, a brown stem with white fibres",
+      author: "Gilles San Martin",
+      source: "https://www.inaturalist.org/photos/599921906",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      resized: true,
+    },
+    b: {
+      src: "/compare/undersides/psilocybe-cyanescens-gills.jpg",
+      width: 1280,
+      height: 960,
+      alt: "Two Wavy Caps seen from below: tan gills and white stems with grey-blue marks",
+      caption: "Tan gills, a white stem with grey-blue marks",
+      author: "Mandy Hackney",
+      source: "https://www.inaturalist.org/photos/335431459",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      resized: true,
+    },
+  },
+  "galerina-marginata-vs-psilocybe-allenii": {
+    heading: "Look at the gills, the ring and the stem",
+    intro: "Funeral Bell is deadly, and the two can grow in the same place. Its stem can also be pale, and its ring can wear off, so neither photo can rule out Funeral Bell.",
+    a: {
+      src: "/compare/undersides/galerina-marginata-gills.jpg",
+      width: 1280,
+      height: 938,
+      alt: "Three Funeral Bells seen from below: tan gills, a thin ring near the cap and dark brown stems with white fibres",
+      caption: "Tan gills, a thin ring, a brown stem with white fibres",
+      author: "Gilles San Martin",
+      source: "https://www.inaturalist.org/photos/599921906",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      resized: true,
+    },
+    b: {
+      src: "/compare/undersides/psilocybe-allenii-gills.jpg",
+      width: 1280,
+      height: 1071,
+      alt: "Psilocybe allenii seen from below: pale tan gills and a whitish stem with small blue-grey marks",
+      caption: "Pale tan gills, a whitish stem with small blue-grey marks",
+      author: "Alan Rockefeller",
+      source: "https://www.inaturalist.org/photos/5748655",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      resized: true,
     },
   },
   "galerina-marginata-vs-kuehneromyces-mutabilis": {
