@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "tylopilus-felleus",
       image: "lookalike-felleus.jpg",
       distinction:
-        "The classic porcini impostor. Looks almost identical at first glance — brown cap, bulbous stem, pore surface. But the net pattern on the stem is darker (brownish, not white), the pores turn pinkish with age, and one tiny taste will tell you everything: it's intensely bitter. A single piece can ruin an entire pot of risotto.",
+        "The classic porcini impostor. Looks almost identical at first glance — brown cap, bulbous stem, pore surface. But the net pattern on the stem is darker (brownish, not white), and the pores turn pinkish with age. It is known for being intensely bitter.",
       externalUrl:
         "https://www.inaturalist.org/taxa/63489-Tylopilus-felleus",
       externalSource: "iNaturalist",
