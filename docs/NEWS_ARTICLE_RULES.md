@@ -11,7 +11,7 @@ Every news article must follow these before a preview goes to Varun.
 6. **Top-model visual review** of every photo on the page (and on articles it links to) before the preview, plus my own look at each.
 
 ## Look-alike pairs
-7. Label each photo with a symbol only, same size and shape: a red ☠ for deadly, a green ✓ for edible (the kind sold in shops); the caption says which is which. Labels under the photo. Look-alike photos use the same orientation so neither has empty bands.
+7. Use the same labels as the comparison pages, through `components/news/news-species-photo.tsx`: red with a warning sign and words for poisonous species ("Deadly: poisonous", "Toxic: poisonous"), grey "Edible species" for edible ones. **Never a tick**, and no symbol without words: a label is not permission to eat. The label comes from our species record, sits below the photo and never on it. Only label photos that help tell species apart; no label when the species is not rated or the photo is about something else. If the edible one is the kind sold in shops, say so in the caption. Look-alike photos use the same orientation so neither has empty bands. (Changed Dec 24 2026: Varun left the choice to Daffy and Doof, both agreed. The two articles already live, Pasadena and Toronto, stay as they are until Varun decides.)
 
 ## Safety and facts
 8. Never say or imply a wild mushroom is safe to eat. End the scan block with "Never eat a wild mushroom based on an app, a photo or an article."
@@ -21,6 +21,6 @@ Every news article must follow these before a preview goes to Varun.
 ## Process
 11. Preview link on a phone first; merge and deploy only after Varun says yes.
 12. Byline: always visible under the headline and dek, linking to the author page, and on the /news card (the `author` field in components/news/news-list.ts is required). Author is whoever Varun names (the first article: Sofia Andersson). Never Orangutany Team.
-13. Label colours must stand out against whatever is behind them (no red skull on a red background, no green tick on green). Small labels, never over any part of the mushroom or the text.
+13. Label colours must stand out against whatever is behind them (no red label on a red background). Small labels, never over any part of the mushroom or the text.
 14. Image selection is expert level and slow: shortlist several candidates per spot, look at each at full size, top-model review, then my own check. Never rush photos.
 15. Never two photos of the same specimen or scene on one page (a close shot and a wide shot of the same mushrooms count as a repeat).

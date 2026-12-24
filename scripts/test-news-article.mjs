@@ -45,6 +45,19 @@ for (const [en, eng] of Object.entries({ chromium, webkit, firefox })) {
     if (SHOT && en === "webkit" && (w === 390 || w === 1280)) await p.screenshot({ path: `${SHOT}/news-${w}.png`, fullPage: true });
     await p.close();
   }
+  // Every news article except the one that was live before the rule: no tick anywhere, and labels below the photo
+  const list = await b.newPage(); await list.goto(BASE + "/news");
+  const slugs = (await list.locator('main a[href^="/news/"]').evaluateAll((a) => [...new Set(a.map((x) => x.getAttribute("href")))])).filter((h) => h !== "/news/pasadena-death-cap-warning");
+  ok(slugs.length > 0, `${en}: no other article found on /news`);
+  for (const s of slugs) {
+    await list.goto(BASE + s, { waitUntil: "load" });
+    const r = await list.evaluate(() => ({
+      tick: /[\u2705\u2611\u2713\u2714]/.test(document.querySelector("article").textContent) || !!document.querySelector('article svg[class*="check"]'),
+      over: [...document.querySelectorAll("article figure")].filter((f) => { const i = f.querySelector("img")?.getBoundingClientRect(); return i && [...f.querySelectorAll("p,span")].some((l) => /^\W*(Deadly|Toxic|Edible|Not edible)/.test(l.textContent) && l.getBoundingClientRect().height > 0 && l.getBoundingClientRect().top < i.bottom - 1); }).length,
+    }));
+    ok(!r.tick, `${en}: ${s} shows a tick`); ok(!r.over, `${en}: ${s} has a label on a photo`);
+  }
+  await list.close();
   const p = await b.newPage(); await p.goto(BASE + "/news"); ok(await p.locator('a[href="/news/pasadena-death-cap-warning"]').count() === 1, `${en}: /news lists the article`); ok(/By Sofia Andersson/.test(await p.innerText("body")), `${en}: /news card byline`); await p.close();
   await b.close();
 }
