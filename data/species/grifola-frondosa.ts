@@ -78,11 +78,11 @@ const species: SpeciesRecord = {
       source: "New York Times food section",
     },
     {
-      title: "Maitake D-Fraction and Cancer Research",
-      text: "In 2009, a Phase I/II trial at Memorial Sloan Kettering Cancer Center tested maitake D-fraction extract on breast cancer patients. The results were mixed but showed measurable immune stimulation. The study helped legitimize what Japanese herbalists had claimed for centuries — that this mushroom genuinely boosts immune function. Research continues, though nobody's calling it a cure.",
+      title: "A Small Maitake Extract Trial",
+      text: "A small trial led by Memorial Sloan Kettering Cancer Center, published in 2009, gave a maitake extract to 34 women who had finished breast cancer treatment. It tested safety and immune markers in the blood, not whether maitake treats cancer. Some immune markers rose and others fell. The authors warned patients that such extracts may lower immune function as well as raise it.",
       location: "Memorial Sloan Kettering, New York, USA",
       source: "Journal of Cancer Research and Clinical Oncology",
-      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/19844759/",
+      sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/19253021/",
     },
     {
       title: "A First Timer's Oak Tree Miracle",
