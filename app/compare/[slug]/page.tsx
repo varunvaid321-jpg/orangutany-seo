@@ -64,12 +64,17 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
   );
 }
 
+/** Keeps short words such as "rust-brown" on one line; longer ones may still break so they never leave a narrow card. */
+function keepShortHyphens(text: string) {
+  return text.split(/(\S+-\S+)/).map((w, i) => (i % 2 && w.length <= 13 ? <span key={i} className="whitespace-nowrap">{w}</span> : w));
+}
+
 function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-border bg-card">
       {/* Shown whole (object-contain); any crop was made in the file itself and is stated in the credit */}
       <ZoomPhoto src={p.src} width={p.width} height={p.height} alt={p.alt} name={name} />
-      <figcaption className="p-3 text-sm font-semibold leading-snug text-foreground sm:p-4 sm:text-base">{name}: {p.caption}</figcaption>
+      <figcaption className="p-3 text-sm font-semibold leading-snug text-foreground sm:p-4 sm:text-base">{keepShortHyphens(`${name}: ${p.caption}`)}</figcaption>
     </figure>
   );
 }
