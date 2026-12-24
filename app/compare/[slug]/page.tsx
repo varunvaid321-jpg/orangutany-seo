@@ -80,8 +80,8 @@ function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
         <p className="text-base font-semibold text-foreground">{name}: {p.caption}</p>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           Photo: {p.author},{" "}
-          <a href={p.source} className="underline hover:text-primary" rel="noopener">Wikimedia Commons</a>,{" "}
-          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.resized ? "Resized, otherwise not modified." : "Not modified."}
+          <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
+          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.resized ? "Resized, otherwise not modified." : "Not modified."}
         </p>
       </figcaption>
     </figure>
