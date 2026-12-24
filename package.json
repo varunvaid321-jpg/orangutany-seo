@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npx tsx scripts/generate-guide-manifest.ts && next build",
+    "build": "npx tsx scripts/generate-guide-manifest.ts && next build && node scripts/check-redirects.mjs",
     "generate-manifest": "npx tsx scripts/generate-guide-manifest.ts",
     "validate-seo": "npx tsx scripts/validate-seo.ts",
     "check:authors": "node scripts/check-author-links.mjs",
-    "check": "npm run check:authors",
+    "check": "npm run check:authors && node --test scripts/check-redirects.test.mjs",
     "start": "next start"
   },
   "dependencies": {
