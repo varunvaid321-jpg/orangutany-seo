@@ -63,13 +63,6 @@ const species: SpeciesRecord = {
   gbifKey: 2538088,
   stories: [
     {
-      title: "The Chanterelle Dinner That Wasn't",
-      text: "In 2018, a couple in North Carolina proudly posted their 'chanterelle haul' on Facebook — a massive basket of bright orange mushrooms pulled from an oak stump. Fellow foragers immediately recognized them as Jack O'Lanterns. The couple had already cooked and eaten some. Both spent the night in the ER with severe vomiting and dehydration. They recovered fully but deleted the post.",
-      location: "North Carolina, USA",
-      source: "r/mycology",
-      sourceUrl: "https://www.reddit.com/r/mycology/",
-    },
-    {
       title: "Glowing Mushrooms Freak Out Campers in Italy",
       text: "A group of hikers in Tuscany in 2015 reported 'alien lights' coming from a fallen olive tree at their campsite. Park rangers confirmed it was a large flush of Omphalotus olearius — the bioluminescent gills were visible from several meters away in complete darkness. The rangers noted it was one of the brightest displays they'd seen.",
       location: "Tuscany, Italy",

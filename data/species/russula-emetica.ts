@@ -55,13 +55,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Causes acute gastrointestinal distress when eaten. Symptoms include severe nausea, projectile vomiting, abdominal cramps, and diarrhea, typically beginning 30 minutes to 2 hours after ingestion. Symptoms usually resolve within 24 hours. Not considered life-threatening in healthy adults, but dehydration can be dangerous for children, the elderly, or those with underlying conditions.",
   gbifKey: 2551213,
-  stories: [
-    {
-      title: "Summer Camp Incident in Vermont",
-      text: "In 2016, two teenage campers at a summer camp near Stowe, Vermont, ate raw red mushrooms on a dare. Both were vomiting within an hour. Camp staff called poison control, and a mycologist identified the species from photos as Russula emetica. Both teens recovered by the next morning.",
-      location: "Stowe, Vermont, USA",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "the sickener mushroom",
     "russula emetica identification",

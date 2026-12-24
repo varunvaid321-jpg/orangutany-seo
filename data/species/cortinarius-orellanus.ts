@@ -55,24 +55,11 @@ const species: SpeciesRecord = {
   gbifKey: 2528684,
   stories: [
     {
-      title: "The 1952 Polish Market Poisoning",
-      text: "In the autumn of 1952, Fool's Webcaps were sold as edible mushrooms at several markets in the Bydgoszcz region of Poland. Over 100 people fell ill with kidney failure in the following weeks. Eleven died. The incident prompted the first major scientific investigation into orellanine toxicity.",
-      location: "Bydgoszcz, Kuyavia-Pomerania, Poland",
-    },
-    {
-      title: "French Forager's Three-Week Nightmare",
-      text: "In 2013, a retired teacher near Perigueux in the Dordogne collected mushrooms from an oak forest. Three weeks later, he was hospitalized with kidney failure. Doctors initially suspected other causes until a mycologist identified dried specimens from the man's kitchen as Cortinarius orellanus. He required permanent dialysis.",
-      location: "Perigueux, Dordogne, France",
-    },
-    {
-      title: "Austrian Medical Case Study",
-      text: "A 2009 case report from Innsbruck Medical University documented a 42-year-old woman who ate Fool's Webcaps collected during a hiking trip in Tyrol. Symptoms began 14 days later. Despite aggressive treatment, she lost 80% of her kidney function and was placed on the transplant waiting list.",
-      location: "Innsbruck, Tyrol, Austria",
-    },
-    {
-      title: "Spanish Mycological Society Issues Alert",
-      text: "After two separate poisoning cases in Catalonia in 2017, the Catalan Mycological Society published a detailed alert about Cortinarius orellanus, noting that warming climate patterns were extending its range into areas where foragers had not previously encountered it.",
-      location: "Barcelona, Catalonia, Spain",
+      title: "The Poisonings That Exposed Fool's Webcap",
+      text: "In 1952 a mass poisoning struck several families in Poland. Dr. St. Grzymala's team traced it to Fool's Webcap, which many mycologists had listed as edible. He counted 132 people poisoned in two districts between 1952 and 1957, and 19 of them died. The first symptoms came 3 to 14 days after the meal.",
+      location: "Poland",
+      source: "Grzymala, Mykologisches Mitteilungsblatt (in German)",
+      sourceUrl: "https://www.zobodat.at/pdf/Mykolog-Mitt-Blatt_2_0003-0006.pdf",
     },
   ],
   seoQueries: [
@@ -91,7 +78,7 @@ const species: SpeciesRecord = {
     "polish mushroom poisoning 1952",
   ],
   funFacts: [
-    "The 1952 mass poisoning in Poland is one of the largest recorded mushroom poisoning events in European history and was directly responsible for kickstarting scientific research into orellanine.",
+    "The kidney toxicity of Fool's Webcap was first recognized in the 1950s, when it was identified as the cause of a mass poisoning in Poland.",
     "Orellanine is remarkably stable. It survives cooking, drying, and even freezing. There is essentially no preparation method that can render a Fool's Webcap safe to eat.",
     "The genus name Cortinarius comes from the Latin 'cortina,' meaning curtain, referring to the cobweb-like veil that hangs between the cap and stem in young specimens.",
     "Despite being one of Europe's most dangerous mushrooms, the Fool's Webcap was not formally recognized as deadly until the 1950s. Before that, poisoning cases were often misdiagnosed as other kidney diseases.",
