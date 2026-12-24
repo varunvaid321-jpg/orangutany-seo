@@ -70,13 +70,6 @@ const species: SpeciesRecord = {
       sourceUrl: "https://www.canberratimes.com.au/story/6177829/deadly-mushroom-meal-was-made-in-a-restaurant-kitchen/",
     },
     {
-      title: "Emperor Claudius: A Death Still Debated",
-      text: "Roman Emperor Claudius died in October 54 AD. Ancient historians agree he was poisoned, possibly with mushrooms, and nearly all blame his wife Agrippina. Some modern historians doubt he was murdered at all. Which mushroom was involved, if any, is unknown.",
-      location: "Rome, Italy",
-      source: "Wikipedia: Claudius",
-      sourceUrl: "https://en.wikipedia.org/wiki/Claudius#Death",
-    },
-    {
       title: "Fourteen Poisonings in Northern California",
       text: "In December 2016, California's poison control system recorded 14 Death Cap poisonings in about two weeks. In one household, five people ate grilled wild mushrooms given to them by a stranger. An 18-month-old girl had eaten half a cap. She needed a liver transplant and was left with permanent neurologic impairment.",
       location: "Northern California, USA",
