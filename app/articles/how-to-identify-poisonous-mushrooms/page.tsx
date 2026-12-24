@@ -453,11 +453,12 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
                   Not seeking help fast enough
                 </h3>
                 <p className="mt-1 text-sm text-foreground/80">
-                  Amatoxin poisoning is cruel. You get sick within 6-12 hours,
-                  vomiting, diarrhea. Then on day 2, you feel better. Much
-                  better. People think they&apos;re fine and skip the hospital.
-                  Then on day 3, your liver starts failing. By then it may be too
-                  late. That false recovery window kills people.
+                  Amatoxin poisoning is cruel. You get sick 6 to 24 hours after
+                  the meal, with vomiting and diarrhea. Then you may feel better.
+                  Much better. People think they&apos;re fine and skip the
+                  hospital. But the liver is still being hurt, and it can fail 3
+                  to 5 days after the meal, sometimes sooner. That false recovery
+                  kills people. So get help right away, even if you feel fine.
                 </p>
               </div>
             </div>
@@ -508,7 +509,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               </span>
               <p className="text-sm text-foreground/90">
                 <strong>Don&apos;t wait for symptoms.</strong> Amatoxin poisoning
-                can take 6-12 hours to show up. By then your liver and kidneys
+                can take 6 to 24 hours to show up. By then your liver and kidneys
                 are already taking hits.
               </p>
             </div>
