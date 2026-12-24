@@ -9,6 +9,7 @@ import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { ZoomPhoto } from "@/components/species/zoom-photo";
 import { getCardImage } from "@/lib/card-image";
 import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
 import type { SpeciesRecord } from "@/lib/types";
@@ -77,16 +78,19 @@ function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-border bg-card">
       {/* Shown whole (object-contain); any crop was made in the file itself and is stated in the credit */}
-      <img src={p.src} width={p.width} height={p.height} alt={p.alt} loading="lazy" className="aspect-[4/3] w-full bg-black/40 object-contain" />
-      <figcaption className="p-4">
-        <p className="text-base font-semibold text-foreground">{name}: {p.caption}</p>
-        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-          Photo: {p.author},{" "}
-          <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
-          <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
-        </p>
-      </figcaption>
+      <ZoomPhoto src={p.src} width={p.width} height={p.height} alt={p.alt} name={name} />
+      <figcaption className="p-3 text-sm font-semibold leading-snug text-foreground sm:p-4 sm:text-base">{name}: {p.caption}</figcaption>
     </figure>
+  );
+}
+
+function UndersideCredit({ name, p }: { name: string; p: UndersidePhoto }) {
+  return (
+    <p>
+      {name} photo: {p.author},{" "}
+      <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
+      <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
+    </p>
   );
 }
 
@@ -183,9 +187,13 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           <p role="note" className="mb-3 rounded-lg border border-red-500/40 bg-red-500/10 px-3 py-2 text-sm font-semibold text-red-400">
             Don&apos;t use photos to decide what to eat.
           </p>
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-2 gap-2 sm:gap-4">
             <UndersideFigure name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
             <UndersideFigure name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
+          </div>
+          <div className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">
+            <UndersideCredit name={an} p={COMPARISON_UNDERSIDES[pair.slug].a} />
+            <UndersideCredit name={bn} p={COMPARISON_UNDERSIDES[pair.slug].b} />
           </div>
         </section>
       )}
