@@ -24,6 +24,7 @@ const categories: { label: string; slugs: string[] }[] = [
       "/articles/cooking-poisonous-mushroom",
       "/articles/mushrooms-inside-house",
       "/articles/ate-lawn-mushroom",
+      "/articles/mushroom-poisoning-symptom-timing",
       "/articles/frost-fresh-or-old",
       "/articles/spore-print-limits",
       "/articles/mushroom-yellow-bruising",
