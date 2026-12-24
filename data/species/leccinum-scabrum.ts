@@ -13,9 +13,12 @@ const species: SpeciesRecord = {
     genus: "Leccinum",
   },
   summary:
-    "A reliable, beginner-friendly bolete found exclusively under birch trees across the Northern Hemisphere. Not the most glamorous mushroom in the basket, but the Brown Birch Bolete is the dependable workhorse of European and North American foraging: abundant, easy to identify, and perfectly good eating when picked young and firm.",
+    "The Brown Birch Bolete is a common brown mushroom with a scaly stem that grows under birch trees across the Northern Hemisphere. It is widely eaten in Scandinavia and Eastern Europe, but the scaly-stemmed boletes are hard to tell apart, so expert identification is required.",
   description:
-    "If porcini is the celebrity chef of the bolete world, Leccinum scabrum is the line cook who shows up every shift without complaint. It lacks the knockout umami punch of Boletus edulis, but it makes up for it in sheer reliability. Find a birch tree in late summer or autumn, and there is a solid chance you will find Brown Birch Boletes nearby. They are one of the most common mycorrhizal mushrooms in birch forests from Scandinavia to Siberia, from Scotland to the Pacific Northwest.\n\nThe key identification feature is right in the name: the stem is covered in rough, dark scabrous scales (scabers) that look like someone flicked tiny specks of dark paint onto a white background. These scales darken with age, turning from pale gray to near-black. The cap is a warm brown, smooth and slightly sticky when wet, sitting on top of a tall, slender stem that is much thinner than a porcini's.\n\nTexture is the main knock against this species. The flesh is softer than porcini, and it tends to get spongy or waterlogged quickly after picking. Experienced foragers know to collect only young, firm specimens and to cook them promptly. Dried Brown Birch Boletes are significantly better than fresh ones for long-term use, as drying firms up the texture and concentrates what mild flavor they have.\n\nIn Scandinavia and Russia, this mushroom is a staple. It is one of the first species children learn to pick, and it fills pantries across Finland, Sweden, and the Baltic states every autumn. Russians call it podoberezovik, literally 'under-birch,' which tells you everything you need to know about where to find it.",
+    "If porcini is the celebrity chef of the bolete world, Leccinum scabrum is the line cook who shows up every shift without complaint. It lacks the knockout umami punch of Boletus edulis, but it makes up for it in sheer reliability. Find a birch tree in late summer or autumn, and there is a solid chance you will find Brown Birch Boletes nearby. They are one of the most common mycorrhizal mushrooms in birch forests from Scandinavia to Siberia, from Scotland to the Pacific Northwest.\n\nThe key identification feature is right in the name: the stem is covered in rough, dark scabrous scales (scabers) that look like someone flicked tiny specks of dark paint onto a white background. These scales darken with age, turning from pale gray to near-black. The cap is a warm brown, smooth and slightly sticky when wet, sitting on top of a tall, slender stem that is much thinner than a porcini's.\n\nTexture is the main knock against this species. The flesh is softer than porcini, and it tends to get spongy or waterlogged quickly after picking. Experienced foragers know to collect only young, firm specimens and to cook them promptly. Dried Brown Birch Boletes are significantly better than fresh ones for long-term use, as drying firms up the texture and concentrates what mild flavor they have.\n\nIn Scandinavia and Russia, this mushroom is a staple, and it fills pantries across Finland, Sweden, and the Baltic states every autumn. Russians call it podoberezovik, literally 'under-birch,' which tells you everything you need to know about where to find it.\n\nMix-ups can be serious. In one published case, two people became very ill after eating mushrooms thought to be scaly-stemmed boletes (Leccinum) and porcini.",
+  claimLinks: [
+    { text: "two people became very ill after eating mushrooms thought to be scaly-stemmed boletes (Leccinum) and porcini", url: "https://pubmed.ncbi.nlm.nih.gov/40013857/" },
+  ],
   identification: {
     cap: "5-15 cm across, convex becoming flatter with age. Smooth, slightly greasy when wet. Color ranges from tan to dark brown, occasionally grayish brown. Margin sometimes slightly overhanging the pore surface.",
     gills:
@@ -74,12 +77,6 @@ const species: SpeciesRecord = {
       text: "In Russian kitchens, Brown Birch Boletes are traditionally preserved by marinating in vinegar with bay leaves, peppercorns, and garlic. Every babushka has her own recipe, passed down through generations. The pickled mushrooms appear on holiday tables throughout winter, served alongside black bread and sour cream.",
       location: "Moscow Oblast, Russia",
     },
-    {
-      title: "A Beginner's First Confident ID",
-      text: "A popular post on the UK's Wild Food forum described a first-time forager's delight at finding Brown Birch Boletes: 'I walked into a birch grove and there they were, dozens of them. The scabrous stems made them unmistakable. For the first time, I felt 100% confident in what I was picking.' The species is frequently recommended as one of the best starter mushrooms for new foragers.",
-      location: "Lake District, England",
-      source: "Wild Food UK Forum",
-    },
   ],
   seoQueries: [
     "brown birch bolete identification",
@@ -94,7 +91,6 @@ const species: SpeciesRecord = {
     "podoberezovik mushroom",
     "brown birch bolete season UK",
     "drying birch boletes",
-    "beginner mushroom foraging bolete",
   ],
   funFacts: [
     "The name 'scabrum' comes from Latin for 'rough,' referring to the distinctive dark scales on the stem that make this species one of the easiest boletes to identify.",
