@@ -127,21 +127,11 @@ const species: SpeciesRecord = {
     },
     {
       filename: "02-cluster.jpg",
-      alt: "Group of common morels growing together showing yellowish-brown caps",
+      alt: "One common morel with a tan honeycomb cap, growing among leaves",
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_8.jpg",
-      author: "rudolphous",
-      license: "CC BY 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/4.0",
-    },
-    {
-      filename: "03-forest-floor.jpg",
-      alt: "Common Morel held in the hand",
-      source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_36771717.jpg",
-      author: "iNaturalist user",
+      author: "Michel Langeveld",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     },
