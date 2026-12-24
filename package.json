@@ -8,7 +8,8 @@
     "generate-manifest": "npx tsx scripts/generate-guide-manifest.ts",
     "validate-seo": "npx tsx scripts/validate-seo.ts",
     "check:authors": "node scripts/check-author-links.mjs",
-    "check": "npm run check:authors",
+    "check:poison-box": "npx tsx scripts/test-poison-box.ts",
+    "check": "npm run check:authors && npm run check:poison-box",
     "start": "next start"
   },
   "dependencies": {

@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "A slender, funnel-shaped chanterelle that carpets mossy conifer forests in autumn. Taxonomists recently moved this species from Cantharellus to Craterellus, but foragers still call it what they always have: a reliable late-season treasure.",
   description:
-    "The trumpet chanterelle sits at the intersection of taxonomy and tradition. For decades it was classified as Cantharellus tubaeformis, and many field guides still list it that way. Molecular studies have since placed it in Craterellus, alongside the black trumpet. Foragers, predictably, could not care less about the reclassification. What matters is that this mushroom fruits reliably in enormous quantities during the cool, wet months of autumn.\n\nIn the field, trumpet chanterelles are elegant little things. The cap forms a delicate funnel with wavy edges, colored in shades of brown and gray-brown. The stem is bright yellow to orange-yellow, hollow from top to bottom, giving the whole mushroom a vaguely trumpet-like silhouette. They grow in mossy conifer forests, often on or near rotting wood, and they tend to appear in dense colonies that can stretch for dozens of meters.\n\nCulinarily, these are a forager's workhorse mushroom. The flavor is subtle, earthy, with a faint sweetness. They dry beautifully and rehydrate well, making them perfect for stocking the winter pantry. In Scandinavian cooking, they are a staple ingredient in cream sauces, on toast, and stirred into scrambled eggs.",
+    "The trumpet chanterelle sits at the intersection of taxonomy and tradition. For decades it was classified as Cantharellus tubaeformis, and many field guides still list it that way. Molecular studies have since placed it in Craterellus, alongside the black trumpet. It fruits in large numbers during the cool, wet months of autumn. The Deadly Webcap can grow among them.\n\nIn the field, trumpet chanterelles are elegant little things. The cap forms a delicate funnel with wavy edges, colored in shades of brown and gray-brown. The stem is bright yellow to orange-yellow, hollow from top to bottom, giving the whole mushroom a vaguely trumpet-like silhouette. They grow in mossy conifer forests, often on or near rotting wood, and they tend to appear in dense colonies that can stretch for dozens of meters.\n\nCulinarily, these are a forager's workhorse mushroom. The flavor is subtle, earthy, with a faint sweetness. They dry beautifully and rehydrate well, making them perfect for stocking the winter pantry. In Scandinavian cooking, they are a staple ingredient in cream sauces, on toast, and stirred into scrambled eggs.",
   identification: {
     cap: "2-6 cm across. Deeply funnel-shaped with wavy, lobed margins. Brown to grayish brown, sometimes yellowish brown. Surface is slightly scaly or fibrillose. The center often develops a hole that connects to the hollow stem.",
     gills: "False gills consisting of shallow, forked, vein-like ridges on the underside. Gray to yellowish gray, running down onto the stem. Much less prominent than in golden chanterelles.",
@@ -30,6 +30,14 @@ const species: SpeciesRecord = {
     "Widespread across Europe and North America. Very common in Scandinavia, the British Isles, Central Europe, and the Pacific Northwest of the US. Also found in boreal forests across Canada.",
   lookAlikes: [
     {
+      name: "Deadly Webcap (Cortinarius rubellus)",
+      slug: "cortinarius-rubellus",
+      distinction:
+        "DEADLY. It destroys the kidneys. It can grow in the same places, even among Trumpet Chanterelles, so one can end up in a full basket. In Sweden people need treatment every year after mixing up the two. It has gills instead of ridges, but that is a clue, not proof.",
+      externalUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12107856/",
+      externalSource: "PubMed Central",
+    },
+    {
       name: "Hygrophoropsis aurantiaca (False Chanterelle)",
       slug: "hygrophoropsis-aurantiaca",
       distinction:
@@ -39,8 +47,10 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "Do not eat a wild mushroom based on this page or any photo ID. The Deadly Webcap (Cortinarius rubellus) can grow among Trumpet Chanterelles, and people mix them up every year.",
   edibilityNote:
-    "A fine edible mushroom, especially valued for drying. The flavor is more delicate than golden chanterelles but concentrates well when dried. Excellent in cream sauces, soups, risottos, and with eggs. Cook before eating. The thin flesh means rapid cooking times.",
+    "A fine edible mushroom, especially valued for drying. The flavor is more delicate than golden chanterelles but concentrates well when dried. Excellent in cream sauces, soups, risottos, and with eggs. Cook before eating. Expert identification is required before eating a wild one.",
   gbifKey: 2554536,
   stories: [
     {

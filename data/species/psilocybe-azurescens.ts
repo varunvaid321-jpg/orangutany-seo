@@ -40,7 +40,7 @@ const species: SpeciesRecord = {
       name: "Galerina marginata (Funeral Bell)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY. Can grow in similar wood-rich habitats. Galerina has a rusty brown spore print (not purple-brown), does NOT bruise blue, and has a more persistent membranous ring. The absence of blue bruising and the wrong spore print color are the critical distinguishing features.",
+        "DEADLY. Can grow in similar wood-rich habitats. Galerina has a rusty brown spore print (not purple-brown) and a membranous ring that can wear off. Galerina is not known to bruise blue, but the two can grow mixed together, so no check of colour, spores or bruising makes a brown mushroom safe.",
     },
     {
       name: "Stropharia ambigua (Questionable Stropharia)",
