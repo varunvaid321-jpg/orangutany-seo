@@ -49,7 +49,8 @@ export default function ChanterelleArticle() {
       <p className={P}>
         Chanterelles grow from the soil in partnership with tree roots: hardwoods such as oak and beech, and conifers such as spruce,
         fir and pine. They like moss, good drainage, trail edges, slopes and stream banks. If it is growing on a log or stump, it is
-        not a chanterelle. That one rule rules out the poisonous Jack O&apos;Lantern, which grows on wood or buried roots.
+        not a chanterelle. But growing from soil does not rule out the poisonous Jack O&apos;Lantern: it also
+        grows from buried roots, so it can look as if it comes from the ground. Check the underside too. No single feature is proof.
       </p>
 
       <h2 className={H2}>Which chanterelle lives near you</h2>
