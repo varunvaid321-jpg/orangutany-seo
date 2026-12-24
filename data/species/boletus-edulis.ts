@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "White King Bolete (Boletus barrowsii)",
       image: "lookalike-barrowsii.jpg",
       distinction:
-        "Actually edible and delicious — just paler. Found in western North America under ponderosa pine and Engelmann spruce. Cap is whitish to pale gray instead of brown. If you find one, congratulations — it's a great eat, just a different species.",
+        "A different, paler species. Found in western North America under ponderosa pine and Engelmann spruce. Cap is whitish to pale gray instead of brown. Cap color alone does not identify it or show that it is safe to eat.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Boletus_barrowsii",
       externalSource: "Wikipedia",

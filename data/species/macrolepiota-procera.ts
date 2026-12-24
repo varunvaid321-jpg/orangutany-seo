@@ -13,15 +13,15 @@ const species: SpeciesRecord = {
     genus: "Macrolepiota",
   },
   summary:
-    "Meet the absolute unit of the mushroom world. The Parasol Mushroom can tower over 30 cm tall with a cap the size of a dinner plate — and in Central Europe, people literally bread and fry that cap like a schnitzel. It's one of the best wild edibles out there, and once you've seen a mature one, you won't mistake it for anything else.",
+    "A tall mushroom with a wide, scaly cap and a banded stem, found in grassland across Europe. Poisonous mushrooms can look very similar, including the Green-spored Parasol and the Deadly Dapperling.",
   description:
-    "If you've ever walked through a European meadow in autumn and spotted what looks like a drumstick standing in the grass, congratulations — you've found a Parasol. Young specimens look exactly like a drum mallet: a round, closed cap perched on top of a tall, slender stem. As they mature, that cap opens out into a massive parasol shape (hence the name), sometimes reaching 30-40 cm across. They're genuinely impressive mushrooms, the kind that make you stop and take a photo.\n\nIn Czech Republic, Poland, Hungary, and across Central Europe, the Parasol is a culinary institution. People pick the big flat caps, dip them in egg and breadcrumbs, and pan-fry them like a Wiener Schnitzel. Seriously — \"mushroom schnitzel\" is a thing, and it's delicious. The stem is too tough and fibrous to eat, so foragers snap it off and use just the cap. Some folks dry the stems and grind them into a powder for seasoning soups and stocks.\n\nThe Parasol is a saprotrophic mushroom, meaning it feeds on decaying organic matter rather than forming partnerships with trees. You'll find it in grasslands, meadow edges, forest clearings, parks, and even gardens. It tends to pop up in the same spots year after year, so once you find a patch, mark it on your mental map. Just be absolutely sure you can tell it apart from its toxic look-alikes — especially the green-spored Chlorophyllum molybdites in North America, which sends more people to the hospital than any other mushroom on the continent.",
+    "If you've ever walked through a European meadow in autumn and spotted what looks like a drumstick standing in the grass, it may be a parasol-type mushroom. Several kinds look like this, and some are poisonous. Young specimens look exactly like a drum mallet: a round, closed cap perched on top of a tall, slender stem. As they mature, that cap opens out into a massive parasol shape (hence the name), sometimes reaching 30-40 cm across. They're genuinely impressive mushrooms, the kind that make you stop and take a photo.\n\nIt has a long history as a food mushroom in Central Europe. That history does not make a mushroom you find yourself safe.\n\nThe Parasol is a saprotrophic mushroom, meaning it feeds on decaying organic matter rather than forming partnerships with trees. You'll find it in grasslands, meadow edges, forest clearings, parks, and even gardens. It can come up in the same spots year after year. Its toxic look-alikes include the Green-spored Parasol (Chlorophyllum molybdites), a frequent cause of mushroom poisoning in North America.",
   identification: {
     cap: "10–30 cm across (sometimes even larger). Starts as a closed, egg-shaped drum mallet on the stem. Opens flat with age, becoming parasol-shaped with a distinct raised bump (umbo) in the center. Surface is pale cream to tan, covered with large brown scales that get sparser toward the edges. The scales are shaggy and distinctive — like someone stuck bits of brown paper to it.",
-    gills: "White to cream, densely packed, free from the stem. They don't change color when bruised — this is important for distinguishing from toxic look-alikes. A white spore print confirms the ID.",
-    stem: "15–30 cm tall, slender (1–2 cm thick), with a prominent snakeskin-like pattern of brown zigzag bands. The base has a noticeable bulb. A large, thick, movable double ring sits partway up — you can slide it up and down the stem like a bracelet. This sliding ring is a key identification feature.",
-    sporePrint: "White to very pale cream.",
-    odor: "Pleasant, mildly nutty. Nothing alarming.",
+    gills: "White to cream, densely packed, free from the stem. Poisonous look-alikes can also have pale gills.",
+    stem: "15–30 cm tall, slender (1–2 cm thick), with a prominent snakeskin-like pattern of brown zigzag bands. The base has a noticeable bulb. A large, thick, movable double ring sits partway up — you can slide it up and down the stem like a bracelet. Some poisonous look-alikes, including the Green-spored Parasol, also have a ring that slides.",
+    sporePrint: "White to very pale cream. Some deadly mushrooms also have a white print, so a white print does not show that a mushroom is safe.",
+    odor: "Mildly nutty. A pleasant smell does not make a mushroom safe.",
   },
   habitat:
     "Grasslands, meadow edges, forest clearings, parks, gardens, road verges, and pastures. Saprotrophic — breaks down dead organic matter in soil rather than partnering with tree roots. Prefers rich, well-drained soil. Often appears in fairy rings or loose groups. Returns to the same spots year after year.",
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "chlorophyllum-rhacodes",
       image: "lookalike-rhacodes.jpg",
       distinction:
-        "Smaller overall and the flesh stains reddish-orange when cut or bruised — the true Parasol does not change color. The stem lacks the distinctive snakeskin pattern and is smoother. Edible for most people but causes GI upset in some. Always do the cut test: if the flesh turns red, it's a Shaggy, not a Parasol.",
+        "Smaller overall and the flesh stains reddish-orange when cut or bruised — the Parasol does not usually change color. The stem is smoother, without the snakeskin pattern. It makes some people ill. Color change alone does not identify either one.",
       externalUrl:
         "https://www.inaturalist.org/taxa/56535-Chlorophyllum-rhacodes",
       externalSource: "iNaturalist",
@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
-        "The most commonly eaten poisonous mushroom in North America. Looks very similar when young but the spore print is distinctly green (not white). Mature gills develop a greenish tinge. Causes severe vomiting and diarrhea. If you're in North America, ALWAYS take a spore print before eating any parasol-type mushroom.",
+        "POISONOUS. Causes severe vomiting and diarrhea. It looks very similar, especially when young. Its spore print is green and its gills turn greenish as they mature, but young gills are white. No single feature, including a spore print, shows that a mushroom is safe to eat.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Chlorophyllum_molybdites",
       externalSource: "Wikipedia",
@@ -55,35 +55,24 @@ const species: SpeciesRecord = {
       slug: "lepiota-brunneoincarnata",
       image: "lookalike-brunneoincarnata.jpg",
       distinction:
-        "Much smaller (cap under 7 cm) — this is a critical difference. Contains deadly amatoxins, the same poisons found in Death Caps. The cap has pinkish-brown scales on a paler background. No movable ring on the stem. Rule of thumb: never eat a small parasol-shaped mushroom. If the cap is under 10 cm, leave it alone.",
+        "DEADLY. Contains amatoxins, the poisons found in Death Caps. It is usually much smaller, with a cap under 7 cm, but a young Parasol can be small too, so size does not separate them. The cap has pinkish-brown scales on a paler background.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Lepiota_brunneoincarnata",
       externalSource: "Wikipedia",
     },
   ],
   edibility: "edible",
+  lookalikeWarning:
+    "The poisonous Green-spored Parasol and the Deadly Dapperling can be mistaken for a Parasol. No spore print, ring, stem pattern, size or photo can show that a find is safe to eat.",
   edibilityNote:
-    "One of Europe's most prized wild edibles. The large caps are traditionally breaded and fried like a schnitzel — a beloved tradition in Central Europe. Only eat mature, fully opened caps that you've positively identified. Discard the tough, fibrous stems (or dry and grind them for seasoning). Always cook thoroughly. Never eat small specimens that could be confused with toxic Lepiota species.",
+    "Has a long history as a food mushroom in Central Europe. Poisonous and deadly mushrooms can be confused with it, so expert identification of the whole mushroom is required. Do not decide whether to eat one from this page, a photo, a spore print or an app.",
   gbifKey: 8914748,
   stories: [
-    {
-      title: "Parasol Schnitzel: A Czech National Tradition",
-      text: "In Czech Republic, 'houby na smazenku' (fried mushroom) almost always means a Parasol cap dipped in egg, coated in breadcrumbs, and fried in butter. Czech foraging forums treat the first Parasol haul of autumn like a national event, with photos of schnitzel-sized caps proudly displayed.",
-      location: "Czech Republic",
-      source: "Czech mycological tradition",
-    },
     {
       title: "A Fairy Ring of Giants in Sussex",
       text: "A mycological survey in the South Downs, UK, documented a fairy ring of 23 Parasol Mushrooms in a single meadow, with the largest cap measuring 38 cm across. The ring had been returning to the same spot for at least 15 years according to the landowner.",
       location: "South Downs, England",
       source: "British Mycological Society",
-    },
-    {
-      title: "Polish Grandmother's Foraging Rule",
-      text: "A popular post on r/foraging described a Polish grandmother's ironclad rule: 'If the ring slides, you eat. If it doesn't slide, you leave it.' She was referring to the movable ring on the Parasol's stem — one of the easiest field identification features.",
-      location: "Poland",
-      source: "r/foraging",
-      sourceUrl: "https://www.reddit.com/r/foraging/",
     },
     {
       title: "First Described by Scopoli in 1772",
@@ -96,7 +85,6 @@ const species: SpeciesRecord = {
     "parasol mushroom identification",
     "how to identify parasol mushroom",
     "parasol mushroom edible",
-    "parasol mushroom schnitzel recipe",
     "macrolepiota procera look alikes",
     "parasol mushroom vs shaggy parasol",
     "big tall mushroom in my yard",
@@ -107,11 +95,9 @@ const species: SpeciesRecord = {
     "parasol mushroom vs green spored lepiota",
     "giant mushroom in meadow identification",
     "parasol mushroom foraging UK",
-    "breaded parasol mushroom cap",
   ],
   funFacts: [
-    "The Parasol's stem ring is movable — you can literally slide it up and down like a bracelet. This is one of the quickest field ID features and almost no other mushroom has it.",
-    "In Central Europe, people bread and fry the massive caps like a Wiener Schnitzel. A single large Parasol cap can cover an entire dinner plate.",
+    "The Parasol's stem ring is movable — you can literally slide it up and down like a bracelet. The poisonous Green-spored Parasol has a sliding ring too.",
     "The name 'procera' means 'tall' in Latin — fitting for a mushroom that can stand over 30 cm, making it one of the tallest common mushrooms in Europe.",
     "Parasol Mushrooms are saprotrophic, meaning they eat dead plant matter instead of partnering with tree roots. This is why you find them in open grasslands and meadows, not just in forests.",
     "The snakeskin pattern on the stem is caused by the outer layer cracking as the mushroom rapidly elongates during growth — it can shoot up to full height in just a few days.",
