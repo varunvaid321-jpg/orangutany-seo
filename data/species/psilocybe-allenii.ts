@@ -22,7 +22,7 @@ const species: SpeciesRecord = {
       "Adnate to sinuate, close. Pale brown when young, darkening to purple-brown to dark violet-brown at maturity. Edges slightly lighter.",
     stem: "4-9 cm tall, 3-7 mm thick. White, silky fibrous surface. Bruises blue readily. Partial veil leaves a fragile, often evanescent annular zone that darkens with spore deposit.",
     sporePrint: "Dark purple-brown to violet-brown.",
-    odor: "Farinaceous (flour-like) when fresh. Bluing reaction: all parts bruise blue to blue-green within minutes of handling — a key diagnostic feature caused by psilocin oxidation.",
+    odor: "Farinaceous (flour-like) when fresh. Bluing reaction: all parts bruise blue to blue-green within minutes of handling, caused by psilocin oxidation. Bluing does not show that a mushroom is safe.",
   },
   habitat:
     "Urban and suburban landscapes with wood chip mulch, garden beds, park trails, highway medians, and commercial landscaping. Strongly associated with hardwood chips (alder, maple, eucalyptus, oak). Occasionally on woody debris in disturbed soils. Rarely in undisturbed forest.",
@@ -41,7 +41,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, rusty-brown gills, and does NOT bruise blue. Can fruit alongside Psilocybe species — the most dangerous misidentification risk in this habitat.",
+        "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, and rusty-brown gills. The ring can wear off. Galerina is not known to bruise blue, but the two can grow mixed together, so no check of colour, spores or bruising makes a wood-chip mushroom safe.",
     },
     {
       name: "Blue Ringer / Stuntz's Blue Legs (Psilocybe stuntzii)",

@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       name: "Galerina marginata (Funeral Bell)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY. This is the most dangerous possible confusion. Galerina grows on the same wood chips, at the same time, and can be the same size and color. Critical differences: Galerina has a rusty brown spore print (not purple-brown), does NOT bruise blue, and has a more persistent ring. Always check both spore print and bruising on every individual mushroom.",
+        "DEADLY. This is the most dangerous possible confusion. Galerina grows on the same wood chips, at the same time, and can be the same size and color. Critical differences: Galerina has a rusty brown spore print (not purple-brown) and a thin ring that can wear off. Galerina is not known to bruise blue, but the two can grow mixed together, so no check of colour, spores or bruising makes a wood-chip mushroom safe.",
     },
     {
       name: "Allen's Psilocybe (Psilocybe allenii)",
