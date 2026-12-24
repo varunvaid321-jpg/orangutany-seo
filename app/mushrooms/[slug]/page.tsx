@@ -10,6 +10,7 @@ import { ImageGallery } from "@/components/species/image-gallery";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { DistributionMapSection } from "@/components/species/distribution-map";
 import { FieldViews } from "@/components/species/field-views";
+import { LinkedText, assertClaimLinks } from "@/components/species/linked-text";
 import { ScanLink } from "@/components/species/scan-link";
 import { MarkedPhoto, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getAuthor } from "@/lib/authors";
@@ -80,6 +81,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const species = getSpeciesBySlug(slug);
   if (!species) notFound();
+  assertClaimLinks(species.slug, species.description, species.claimLinks);
 
   const imgBase = `/images/species/${species.slug}`;
 
@@ -139,7 +141,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           <section>
             <p className="text-base leading-relaxed text-foreground/90">{species.summary}</p>
             {species.description.split("\n").filter((p) => p.trim()).map((p, i) => (
-              <p key={i} className="mt-3 text-sm leading-relaxed text-foreground/80">{p}</p>
+              <p key={i} className="mt-3 text-sm leading-relaxed text-foreground/80"><LinkedText text={p} links={species.claimLinks} /></p>
             ))}
           </section>
 
