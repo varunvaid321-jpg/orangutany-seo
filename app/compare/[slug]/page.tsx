@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
+import { ScanLink } from "@/components/species/scan-link";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
@@ -185,6 +186,11 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
       )}
+
+      {/* Right under the photos: the only other scan offer on the page is near the very end */}
+      <div className="mt-8">
+        <ScanLink campaign={`compare-${pair.slug}`} />
+      </div>
 
       {(pair.aboutB || pair.aboutA) && (
         <section className="mt-8">
