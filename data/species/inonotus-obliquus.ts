@@ -121,6 +121,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     },
+    {
+      filename: "inat-759664447.jpg",
+      alt: "Two Chaga growths on a white birch trunk: black, cracked crust with rusty orange tissue showing between the cracks",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/759664447",
+      author: "Полина Полежанкина",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 

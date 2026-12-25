@@ -146,6 +146,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 3.0",
       licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/",
     },
+    {
+      filename: "inat-170773464.jpg",
+      alt: "A fresh Common Stinkhorn in leaf litter: a thick white spongy stem and a head covered in dark olive slime",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/170773464",
+      author: "przese",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 

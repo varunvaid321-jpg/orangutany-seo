@@ -133,6 +133,15 @@ const species: SpeciesRecord = {
       license: "CC0 1.0",
       licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     },
+    {
+      filename: "inat-580081445.jpg",
+      alt: "Two Field Blewits on leaf litter: one shows a tan cap from above, the other pale gills and a violet stem",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/580081445",
+      author: "Dmitry Trutsko",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 

@@ -141,6 +141,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
+    {
+      filename: "inat-288899303.jpg",
+      alt: "Pale Brittlestem group on bare soil with pale domed caps, and one turned over to show brown gills and a white stem",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/288899303",
+      author: "szegedigombasz (cropped)",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    },
   ],
 };
 

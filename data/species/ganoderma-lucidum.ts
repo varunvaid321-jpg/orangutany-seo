@@ -133,6 +133,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     },
+    {
+      filename: "inat-33544774.jpg",
+      alt: "Shiny red-brown Reishi caps with pale edges on dark, shiny stems growing from a mossy stump",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/33544774",
+      author: "Ilya Filippov (cropped)",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 
