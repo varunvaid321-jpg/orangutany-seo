@@ -16,6 +16,8 @@ export interface UndersidePhoto {
   resized?: boolean;
   /** Cropped to the part being compared (colours untouched); the credit line says so. */
   cropped?: boolean;
+  /** Where the source link goes, when it is not Wikimedia Commons, iNaturalist or GBIF (a journal, for example). */
+  sourceName?: string;
   /** Said in place of the standard line when someone changed the photo before we got it. */
   changes?: string;
 }
@@ -25,6 +27,8 @@ export interface UndersidePair {
   heading?: string;
   /** One line above the photos saying which features to compare. */
   intro: string;
+  /** The study behind a claim in the intro; shown as a link after it. */
+  study?: { label: string; url: string };
   a: UndersidePhoto;
   b: UndersidePhoto;
 }
@@ -2242,6 +2246,64 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
       cropped: true,
+      resized: true,
+    },
+  },
+  "tuber-aestivum-vs-tuber-borchii": {
+    heading: "Compare the skin and the cut inside",
+    intro: "Look at the outer skin first, then the inside. Colour alone does not settle it, and the photos are not at the same scale.",
+    a: {
+      src: "/compare/undersides/tuber-aestivum-cut.jpg",
+      width: 1350,
+      height: 900,
+      alt: "Summer Truffles on woodland soil: three whole ones with dark, coarse warts, and one cut open with a pale-veined inside",
+      caption: "Dark, coarse warty skin with a pale-veined cut interior in these specimens",
+      author: "Daniel Ghyselinck (mycobel)",
+      source: "https://www.inaturalist.org/photos/407785428",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+    b: {
+      src: "/compare/undersides/tuber-borchii-cut.jpg",
+      width: 700,
+      height: 470,
+      alt: "Several Bianchetto truffles on a blue background, whole and cut open: brown outer skin and a pale inside with pale marbling",
+      caption: "Brown outer skin and pale marbled cut interior in these specimens (some not fully mature)",
+      author: "Puliga, Illice, Iotti, Leonardi, Baghdadi, Mozafari and Zambonelli (2021), Fig. 1a",
+      source: "https://doi.org/10.6092/issn.2531-7342/12822",
+      sourceName: "Italian Journal of Mycology 50: 52\u201362",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      changes: "Cropped to one panel of the figure; colours not changed.",
+    },
+  },
+  "tuber-borchii-vs-tuber-magnatum": {
+    heading: "Compare the skin and the cut inside",
+    intro: "Bianchetto and prized white truffles are easily confused by appearance. Colour alone does not settle it, and the photos are not at the same scale.",
+    study: { label: "Segelke and others, Foods, 2020", url: "https://doi.org/10.3390/foods9070922" },
+    a: {
+      src: "/compare/undersides/tuber-borchii-cut.jpg",
+      width: 700,
+      height: 470,
+      alt: "Several Bianchetto truffles on a blue background, whole and cut open: brown outer skin and a pale inside with pale marbling",
+      caption: "Brown outer skin and pale marbled cut interior in these specimens (some not fully mature)",
+      author: "Puliga, Illice, Iotti, Leonardi, Baghdadi, Mozafari and Zambonelli (2021), Fig. 1a",
+      source: "https://doi.org/10.6092/issn.2531-7342/12822",
+      sourceName: "Italian Journal of Mycology 50: 52\u201362",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      changes: "Cropped to one panel of the figure; colours not changed.",
+    },
+    b: {
+      src: "/compare/undersides/tuber-magnatum-cut.jpg",
+      width: 1280,
+      height: 848,
+      alt: "White Truffles on fallen leaves: one cut open with a pinkish-brown inside and fine pale veins, and one whole with a lumpy cream skin",
+      caption: "Cream outer skin, pinkish-brown cut interior with fine pale veins in this specimen",
+      author: "Nicol\u00f2 Oppicelli (Mushroom Observer)",
+      source: "https://commons.wikimedia.org/wiki/File:Tuber_magnatum_Picco_690635.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
       resized: true,
     },
   },
