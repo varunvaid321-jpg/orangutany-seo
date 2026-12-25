@@ -97,7 +97,7 @@ const species: SpeciesRecord = {
       alt: "Trumpet Chanterelle (Craterellus tubaeformis) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2011-07-12_Craterellus_tubaeformis_71471.jpg",
-      author: "{{{2}}} (Mushroom Observer)",
+      author: "vjp at Mushroom Observer",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
