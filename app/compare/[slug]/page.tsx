@@ -83,7 +83,7 @@ function UndersideCredit({ name, p }: { name: string; p: UndersidePhoto }) {
   return (
     <p>
       {name} photo: {p.author},{" "}
-      <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
+      <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.sourceName ? p.sourceName : p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
       <a href={p.licenseUrl} className="whitespace-nowrap underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
     </p>
   );
