@@ -146,6 +146,24 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
+    {
+      filename: "06-whole.jpg",
+      alt: "Deadly Fibrecap (Inocybe erubescens): one turned over with olive-brown gills and a red-stained stem, one upright with a pale, split, conical cap",
+      source: "Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:2010-05-27_Inocybe_erubescens.jpg",
+      author: "Andreas Kunze",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      filename: "07-ages.jpg",
+      alt: "Deadly Fibrecaps of different ages: pale conical young caps and a flat reddish-brown old one",
+      source: "Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
+      author: "Andreas Kunze",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
   ],
 };
 

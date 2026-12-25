@@ -64,12 +64,17 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
   );
 }
 
+/** Keeps short words such as "rust-brown" on one line; longer ones may still break so they never leave a narrow card. */
+function keepShortHyphens(text: string) {
+  return text.split(/(\S+-\S+)/).map((w, i) => (i % 2 && w.length <= 13 ? <span key={i} className="whitespace-nowrap">{w}</span> : w));
+}
+
 function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-border bg-card">
       {/* Shown whole (object-contain); any crop was made in the file itself and is stated in the credit */}
       <ZoomPhoto src={p.src} width={p.width} height={p.height} alt={p.alt} name={name} />
-      <figcaption className="p-3 text-sm font-semibold leading-snug text-foreground sm:p-4 sm:text-base">{name}: {p.caption}</figcaption>
+      <figcaption className="p-3 text-sm font-semibold leading-snug text-foreground sm:p-4 sm:text-base">{keepShortHyphens(`${name}: ${p.caption}`)}</figcaption>
     </figure>
   );
 }
@@ -79,7 +84,7 @@ function UndersideCredit({ name, p }: { name: string; p: UndersidePhoto }) {
     <p>
       {name} photo: {p.author},{" "}
       <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
-      <a href={p.licenseUrl} className="underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
+      <a href={p.licenseUrl} className="whitespace-nowrap underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
     </p>
   );
 }

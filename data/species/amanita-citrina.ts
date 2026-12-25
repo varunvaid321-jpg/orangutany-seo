@@ -117,6 +117,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
+    {
+      filename: "06-whole.jpg",
+      alt: "Three False Death Caps (Amanita citrina): pale lemon-white caps with flat patches, white gills, a ring and a large round bulb at the base",
+      source: "Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:2006-08-09_Amanita_citrina_46465.jpg",
+      author: "Andreas Gminder at Mushroom Observer",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
   ],
 };
 

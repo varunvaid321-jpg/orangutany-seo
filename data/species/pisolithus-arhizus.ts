@@ -147,7 +147,7 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Pisolithus_arhizus_(Scop.)_Rauschert_913349.jpg",
-      author: "2012-09-10 Pisolithus arhizus",
+      author: "Lisa Kimmerling at Mushroom Observer",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
