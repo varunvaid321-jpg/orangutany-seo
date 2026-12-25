@@ -101,7 +101,7 @@ const species: SpeciesRecord = {
       alt: "Cinnabar Chanterelle (Cantharellus cinnabarinus) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2011-07-12_Cantharellus_cinnabarinus_71498_cropped.jpg",
-      author: "{{{2}}} (Mushroom Observer)",
+      author: "Hamilton (ham) at Mushroom Observer, cropped by Ak ccm",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
