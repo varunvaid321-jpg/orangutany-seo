@@ -250,14 +250,14 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
 
       <section className="mt-8 rounded-xl border border-border bg-card p-5 text-center">
         <p className="text-sm text-foreground/80">
-          Found one of these in the wild? Don&apos;t rely on memory —{" "}
+          Found one of these?{" "}
           <a
             href={`https://orangutany.com/?utm_source=guide&utm_medium=compare_cta&utm_campaign=${pair.slug}`}
             className="font-semibold text-primary hover:underline"
           >
-            identify it from a photo with Orangutany
-          </a>{" "}
-          and check it against both species before you touch it.
+            Orangutany can suggest likely matches from a photo
+          </a>
+          . A photo can&apos;t tell you it&apos;s safe to touch or eat.
         </p>
       </section>
 
