@@ -163,6 +163,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
+    {
+      filename: "inat-629923294.jpg",
+      alt: "Several Amethyst Deceivers lying on moss, showing deep purple, widely spaced gills and long purple stems",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/629923294",
+      author: "Paula Nimigean",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 

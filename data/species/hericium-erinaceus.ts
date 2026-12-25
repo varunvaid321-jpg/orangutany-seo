@@ -157,6 +157,15 @@ const species: SpeciesRecord = {
       license: "CC0",
       licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     },
+    {
+      filename: "inat-13419525.jpg",
+      alt: "A Lion's Mane on a tree trunk: one rounded, cream-white clump covered in long hanging spines",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/13419525",
+      author: "Katja Schulz",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 
