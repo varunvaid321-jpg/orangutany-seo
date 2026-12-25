@@ -107,6 +107,15 @@ const species: SpeciesRecord = {
       license: "CC BY 2.5",
       licenseUrl: "https://creativecommons.org/licenses/by/2.5",
     },
+    {
+      filename: "06-on-hand.jpg",
+      alt: "Several freshly collected Caterpillar Fungus on an open hand: a slim dark stalk growing from the head of each brown caterpillar",
+      source: "Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Yarsagumba_-_The_world%27s_most_Expensive_fungus.jpg",
+      author: "Bibekkunwar7 (cropped)",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
   ],
 };
 
