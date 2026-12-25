@@ -2157,8 +2157,8 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   // Batch 21: cut in half, for the pairs where the inside is the main difference.
   "amanita-phalloides-vs-lycoperdon-pyriforme": {
-    heading: "Cut small white balls in half",
-    intro: "A young Death Cap can look like a small puffball. Cut from top to bottom, it shows the outline of a cap, gills and stem. A young puffball is solid white with no shapes inside. The Death Cap in this photo is not cut.",
+    heading: "What the inside looks like",
+    intro: "A young Death Cap can look like a small puffball. Inside, a young Death Cap has the outline of a cap, gills and stem. A young puffball is solid white. These photos only illustrate this: the Death Cap here is not cut.",
     a: {
       src: "/compare/undersides/amanita-phalloides-young.jpg",
       width: 1129,
