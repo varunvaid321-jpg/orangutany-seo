@@ -121,6 +121,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
+    {
+      filename: "inat-5754745.jpg",
+      alt: "Three Yellow Knights in moss: two with yellow caps, brown at the centre, and one lying on its side to show bright yellow gills and a pale yellow stem",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/5754745",
+      author: "Alan Rockefeller (cropped)",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 
