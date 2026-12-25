@@ -2173,7 +2173,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       resized: true,
     },
     b: {
-      src: "/compare/undersides/lycoperdon-pyriforme-cut.jpg",
+      src: "/compare/undersides/lycoperdon-pyriforme-cut-pair.jpg",
       width: 1270,
       height: 1280,
       alt: "Two young Pear-shaped Puffballs on dark wood, one cut in half to show plain solid white flesh with no cap, gills or stem shape inside",
@@ -2190,7 +2190,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
     heading: "Cut it in half from top to bottom",
     intro: "A Common Morel is one hollow space from cap to base. A False Morel is full of folds and chambers, and it can kill.",
     a: {
-      src: "/compare/undersides/gyromitra-esculenta-cut.jpg",
+      src: "/compare/undersides/gyromitra-esculenta-cut-halves.jpg",
       width: 1014,
       height: 825,
       alt: "Two halves of a False Morel cut from top to bottom: pale folds and many separate chambers inside the cap and stem",
@@ -2232,7 +2232,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
       resized: true,
     },
     b: {
-      src: "/compare/undersides/verpa-bohemica-cut.jpg",
+      src: "/compare/undersides/verpa-bohemica-cut-top.jpg",
       width: 848,
       height: 1280,
       alt: "The upper part of an Early Morel cut lengthwise: the cap hangs free like a skirt, joined to the stem only at the top, with white cottony fibres inside the stem",
