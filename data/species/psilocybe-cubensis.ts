@@ -125,12 +125,12 @@ const species: SpeciesRecord = {
   images: [
     {
       filename: "01-cap-top.jpg",
-      alt: "Psilocybe cubensis mushroom showing golden-brown cap from above in Zimbabwe",
+      alt: "Several Psilocybe cubensis in grass, with pale golden caps, two lying on their sides",
       source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Imire_(Psilocybe_Cubensis_Zimbabwe)_9.jpg",
-      author: "Robert van der Horst",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cubensis.natural.habitat.jpg",
+      author: "Alan Rockefeller",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
       filename: "02-cow-pasture.jpg",

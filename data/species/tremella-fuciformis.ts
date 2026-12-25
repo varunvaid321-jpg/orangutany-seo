@@ -128,7 +128,7 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Tremella_fuciformis_2.jpg",
-      author: "Sheng Zhangjian",
+      author: "Nativeplants garden",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },

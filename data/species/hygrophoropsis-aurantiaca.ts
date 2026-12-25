@@ -130,7 +130,7 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Falscher_Pfifferling_(Hygrophoropsis_aurantiaca)_nahe_der_Silberquelle_an_der_Stra%C3%9Fe_vom_Silberhaus_nach_Nagel.jpg",
-      author: "Stefan Diller",
+      author: "Stephan van Helden",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },

@@ -122,7 +122,7 @@ const species: SpeciesRecord = {
       alt: "Sheathed Woodtuft (Kuehneromyces mutabilis) cluster growing on mossy wood",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Kuehneromyces_mutabilis_Trentino_01.jpg",
-      author: "Wikimedia contributor",
+      author: "Syrio",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },

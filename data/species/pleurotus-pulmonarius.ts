@@ -129,9 +129,9 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Pleurotus_pulmonarius_LC0228.jpg",
-      author: "Lebrac",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      author: "Jörg Hempel",
+      license: "CC BY-SA 3.0 DE",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     },
     {
       filename: "inat-136804890.jpg",

@@ -115,7 +115,7 @@ const species: SpeciesRecord = {
       alt: "Pink-tipped Coral (Ramaria botrytis) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2010-09-17_Ramaria_botrytis_crop.jpg",
-      author: "2010-09-17_Ramaria_botrytis.jpg: Jason Hollinger derivative work: Ak ccm",
+      author: "Jason Hollinger, cropped by Ak ccm",
       license: "CC BY 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by/2.0",
     },

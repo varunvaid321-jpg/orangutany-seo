@@ -126,13 +126,12 @@ const species: SpeciesRecord = {
   images: [
     {
       filename: "01-classic.jpg",
-      alt: "Large Boletus edulis porcini mushroom growing on forest floor in Spessart Nature Park, Germany",
+      alt: "Two large Porcini side by side among ferns, with brown caps and thick pale stems",
       source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Bayerischer_Spessart_Naturpark,_Gemeine_Steinpilz_(Boletus_edulis).jpg",
-      author: "Holger Uwe Schmitt",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:(Gemeine_Steinpilz)_Boletus_edulis.jpg",
+      author: "Holger Krisp",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0",
     },
     {
       filename: "02-forest.jpg",

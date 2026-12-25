@@ -137,7 +137,7 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Pisolithus_arhizus_(2).jpg",
-      author: "Joseba Castells",
+      author: "Dušan Vučić",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     },

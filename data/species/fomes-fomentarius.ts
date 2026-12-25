@@ -110,7 +110,7 @@ const species: SpeciesRecord = {
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg",
       author: "George Chernilevsky",
       license: "Public domain",
-      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      licenseUrl: "",
     },
     {
       filename: "03-field.jpg",

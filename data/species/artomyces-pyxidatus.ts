@@ -97,7 +97,7 @@ const species: SpeciesRecord = {
       filename: "inat-15177363.jpg",
       alt: "Artomyces pyxidatus wild specimen",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/15177363",
+      sourceUrl: "https://www.inaturalist.org/photos/22696903",
       author: "aarongunnar",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
