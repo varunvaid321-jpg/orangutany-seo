@@ -79,14 +79,28 @@ function UndersideFigure({ name, p }: { name: string; p: UndersidePhoto }) {
   );
 }
 
-function UndersideCredit({ name, p }: { name: string; p: UndersidePhoto }) {
+type Credit = { src: string; author: string; source: string; license: string; licenseUrl?: string };
+
+/** One line per photo: photographer, the exact photo page, licence. data-photo ties the line to its file for scripts/check-compare-photos.mjs. */
+function PhotoCredit({ name, p, note }: { name: string; p: Credit; note?: string }) {
   return (
-    <p>
+    <p data-photo={p.src}>
       {name} photo: {p.author},{" "}
       <a href={p.source} className="underline hover:text-primary" rel="noopener">{p.source.includes("gbif.org") ? "Norwegian Species Observation Service, via GBIF" : p.source.includes("inaturalist.org") ? "iNaturalist" : "Wikimedia Commons"}</a>,{" "}
-      <a href={p.licenseUrl} className="whitespace-nowrap underline hover:text-primary" rel="license noopener">{p.license}</a>. {p.changes ? p.changes : p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."}
+      {p.licenseUrl ? <a href={p.licenseUrl} className="whitespace-nowrap underline hover:text-primary" rel="license noopener">{p.license}</a> : p.license}.{note && ` ${note}`}
     </p>
   );
+}
+
+function UndersideCredit({ name, p }: { name: string; p: UndersidePhoto }) {
+  return <PhotoCredit name={name} p={p} note={p.changes ? p.changes : p.cropped ? "Cropped and resized; colours not changed." : p.resized ? "Resized, otherwise not modified." : "Not modified."} />;
+}
+
+/** Credit for the photo in SpeciesCard. */
+function MainPhotoCredit({ s }: { s: SpeciesRecord }) {
+  const src = getCardImage(s)?.src;
+  const img = src && s.images.find((i) => src.endsWith(`/${i.filename}`));
+  return img ? <PhotoCredit name={shortName(s.commonName)} p={{ ...img, src, source: img.sourceUrl }} /> : null;
 }
 
 const TRAIT_ROWS: { key: keyof SpeciesRecord["identification"]; label: string }[] = [
@@ -169,6 +183,10 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <SpeciesCard s={b} />
       </div>
       <p className="mt-2 text-center text-sm text-muted-foreground">Tap a photo to enlarge it</p>
+      <div className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">
+        <MainPhotoCredit s={a} />
+        <MainPhotoCredit s={b} />
+      </div>
 
       {COMPARISON_UNDERSIDES[pair.slug] && (
         <section id="photo-pair" className="mt-8 scroll-mt-20">

@@ -76,7 +76,7 @@ const species: SpeciesRecord = {
       alt: "Enoki (Flammulina velutipes) wild specimen",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:2009-11-19_Flammulina_velutipes_agg_biolib.cz_crop.jpg",
-      author: "2009-11-19_Flammulina_sp_biolib.cz.jpg: František ŠARŽÍK derivative work: Ak ccm",
+      author: "František ŠARŽÍK, cropped by Ak ccm",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

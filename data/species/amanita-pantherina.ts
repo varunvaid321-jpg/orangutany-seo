@@ -113,7 +113,7 @@ const species: SpeciesRecord = {
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Amanita_pantherina_2013_G1.jpg",
       author: "George Chernilevsky",
       license: "Public domain",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      licenseUrl: "",
     },
     {
       filename: "04-stem.jpg",
