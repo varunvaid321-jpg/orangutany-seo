@@ -125,13 +125,12 @@ const species: SpeciesRecord = {
   images: [
     {
       filename: "01-mature-cap.jpg",
-      alt: "Mature Caesar's Mushroom showing bright orange cap and yellow stem in German forest",
+      alt: "Several Caesar's Mushrooms lying on grass, with orange caps, yellow gills and stems, and white cups at the base",
       source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Kaiserling_(Amanita_caesarea)_20191014-RM-153953.jpg",
-      author: "Reinhold Moeller",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Oronges.jpg",
+      author: "Yaqui",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
       filename: "02-egg-stage.jpg",

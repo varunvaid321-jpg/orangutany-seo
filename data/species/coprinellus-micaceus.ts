@@ -139,11 +139,10 @@ const species: SpeciesRecord = {
       filename: "05-close-up.jpg",
       alt: "Dense cluster of Coprinellus micaceus mushrooms at the base of a tree showing prominent cap striations and mica-like granules",
       source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_41717.jpg",
-      author: "Dan Molter",
-      license: "CC BY-SA 3.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_Glimmer-Tintling.jpg",
+      author: "Holger Krisp",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0",
     },
     {
       filename: "02-mica-granules.jpg",

@@ -128,7 +128,7 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_G4_(2).jpg",
-      author: "Strobilomyces",
+      author: "Jerzy Opioła",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

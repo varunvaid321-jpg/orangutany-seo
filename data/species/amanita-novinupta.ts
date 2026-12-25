@@ -123,7 +123,7 @@ const species: SpeciesRecord = {
       source: "Wikimedia Commons / Mushroom Observer",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Amanita_novinupta_Tulloss_%26_J._Lindgr_401076.jpg",
-      author: "Mushroom Observer contributor",
+      author: "Ron Pastorino at Mushroom Observer",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },

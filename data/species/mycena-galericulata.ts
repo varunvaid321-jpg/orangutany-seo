@@ -126,11 +126,10 @@ const species: SpeciesRecord = {
   images: [
     {
       filename: "01-classic.jpg",
-      alt: "Cluster of Mycena galericulata mushrooms growing on a decaying tree stump in woodland",
+      alt: "One small Common Bonnet on a rotting stump, seen from below with pale, well-spaced gills",
       source: "Wikimedia Commons",
-      sourceUrl:
-        "https://commons.wikimedia.org/wiki/File:Mycena_Galericulata_LO_(img1).jpg",
-      author: "Florstein",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Helmmycena_(Mycena_galericulata)_(d.j.b.)_03.jpg",
+      author: "Dominicus Johannes Bergsma",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },

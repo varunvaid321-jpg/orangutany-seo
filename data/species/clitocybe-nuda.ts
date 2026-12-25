@@ -110,7 +110,7 @@ const species: SpeciesRecord = {
       alt: "Wood Blewit showing full fruiting body",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Lepista_nuda.jpg",
-      author: "Unknown",
+      author: "Archenzo",
       license: "CC BY-SA 3.0",
       licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/",
     },
