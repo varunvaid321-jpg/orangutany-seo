@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-galerina.jpg",
       distinction:
-        "This is the dangerous one. Galerina marginata contains the same amatoxins as death caps and can grow on the same logs as honey fungus. Key differences: Galerina has a brown spore print (honey fungus is white), smaller and thinner overall, grows in small clusters or singly rather than massive clumps, and the ring is fragile and often disappears. Always do a spore print.",
+        "This is the dangerous one. Galerina marginata contains the same amatoxins as death caps and can grow on the same logs as honey fungus. Key differences: Galerina has a brown spore print (honey fungus is white), is smaller and thinner overall, and the ring is fragile and often disappears. A spore print helps, but no single feature makes a wild mushroom safe to eat.",
       externalUrl: "https://www.inaturalist.org/taxa/154735-Galerina-marginata",
       externalSource: "iNaturalist",
     },
