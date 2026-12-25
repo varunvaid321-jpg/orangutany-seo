@@ -41,7 +41,7 @@ const species: SpeciesRecord = {
       slug: "armillaria-mellea",
       image: "lookalike-armillaria.jpg",
       distinction:
-        "Also grows in clusters on wood, but Honey Mushrooms are significantly larger, have a thick persistent ring, white spore print (not rusty brown), and often have fine dark scales on the cap center. If the spore print is white, it's not Galerina.",
+        "Also grows in clusters on wood, but Honey Mushrooms are significantly larger, have a thick persistent ring, white spore print (not rusty brown), and often have fine dark scales on the cap center. A white spore print points away from Galerina, but no single feature makes a wild mushroom safe to eat.",
       externalUrl: "https://en.wikipedia.org/wiki/Armillaria_mellea",
       externalSource: "Wikipedia",
     },

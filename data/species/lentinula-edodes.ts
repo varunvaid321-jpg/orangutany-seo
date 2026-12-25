@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-galerina.jpg",
       distinction:
-        "DEADLY — contains the same amatoxins as the Death Cap. Much smaller than shiitake (cap 1–5 cm), with a thin ring on the stem and rusty brown spore print. Grows on decaying hardwood and conifer wood, often in clusters, so the type of wood does not rule it out. If you're foraging for wild shiitake, learning to distinguish Galerina is non-negotiable.",
+        "DEADLY — contains the same amatoxins as the Death Cap. Much smaller than shiitake (cap 1–5 cm), with a rusty brown spore print and sometimes a thin, fragile ring on the stem. Grows on decaying hardwood and conifer wood, often in clusters, so the type of wood does not rule it out. If you're foraging for wild shiitake, learning to distinguish Galerina is non-negotiable.",
       externalUrl: "https://www.inaturalist.org/taxa/154735-Galerina-marginata",
       externalSource: "iNaturalist",
     },
