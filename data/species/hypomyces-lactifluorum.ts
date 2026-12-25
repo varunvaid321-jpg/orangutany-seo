@@ -108,7 +108,7 @@ const species: SpeciesRecord = {
       filename: "inat-174956274.jpg",
       alt: "Hypomyces lactifluorum wild specimen",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/174956274",
+      sourceUrl: "https://www.inaturalist.org/photos/304007355",
       author: "Mandy Hackney",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
