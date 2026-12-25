@@ -24,7 +24,7 @@ const species: SpeciesRecord = {
     odor: "Mealy or flour-like when fresh. Some describe it as faintly earthy.",
   },
   habitat:
-    "Strictly saprotrophic — feeds on dead and decaying wood. Found on logs, stumps, buried roots, and wood chip mulch. Prefers conifer wood but also appears on hardwoods. Common in forests, parks, gardens, and landscaped areas with wood chip beds.",
+    "Strictly saprotrophic — feeds on dead and decaying wood. Found on logs, stumps, buried roots, and wood chip mulch. Grows on both conifer and hardwood, often in clusters. Common in forests, parks, gardens, and landscaped areas with wood chip beds.",
   season:
     "Fruits from spring through late autumn, with peak fruiting in September-November in temperate regions. Can appear year-round in mild, wet climates like the Pacific Northwest.",
   range:
@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
       slug: "psilocybe-cyanescens",
       image: "lookalike-psilocybe.jpg",
       distinction:
-        "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Galerina never bruises blue and has a rusty brown spore print. Always check both features before consuming any wood-chip mushroom.",
+        "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Galerina never bruises blue and has a rusty brown spore print. No single feature makes a wood-chip mushroom safe to eat.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Psilocybe_cyanescens",
       externalSource: "Wikipedia",
