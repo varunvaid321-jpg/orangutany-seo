@@ -27,6 +27,8 @@ export interface UndersidePair {
   heading?: string;
   /** One line above the photos saying which features to compare. */
   intro: string;
+  /** The study behind a claim in the intro; shown as a link after it. */
+  study?: { label: string; url: string };
   a: UndersidePhoto;
   b: UndersidePhoto;
 }
@@ -2277,7 +2279,8 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "tuber-borchii-vs-tuber-magnatum": {
     heading: "Compare the skin and the cut inside",
-    intro: "Bianchetto is sometimes sold as White Truffle. Colour alone does not settle it, and the photos are not at the same scale.",
+    intro: "Bianchetto and prized white truffles are easily confused by appearance. Colour alone does not settle it, and the photos are not at the same scale.",
+    study: { label: "Segelke and others, Foods, 2020", url: "https://doi.org/10.3390/foods9070922" },
     a: {
       src: "/compare/undersides/tuber-borchii-cut.jpg",
       width: 700,

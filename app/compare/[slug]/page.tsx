@@ -175,7 +175,15 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           <h2 className="mb-1 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
             {COMPARISON_UNDERSIDES[pair.slug].heading ?? "Look underneath"}
           </h2>
-          <p className="mb-3 text-sm text-muted-foreground">{COMPARISON_UNDERSIDES[pair.slug].intro}</p>
+          <p className="mb-3 text-sm text-muted-foreground">
+            {COMPARISON_UNDERSIDES[pair.slug].intro}
+            {COMPARISON_UNDERSIDES[pair.slug].study && (
+              <>
+                {" "}Study:{" "}
+                <a href={COMPARISON_UNDERSIDES[pair.slug].study!.url} className="underline hover:text-primary" rel="noopener">{COMPARISON_UNDERSIDES[pair.slug].study!.label}</a>.
+              </>
+            )}
+          </p>
           {/* The in-page jump lands here, past the page's warning cards, so the section carries its own warning
               (Doof DOOF-LATEST-HANDOFF-0703). */}
           <p role="note" className="mb-3 rounded-lg border border-red-500/40 bg-red-500/10 px-3 py-2 text-sm font-semibold text-red-400">
