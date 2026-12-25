@@ -108,7 +108,7 @@ const species: SpeciesRecord = {
       filename: "inat-121335480.jpg",
       alt: "Fomitopsis mounceae wild specimen",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/121335480",
+      sourceUrl: "https://www.inaturalist.org/photos/205306997",
       author: "CatherineK",
       license: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",

@@ -110,7 +110,7 @@ const species: SpeciesRecord = {
       filename: "02-field.jpg",
       alt: "Blue Meanies (Panaeolus cyanescens) cluster growing on dung in grass",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/130463478",
+      sourceUrl: "https://www.inaturalist.org/photos/221877201",
       author: "Alan Rockefeller",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
