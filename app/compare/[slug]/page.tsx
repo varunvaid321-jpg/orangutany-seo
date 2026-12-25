@@ -10,6 +10,7 @@ import { EdibilityBadge } from "@/components/species/edibility-badge";
 import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getCardImage } from "@/lib/card-image";
 import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
+import { FUNERAL_BELL_READY } from "@/lib/season-pages";
 import type { SpeciesRecord } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -272,6 +273,11 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           <Link href={`/mushrooms/${b.slug}`} className="rounded-full border border-border bg-card px-4 py-2 text-sm text-foreground/80 transition hover:border-primary/50 hover:text-primary">
             {bn} guide →
           </Link>
+          {FUNERAL_BELL_READY && [a.slug, b.slug].includes("galerina-marginata") && (
+            <Link href="/articles/funeral-bell-look-alikes" className="rounded-full border border-border bg-card px-4 py-2 text-sm text-foreground/80 transition hover:border-primary/50 hover:text-primary">
+              All Funeral Bell look-alikes →
+            </Link>
+          )}
         </div>
       </section>
       <TryAndUpgrade campaign={`compare-${slug}`} />
