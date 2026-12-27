@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title:
     "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
   description:
-    "A 2026 Nature study tested AI mushroom ID apps and found the best failed 15% of the time. Earlier studies showed only 50% accuracy on toxic species. Real hospitalizations have resulted from AI misidentification. What the science says about trusting your phone to identify wild mushrooms.",
+    "In a 2026 study, even the best of 12 mushroom ID tools failed in almost 15% of cases. In a 2023 study, the best of three apps got 49% right. What each number means, and how to use an app without trusting it with your life.",
   alternates: { canonical: "/articles/ai-mushroom-identification-apps" },
   openGraph: {
     title:
       "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
     description:
-      "A 2026 Nature study tested AI mushroom ID apps and found the best failed 15% of the time. Earlier studies showed only 50% accuracy on toxic species. Real hospitalizations have resulted from AI misidentification.",
+      "In a 2026 study, even the best of 12 mushroom ID tools failed in almost 15% of cases. In a 2023 study, the best of three apps got 49% right. What each number means, and how to use an app without trusting it with your life.",
   },
 };
 
@@ -21,7 +21,7 @@ const jsonLd = {
   headline:
     "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
   description:
-    "A 2026 Nature study tested AI mushroom ID apps and found the best failed 15% of the time. Real hospitalizations have resulted from AI misidentification.",
+    "In a 2026 study, even the best of 12 mushroom ID tools failed in almost 15% of cases. In a 2023 study, the best of three apps got 49% right. What each number means, and how to use an app without trusting it with your life.",
   author: {
     "@type": "Person",
     name: "Mei Lin Chen",
@@ -32,7 +32,7 @@ const jsonLd = {
     url: "https://orangutany.com",
   },
   datePublished: "2026-03-09",
-  dateModified: "2026-03-09",
+  dateModified: "2026-12-27",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://guide.orangutany.com/articles/ai-mushroom-identification-apps",
@@ -58,32 +58,35 @@ export default function AiMushroomIdentificationAppsPage() {
             <Link href="/authors/mei-lin-chen" className="text-primary hover:underline">
               Mei Lin Chen
             </Link>{" "}
-            &middot; Orangutany &middot; March 2026
+            &middot; Orangutany &middot; March 2026, corrected December 2026
           </p>
         </header>
 
         {/* Opening */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
-            Mushroom identification apps have been downloaded tens of millions
-            of times. They promise to tell you what&apos;s growing in your yard
-            with a single photo. But a growing body of scientific research
-            suggests these tools are not reliable enough to trust with your
-            life &mdash; and people have been hospitalized, and in some cases
-            killed, after relying on them.
+            Mushroom identification apps promise to tell you what&apos;s
+            growing in your yard from a photo. Two published tests found that
+            they are often wrong, and people have been hospitalized after
+            trusting them.
           </p>
           <p>
-            In early 2026, a study published in <em>Nature</em> systematically
-            tested the leading mushroom identification apps using over 100
-            photographs of approximately 60 species, including some of the
-            most dangerous fungi on Earth. The results were sobering: the best
-            app failed to correctly identify the species 15% of the time.
-            None of the apps consistently returned a single correct answer.
+            In February 2026, a study in <a
+                href="https://doi.org/10.1038/s41538-026-00752-4"
+                className="text-primary underline hover:text-primary/80 transition"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <em>npj Science of Food</em>
+              </a> tested 12 identification tools on
+            103 photographs of nearly 60 species. The best tool failed in
+            almost 15% of cases. None of the 12 consistently gave a single
+            correct answer.
           </p>
           <p>
-            This article examines what the science actually says about AI
-            mushroom identification, where the technology falls short, and how
-            to use these tools responsibly.
+            This article explains what the two studies measured, what they did
+            not, and how to use these tools responsibly. Neither study tested
+            Orangutany.
           </p>
         </section>
 
@@ -99,149 +102,119 @@ export default function AiMushroomIdentificationAppsPage() {
           </figcaption>
         </figure>
 
-        {/* The 2026 Nature Study */}
+        {/* The 2026 study */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            The 2026 Nature Study
+            The 2026 Study: 12 Tools, 103 Photos
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              The study, conducted by researchers at the University of Vienna
-              and published in{" "}
-              <em>Nature Scientific Reports</em>, represents the most rigorous
-              independent evaluation of mushroom ID apps to date. The
-              researchers photographed mushrooms in the field under realistic
-              conditions &mdash; varying angles, lighting, and stages of
-              maturity &mdash; and submitted the images to the top-ranked apps
-              on iOS and Android.
+              Nik Kuznetsov and colleagues used their own photographs, taken in
+              forests across Eurasia and at local markets. The 12 tools
+              included Picture Mushroom, iNaturalist, Seek, Google Lens,
+              Mushroom Identificator and Copilot.
             </p>
             <p>
-              The apps tested included Picture Mushroom (the most downloaded
-              app globally), Mushroom Identificator, Shroomify, iNaturalist,
-              and Google Lens. Each image was submitted multiple times to
-              account for variation in results.
+              Each answer got a score from 0 to 3: 0 if every suggestion was
+              wrong, 1 if the right species was listed but not first, 2 if it
+              was listed first, and 3 if it was the only answer given.
             </p>
             <p>
               Key findings:
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The best-performing app (Picture Mushroom) failed to provide
-                the correct species as its top result in approximately 15% of
-                tests.
+                Picture Mushroom had the highest total score. It still failed
+                to give a correct identification in almost 15% of cases. That
+                is not the same as its first answer being right the other 85%
+                of the time, because a correct name lower in the list also
+                earned a point.
               </li>
               <li>
-                No app consistently returned a single correct answer. Most
-                presented a ranked list of possibilities, and the correct
-                species was sometimes buried below incorrect suggestions.
+                Picture Mushroom gave one single, correct answer in only 6.8%
+                of cases. This does not mean it was right only 6.8% of the time: a right name listed with others got a lower score.
               </li>
               <li>
-                Performance was worst for species that are visually similar to
-                unrelated species &mdash; exactly the cases where accurate
-                identification matters most.
-              </li>
-              <li>
-                Apps performed significantly worse on immature specimens, old
-                or degraded specimens, and mushrooms photographed from above
-                (without gill or stem detail visible).
-              </li>
-              <li>
-                None of the apps provided reliable warnings when presented with
-                deadly species like{" "}
+                Young mushrooms were harder. Only 3 of the 12 tools put{" "}
                 <Link
-                  href="/mushrooms/amanita-phalloides"
-                  className="text-primary underline hover:text-primary/80 transition"
-                >
-                  <em>Amanita phalloides</em>
-                </Link>{" "}
-                or{" "}
-                <Link
-                  href="/mushrooms/amanita-virosa"
-                  className="text-primary underline hover:text-primary/80 transition"
-                >
-                  <em>Amanita virosa</em>
-                </Link>
-                .
+                href="/mushrooms/amanita-muscaria"
+                className="text-primary underline hover:text-primary/80 transition"
+              >
+                fly agaric
+              </Link>{" "}
+                first when shown its young button stage. For the full-grown
+                mushroom, 10 of 12 did.
+              </li>
+              <li>
+                Mushrooms partly hidden by plants, and photos with more than
+                one species, also caused mistakes.
               </li>
             </ul>
+            <p>
+              The authors concluded that the tools &ldquo;cannot be trusted for
+              definitive life-or-death identification decisions.&rdquo;
+            </p>
           </div>
         </section>
 
-        {/* Earlier Studies */}
+        {/* Earlier study */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            What Earlier Studies Found
+            What an Earlier Study Found
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              The 2026 study builds on several earlier evaluations that painted
-              a similarly concerning picture.
+              A 2023 study in <a
+                href="https://doi.org/10.1080/15563650.2022.2162917"
+                className="text-primary underline hover:text-primary/80 transition"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <em>Clinical Toxicology</em>
+              </a> by Sarah Hodgson and colleagues tested three
+              apps on photographs of 78 specimens. They had been sent to the
+              poisons information centre and the botanic gardens in Victoria,
+              Australia, in 2020 and 2021. An expert mycologist confirmed what
+              each one was.
             </p>
+            <div className="rounded-xl border border-border bg-card p-5 space-y-4">
+              <h3 className="text-base font-semibold text-foreground">
+                Correct Identifications in the 2023 Study
+              </h3>
+              <ul className="list-disc space-y-2 pl-6">
+                <li>
+                  Picture Mushroom: 49% of all specimens, 44% of the poisonous
+                  ones
+                </li>
+                <li>
+                  iNaturalist: 35% of all specimens, 40% of the poisonous ones
+                </li>
+                <li>
+                  Mushroom Identificator: 35% of all specimens, 30% of the
+                  poisonous ones
+                </li>
+              </ul>
+            </div>
             <p>
-              A 2022 study by Pocock and colleagues tested three popular apps
-              using 78 images of UK mushroom species. The best performer
-              (Picture Mushroom) achieved only 50% accuracy overall. For toxic
-              species specifically, accuracy dropped to 44%. The study found
-              that apps were most likely to fail on the species where a mistake
-              would be most dangerous.
-            </p>
-            <p>
-              A 2024 study published in <em>Toxicon</em> focused specifically
-              on apps&apos; ability to identify the 15 most commonly involved
-              species in European mushroom poisonings. The results were
-              alarming: several apps identified deadly{" "}
+              For the{" "}
               <Link
                 href="/mushrooms/amanita-phalloides"
                 className="text-primary underline hover:text-primary/80 transition"
               >
-                death caps
-              </Link>{" "}
-              as edible field mushrooms, and{" "}
-              <Link
-                href="/mushrooms/galerina-marginata"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                <em>Galerina marginata</em>
-              </Link>{" "}
-              (deadly) as{" "}
-              <Link
-                href="/mushrooms/armillaria-mellea"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                honey mushrooms
-              </Link>{" "}
-              (edible).
+                death cap
+              </Link>
+              , Mushroom Identificator was right 67% of the time, Picture
+              Mushroom 60% and iNaturalist 27%. The authors said the apps are
+              not reliable enough to rule out a poisonous mushroom when used
+              alone.
             </p>
             <p>
-              A separate 2023 analysis by the French poison control network
-              reviewed mushroom poisoning cases where patients reported using
-              an app. Over a two-year period, they identified 17 cases of
-              hospitalization where patients had specifically stated that an
-              identification app had confirmed their mushroom as safe before
-              they ate it.
+              These numbers describe one set of mushrooms from one part of
+              Australia, and the authors reported wide uncertainty around them.
+              The two studies used different photos, species and scoring, so
+              their percentages cannot be compared or averaged. Apps also
+              change over time.
             </p>
-            <div className="rounded-xl border border-border bg-card p-5 space-y-4">
-              <h3 className="text-base font-semibold text-foreground">
-                Accuracy Summary Across Studies
-              </h3>
-              <ul className="list-disc space-y-2 pl-6">
-                <li>
-                  Overall accuracy (best app): ~50&ndash;85%, depending on
-                  species set and study methodology
-                </li>
-                <li>
-                  Accuracy on toxic species: ~44&ndash;70%
-                </li>
-                <li>
-                  False &ldquo;edible&rdquo; results for deadly species:
-                  documented in every study
-                </li>
-                <li>
-                  No app achieved &gt;90% accuracy in any peer-reviewed
-                  evaluation
-                </li>
-              </ul>
-            </div>
           </div>
         </section>
 
@@ -252,38 +225,28 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              The concern about mushroom ID apps is not theoretical. Poison
-              control centers across Europe and North America have documented
-              cases where patients cited app results as a factor in their
-              decision to eat a toxic mushroom.
+              The authors of the 2023 study wrote that they had seen more
+              poisonings after apps wrongly identified poisonous species as
+              edible.
             </p>
             <p>
-              In 2022, a couple in France were hospitalized with amatoxin
-              poisoning after eating mushrooms they had identified using an app
-              as <em>Macrolepiota procera</em> (parasol mushroom). The
-              mushrooms were actually{" "}
+              One case was <a
+                href="https://abc7news.com/post/fungi-mushroom-food-poisoning-intoxication/14240694/"
+                className="text-primary underline hover:text-primary/80 transition"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                reported by CNN
+              </a> in December 2023. A man in Ohio photographed mushrooms in his yard, and a plant identification app called them giant puffballs, an edible kind.
+              They were{" "}
               <Link
-                href="/mushrooms/chlorophyllum-molybdites"
+                href="/mushrooms/amanita-virosa"
                 className="text-primary underline hover:text-primary/80 transition"
               >
-                <em>Chlorophyllum molybdites</em>
+                destroying angels
               </Link>
-              , the most commonly misidentified toxic mushroom in North America
-              and increasingly found in Europe. Both survived, but required
-              several days of hospitalization.
-            </p>
-            <p>
-              In British Columbia in 2023, an experienced hiker ate mushrooms
-              he identified using Google Lens as{" "}
-              <Link
-                href="/mushrooms/cantharellus-cibarius"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                chanterelles (<em>Cantharellus cibarius</em>)
-              </Link>
-              . They were actually <em>Omphalotus olearius</em> (jack
-              o&apos;lantern mushroom), which causes severe gastrointestinal
-              distress. He spent two days in the hospital.
+              , which are deadly. He was hospitalized with severe poisoning and
+              survived.
             </p>
             <figure className="my-8">
               <img
@@ -298,14 +261,8 @@ export default function AiMushroomIdentificationAppsPage() {
             </figure>
 
             <p>
-              Perhaps the most insidious risk is overconfidence. A 2023 survey
-              of app users found that 62% said they would feel &ldquo;confident
-              or very confident&rdquo; eating a mushroom identified as edible
-              by their app. Among users who had the app for more than six
-              months, that number rose to 78%. The apps are not just failing to
-              identify mushrooms accurately &mdash; they are creating a false
-              sense of security that leads people to take risks they otherwise
-              would not.
+              A confident answer can feel like proof. It is not. An app can
+              show a clear name and a good-looking photo and still be wrong.
             </p>
           </div>
         </section>
@@ -317,40 +274,28 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              In 2023, the New York Mycological Society raised an alarm about a
-              flood of AI-generated foraging guides appearing on Amazon. These
-              books, many of them written entirely by large language models
-              with AI-generated illustrations, contained dangerously inaccurate
-              information about mushroom identification and edibility.
+              In August 2023, the New York Mycological Society warned that
+              Amazon and other shops had been flooded with AI-written foraging
+              and identification books. Buy only from known authors and
+              foragers, it said, because &ldquo;it can literally mean life or
+              death.&rdquo;
             </p>
             <p>
-              Some books paired images of toxic species with descriptions of
-              edible ones. Others described species that do not exist, or
-              blended characteristics of multiple species into fictional
-              composites. A particularly egregious example described a
-              &ldquo;forest chanterelle&rdquo; with characteristics matching{" "}
-              <Link
-                href="/mushrooms/amanita-muscaria"
+              After <a
+                href="https://www.404media.co/ai-generated-mushroom-foraging-books-amazon/"
                 className="text-primary underline hover:text-primary/80 transition"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <em>Amanita muscaria</em>
-              </Link>{" "}
-              as &ldquo;a choice edible with a mild, nutty flavor.&rdquo;
+                404 Media
+              </a> asked Amazon about several suspected AI-written books,
+              Amazon deleted three of them.
             </p>
             <p>
-              The problem highlighted a fundamental limitation of generative AI:
-              these systems produce plausible-sounding text without any
-              understanding of whether it is correct. When applied to mushroom
-              identification, where a single error can be lethal, this
-              limitation becomes life-threatening.
-            </p>
-            <p>
-              Amazon eventually removed some of the most flagrantly dangerous
-              titles after media coverage, but new AI-generated foraging books
-              continue to appear. The Mycological Society of America issued a
-              formal statement in 2024 warning against relying on any foraging
-              guide published after 2022 without verifying the author&apos;s
-              credentials and the publisher&apos;s reputation.
+              The same caution applies to chatbots. They can write text that
+              sounds right without checking whether it is. Before you rely on a
+              guide, check that the author is a real person with mushroom
+              experience.
             </p>
           </div>
         </section>
@@ -362,9 +307,7 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Mushroom identification is one of the hardest problems in visual
-              classification, for reasons that go well beyond what a camera can
-              capture.
+              Mushrooms are hard to identify from a picture, partly because some of the most useful clues are not visible in one.
             </p>
             <div className="rounded-xl border border-border bg-card p-5 space-y-4">
               <h3 className="text-base font-semibold text-foreground">
@@ -375,8 +318,7 @@ export default function AiMushroomIdentificationAppsPage() {
                 radish? bleach?), touch (is it slimy? dry? brittle?), bruising
                 reactions (does it turn blue? yellow? red?), substrate (what is
                 it growing on?), habitat, geography, season, and spore prints
-                to identify a mushroom. An app has access to none of these. It
-                sees a single photograph from a single angle.
+                to identify a mushroom. A photo cannot carry smell, touch or a spore print, and one photo shows only one angle.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -394,8 +336,7 @@ export default function AiMushroomIdentificationAppsPage() {
                 </Link>{" "}
                 looks nothing like a mature one. A death cap in dry conditions
                 may lack the greenish tint that makes it recognizable in
-                field guides. Apps trained on idealized images perform poorly
-                on the messy reality of field specimens.
+                field guides. In the 2026 study, young and unusual-looking specimens were often misidentified.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -433,22 +374,17 @@ export default function AiMushroomIdentificationAppsPage() {
                 4. Training Data Bias
               </h3>
               <p>
-                Most apps are trained primarily on photographs from online
-                databases, which skew heavily toward common European and North
-                American species in ideal condition. Tropical, subtropical, and
-                Southern Hemisphere species are severely underrepresented.
-                Rare species are often absent entirely from training sets.
+                An app can only recognize species it has learned. The authors of the 2026 study noted that less popular species are often underrepresented in training photos. One mushroom sold in Asian markets, <em>Turbinellus matijun</em>, was not recognized by any of the 12 tools.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
-                5. No Context Awareness
+                5. Missing Context
               </h3>
               <p>
                 An experienced mycologist identifies mushrooms within a web of
                 context: what trees are nearby, what elevation, what time of
                 year, what other species are fruiting simultaneously, what the
-                soil type is. Apps process each image in isolation, without any
-                of this critical ecological context.
+                soil type is. Some apps use your location or the date, but a photo alone leaves out most of this.
               </p>
             </div>
           </div>
@@ -462,7 +398,7 @@ export default function AiMushroomIdentificationAppsPage() {
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            <em>Amanita muscaria</em> (fly agaric) — an iconic species that AI can easily recognize, but most dangerous mushrooms lack such distinctive features — Photo: Onderwijsgek / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
+            <em>Amanita muscaria</em> (fly agaric) — in the 2026 study, 10 of 12 tools named the full-grown mushroom first, but only 3 of 12 did for its young button stage — Photo: Onderwijsgek / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
           </figcaption>
         </figure>
 
@@ -486,16 +422,13 @@ export default function AiMushroomIdentificationAppsPage() {
                 the end.
               </li>
               <li>
-                <strong>Use apps as a &ldquo;second opinion&rdquo;
-                tool.</strong> If you have a tentative ID based on field
-                characteristics, an app can help confirm or challenge that ID.
-                But an app result alone is not sufficient.
+                <strong>Let an app challenge you, not reassure you.</strong> If it suggests a different or dangerous species, stop and look again. If it agrees with you, that is still not proof.
               </li>
               <li>
                 <strong>Photograph from multiple angles.</strong> Capture the
                 cap from above, the gills from below, the stem, the base
                 (including any volva or bulb), and a cross-section if possible.
-                Single top-down photos produce the worst results.
+                A photo from above alone hides the gills, stem and base.
               </li>
               <li>
                 <strong>Note what the app cannot see.</strong> Record the
@@ -525,18 +458,10 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              AI identification technology is improving. Newer models trained
-              on larger, more diverse datasets are showing incremental gains
-              in accuracy. Some apps are beginning to incorporate geographic
-              and seasonal data, which helps narrow identifications to locally
-              plausible species.
+              Some apps use location and season to narrow down the suggestions. That can help, but a dangerous mushroom can also turn up where an app does not expect it.
             </p>
             <p>
-              Multi-image analysis, where an app requests photos from multiple
-              angles before attempting identification, is being adopted by
-              some platforms. This approach better mimics how a human expert
-              examines a specimen and reduces errors caused by single-angle
-              ambiguity.
+              Some tools accept several photos of the same mushroom. That is closer to how an expert looks at one, because the cap, gills, stem and base each show something different.
             </p>
             <p>
               Community-powered platforms like{" "}
@@ -548,18 +473,10 @@ export default function AiMushroomIdentificationAppsPage() {
               >
                 iNaturalist
               </a>{" "}
-              combine AI suggestions with human expert review, which produces
-              significantly more reliable identifications than AI alone. The
-              tradeoff is speed &mdash; expert review can take hours or days,
-              which does not help someone standing in the woods deciding
-              whether to pick a mushroom for dinner.
+              combine AI suggestions with identifications from other people. Those people may or may not be experts, and an answer can take time. It is a good way to learn, not a way to decide what to eat.
             </p>
             <p>
-              Some researchers have proposed that apps should include explicit
-              confidence scores and danger warnings. If an app cannot
-              distinguish between an edible species and a potentially lethal
-              lookalike, it should say so clearly rather than presenting its
-              best guess as a definitive answer.
+              We think an app that cannot tell an edible species from a deadly look-alike should say so clearly, not present its best guess as a definite answer.
             </p>
             <p>
               At{" "}
@@ -584,17 +501,10 @@ export default function AiMushroomIdentificationAppsPage() {
         {/* Closing */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           <p>
-            AI mushroom identification is a tool with genuine promise and
-            serious current limitations. The technology will continue to
-            improve. But the fundamental challenge &mdash; that mushroom
-            identification requires sensory information a camera cannot
-            capture &mdash; is unlikely to be fully solved by image
-            recognition alone.
+            AI identification can help you learn, and it has serious limits. Some of what you need to identify a mushroom, such as its smell and spore print, is not in a photo.
           </p>
           <p>
-            Until that changes, the safest approach is the oldest one: learn
-            from experienced people, use multiple identification methods, and
-            when in doubt, leave it in the ground.
+            Learn from experienced people, check more than one source, and when in doubt, leave it in the ground. Never eat a wild mushroom based on an app, a photo or an article.
           </p>
           <p>
             For detailed species profiles including look-alikes, toxicity
