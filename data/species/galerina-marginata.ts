@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
       slug: "psilocybe-cyanescens",
       image: "lookalike-psilocybe.jpg",
       distinction:
-        "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Funeral Bell has a rusty brown spore print and can grow mixed in with Psilocybe. It is not known to bruise blue, but another Galerina with the same poisons can. No single feature makes a wood-chip mushroom safe to eat.",
+        "Psychoactive, grows on wood chips. This confusion has caused fatalities. Psilocybe cyanescens has a wavy cap margin, bruises blue when handled, and produces a dark purple-brown to black spore print. Funeral Bell has a rusty brown spore print and can grow mixed in with Psilocybe. It is not known to bruise blue, but another Galerina that also makes amatoxins can. No single feature makes a wood-chip mushroom safe to eat.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Psilocybe_cyanescens",
       externalSource: "Wikipedia",
