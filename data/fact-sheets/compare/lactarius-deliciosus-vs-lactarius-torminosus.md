@@ -25,10 +25,10 @@ Filled in: 27 December 2026
 
 ## Photos
 
-| Side | Part | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by | What you can see |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| a | cap | cap-563646772.jpg | https://www.inaturalist.org/observations/312200661 | Полина Полежанкина | CC BY 4.0 | 2048 x 1536 | 975 | iNaturalist Research Grade, 2 others agree | Cap from above, edge without hairs |
-| b | cap | 01-woolly-cap.jpg | https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_-_Flickr_-_S._rae.jpg | S. Rae | CC BY 2.0 | 2805 x 2447 | 345 | Photographer only. Woolly edge matches S3 and S4. Reviewer to confirm | Cap from above and slightly to the side, hairy edge |
+| Side | Part | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by | What you can see | Whole in frame |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| a | cap | cap-563646772.jpg | https://www.inaturalist.org/observations/312200661 | Полина Полежанкина | CC BY 4.0 | 2048 x 1536 | 975 | iNaturalist Research Grade, 2 others agree | Cap from above, edge without hairs | yes |
+| b | cap | 01-woolly-cap.jpg | https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_-_Flickr_-_S._rae.jpg | S. Rae | CC BY 2.0 | 2805 x 2447 | 345 | Photographer only. Woolly edge matches S3 and S4. Reviewer to confirm | Cap from above and slightly to the side, hairy edge | yes |
 
 ## Sources
 

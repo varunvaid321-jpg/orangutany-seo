@@ -157,7 +157,8 @@ export function parseSheet(md: string): Sheet {
   }
   for (const v of PHOTO.views) if (!photos.some((p) => p[0] === v)) problems.push(`the sheet has no ${v} photo`);
   for (const p of photos) {
-    if (p.length < 8 || p.some((x) => !x)) problems.push(`the ${p[0]} photo row has an empty cell`);
+    if (p.length < 9 || p.some((x) => !x)) problems.push(`the ${p[0]} photo row has an empty cell`);
+    if (!/^yes$/i.test(p[8] ?? "")) problems.push(`the ${p[0]} photo is not marked as whole in frame: no mushroom may be cut off by the edge`);
     const [long, short] = (p[5] ?? "").split(/\s*x\s*/i).map(Number).sort((a, b) => b - a);
     const min = p[0] === "full" ? PHOTO.main : PHOTO.other;
     if (!(long >= min.long && short >= min.short)) problems.push(`the ${p[0]} photo is ${p[5]}, smaller than ${min.long} x ${min.short}`);
@@ -268,7 +269,8 @@ export function parsePairSheet(md: string): string[] {
   for (const side of ["a", "b"]) if (photos.filter((p) => p[0] === side).length !== 1) problems.push(`the sheet needs exactly one photo for side ${side}`);
   if (new Set(photos.map((p) => p[1])).size > 1) problems.push("the two photos show different parts of the mushroom");
   for (const p of photos) {
-    if (p.length < 10 || p.some((x) => !x)) problems.push(`photo ${p[0]} has an empty cell`);
+    if (p.length < 11 || p.some((x) => !x)) problems.push(`photo ${p[0]} has an empty cell`);
+    if (!/^yes$/i.test(p[10] ?? "")) problems.push(`photo ${p[0]} is not marked as whole in frame: no mushroom may be cut off by the edge`);
     const [long, short] = (p[6] ?? "").split(/\s*x\s*/i).map(Number).sort((x, y) => y - x);
     if (!(long >= PHOTO.other.long && short >= PHOTO.other.short)) problems.push(`photo ${p[0]} is ${p[6]}, smaller than ${PHOTO.other.long} x ${PHOTO.other.short}`);
     if (!(Number(p[7]) >= PHOTO.sharpness)) problems.push(`photo ${p[0]} is not sharp enough (${p[7]}, needs ${PHOTO.sharpness})`);

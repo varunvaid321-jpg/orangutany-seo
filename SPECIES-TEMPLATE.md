@@ -53,6 +53,7 @@ Every section is required. If a part doesn't exist, such as the cap of a truffle
 
 ## Eating and poisoning
 
+- Both lines on the sheet are required for every species, edible ones too: the label, and what the mushroom does to people. So are at least two look-alikes. A sheet without them fails the check.
 - The label comes from the sheet: edible, edible-with-caution, inedible, toxic or deadly. If sources disagree, use the more cautious one.
 - Never say or suggest that a wild mushroom is safe to eat, and no green label or tick. No cooking advice, no praise for the flavour, no tasting.
 - **Edible or edible-with-caution:** what sources record, who should avoid it, what harm has been reported, and what people confuse it with.
@@ -75,6 +76,7 @@ A species without good photos for every required view doesn't get a page yet.
 | Licence | CC0, public domain, CC BY or CC BY-SA |
 | Credit | Named author, source page and licence link |
 | Species | iNaturalist Research Grade with two or more others agreeing, or a museum, herbarium, university or agency |
+| In frame | No mushroom cut off by the edge, in any photo. Whoever fills in the sheet looks at all four edges and writes "yes" for each photo |
 | Place | Where the species is known to grow |
 
 No drawings, microscope pictures, spore prints alone, or lab shots with letters burned in. The sharpness score can't tell a sharp mushroom from sharp leaves behind it, so someone still has to look.
@@ -102,4 +104,4 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 
 ## What the script can't check
 
-It can't tell whether a fact is true, whether a photo shows the right species, or whether a pair really shows the difference. Doof, dev QA and the safety checker do that.
+It can't tell whether a fact is true, whether a photo shows the right species or cuts one off, or whether a pair really shows the difference. Doof, dev QA and the safety checker do that.

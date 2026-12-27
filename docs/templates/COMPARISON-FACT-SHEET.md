@@ -48,10 +48,10 @@ If both mushrooms have the feature, choose another one. If a missing feature cou
 
 ## Photos
 
-Both photos: the same part, a similar angle and distance, 1600 x 1000 pixels or more, sharpness 300 or more. If you can't find such a pair, the page waits.
+Both photos: the same part, a similar angle and distance, 1600 x 1000 pixels or more, sharpness 300 or more. No mushroom cut off by the edge: look at all four edges at full size, then write "yes" in the last column. If you can't find such a pair, the page waits.
 
-| Side | Part | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by | What you can see |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Side | Part | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by | What you can see | Whole in frame |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Sources
 

@@ -89,8 +89,8 @@ Rules for filling this in:
 
 A species without good photos for every required view doesn't get a page yet. Set the status to "incomplete" and say which view is missing.
 
-| View | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| View | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by | Whole in frame |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 | Rule | Minimum |
 | --- | --- |
@@ -102,6 +102,7 @@ A species without good photos for every required view doesn't get a page yet. Se
 | Licence | CC0, public domain, CC BY or CC BY-SA. Nothing marked NC or ND |
 | Credit | A named author, the source page and the licence link |
 | Species | iNaturalist Research Grade with 2 or more others agreeing, or a museum, herbarium, university or agency. For the cut view only, the photographer's own name for it will do if the reviewer can see the features on this sheet |
+| In frame | No mushroom cut off by the edge, in any photo. Look at all four edges at full size, then write "yes" in the last column |
 | Place | Taken where the species is known to grow |
 
 Each photo must show: **full** the whole mushroom from the side, cap and stem. **cap** the top, filling at least a third of the picture. **underside** the gills, pores or spines and where they meet the stem. **stem** the whole stem with its base out of the ground. **cut** cut top to bottom. **habitat** where it grows, uncut and unpicked.

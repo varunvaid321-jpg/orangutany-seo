@@ -49,16 +49,16 @@ Filled in: 27 December 2026
 
 Sharpness is the score from `npx tsx scripts/check-species-template.ts`. The lowest allowed is 300.
 
-| View | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| full | full-736316795.jpg | https://www.inaturalist.org/observations/401183663 | Piotr Panek | CC BY 4.0 | 2048 x 1536 | 950 | iNaturalist Research Grade, 2 others agree. Poland |
-| cap | cap-563646772.jpg | https://www.inaturalist.org/observations/312200661 | Полина Полежанкина | CC BY 4.0 | 2048 x 1536 | 975 | iNaturalist Research Grade, 2 others agree. Russia |
-| underside | underside-243825641.jpg | https://www.inaturalist.org/observations/142238464 | Katrin Simon | CC BY 4.0 | 2048 x 1820 | 756 | iNaturalist Research Grade, 2 others agree. Germany |
-| stem | stem-452727592.jpg | https://www.inaturalist.org/observations/252876464 | Manuela Fiorini | CC BY 4.0 | 2048 x 1536 | 661 | iNaturalist Research Grade, 2 others agree. Italy |
-| cut | cut-51575513877.jpg | https://commons.wikimedia.org/wiki/File:Lactarius_deliciosus_-_Saffron_Milkcap_(51575513877).jpg | Lukas Large | CC BY-SA 2.0 | 1920 x 1280 | 1072 | Photographer only (UK). Orange flesh and pits match S1. Reviewer to confirm |
-| habitat | habitat-234878069.jpg | https://www.inaturalist.org/observations/137514052 | Jens Ullenius | CC0 | 1536 x 2048 | 3093 | iNaturalist Research Grade, 2 others agree. Sweden |
+| View | File | Source page | Author | Licence | Size | Sharpness | Species confirmed by | Whole in frame |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| full | full-736316795.jpg | https://www.inaturalist.org/observations/401183663 | Piotr Panek | CC BY 4.0 | 2048 x 1536 | 950 | iNaturalist Research Grade, 2 others agree. Poland | yes |
+| cap | cap-563646772.jpg | https://www.inaturalist.org/observations/312200661 | Полина Полежанкина | CC BY 4.0 | 2048 x 1536 | 975 | iNaturalist Research Grade, 2 others agree. Russia | yes |
+| underside | underside-243825641.jpg | https://www.inaturalist.org/observations/142238464 | Katrin Simon | CC BY 4.0 | 2048 x 1820 | 756 | iNaturalist Research Grade, 2 others agree. Germany | yes |
+| stem | stem-342913293.jpg | https://www.inaturalist.org/observations/194990597 | Lucian Clanet | CC BY 4.0 | 2048 x 1409 | 593 | iNaturalist Research Grade, 3 others agree. France | yes |
+| cut | cut-51575513877.jpg | https://commons.wikimedia.org/wiki/File:Lactarius_deliciosus_-_Saffron_Milkcap_(51575513877).jpg | Lukas Large | CC BY-SA 2.0 | 1920 x 1280 | 1072 | Photographer only (UK). Orange flesh and pits match S1. Reviewer to confirm | yes |
+| habitat | habitat-234878069.jpg | https://www.inaturalist.org/observations/137514052 | Jens Ullenius | CC0 | 1536 x 2048 | 3093 | iNaturalist Research Grade, 2 others agree. Sweden | yes |
 
-Turned down: the page's old main photo (Commons, 2009-09-28). It was taken on a trail in Washington State and is labelled "Lactarius deliciosus group", but S3 says this species does not grow in North America. Also the old gill close-up (sharpness 79, place not known).
+Turned down: iNaturalist photo 452727592, a stem photo where the top of the cap is cut off by the edge. the page's old main photo (Commons, 2009-09-28). It was taken on a trail in Washington State and is labelled "Lactarius deliciosus group", but S3 says this species does not grow in North America. Also the old gill close-up (sharpness 79, place not known).
 
 ## Sources
 

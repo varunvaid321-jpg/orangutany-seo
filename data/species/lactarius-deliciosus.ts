@@ -133,13 +133,13 @@ const species: SpeciesRecord = {
       ...CC_BY,
     },
     {
-      filename: "stem-452727592.jpg",
+      filename: "stem-342913293.jpg",
       view: "stem",
-      alt: "Saffron Milk Cap lying on pine needles, showing darker orange pits along the pale orange stem",
+      alt: "Two picked Saffron Milk Caps in grass, one showing its gills and one showing the pitted, pale orange stem",
       note: "The darker orange spots on the stem are the pits.",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/observations/252876464",
-      author: "Manuela Fiorini",
+      sourceUrl: "https://www.inaturalist.org/observations/194990597",
+      author: "Lucian Clanet",
       ...CC_BY,
     },
     {

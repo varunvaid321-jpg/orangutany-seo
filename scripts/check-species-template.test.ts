@@ -105,3 +105,11 @@ test("comparison sheet: the example passes, and different parts, one source or t
   assert.match(parsePairSheet(pair.replace(/(\| pair\.sentence \|)[^|]*\|/, "$1 White milk. Orange milk. |")).join(), /one sentence/);
   assert.ok(parsePairSheet(readFileSync(path.join(ROOT, "docs/templates/COMPARISON-FACT-SHEET.md"), "utf8")).length > 10);
 });
+
+test("fact sheet: a cut-off photo, or missing toxicity or look-alike lines, is rejected", () => {
+  const md = readFileSync(path.join(ROOT, "data/fact-sheets/lactarius-deliciosus.md"), "utf8");
+  assert.deepEqual(parseSheet(md).problems, []);
+  assert.match(parseSheet(md.replace(/(\| stem \| stem-.*\| )yes \|/, "$1no |")).problems.join(), /stem photo is not marked as whole in frame/);
+  assert.match(parseSheet(md.replace(/^\| safe\..*\n/gm, "")).problems.join(), /safe\.label is empty.*safe\.effects is empty/);
+  assert.match(parseSheet(md.replace(/^\| la\d\..*\n/gm, "")).problems.join(), /at least two look-alikes/);
+});
