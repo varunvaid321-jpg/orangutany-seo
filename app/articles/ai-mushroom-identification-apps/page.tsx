@@ -67,7 +67,7 @@ export default function AiMushroomIdentificationAppsPage() {
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
             Mushroom identification apps promise to tell you what&apos;s
             growing in your yard from a photo. Two published tests found that
-            they are often wrong, and a man in Ohio was hospitalized after trusting one.
+            they are often wrong.
           </p>
           <p>
             In February 2026, a study in <a
@@ -299,16 +299,16 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Mushrooms are hard to identify from a picture, partly because some of the most useful clues are not visible in one.
+              Mushrooms are hard to identify from a picture for several reasons.
             </p>
             <div className="rounded-xl border border-border bg-card p-5 space-y-4">
               <h3 className="text-base font-semibold text-foreground">
                 1. Sensory Limitations
               </h3>
               <p>
-                A trained mycologist uses smell (does it smell like anise?
+                A trained mycologist also uses clues that a photo usually leaves out: smell (does it smell like anise?
                 radish? bleach?), touch (is it slimy? dry? brittle?), bruising
-                reactions (does it turn blue? yellow? red?), and spore prints to identify a mushroom. A photo cannot carry smell, touch or a spore print.
+                reactions (does it turn blue? yellow? red?), and spore prints.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -326,7 +326,7 @@ export default function AiMushroomIdentificationAppsPage() {
                 </Link>{" "}
                 looks nothing like a mature one. A death cap in dry conditions
                 may lack the greenish tint that makes it recognizable in
-                field guides. In the 2026 study, young and unusual-looking specimens were often misidentified.
+                field guides.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -382,12 +382,12 @@ export default function AiMushroomIdentificationAppsPage() {
         <figure className="my-8">
           <img
             src="/articles/ai-mushroom-identification-apps/03.jpg"
-            alt="Amanita muscaria fly agaric mushroom with iconic red-orange cap and white stem on forest floor"
+            alt="A young fly agaric with a closed orange-red cap and a white stem, coming up through dead leaves"
             className="w-full rounded-xl"
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            A full-grown fly agaric (<em>Amanita muscaria</em>). Photo: Onderwijsgek / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
+            A young fly agaric (<em>Amanita muscaria</em>) coming up through dead leaves. Photo: Quartl / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 3.0</a>), resized
           </figcaption>
         </figure>
 
