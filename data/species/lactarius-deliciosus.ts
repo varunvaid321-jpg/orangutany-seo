@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Lactarius",
   },
   summary:
-    "Cut the flesh and it bleeds carrot-orange milk. That is the test, and that is the magic. Lactarius deliciosus has been prized across the Mediterranean for over two thousand years, and the Romans named it 'deliciosus' for a reason. Just make sure the milk is orange, not white.",
+    "Cut the flesh and it bleeds carrot-orange milk. That is one clue, not proof. Lactarius deliciosus has been prized across the Mediterranean for over two thousand years, and the Romans named it 'deliciosus' for a reason. The poisonous Woolly Milk Cap has a similar shape, but white milk and a hairy cap edge.",
   description:
-    "There are few mushrooms in the world with a history as long and well-documented as the Saffron Milk Cap. The ancient Romans considered it one of the finest edible fungi, and Pliny the Elder wrote about it. It appears in Roman frescoes and mosaics. The species epithet 'deliciosus' was not given lightly; Linnaeus himself named it in 1753, preserving a culinary tradition that stretches back millennia.\n\nThe identification is satisfying in its certainty. Cut or break the flesh, and it exudes a bright carrot-orange to saffron-colored latex (milk). This milk does not change to another color immediately, though it may slowly stain greenish after prolonged exposure to air. The cap is orange with darker concentric zones, slightly sticky when wet, and develops a central depression that gives it a vase-like shape at maturity. The gills are orange. The stem is orange. Everything is orange. Combined with its strict association with pines, this mushroom is one of the most confidently identifiable edible species in the temperate world.\n\nIn Spain, where it is called niscalo or rovellon, it is the most popular wild mushroom and is sold in every autumn market. Catalans grill them over vine cuttings and serve them with alioli. In Turkey, it is collected from pine forests along the Mediterranean coast and served simply with olive oil and lemon. The flavor is mildly peppery when raw, becoming nutty and slightly resinous when cooked. The texture is firm and satisfying. The only caveat is that your urine and, more alarmingly, the whites of your eyes may temporarily take on an orange-red tint after eating a large quantity. This is harmless and caused by the carotenoid pigments passing through your system.",
+    "There are few mushrooms in the world with a history as long and well-documented as the Saffron Milk Cap. The ancient Romans considered it one of the finest edible fungi, and Pliny the Elder wrote about it. It appears in Roman frescoes and mosaics. The species epithet 'deliciosus' was not given lightly; Linnaeus himself named it in 1753, preserving a culinary tradition that stretches back millennia.\n\nSeveral features together point to it. Cut or break the flesh, and it exudes a bright carrot-orange to saffron-colored latex (milk). The milk can slowly turn wine red, and damaged parts turn green. The cap is orange with darker concentric zones, slightly sticky when wet, and develops a central depression that gives it a vase-like shape at maturity. The gills are orange. The stem is orange. Everything is orange. It grows with pines. None of this makes identification certain, because the poisonous Woolly Milk Cap has a similar shape and rings.\n\nIn Spain, where it is called niscalo or rovellon, it is the most popular wild mushroom and is sold in every autumn market. Catalans grill them over vine cuttings and serve them with alioli. In Turkey, it is collected from pine forests along the Mediterranean coast and served simply with olive oil and lemon. The flavor is mildly peppery when raw, becoming nutty and slightly resinous when cooked. The texture is firm and satisfying. The only caveat is that your urine and, more alarmingly, the whites of your eyes may temporarily take on an orange-red tint after eating a large quantity. This is harmless and caused by the carotenoid pigments passing through your system.",
   identification: {
     cap: "4-14 cm across. Convex when young, developing a central depression and becoming funnel-shaped with age. Orange to salmon-orange with darker concentric zones (rings). Surface is smooth, slightly sticky when wet, and often develops greenish stains where bruised or aged. Margin is initially inrolled, straightening with maturity.",
     gills: "Decurrent (running down the stem), closely spaced, orange to saffron-orange. Exude carrot-orange latex when cut or broken. Gills stain greenish where damaged or old.",
@@ -28,12 +28,12 @@ const species: SpeciesRecord = {
   season:
     "Late summer through late autumn, typically September through November in the Northern Hemisphere. Fruits after autumn rains, especially when temperatures drop. In Mediterranean climates, the main season may extend into December.",
   range:
-    "Native across Europe, North Africa, and parts of western Asia. Introduced to Australia, New Zealand, Chile, and South Africa with planted pines. Especially abundant in Spain, southern France, Italy, Turkey, and Portugal. Also found in pine plantations across the Americas.",
+    "Native across Europe, North Africa, and parts of western Asia. Introduced to Australia, New Zealand, Chile, and South Africa with planted pines. Especially abundant in Spain, southern France, Italy, Turkey, and Portugal. Similar orange milk caps in North America are different species.",
   lookAlikes: [
     {
       name: "Lactarius deterrimus (False Saffron Milk Cap)",
       distinction:
-        "Very similar in appearance but associated with spruce (Picea) rather than pine. The latex is also orange but turns wine-red then brownish within 15-30 minutes of exposure. L. deliciosus latex stays orange or turns slightly greenish. Both are edible, but L. deterrimus is considered slightly inferior. Host tree is the most practical field distinction.",
+        "Very similar in appearance but associated with spruce (Picea) rather than pine. The latex is also orange but turns wine-red then brownish within 15-30 minutes of exposure. L. deliciosus latex can slowly turn wine red too, so milk color does not separate them. Both are edible, but L. deterrimus is considered slightly inferior. Host tree is the most practical field distinction.",
       externalUrl: "https://en.wikipedia.org/wiki/Lactarius_deterrimus",
       externalSource: "Wikipedia",
     },
@@ -55,7 +55,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "A prized edible mushroom across the Mediterranean world with a firm texture and mildly nutty, slightly resinous flavor. Best grilled, roasted, or sauteed. In Catalonia, traditionally grilled over vine cuttings (a la brasa) and served with alioli. Can also be pickled or preserved in olive oil. The carotenoid pigments may temporarily tint urine orange-red after consuming large quantities; this is harmless. Always confirm identification by checking for orange (not white) latex.",
+    "A prized edible mushroom across the Mediterranean world with a firm texture and mildly nutty, slightly resinous flavor. Best grilled, roasted, or sauteed. In Catalonia, traditionally grilled over vine cuttings (a la brasa) and served with alioli. Can also be pickled or preserved in olive oil. The carotenoid pigments may temporarily tint urine orange-red after consuming large quantities; this is harmless. Orange (not white) latex is only one feature to check, and no single feature confirms an identification.",
   gbifKey: 5248629,
   stories: [
     {
@@ -107,13 +107,13 @@ const species: SpeciesRecord = {
   ],
   images: [
     {
-      filename: "01-field.jpg",
-      alt: "Saffron Milk Cap (Lactarius deliciosus) wild specimen",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:2009-09-28_Lactarius_deliciosus.jpg",
-      author: "furtwangl from West Seattle",
-      license: "CC BY 2.0",
-      licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+      filename: "full-736316795.jpg",
+      alt: "Two Saffron Milk Caps from the side in grass, with sunken caps and gills running onto the stem",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/401183663",
+      author: "Piotr Panek",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
     {
       filename: "02-cap-top.jpg",
@@ -135,7 +135,7 @@ const species: SpeciesRecord = {
     },
     {
       filename: "04-stem.jpg",
-      alt: "Saffron Milk Cap stem, ring, and base detail",
+      alt: "Saffron Milk Cap stem and base detail",
       source: "Wikimedia Commons",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Isn%27t_it_lovely_this_Lactarius_deliciosus_(Smakelijke_Melkzwam)_with_its_soft_colours_and_a_thick_stipe_at_Hoge_Veluwe_Park_%E2%80%93_panoramio.jpg",
       author: "Henk Monster",
