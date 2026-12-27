@@ -112,6 +112,7 @@ if (fs.existsSync(coordPath)) {
 // 5. Look-alike image paths must be filenames, not full paths
 console.log("\n[5] Look-alike image path check");
 import { allSpecies } from "../data/species";
+import { speciesFaqSchema } from "../lib/schema";
 let laImageErrors = 0;
 for (const sp of allSpecies) {
   for (const la of sp.lookAlikes) {
@@ -123,6 +124,21 @@ for (const sp of allSpecies) {
 }
 if (laImageErrors === 0) {
   pass(`All look-alike image fields are filenames (${allSpecies.length} species checked)`);
+}
+
+// 6. Hidden answers: no warning or word cut off, no look-alike left out
+{
+  const bad: string[] = [];
+  for (const s of allSpecies) {
+    const answers = speciesFaqSchema(s).mainEntity.map((q) => q.acceptedAnswer.text);
+    const eaten = s.edibility === "edible" || s.edibility === "edible-with-caution";
+    if (eaten && !s.lookalikeWarning && !/expert identification|unless an expert has identified it/i.test(answers[0])) bad.push(`${s.slug} (no warning)`);
+    if (answers.some((a) => !/[.!?…)"']$/.test(a))) bad.push(`${s.slug} (cut off)`);
+    const missing = s.lookAlikes.filter((l) => !answers.some((a) => a.includes(l.name)));
+    if (missing.length) bad.push(`${s.slug} (look-alike left out: ${missing.map((l) => l.name).join(", ")})`);
+  }
+  if (bad.length) fail(`Hidden answers: ${bad.join(", ")}`);
+  else pass(`Hidden answers: warnings, words and look-alikes complete (${allSpecies.length} species)`);
 }
 
 // Summary
