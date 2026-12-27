@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Deadly Galerina (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY POISONOUS. Grows on decaying wood, not bare soil. Has a prominent ring and rusty-brown spore print (not purple-brown). Does not bruise blue.",
+        "DEADLY POISONOUS. Grows on decaying wood, not bare soil. Often has a thin ring, which can wear off, and has a rusty-brown spore print (not purple-brown). Does not bruise blue.",
     },
   ],
   edibility: "toxic",
