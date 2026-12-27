@@ -220,7 +220,7 @@ export async function checkPhotos(s: SpeciesRecord, root = ROOT): Promise<string
   for (const l of s.lookAlikes) {
     if (!l.slug || !l.pair) continue;
     const at = `pair photo ${l.slug}/${l.pair.file}`;
-    const file = path.join(root, "public/images/species", l.slug, l.pair.file);
+    const file = path.join(ROOT, "public/images/species", l.slug, l.pair.file);
     if (!allSpecies.find((o) => o.slug === l.slug)?.images.some((i) => i.filename === l.pair!.file) || !existsSync(file)) { out.push(`${at} is not on that species' page`); continue; }
     const m = await sharp(file).metadata();
     const long = Math.max(m.width ?? 0, m.height ?? 0), short = Math.min(m.width ?? 0, m.height ?? 0);
@@ -427,7 +427,9 @@ async function main() {
   if (slug && !allSpecies.some((s) => s.slug === slug)) { console.error(`No species called ${slug} in data/species/index.ts`); process.exit(2); }
   let failed = 0;
   const notes: string[] = [];
-  for (const s of allSpecies.filter((x) => (slug ? x.slug === slug : x.template === 2 || !oldSlugs.includes(x.slug)))) {
+  const due = allSpecies.filter((x) => (slug ? x.slug === slug : x.template === 2 || !oldSlugs.includes(x.slug)));
+  if (due.length === 0) console.log("No new species pages to check");
+  for (const s of due) {
     const problems = await checkSpecies(s);
     if (problems.length) failed++;
     const t = texts(s);

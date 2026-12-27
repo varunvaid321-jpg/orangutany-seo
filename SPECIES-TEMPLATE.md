@@ -5,10 +5,10 @@ Every new species page follows this template exactly. Same sections, same order.
 Write plain, specific and sourced. Lengths below are a guide: a short section is fine, padding is not.
 
 - Blank sheet to fill in: `docs/templates/SPECIES-FACT-SHEET.md`
-- Finished example: `data/fact-sheets/lactarius-deliciosus.md` and the page `/mushrooms/lactarius-deliciosus`
+- Finished example: `docs/templates/example/lactarius-deliciosus.ts` with its photos, made from `data/fact-sheets/lactarius-deliciosus.md`. It isn't a live page
 - Comparisons: `docs/templates/COMPARISON-FACT-SHEET.md`, with an example in `data/fact-sheets/compare/`
 
-Pages written before this template are listed in `data/species/pre-template-slugs.json`. They keep the old layout until someone rewrites them. Never add a slug to that list.
+Pages written before this template are listed in `data/species/pre-template-slugs.json`. They stay as they are: small additions and corrections in place, nothing removed or restructured. Never add a slug to that list.
 
 ## Who does what
 
@@ -104,7 +104,7 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 
 1. Search `data/species` for the common, scientific and older names. If the species is there, stop.
 2. Copy the approved sheet to `data/fact-sheets/<slug>.md`.
-3. Write `data/species/<slug>.ts` with `template: 2`. Use `lactarius-deliciosus.ts` as the pattern. Leave `funFacts` and `seoQueries` empty.
+3. Write `data/species/<slug>.ts` with `template: 2`. Use `docs/templates/example/lactarius-deliciosus.ts` as the pattern. Leave `funFacts` and `seoQueries` empty.
 4. Add it to `data/species/index.ts`, and add the look-alike entry on the other species' page.
 5. Make the map with `python3 scripts/curated-repair.py <slug>`, open it, and check it against `where.range`. `docs/DESIGN_LOCKS.md` has the method. No other way of making maps is allowed.
 6. Run `npx tsx scripts/check-species-template.ts <slug>`, `npm run check` and `npm run build`.

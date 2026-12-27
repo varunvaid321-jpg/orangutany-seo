@@ -4,12 +4,14 @@ import path from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { allSpecies } from "../data/species";
+import good from "../docs/templates/example/lactarius-deliciosus";
 import type { SpeciesRecord } from "../lib/types";
 import { checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const md = readFileSync(path.join(ROOT, "data/fact-sheets/lactarius-deliciosus.md"), "utf8");
-const good = allSpecies.find((s) => s.slug === "lactarius-deliciosus")!;
+// The example is not a live page, so its photos sit beside it.
+const EXAMPLE = path.join(ROOT, "docs/templates/example");
 const run = (change: (s: SpeciesRecord) => void, sheet = md) => {
   const s = structuredClone(good);
   change(s);
@@ -20,7 +22,7 @@ const rejects = (name: string, change: (s: SpeciesRecord) => void, why: RegExp) 
 
 test("the example page passes", async () => {
   assert.deepEqual(run(() => {}), []);
-  assert.deepEqual(await checkPhotos(good), []);
+  assert.deepEqual(await checkPhotos(good, EXAMPLE), []);
 });
 
 rejects("missing section", (s) => { s.names = undefined; }, /names is missing/);
@@ -85,7 +87,7 @@ test("photos: missing view, unnamed author, closed licence, missing file", async
   s.images[1].author = "Unknown";
   s.images[2].license = "CC BY-NC 4.0";
   s.images[3].filename = "gone.jpg";
-  const p = (await checkPhotos(s)).join("\n");
+  const p = (await checkPhotos(s, EXAMPLE)).join("\n");
   assert.match(p, /no habitat photo/);
   assert.match(p, /no named author/);
   assert.match(p, /licence we can't use/);
@@ -100,9 +102,9 @@ test("photos: a small, soft photo from an older page is rejected", async () => {
 test("pair photos: a small or missing photo of the look-alike is rejected", async () => {
   const s = structuredClone(good);
   s.lookAlikes[0].pair!.file = "05-young.jpg";
-  assert.match((await checkPhotos(s)).join("\n"), /05-young\.jpg is not sharp enough/);
+  assert.match((await checkPhotos(s, EXAMPLE)).join("\n"), /05-young\.jpg is not sharp enough/);
   s.lookAlikes[0].pair!.file = "nope.jpg";
-  assert.match((await checkPhotos(s)).join("\n"), /nope\.jpg is not on that species' page/);
+  assert.match((await checkPhotos(s, EXAMPLE)).join("\n"), /nope\.jpg is not on that species' page/);
 });
 
 test("comparison sheet: the example passes, and different parts, one source or two sentences are rejected", () => {
