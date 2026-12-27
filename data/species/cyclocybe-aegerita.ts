@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY. Can grow on wood and has a ring on the stem. Key differences: Galerina is much smaller, with a rusty brown spore print (not dark brown), and grows on conifer wood rather than hardwood. It typically appears as scattered individuals, not dense clusters. Contains amatoxins.",
+        "DEADLY. Contains amatoxins. It grows on both hardwood and conifer wood, often in clusters, and may have a fragile ring on the stem, so neither the tree nor the cluster rules it out. Galerina is usually smaller, with a thinner stem and a rusty brown spore print (not dark brown). No single feature makes a wild mushroom safe to eat.",
       externalUrl:
         "https://www.inaturalist.org/taxa/154735-Galerina-marginata",
       externalSource: "iNaturalist",
