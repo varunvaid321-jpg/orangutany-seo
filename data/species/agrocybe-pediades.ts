@@ -41,7 +41,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "Deadly. Grows on wood, not in open grass, has a rusty-brown spore print and usually a ring on the stem. Contains amatoxins, the same toxins as the death cap.",
+        "Deadly. Grows on wood, which can be buried under grass, has a rusty-brown spore print and usually a ring on the stem. Contains amatoxins, the same toxins as the death cap.",
     },
     {
       name: "Brown Mottlegill (Panaeolina foenisecii)",

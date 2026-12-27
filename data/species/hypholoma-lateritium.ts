@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "4–10 cm across, convex when young, flattening with age. Brick-red to reddish-brown, darkest at the center, fading to pale tan or yellowish at the margins. Surface smooth and slightly moist. Young caps often have whitish veil remnants hanging from the edges. The brick-red coloring is the most distinctive feature — Sulphur Tuft is sulfur-yellow, not red.",
     gills:
       "Attached to the stem (adnate). Pale yellowish-white when young, becoming olive-grey, then purplish-brown as spores mature. This color progression is important — Sulphur Tuft gills turn greenish-black. Crowded and thin.",
-    stem: "5–12 cm tall, 0.5–1.5 cm wide. Pale yellowish above, darkening to rusty brown toward the base. No true ring (annulus), but may have a faint fibrous zone from the partial veil. This is critical: the Funeral Bell has a distinct membranous ring. If you see a proper ring, stop and re-examine.",
+    stem: "5–12 cm tall, 0.5–1.5 cm wide. Pale yellowish above, darkening to rusty brown toward the base. No true ring (annulus), but may have a faint fibrous zone from the partial veil. The deadly Funeral Bell often has a thin ring, but the ring can wear off or be missing, so a stem without a ring does not rule it out. If you see a proper ring, stop and re-examine.",
     sporePrint: "Purplish-brown to dark purple-grey.",
     odor: "Mild and pleasant, slightly mushroomy. Not distinctive. Importantly, it lacks the unpleasant bitter smell of Sulphur Tuft.",
   },
@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-marginata.jpg",
       distinction:
-        "DEADLY — contains amatoxins that destroy the liver, the same toxins found in the Death Cap. Much smaller than Brick Cap (cap 1.5–4 cm), uniform brown color without the brick-red tones, and crucially has a distinct membranous ring on the stem. Grows on decaying wood, sometimes mixed in with Hypholoma clusters. Check every single mushroom individually.",
+        "DEADLY — contains amatoxins that destroy the liver, the same toxins found in the Death Cap. Much smaller than Brick Cap (cap 1.5–4 cm), uniform brown color without the brick-red tones, and often a thin ring on the stem. The ring can wear off, so a missing ring does not rule it out. Grows on decaying wood, sometimes mixed in with Hypholoma clusters. Check every single mushroom individually.",
       externalUrl:
         "https://www.inaturalist.org/taxa/154735-Galerina-marginata",
       externalSource: "iNaturalist",
