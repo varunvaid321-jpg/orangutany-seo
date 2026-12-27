@@ -48,7 +48,7 @@ Every section is required, but not every story. If a part doesn't exist, such as
 
 - **Only here.** The sheet names one fact, record or photo that only our page has (`only.here`). If it's empty, the page isn't built.
 - **Stories.** Optional, none to three. Each links to the exact page that tells it. No link, no story.
-- **Byline.** A real person who worked on the page, or Orangutany Team. Never a pen name, and never picked by a formula. Pages show Orangutany Team unless someone changes `lib/authors.ts`.
+- **Byline.** One of the guide's existing author names, Orangutany Team included. No invented experience, credentials or quotes under any name.
 
 ## Look-alikes
 
