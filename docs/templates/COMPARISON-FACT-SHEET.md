@@ -3,7 +3,7 @@
 Status: incomplete
 Filled in: DATE
 
-A comparison page is built from the look-alike entries on the two species pages, so both pages must exist first. A is the one whose slug comes first in the alphabet. Follow the source rules in `SPECIES-FACT-SHEET.md`. Every line marked with two sources needs two different publishers.
+A comparison page is built from the look-alike entries on the two species pages, so both pages must exist first. A is the one whose slug comes first in the alphabet. Follow the source rules in the species fact sheet (`docs/templates/SPECIES-FACT-SHEET.md`, copied to `team/fact-sheets/TEMPLATE.md` in the project files). Every line marked with two sources needs two different publishers.
 
 Set the status to "complete" only when `npx tsx scripts/check-species-template.ts --pair FILE` reports no problems.
 
