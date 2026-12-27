@@ -125,8 +125,7 @@ export default function AiMushroomIdentificationAppsPage() {
                 Picture Mushroom had the highest total score. It still failed
                 to give a correct identification in almost 15% of cases. That
                 is not the same as its first answer being right the other 85%
-                of the time, because a correct name lower in the list also
-                earned a point.
+                of the time.
               </li>
               <li>
                 Picture Mushroom gave the correct species as its sole answer in
@@ -140,8 +139,8 @@ export default function AiMushroomIdentificationAppsPage() {
               >
                 fly agaric
               </Link>{" "}
-                first when shown its young button stage. For the full-grown
-                mushroom, 10 of 12 did.
+                first when shown its young button stage. Ten of the 12
+                correctly identified the full-grown mushroom.
               </li>
               <li>
                 Mushrooms partly hidden by plants, and photos with more than
