@@ -16,6 +16,7 @@ Set the status to "complete" only when `npx tsx scripts/check-species-template.t
 | pair.pages |  |  |
 | pair.danger |  |  |
 | pair.sentence |  |  |
+| pair.opening |  |  |
 | pair.shared |  |  |
 | diff1.a |  |  |
 | diff1.b |  |  |
@@ -36,6 +37,7 @@ Set the status to "complete" only when `npx tsx scripts/check-species-template.t
 | pair.pages | Both pages exist, and each lists the other as a look-alike |
 | pair.danger | The rating of each: edible, edible-with-caution, inedible, toxic or deadly. Two sources |
 | pair.sentence | One sentence naming both mushrooms and at least two differences. Scan results show this sentence alone |
+| pair.opening | The opening of the page, written for this pair. Start with the features that separate them, then what they share and what can mislead. Don't join the two species notes. Two sources |
 | pair.shared | Why people mix them up. Two sources |
 | diff1, diff2 | Two different features, and what each mushroom has. Two sources for every line |
 | pair.misleads | When those features fail: worn off, buried, faded, or alike in young ones. Two sources |

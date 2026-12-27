@@ -24,14 +24,22 @@ test("the example page passes", async () => {
 });
 
 rejects("missing section", (s) => { s.names = undefined; }, /names is missing/);
-rejects("section too short", (s) => { s.summary = "An orange mushroom."; }, /summary has 3 words/);
-rejects("fun facts and stories come back", (s) => { s.funFacts = ["x"]; }, /must be empty/);
+test("a short section is fine: length is a guide, not a rule", () => {
+  assert.deepEqual(run((s) => { s.identification.odor = "Fruity."; }), []);
+});
+rejects("story without the exact page", (s) => { s.stories = [{ title: "T", text: "Something happened.", location: "", source: "A paper", sourceUrl: "https://example.org/" }]; }, /exact page that tells it/);
+rejects("story that is not on the fact sheet", (s) => { s.stories = [{ title: "T", text: "Something happened.", location: "", source: "A paper", sourceUrl: "https://example.org/a/b" }]; }, /is not on the fact sheet/);
+rejects("four stories", (s) => { s.stories = Array(4).fill({ title: "T", text: "x", location: "" }); }, /none to three/);
+rejects("nothing that only this page has", (s) => { s.onlyHere = ""; }, /onlyHere is empty/);
+rejects("no opening for the comparison page", (s) => { s.lookAlikes[0].opening = undefined; }, /no opening for the comparison page/);
+rejects("fun facts come back", (s) => { s.funFacts = ["x"]; }, /must be empty/);
 rejects("number that is not on the fact sheet", (s) => { s.identification.cap += " Some reach 47 cm."; }, /number 47 is not on the fact sheet/);
 rejects("claim without a source", (s) => { delete s.cites!.habitat; }, /habitat has no source/);
 rejects("safety claim with one publisher", (s) => { s.cites!.edibilityNote = ["S1", "S7"]; }, /two different publishers/);
 rejects("Wikipedia as a source", (s) => { s.sources![0].url = "https://en.wikipedia.org/wiki/X"; }, /does not count as a source/);
 rejects("promise of safety", (s) => { s.edibilityNote += " It is safe to eat."; }, /promises safety/);
 rejects("one-feature rule", (s) => { s.habitat += " If the milk is white, it's not this one."; }, /one-step rule/);
+rejects("hype", (s) => { s.summary += " One of the most prized finds."; }, /hype/);
 rejects("cooking advice", (s) => { s.edibilityNote += " Grill it with oil."; }, /cooking advice/);
 rejects("dangerous look-alike listed last", (s) => { s.lookAlikes.reverse(); }, /dangerous ones go first/);
 rejects("dangerous look-alike played down", (s) => { s.lookAlikes[0].danger = "other"; }, /is toxic on its own page but other here/);

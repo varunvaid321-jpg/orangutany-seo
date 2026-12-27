@@ -13,6 +13,8 @@ export interface ComparisonPair {
   aboutB?: string;
   /** Distinction written from B's page about A, if present */
   aboutA?: string;
+  /** Written for this pair. Replaces the two notes above when present */
+  opening?: string;
 }
 
 let cache: ComparisonPair[] | null = null;
@@ -41,6 +43,7 @@ export function allComparisons(): ComparisonPair[] {
       // s is describing la: if s is the alphabetical "a", this text is about B.
       if (s.slug === first) pair.aboutB = la.distinction;
       else pair.aboutA = la.distinction;
+      if (la.opening) pair.opening = la.opening;
     }
   }
 

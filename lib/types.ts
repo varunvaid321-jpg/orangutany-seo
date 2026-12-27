@@ -36,6 +36,8 @@ export type SpeciesRecord = {
     externalSource?: string;
     /** Rating of the look-alike itself. Dangerous ones are listed first. Template pages only. */
     danger?: "deadly" | "toxic" | "other";
+    /** How to tell the pair apart, written for the comparison page and shown there in place of the two look-alike notes. */
+    opening?: string;
     /** Matched photos: the same part of both species. `view` is our photo, `file` is from the look-alike's own page. Template pages only. */
     pair?: { view: NonNullable<SpeciesImage["view"]>; file: string; shows: string };
   }[];
@@ -56,6 +58,8 @@ export type SpeciesRecord = {
   }[];
   /** "At a glance" table. Template pages only. */
   glance?: { size: string; underside: string; sporePrint: string; growsWith: string; season: string; range: string };
+  /** The fact, record or photo that only this page has, copied from its fact sheet. Not shown. Template pages only. */
+  onlyHere?: string;
   /** What the names mean, older names and any naming confusion. Template pages only. */
   names?: string;
   /** Every source the page relies on, copied from its fact sheet. Template pages only. */

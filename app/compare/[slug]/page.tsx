@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title,
     description: fitDescription(
-      [`${an} vs ${bn}:`, leadSentence(pair.aboutB ?? "", 110) || leadSentence(pair.aboutA ?? "", 110) || "the key differences."],
+      [`${an} vs ${bn}:`, leadSentence(pair.opening ?? "", 110) || leadSentence(pair.aboutB ?? "", 110) || leadSentence(pair.aboutA ?? "", 110) || "the key differences."],
       [danger ? "One of them is poisonous: compare photos side by side." : "Side-by-side photos and key differences."],
     ),
     alternates: { canonical: `/compare/${pair.slug}` },
@@ -142,6 +142,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <span className="italic">{a.scientificName}</span> compared with{" "}
         <span className="italic">{b.scientificName}</span> — how to tell them apart in the field.
       </p>
+      {pair.opening && <p className="mt-4 text-base leading-relaxed text-foreground/90">{pair.opening}</p>}
       {COMPARISON_UNDERSIDES[pair.slug] && (
         <a
           href="#photo-pair"
@@ -192,7 +193,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <ScanLink campaign={`compare-${pair.slug}`} />
       </div>
 
-      {(pair.aboutB || pair.aboutA) && (
+      {!pair.opening && (pair.aboutB || pair.aboutA) && (
         <section className="mt-8">
           <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
             How to Tell Them Apart

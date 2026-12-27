@@ -1,6 +1,8 @@
 # Species page template
 
-Every new species page follows this template exactly. Same sections, same order, same lengths. `npm run check:species` rejects a page that doesn't.
+Every new species page follows this template exactly. Same sections, same order. `npm run check:species` rejects a page that doesn't.
+
+Write plain, specific and sourced. Lengths below are a guide: a short section is fine, padding is not.
 
 - Blank sheet to fill in: `docs/templates/SPECIES-FACT-SHEET.md`
 - Finished example: `data/fact-sheets/lactarius-deliciosus.md` and the page `/mushrooms/lactarius-deliciosus`
@@ -18,7 +20,7 @@ Pages written before this template are listed in `data/species/pre-template-slug
 
 ## The page, in order
 
-| # | Section | Words | What it says | Sheet lines | Photo |
+| # | Section | Usual words | What it says | Sheet lines | Photo |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Name and label | none | Common name, scientific name, the edibility label. Names any toxic or deadly look-alike straight away | id, safe.label, la.danger | none |
 | 2 | Main photo | caption up to 20 | The whole mushroom where it grows | none | full |
@@ -35,12 +37,18 @@ Pages written before this template are listed in `data/species/pre-template-slug
 | 8 | Where: habitat | 15 to 55 | Partner tree or food source, and the ground | where.habitat | habitat |
 | | when | 8 to 40 | Months, and the country they are true for | where.season | none |
 | | range | 12 to 55 | Native, introduced and doubtful areas. Distribution map | where.range | map |
-| 9 | Worth knowing | 80 to 180 | Two or three paragraphs that are true of this species and not of its relatives | know | none |
+| 9 | Worth knowing | 80 to 180 | What is true of this species and not of its relatives. Then up to three stories, if there are any | know, only.here, story | none |
 | 10 | Names and classification | 20 to 65 | What the name means, older names, the family | id, name.meaning | none |
 | 11 | Sources | four or more | Numbered. Every section above links to the ones it used | Sources | none |
 | 12 | Related | none | Built by the page itself | none | none |
 
-Every section is required. If a part doesn't exist, such as the cap of a truffle, say so in its place. The template has no stories, no fun facts, no "people also search for" and no FAQ.
+Every section is required, but not every story. If a part doesn't exist, such as the cap of a truffle, say so in its place. The template has no fun facts, no "people also search for" and no FAQ.
+
+## Three lines that decide whether the page is worth building
+
+- **Only here.** The sheet names one fact, record or photo that only our page has (`only.here`). If it's empty, the page isn't built.
+- **Stories.** Optional, none to three. Each links to the exact page that tells it. No link, no story.
+- **Byline.** A real person who worked on the page, or Orangutany Team. Never a pen name, and never picked by a formula. Pages show Orangutany Team unless someone changes `lib/authors.ts`.
 
 ## Look-alikes
 
@@ -49,6 +57,7 @@ Every section is required. If a part doesn't exist, such as the cap of a truffle
 - Then say what the two share ("Both ..."), and what can mislead: features that wear off, get buried, fade, or look the same in young ones.
 - Never let one feature decide, and never let a missing one clear a dangerous look-alike. "No ring, so it isn't X" is wrong when rings fall off.
 - Every difference has two sources from two publishers.
+- When the look-alike has a page, write one opening for the comparison page (`opening`). It starts with the features that separate the two and replaces the two species notes there.
 - When the look-alike has a page, show a matched pair of photos (`pair`): the same part of both mushrooms, with the feature visible on one and absent on the other. If both have that feature, choose another. The second photo must also be sharp and large enough.
 
 ## Eating and poisoning
@@ -85,7 +94,7 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 
 ## Writing
 
-- Write in plain, short sentences, with real measurements. Every number must be on the fact sheet.
+- Plain, specific, sourced. Real measurements, no hype such as "one of the most", "prized" or "stunning". Every number must be on the fact sheet.
 - Each page says something only true of its species. Nine or more words in a row shared with another species page fails, even with the name swapped.
 - If two species would get the same page, one of them doesn't need a page yet.
 - Wikipedia, Reddit, social media, shops, AI answers and our own site are not sources.
@@ -95,7 +104,7 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 
 1. Search `data/species` for the common, scientific and older names. If the species is there, stop.
 2. Copy the approved sheet to `data/fact-sheets/<slug>.md`.
-3. Write `data/species/<slug>.ts` with `template: 2`. Use `lactarius-deliciosus.ts` as the pattern. Leave `stories`, `funFacts` and `seoQueries` empty.
+3. Write `data/species/<slug>.ts` with `template: 2`. Use `lactarius-deliciosus.ts` as the pattern. Leave `funFacts` and `seoQueries` empty.
 4. Add it to `data/species/index.ts`, and add the look-alike entry on the other species' page.
 5. Make the map with `python3 scripts/curated-repair.py <slug>`, open it, and check it against `where.range`. `docs/DESIGN_LOCKS.md` has the method. No other way of making maps is allowed.
 6. Run `npx tsx scripts/check-species-template.ts <slug>`, `npm run check` and `npm run build`.

@@ -52,7 +52,9 @@ Rules for filling this in:
 | la2.page |  |  |
 | know.1 |  |  |
 | know.2 |  |  |
+| only.here |  |  |
 | name.meaning |  |  |
+| story.1 |  |  |
 
 ### What each line needs
 
@@ -83,7 +85,9 @@ Rules for filling this in:
 | la.misleads | When those features fail: worn off, buried, faded, or the same in young ones |
 | la.page | The slug of its page in our guide, or "No page yet" |
 | know.1, know.2 | Two things that are true of this species and not of its relatives. They must be worth telling a friend |
+| only.here | One line: the fact, record or photo that only our page has. For a photo, start with "Photo:" and its file name. If you can't fill this in, the page isn't built |
 | name.meaning | What the scientific name means |
+| story.1 to story.3 | Optional. A true story about this species, with the exact page that tells it, not a home page. Leave it empty or delete the line if there is none |
 
 ## Photos
 

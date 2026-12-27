@@ -43,6 +43,7 @@ Filled in: 27 December 2026
 | la2.page | No page yet | |
 | know.1 | Farmed in New Zealand. First mushrooms in an Otago pine plantation in 2002. Lincoln trial: 42 seedlings planted in 2007, first mushrooms in 2010, 569 mushrooms and about 30 kg by 2012 | S6 |
 | know.2 | Jorinde Nuytinck's DNA work found no overlap between America and Eurasia. The American species have no settled names | S3 |
+| only.here | The full record of the Lincoln trial: 42 seedlings, 569 mushrooms, about 30 kg | S6 |
 | name.meaning | Lactarius refers to the milk. Deliciosus suggests Linnaeus thought it tasted good | S1 |
 
 ## Photos

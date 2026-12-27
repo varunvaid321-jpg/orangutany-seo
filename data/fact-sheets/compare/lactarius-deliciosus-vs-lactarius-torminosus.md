@@ -12,6 +12,7 @@ Filled in: 27 December 2026
 | pair.pages | Both exist, and each lists the other | |
 | pair.danger | Saffron Milk Cap: edible species (S1, S2). Woolly Milk Cap: toxic, can cause serious stomach upset (S3, S5) | S1, S2, S3, S5 |
 | pair.sentence | The Woolly Milk Cap has white milk and a pink cap with a hairy edge, and grows with birch, while Saffron Milk Cap has orange milk, a cap without that wool, and grows with pine. | |
+| pair.opening | Cut the gills and look at the edge of the cap. Woolly Milk Cap has white milk and a hairy edge, and grows with birch. Saffron Milk Cap has orange milk and no hairs on the edge, and grows with pine. Both have rings, a rolled-in edge when young and a sunken middle when old, so the shape won't tell you. Woolly Milk Cap can cause serious stomach upset. If any of these points doesn't fit, treat the mushroom as unidentified. | S1, S3, S4, S5 |
 | pair.shared | Cap edge rolled in when young, middle sunken when old, gills running a short way down | S1, S2, S3, S4 |
 | diff1.a | Orange milk | S1, S2 |
 | diff1.b | White or pale cream milk that does not change colour | S3, S4 |

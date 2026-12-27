@@ -251,6 +251,16 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
           {species.description.split("\n").filter((p) => p.trim()).map((p, i, all) => (
             <p key={i} className={BODY}>{p}{i === all.length - 1 && cite("description")}</p>
           ))}
+          {/* Optional. Each one links to the page that tells it. */}
+          {species.stories.map((s) => (
+            <div key={s.title}>
+              <h3 className="mb-1 text-lg font-semibold text-foreground">{s.title}</h3>
+              <p className={BODY}>
+                {s.text}{" "}
+                <a href={s.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary underline">{s.source}</a>
+              </p>
+            </div>
+          ))}
         </div>
       </section>
 

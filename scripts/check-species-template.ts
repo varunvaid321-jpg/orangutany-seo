@@ -22,7 +22,7 @@ import type { SpeciesRecord } from "../lib/types";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-/** Word limits, [fewest, most]. SPECIES-TEMPLATE.md shows the same numbers. */
+/** Every section a page must have, with its usual length. Being outside the usual length is reported but never fails: no padding to reach a count. */
 export const WORDS: Record<string, [number, number]> = {
   summary: [40, 70],
   "identification.cap": [15, 55],
@@ -59,6 +59,7 @@ const BANNED: [RegExp, string][] = [
   [/\b(saut[eé]|fry|grill|roast|simmer|parboil|recipe|delicious|best eaten|pairs (?:well|beautifully))/i, "cooking advice or praise for the flavour"],
   [/\b(cures?\b|heals?\b|boosts? (?:the )?immun|anti-?cancer|superfood|detox)/i, "health claim"],
   [/\b(did you know|in conclusion|whether you(?:'re| are)|fascinating|nature's|look no further|a must[- ]|hidden gem|world of (?:fungi|mushrooms)|mushroom lovers?|foragers alike)\b/i, "filler phrase"],
+  [/\b(one of the most|prized|beloved|stunning|striking|breathtaking)\b/i, "hype"],
   [/\b(lorem|todo|tbd|tbc|not found|unknown source)\b/i, "leftover placeholder"],
   [/—/, "em dash"],
 ];
@@ -76,7 +77,8 @@ export function texts(s: SpeciesRecord): Record<string, string> {
     edibilityNote: s.edibilityNote, habitat: s.habitat, season: s.season, range: s.range,
     description: s.description, names: s.names,
   };
-  s.lookAlikes.forEach((l, i) => { out[`lookAlikes.${i}`] = l.distinction; });
+  s.stories.forEach((x, i) => { out[`stories.${i}`] = `${x.title}. ${x.text}`; });
+  s.lookAlikes.forEach((l, i) => { out[`lookAlikes.${i}`] = l.distinction; out[`lookAlikes.${i}.opening`] = l.opening; });
   return Object.fromEntries(Object.entries(out).filter((e): e is [string, string] => !!e[1]));
 }
 
@@ -94,7 +96,7 @@ function normalised(s: SpeciesRecord, text: string): string[] {
 function runs(s: SpeciesRecord, n: number): Map<string, string> {
   const out = new Map<string, string>();
   // Older pages also have facts and stories, and copying those counts too.
-  const extra = [...s.funFacts, ...s.stories.map((x) => x.text)].map((x, i): [string, string] => [`older section ${i + 1}`, x]);
+  const extra = [...s.funFacts, ...(s.template === 2 ? [] : s.stories.map((x) => x.text))].map((x, i): [string, string] => [`older section ${i + 1}`, x]);
   for (const [key, text] of [...Object.entries(texts(s)), ...extra]) {
     const w = normalised(s, text);
     for (let i = 0; i + n <= w.length; i++) out.set(w.slice(i, i + n).join(" "), key);
@@ -112,7 +114,7 @@ export interface Sheet {
 
 const FACT_IDS = ["id.common", "id.scientific", "id.synonyms", "id.classification", "id.gbif", "id.inat", "id.duplicates", "why.search",
   "ident.cap", "ident.underside", "ident.stem", "ident.flesh", "ident.print", "ident.smell", "where.habitat", "where.season", "where.range",
-  "safe.label", "safe.effects", "know.1", "know.2", "name.meaning"];
+  "safe.label", "safe.effects", "know.1", "know.2", "only.here", "name.meaning"];
 const LOOKALIKE_IDS = ["name", "danger", "shared", "diff1", "diff2", "misleads", "page"];
 /** Rows where a mistake can hurt someone: two sources from two different publishers. */
 const TWO_SOURCES = /^(safe\.(label|effects)|la\d\.(danger|diff1|diff2))$/;
@@ -137,7 +139,7 @@ export function parseSheet(md: string): Sheet {
       else sources.set(c[0], url);
       if (c.length < 5 || c.some((x) => !x)) problems.push(`source ${c[0]} has an empty cell`);
       if (url && NOT_A_SOURCE.test(new URL(url).hostname + ".")) problems.push(`source ${c[0]} (${hostOf(url)}) does not count as a source`);
-    } else if (section === "facts" && /^(id|why|ident|where|safe|know|name|la\d)\.\w+$/.test(c[0])) {
+    } else if (section === "facts" && /^(id|why|ident|where|safe|know|only|story|name|la\d)\.\w+$/.test(c[0])) {
       facts.set(c[0], { text: c[1] ?? "", sources: (c[2] ?? "").match(/S\d+/g) ?? [] });
     } else if (section === "photos" && /^(full|cap|underside|stem|cut|habitat)$/.test(c[0])) photos.push(c);
   }
@@ -149,7 +151,7 @@ export function parseSheet(md: string): Sheet {
     const f = facts.get(id);
     if (!f || !f.text) { problems.push(`${id} is empty`); continue; }
     if (/not found|^\?|tbd|todo/i.test(f.text)) { problems.push(`${id} is not filled in`); continue; }
-    if (/^not applicable: \S+/i.test(f.text) || NO_SOURCE_NEEDED.test(id)) continue;
+    if (/^not applicable: \S+/i.test(f.text) || NO_SOURCE_NEEDED.test(id) || (id === "only.here" && /^Photo:/.test(f.text))) continue;
     if (f.sources.length === 0) problems.push(`${id} has no source`);
     for (const sid of f.sources) if (!sources.has(sid)) problems.push(`${id} names ${sid}, which is not in the source list`);
     const hosts = new Set(f.sources.filter((x) => sources.has(x)).map((x) => hostOf(sources.get(x)!)));
@@ -230,7 +232,7 @@ export async function checkPhotos(s: SpeciesRecord, root = ROOT): Promise<string
 }
 
 /** The smaller sheet for an "X vs Y" page. */
-const PAIR_IDS = ["pair.slug", "pair.search", "pair.pages", "pair.danger", "pair.sentence", "pair.shared", "diff1.a", "diff1.b", "diff2.a", "diff2.b",
+const PAIR_IDS = ["pair.slug", "pair.search", "pair.pages", "pair.danger", "pair.sentence", "pair.opening", "pair.shared", "diff1.a", "diff1.b", "diff2.a", "diff2.b",
   "pair.misleads", "photo.part", "photo.feature", "photo.has", "photo.lacks"];
 const PAIR_NO_SOURCE = /^(pair\.(slug|search|pages|sentence)|photo\.\w+)$/;
 
@@ -284,16 +286,21 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
   const t = texts(s);
   if (s.template !== 2) out.push("template is not set to 2");
 
-  for (const [key, [min, max]] of Object.entries(WORDS)) {
-    const n = words(t[key]);
-    if (!n) out.push(`${key} is missing`);
-    else if (n < min || n > max) out.push(`${key} has ${n} words, needs ${min} to ${max}`);
+  for (const key of Object.keys(WORDS)) {
+    if (!words(t[key])) out.push(`${key} is missing`);
   }
   for (const [k, v] of Object.entries(s.glance ?? { glance: "" })) if (!v || words(v) > 14) out.push(`glance.${k} must have 1 to 14 words`);
   if (Object.keys(s.glance ?? {}).length !== 6) out.push("the at-a-glance table needs all six rows");
-  const paras = s.description.split("\n").filter((p) => p.trim()).length;
-  if (paras < 2 || paras > 3) out.push(`description has ${paras} paragraphs, needs 2 or 3`);
-  if (s.stories.length || s.funFacts.length || s.seoQueries.length) out.push("stories, funFacts and seoQueries must be empty: the template has no such sections");
+  if (s.funFacts.length || s.seoQueries.length) out.push("funFacts and seoQueries must be empty: the template has no such sections");
+  if (s.stories.length > 3) out.push(`${s.stories.length} stories, needs none to three`);
+  for (const x of s.stories) {
+    const at = `story "${x.title}"`;
+    if (!x.source || !/^https:\/\/[^/]+\/.*[^/]/.test(x.sourceUrl ?? "")) out.push(`${at} needs a link to the exact page that tells it`);
+    else if (NOT_A_SOURCE.test(new URL(x.sourceUrl!).hostname + ".")) out.push(`${at} links to ${hostOf(x.sourceUrl!)}, which does not count as a source`);
+    else if (sheet && !sheetText.includes(x.sourceUrl!)) out.push(`${at} is not on the fact sheet`);
+  }
+  if (!s.onlyHere) out.push("onlyHere is empty: name the fact, record or photo that only this page has, or don't build the page");
+  else if (sheet && sheet.facts.get("only.here")?.text !== s.onlyHere) out.push("onlyHere is not the same as only.here on the fact sheet");
 
   // Look-alikes: they also become the comparison pages and the "how to tell apart" line in the app.
   const la = s.lookAlikes;
@@ -305,13 +312,13 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     if (!/^.+ \([A-Z][a-z]+ [a-z-]+.*\)$/.test(l.name)) out.push(`${at}: write it as "Common Name (Genus species)"`);
     if (!l.danger) out.push(`${at} has no danger rating`);
     if (i && l.danger && la[i - 1].danger && rank[l.danger] < rank[la[i - 1].danger!]) out.push(`${at} is more dangerous than the one above it: dangerous ones go first`);
-    const n = words(l.distinction);
-    if (n < LOOKALIKE_WORDS[0] || n > LOOKALIKE_WORDS[1]) out.push(`${at} has ${n} words, needs ${LOOKALIKE_WORDS.join(" to ")}`);
     // The app shows only the text up to the first full stop, so that sentence must hold two differences by itself.
     const first = l.distinction.split(".")[0];
     if (words(first) < 14) out.push(`${at}: the first sentence is what scan results show. It needs both species and at least two differences`);
     if (!/\b(both|neither|either)\b/i.test(l.distinction.slice(first.length))) out.push(`${at}: say what the two share, or what can mislead ("Both ...")`);
     if (l.slug) {
+      if (!l.opening) out.push(`${at} has no opening for the comparison page`);
+      else if (l.opening === l.distinction) out.push(`${at}: the comparison opening must be written for the pair, not copied from the note`);
       if (!l.pair) out.push(`${at} has no matched photo pair`);
       else {
         if (!s.images.some((i) => i.view === l.pair!.view)) out.push(`${at}: the pair uses our ${l.pair.view} photo, which does not exist`);
@@ -341,7 +348,7 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
   for (const key of Object.keys(t)) {
     const ids = s.cites?.[key] ?? [];
     ids.forEach((i) => used.add(i));
-    if (ids.length === 0) out.push(`${key} has no source`);
+    if (ids.length === 0 && !key.startsWith("stories.")) out.push(`${key} has no source`);
     for (const i of ids) if (!src.has(i)) out.push(`${key} names ${i}, which is not in the source list`);
     const hosts = new Set(ids.filter((i) => /^https:\/\//.test(src.get(i)?.url ?? "")).map((i) => hostOf(src.get(i)!.url)));
     if (/^(edibilityNote|lookAlikes\.)/.test(key) && hosts.size < 2) out.push(`${key} needs sources from two different publishers`);
@@ -419,12 +426,17 @@ async function main() {
   const slug = args[0];
   if (slug && !allSpecies.some((s) => s.slug === slug)) { console.error(`No species called ${slug} in data/species/index.ts`); process.exit(2); }
   let failed = 0;
+  const notes: string[] = [];
   for (const s of allSpecies.filter((x) => (slug ? x.slug === slug : x.template === 2 || !oldSlugs.includes(x.slug)))) {
     const problems = await checkSpecies(s);
     if (problems.length) failed++;
+    const t = texts(s);
+    const usual = [...Object.entries(WORDS), ...s.lookAlikes.map((_, i): [string, [number, number]] => [`lookAlikes.${i}`, LOOKALIKE_WORDS])];
+    for (const [k, [min, max]] of usual) if (t[k] && (words(t[k]) < min || words(t[k]) > max)) notes.push(`${s.slug}: ${k} has ${words(t[k])} words, usually ${min} to ${max}. Fine if nothing is padded or missing`);
     console.log(`${problems.length ? "REJECTED" : "PASS"} ${s.slug}`);
     problems.forEach((p) => console.log(`  FAIL ${p}`));
   }
+  notes.forEach((n) => console.log(`  NOTE ${n}`));
   process.exit(failed ? 1 : 0);
 }
 

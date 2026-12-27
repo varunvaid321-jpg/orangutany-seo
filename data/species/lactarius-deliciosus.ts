@@ -39,6 +39,8 @@ const species: SpeciesRecord = {
       name: "Woolly Milk Cap (Lactarius torminosus)",
       slug: "lactarius-torminosus",
       danger: "toxic",
+      opening:
+        "Cut the gills and look at the edge of the cap. Woolly Milk Cap has white milk and a hairy edge, and grows with birch. Saffron Milk Cap has orange milk and no hairs on the edge, and grows with pine. Both have rings, a rolled-in edge when young and a sunken middle when old, so the shape won't tell you. Woolly Milk Cap can cause serious stomach upset. If any of these points doesn't fit, treat the mushroom as unidentified.",
       pair: {
         view: "cap",
         file: "01-woolly-cap.jpg",
@@ -64,6 +66,7 @@ const species: SpeciesRecord = {
     "Native across Europe, from northern Sweden to southern Spain and east to Turkey and western Russia. It has been brought to Australia, Chile, South Africa and New Zealand with pines. North American records usually mean a relative, so dots there on the map are doubtful.",
   description:
     "This is one of the few woodland mushrooms that can be farmed, because growers can plant its partner tree. In New Zealand, pine seedlings with the fungus already on their roots first produced mushrooms in an Otago plantation in 2002. In a later trial, 42 seedlings were planted at Lincoln in 2007. The first mushrooms came in 2010, and by 2012 the trial had given 569 of them, about 30 kg.\n\nField guides in North America long used the same name for orange milk caps there. DNA work by the mycologist Jorinde Nuytinck found no overlap between the American and the European and Asian ones. The American species still have no settled names, which is why a guide from one continent can mislead you on the other.",
+  onlyHere: "The full record of the Lincoln trial: 42 seedlings, 569 mushrooms, about 30 kg",
   names:
     "Linnaeus named it Agaricus deliciosus in 1753, and Samuel Frederick Gray moved it to Lactarius in 1821. Lactarius refers to the milk, and deliciosus suggests Linnaeus thought it tasted good. It is also called Red Pine Mushroom in the USA.",
   sources: [
@@ -88,6 +91,7 @@ const species: SpeciesRecord = {
     "identification.flesh": ["S1", "S5"],
     "identification.sporePrint": ["S1", "S2"],
     "identification.odor": ["S1"],
+    "lookAlikes.0.opening": ["S1", "S7", "S8", "S9"],
     "lookAlikes.0": ["S1", "S7", "S8"],
     "lookAlikes.1": ["S1", "S3", "S10", "S11"],
     edibilityNote: ["S1", "S2", "S4", "S6", "S7", "S9", "S12"],
