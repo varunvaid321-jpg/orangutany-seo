@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-marginata.jpg",
       distinction:
-        "DEADLY. Contains amatoxins — the same liver-destroying compounds found in Death Caps. Similar brown cap, often with a ring on the stem that can wear off, but usually grows on decaying wood, with a rusty-brown spore print (not purple-brown). Confusing these two can be fatal. Galerina is not known to bruise blue, but no check of colour, spores or where it grows makes a brown mushroom safe.",
+        "DEADLY. Contains amatoxins — the same liver-destroying compounds found in Death Caps. Similar brown cap, often with a ring on the stem that can wear off, but usually grows on decaying wood, with a rusty-brown spore print (not purple-brown). Confusing these two can be fatal. Funeral Bell is not known to bruise blue, but another Galerina with the same poisons can. No check of colour, spores, bruising or where it grows makes a brown mushroom safe.",
       externalUrl: "https://www.mushroomexpert.com/galerina_marginata.html",
       externalSource: "MushroomExpert",
     },

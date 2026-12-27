@@ -41,7 +41,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, and rusty-brown gills. The ring can wear off. Galerina is not known to bruise blue, but the two can grow mixed together, so no check of colour, spores or bruising makes a wood-chip mushroom safe.",
+        "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, and rusty-brown gills. The ring can wear off. Funeral Bell is not known to bruise blue, but another Galerina with the same poisons can. Funeral Bell can also grow mixed in with Psilocybe, so no check of colour, spores or bruising makes a wood-chip mushroom safe.",
     },
     {
       name: "Blue-ringed Webcap (Psilocybe stuntzii)",
