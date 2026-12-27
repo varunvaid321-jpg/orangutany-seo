@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       name: "Deadly Galerina (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY POISONOUS. Grows on decaying wood, which can be buried, so it may look as if it grows from soil. Often has a thin ring, which can wear off, and has a rusty-brown spore print (not purple-brown). It is not known to bruise blue, but another Galerina with the same poisons can. No check of colour, spores, bruising or where it grows makes a brown mushroom safe.",
+        "DEADLY POISONOUS. Grows on decaying wood, which can be buried, so it may look as if it grows from soil. Often has a thin ring, which can wear off, and has a rusty-brown spore print (not purple-brown). It is not known to bruise blue, but another Galerina that also makes amatoxins can. No check of colour, spores, bruising or where it grows makes a brown mushroom safe.",
     },
   ],
   edibility: "toxic",
