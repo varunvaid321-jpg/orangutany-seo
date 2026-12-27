@@ -67,8 +67,7 @@ export default function AiMushroomIdentificationAppsPage() {
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
             Mushroom identification apps promise to tell you what&apos;s
             growing in your yard from a photo. Two published tests found that
-            they are often wrong, and people have been hospitalized after
-            trusting them.
+            they are often wrong, and a man in Ohio was hospitalized after trusting one.
           </p>
           <p>
             In February 2026, a study in <a
@@ -78,10 +77,7 @@ export default function AiMushroomIdentificationAppsPage() {
                 rel="noopener noreferrer"
               >
                 <em>npj Science of Food</em>
-              </a> tested 12 identification tools on
-            103 photographs of nearly 60 species. The best tool failed in
-            almost 15% of cases. None of the 12 consistently gave a single
-            correct answer.
+              </a> compared well-known identification tools on the same set of photographs. None of them consistently gave a single correct answer.
           </p>
           <p>
             This article explains what the two studies measured, what they did
@@ -89,6 +85,10 @@ export default function AiMushroomIdentificationAppsPage() {
             Orangutany.
           </p>
         </section>
+
+        <p role="note" className="mt-6 rounded-xl border-2 border-red-500/60 bg-red-500/10 p-4 text-base font-semibold text-foreground">
+          Never eat a wild mushroom based on an app, a photo or an article.
+        </p>
 
         <figure className="my-8">
           <img
@@ -98,20 +98,18 @@ export default function AiMushroomIdentificationAppsPage() {
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            A forager examines wild mushrooms in the field — identifying species requires hands-on expertise that apps cannot replicate — Photo: Wikimedia Commons (CC BY-SA 4.0)
+            A forager looks closely at mushrooms growing on a stump. Photo: Prirodnjak / <a href="https://commons.wikimedia.org/wiki/File:Mushroom_picking_01.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 4.0</a>), resized
           </figcaption>
         </figure>
 
         {/* The 2026 study */}
         <section className="mt-10">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            The 2026 Study: 12 Tools, 103 Photos
+            What the 2026 Study Measured
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Nik Kuznetsov and colleagues used their own photographs, taken in
-              forests across Eurasia and at local markets. The 12 tools
-              included Picture Mushroom, iNaturalist, Seek, Google Lens,
+              Nik Kuznetsov and colleagues tested 12 tools on 103 photographs of nearly 60 species. The photographs were their own, taken in forests across Eurasia and at local markets. The tools included Picture Mushroom, iNaturalist, Seek, Google Lens,
               Mushroom Identificator and Copilot.
             </p>
             <p>
@@ -238,15 +236,10 @@ export default function AiMushroomIdentificationAppsPage() {
               >
                 reported by CNN
               </a> in December 2023. A man in Ohio photographed mushrooms in his yard, and a plant identification app called them giant puffballs, an edible kind.
-              They were{" "}
-              <Link
-                href="/mushrooms/amanita-virosa"
-                className="text-primary underline hover:text-primary/80 transition"
-              >
-                destroying angels
-              </Link>
-              , which are deadly. He was hospitalized with severe poisoning and
-              survived.
+              The report says it appeared that he had eaten a destroying angel. It does not say that anyone confirmed the species. He was hospitalized with severe poisoning and survived.
+            </p>
+            <p>
+              Several deadly white species share the name destroying angel. One example is <Link href="/mushrooms/amanita-virosa" className="text-primary underline hover:text-primary/80 transition"><em>Amanita virosa</em></Link>.
             </p>
             <figure className="my-8">
               <img
@@ -256,13 +249,12 @@ export default function AiMushroomIdentificationAppsPage() {
                 loading="lazy"
               />
               <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                A variety of wild-foraged mushrooms — correctly identifying mixed species requires far more than a single photograph — Photo: Wikimedia Commons (CC BY-SA 4.0)
+                Wild mushrooms gathered in a mixed alpine forest. Photo: Deodar16 / <a href="https://commons.wikimedia.org/wiki/File:Wild_Edible_Mushrooms.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 4.0</a>), resized
               </figcaption>
             </figure>
 
             <p>
-              A confident answer can feel like proof. It is not. An app can
-              show a clear name and a good-looking photo and still be wrong.
+              An app can show a clear name and a good-looking photo and still be wrong.
             </p>
           </div>
         </section>
@@ -316,9 +308,7 @@ export default function AiMushroomIdentificationAppsPage() {
               <p>
                 A trained mycologist uses smell (does it smell like anise?
                 radish? bleach?), touch (is it slimy? dry? brittle?), bruising
-                reactions (does it turn blue? yellow? red?), substrate (what is
-                it growing on?), habitat, geography, season, and spore prints
-                to identify a mushroom. A photo cannot carry smell, touch or a spore print, and one photo shows only one angle.
+                reactions (does it turn blue? yellow? red?), and spore prints to identify a mushroom. A photo cannot carry smell, touch or a spore print.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -383,8 +373,7 @@ export default function AiMushroomIdentificationAppsPage() {
               <p>
                 An experienced mycologist identifies mushrooms within a web of
                 context: what trees are nearby, what elevation, what time of
-                year, what other species are fruiting simultaneously, what the
-                soil type is. Some apps use your location or the date, but a photo alone leaves out most of this.
+                year, what the mushroom is growing on. Some apps use your location or the date to narrow down the suggestions. That can help, but a dangerous mushroom can also turn up where an app does not expect it.
               </p>
             </div>
           </div>
@@ -398,7 +387,7 @@ export default function AiMushroomIdentificationAppsPage() {
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            <em>Amanita muscaria</em> (fly agaric) — in the 2026 study, 10 of 12 tools named the full-grown mushroom first, but only 3 of 12 did for its young button stage — Photo: Onderwijsgek / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
+            A full-grown fly agaric (<em>Amanita muscaria</em>). Photo: Onderwijsgek / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
           </figcaption>
         </figure>
 
@@ -409,37 +398,21 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Despite their limitations, mushroom ID apps are not useless. They
-              can be a valuable starting point &mdash; a way to narrow down
-              possibilities and point you toward the right section of a field
-              guide. The key is understanding what they can and cannot do.
+              Despite their limitations, mushroom ID apps are not useless. They can narrow down the possibilities and point you to the right section of a field guide.
             </p>
             <ul className="list-disc space-y-2 pl-6">
-              <li>
-                <strong>Never eat a mushroom based solely on an app
-                result.</strong> This is the single most important rule. An
-                app should be the beginning of your identification process, not
-                the end.
-              </li>
+              
               <li>
                 <strong>Let an app challenge you, not reassure you.</strong> If it suggests a different or dangerous species, stop and look again. If it agrees with you, that is still not proof.
               </li>
               <li>
-                <strong>Photograph from multiple angles.</strong> Capture the
-                cap from above, the gills from below, the stem, the base
-                (including any volva or bulb), and a cross-section if possible.
-                A photo from above alone hides the gills, stem and base.
+                <strong>Photograph from multiple angles.</strong> Capture the cap from above, the gills from below, the stem, the base (including any volva or bulb), and a cross-section if possible. Some tools accept several photos of the same mushroom.
               </li>
               <li>
-                <strong>Note what the app cannot see.</strong> Record the
-                smell, substrate, habitat, bruising reaction, and any other
-                sensory details. These are often the characteristics that
-                separate deadly from edible.
+                <strong>Write down what the photo leaves out.</strong> Your notes help an expert or a field guide more than the picture alone.
               </li>
               <li>
-                <strong>Cross-reference with field guides.</strong> Use the
-                app&apos;s suggestion as a starting point, then verify against
-                a reputable regional field guide by a credentialed mycologist.
+                <strong>Cross-reference with field guides.</strong> Check the suggestion in a regional field guide by a credentialed mycologist.
               </li>
               <li>
                 <strong>Join a local mycological society.</strong> There is no
@@ -457,12 +430,8 @@ export default function AiMushroomIdentificationAppsPage() {
             Where the Technology Is Heading
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            <p>
-              Some apps use location and season to narrow down the suggestions. That can help, but a dangerous mushroom can also turn up where an app does not expect it.
-            </p>
-            <p>
-              Some tools accept several photos of the same mushroom. That is closer to how an expert looks at one, because the cap, gills, stem and base each show something different.
-            </p>
+            
+            
             <p>
               Community-powered platforms like{" "}
               <a
@@ -473,7 +442,7 @@ export default function AiMushroomIdentificationAppsPage() {
               >
                 iNaturalist
               </a>{" "}
-              combine AI suggestions with identifications from other people. Those people may or may not be experts, and an answer can take time. It is a good way to learn, not a way to decide what to eat.
+              combine AI suggestions with identifications from other people. Those people may or may not be experts, and an answer can take time.
             </p>
             <p>
               We think an app that cannot tell an edible species from a deadly look-alike should say so clearly, not present its best guess as a definite answer.
@@ -488,27 +457,19 @@ export default function AiMushroomIdentificationAppsPage() {
               >
                 Orangutany
               </a>
-              , we approach mushroom identification with this philosophy: our
-              AI scan is designed as a starting point for learning, not as a
-              definitive field guide for foraging decisions. We present
-              multiple possible matches, link to detailed species information
-              including lookalikes and toxicity data, and explicitly warn
-              users never to eat a mushroom based on any app result alone.
+              , our AI scan is made for learning. It shows possible matches and links to species pages with look-alikes and toxicity information.
             </p>
           </div>
         </section>
 
         {/* Closing */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
+          
           <p>
-            AI identification can help you learn, and it has serious limits. Some of what you need to identify a mushroom, such as its smell and spore print, is not in a photo.
+            Learn from experienced people, check more than one source, and when in doubt, leave it in the ground.
           </p>
           <p>
-            Learn from experienced people, check more than one source, and when in doubt, leave it in the ground. Never eat a wild mushroom based on an app, a photo or an article.
-          </p>
-          <p>
-            For detailed species profiles including look-alikes, toxicity
-            information, and identification tips, browse our{" "}
+            To practice telling species apart, compare the photos and look-alikes of <Link href="/mushrooms/armillaria-mellea" className="text-primary underline hover:text-primary/80 transition">honey fungus</Link>, <Link href="/mushrooms/cantharellus-cibarius" className="text-primary underline hover:text-primary/80 transition">golden chanterelle</Link> and <Link href="/mushrooms/chlorophyllum-molybdites" className="text-primary underline hover:text-primary/80 transition">green-spored parasol</Link>, or browse our{" "}
             <Link
               href="/mushrooms"
               className="text-primary underline hover:text-primary/80 transition"
