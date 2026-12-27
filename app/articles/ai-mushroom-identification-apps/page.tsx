@@ -129,8 +129,8 @@ export default function AiMushroomIdentificationAppsPage() {
                 earned a point.
               </li>
               <li>
-                Picture Mushroom gave one single, correct answer in only 6.8%
-                of cases. This does not mean it was right only 6.8% of the time: a right name listed with others got a lower score.
+                Picture Mushroom gave the correct species as its sole answer in
+                6.8% of cases.
               </li>
               <li>
                 Young mushrooms were harder. Only 3 of the 12 tools put{" "}
@@ -350,14 +350,7 @@ export default function AiMushroomIdentificationAppsPage() {
                 >
                   field mushroom
                 </Link>{" "}
-                and the toxic{" "}
-                <Link
-                  href="/mushrooms/amanita-phalloides"
-                  className="text-primary underline hover:text-primary/80 transition"
-                >
-                  death cap
-                </Link>{" "}
-                look similar from above.
+                and the deadly death cap look similar from above.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
@@ -466,7 +459,7 @@ export default function AiMushroomIdentificationAppsPage() {
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           
           <p>
-            Learn from experienced people, check more than one source, and when in doubt, leave it in the ground.
+            When in doubt, leave it in the ground.
           </p>
           <p>
             To practice telling species apart, compare the photos and look-alikes of <Link href="/mushrooms/armillaria-mellea" className="text-primary underline hover:text-primary/80 transition">honey fungus</Link>, <Link href="/mushrooms/cantharellus-cibarius" className="text-primary underline hover:text-primary/80 transition">golden chanterelle</Link> and <Link href="/mushrooms/chlorophyllum-molybdites" className="text-primary underline hover:text-primary/80 transition">green-spored parasol</Link>, or browse our{" "}
