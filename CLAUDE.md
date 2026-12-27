@@ -113,6 +113,7 @@ When spawning sub-agents (research, image download, etc.), they do NOT read CLAU
 16. No overclaimed medicinal properties — "studied for" not "cures"
 
 ### Data Completeness
+**New species pages follow `SPECIES-TEMPLATE.md` exactly and must pass `npm run check:species`.** Items 17 and 18 apply only to pages written before it.
 17. 15+ SEO queries including "X vs Y" look-alike comparisons
 18. 5 stories with verifiable sources, 5 fun facts
 19. Correct edibility category

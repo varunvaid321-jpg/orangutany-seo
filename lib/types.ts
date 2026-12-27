@@ -1,4 +1,6 @@
 export type SpeciesRecord = {
+  /** Set to 2 on pages written to SPECIES-TEMPLATE.md. They use the template layout and must pass `npm run check:species`. */
+  template?: 2;
   slug: string;
   commonName: string;
   scientificName: string;
@@ -19,6 +21,8 @@ export type SpeciesRecord = {
     sporePrint?: string;
     bruising?: string;
     odor?: string;
+    /** Flesh when cut, and any milk or colour change. Template pages only. */
+    flesh?: string;
   };
   habitat: string;
   season: string;
@@ -30,6 +34,10 @@ export type SpeciesRecord = {
     image?: string;
     externalUrl?: string;
     externalSource?: string;
+    /** Rating of the look-alike itself. Dangerous ones are listed first. Template pages only. */
+    danger?: "deadly" | "toxic" | "other";
+    /** Matched photos: the same part of both species. `view` is our photo, `file` is from the look-alike's own page. Template pages only. */
+    pair?: { view: NonNullable<SpeciesImage["view"]>; file: string; shows: string };
   }[];
   edibility: "edible" | "edible-with-caution" | "inedible" | "toxic" | "deadly";
   psychoactive?: boolean;
@@ -46,6 +54,14 @@ export type SpeciesRecord = {
     source?: string;
     sourceUrl?: string;
   }[];
+  /** "At a glance" table. Template pages only. */
+  glance?: { size: string; underside: string; sporePrint: string; growsWith: string; season: string; range: string };
+  /** What the names mean, older names and any naming confusion. Template pages only. */
+  names?: string;
+  /** Every source the page relies on, copied from its fact sheet. Template pages only. */
+  sources?: { id: string; title: string; publisher: string; url: string; opened: string }[];
+  /** Section -> source ids, e.g. { "identification.cap": ["S1", "S3"] }. Template pages only. */
+  cites?: Record<string, string[]>;
   images: SpeciesImage[];
   identificationImages?: {
     cap?: string;
@@ -64,7 +80,7 @@ export type SpeciesImage = {
   license: string;
   licenseUrl: string;
   /** Set only after a person has checked the photo shows this view of this species. */
-  view?: "full" | "cap" | "underside" | "stem" | "habitat";
+  view?: "full" | "cap" | "underside" | "stem" | "cut" | "habitat";
   /** One-line field note shown under the photo in Field views. */
   note?: string;
   /** Optional link shown under the photo in Field views, e.g. to the matching look-alike comparison. */
