@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Russula",
   },
   summary:
-    "The best-eating Russula species, and one of the few in this notoriously confusing genus that even beginners can identify with confidence. That cracked, mossy-green cap surface is unlike anything else in the forest. In southern Europe and East Asia, this mushroom commands serious market prices.",
+    "The best-eating Russula species, known for its cracked, mossy-green cap. The deadly Death Cap can also have a green cap, so pull up the whole mushroom and check for a ring and for a cup at the base. In southern Europe and East Asia, this mushroom commands serious market prices.",
   description:
-    "Most foragers learn to avoid Russula species early on, and for good reason. The genus contains hundreds of nearly identical red-capped, white-gilled mushrooms that range from delicious to stomach-churning, with few reliable ways to tell them apart in the field. Russula virescens is the glorious exception. Its cap surface cracks into a distinctive pattern of green to blue-green patches over a white background, looking like cracked ceramic or a dried-up lake bed. No other common mushroom looks like this. Once you have seen it, you will never confuse it.\n\nThe flavor matches the reputation. R. virescens has a firm, dense flesh that holds up beautifully in cooking, with a mild, nutty taste and none of the peppery bite that plagues so many other Russula species. In Yunnan province, China, it is one of the most commercially important wild mushrooms, sold fresh in markets alongside matsutake and porcini. In Italy and southern France, it goes by various local names and is considered a choice edible, often grilled whole or sliced into salads.\n\nThis is a mycorrhizal species, forming partnerships with oaks and beeches in deciduous and mixed forests. It fruits from midsummer through early autumn, often in well-drained, slightly acidic soils on hillsides and ridges. The fruiting bodies are surprisingly sturdy for a Russula, resisting the crumbling that makes many of its relatives frustrating to transport. A basket of R. virescens will arrive home intact, which is more than you can say for most wild mushrooms.",
+    "Most foragers learn to avoid Russula species early on, and for good reason. The genus contains hundreds of nearly identical red-capped, white-gilled mushrooms that range from delicious to stomach-churning, with few reliable ways to tell them apart in the field. Russula virescens is easier to recognize than most. Its cap surface cracks into a distinctive pattern of green to blue-green patches over a white background, looking like cracked ceramic or a dried-up lake bed. The pattern helps separate it from other green Russulas, but a green cap is never enough on its own: the deadly Death Cap can be green too. Pull up the whole mushroom and check for a ring and for a cup at the base.\n\nThe flavor matches the reputation. R. virescens has a firm, dense flesh that holds up beautifully in cooking, with a mild, nutty taste and none of the peppery bite that plagues so many other Russula species. In Yunnan province, China, it is one of the most commercially important wild mushrooms, sold fresh in markets alongside matsutake and porcini. In Italy and southern France, it goes by various local names and is considered a choice edible, often grilled whole or sliced into salads.\n\nThis is a mycorrhizal species, forming partnerships with oaks and beeches in deciduous and mixed forests. It fruits from midsummer through early autumn, often in well-drained, slightly acidic soils on hillsides and ridges. The fruiting bodies are surprisingly sturdy for a Russula, resisting the crumbling that makes many of its relatives frustrating to transport. A basket of R. virescens will arrive home intact, which is more than you can say for most wild mushrooms.",
   identification: {
     cap: "5-15 cm across. Convex when young, flattening with a slight depression in the center at maturity. The surface is the key feature: the cuticle (skin) cracks into a distinctive mosaic pattern of green, blue-green, or sage-colored patches separated by whitish cracks. The effect looks like cracked plaster or dried mud. Color ranges from pale mint green to deep verdigris.",
     gills: "White to pale cream, closely spaced, brittle (they snap cleanly rather than bending, a classic Russula trait). Attached to the stem or slightly free. Do not change color significantly with age.",
@@ -40,14 +40,14 @@ const species: SpeciesRecord = {
     {
       name: "Russula parvovirescens",
       distinction:
-        "A smaller species with similar green cracking pattern, recently separated from R. virescens by DNA analysis. Cap typically under 8 cm, with smaller, more delicate cracking patches. Found in similar habitats in eastern North America. Also edible. The practical distinction matters little for foragers since both are safe to eat, but it matters for accurate species recording.",
+        "A smaller species with similar green cracking pattern, recently separated from R. virescens by DNA analysis. Cap typically under 8 cm, with smaller, more delicate cracking patches. Found in similar habitats in eastern North America. Also edible. The distinction matters mainly for accurate species recording.",
       externalUrl: "https://www.mushroomexpert.com/russula_parvovirescens.html",
       externalSource: "MushroomExpert",
     },
     {
       name: "Green-capped Amanita species",
       distinction:
-        "Some Amanita species can have greenish caps, including A. phalloides (Death Cap) in its green form. Critical differences: Amanitas have a ring on the stem and a volva (cup) at the base. Russula virescens has neither. Amanita gills are white and the flesh is not brittle. R. virescens flesh snaps like chalk. Always check for the absence of ring and volva, and test the brittleness of the flesh.",
+        "DEADLY. The Death Cap (Amanita phalloides) often has a green cap. Critical differences: a Death Cap has a ring on the stem and a volva (cup) at the base. Russula virescens has neither. Amanita gills are white and the flesh is not brittle. R. virescens flesh snaps like chalk. The ring can rub off and the cup can stay hidden in the soil, so a missing ring does not rule out a Death Cap. Dig up the whole base, and leave the mushroom alone if you have any doubt.",
       externalUrl: "https://www.inaturalist.org/taxa/52135-Amanita-phalloides",
       externalSource: "iNaturalist",
     },
@@ -55,11 +55,12 @@ const species: SpeciesRecord = {
   edibility: "edible",
   edibilityNote:
     "Considered one of the finest edible Russula species worldwide. The flesh is firm, nutty, and mild, with none of the acrid or peppery taste found in many other Russulas. Excellent sauteed, grilled whole, or added to soups and stews. In Yunnan, China, it is a commercially important market mushroom sold fresh. In Italy, it is eaten raw in salads or grilled with olive oil and garlic.",
+  searchText: "Green-cracking Russula: edible, but the deadly Death Cap can also have a green cap. Check the whole mushroom for a ring and for a cup at the base.",
   gbifKey: 2551423,
   stories: [
     {
       title: "Yunnan Market Staple",
-      text: "In the wild mushroom markets of Kunming, Yunnan province, Russula virescens (locally called qing tou jun, 'green-head mushroom') is one of the most consistently available and affordable wild species. A vendor at the Guanshang market explained that locals consider it one of the safest wild mushrooms to buy because its cracked green cap is unmistakable. She sold approximately 20 kg per day during peak season.",
+      text: "In the wild mushroom markets of Kunming, Yunnan province, Russula virescens (locally called qing tou jun, 'green-head mushroom') is one of the most consistently available and affordable wild species. A vendor at the Guanshang market explained that locals recognize it by its cracked green cap. She sold approximately 20 kg per day during peak season. The cap alone is not proof, though: the deadly Death Cap can also be green.",
       location: "Kunming, Yunnan, China",
       source: "Field observation",
     },
@@ -71,7 +72,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "Italian Village Tradition in Calabria",
-      text: "In rural Calabria, R. virescens is known as 'verdone' and is traditionally grilled whole over charcoal, brushed with olive oil and sprinkled with coarse salt. An elderly forager near Cosenza explained that his father taught him to recognize the mushroom by having him feel how the flesh snaps cleanly between the fingers, distinguishing it from any Amanita which would tear rather than snap.",
+      text: "In rural Calabria, R. virescens is known as 'verdone' and is traditionally grilled whole over charcoal, brushed with olive oil and sprinkled with coarse salt. An elderly forager near Cosenza explained that his father taught him to recognize the mushroom by having him feel how the flesh snaps cleanly between the fingers, distinguishing it from an Amanita, which would tear rather than snap. That test is not enough on its own: also check for a ring and dig up the base to look for a cup.",
       location: "Cosenza, Calabria, Italy",
       source: "Local interview",
     },
@@ -98,10 +99,10 @@ const species: SpeciesRecord = {
     "russula virescens habitat",
   ],
   funFacts: [
-    "Russula virescens is one of the few Russula species that even the most cautious foragers will collect, because its cracked green cap pattern has no dangerous look-alikes. Most other Russulas require spore prints, taste tests, and chemical reagents to identify to species.",
+    "Russula virescens is known for its cracked green cap, a pattern that helps separate it from other green Russulas. It does have a deadly look-alike: the Death Cap can also have a green cap, so check for a ring and for a cup at the base. Most other Russulas require spore prints and chemical reagents to identify to species.",
     "The genus Russula contains over 750 described species worldwide, making it one of the largest genera of mushroom-forming fungi. Despite this diversity, R. virescens remains one of only a handful that are widely recognized as choice edibles.",
     "The cracking pattern on the cap of R. virescens is caused by the colored cuticle (skin) splitting as the underlying flesh expands during growth. The white flesh pushes through the green skin, creating the characteristic mosaic.",
-    "In some parts of China, R. virescens is considered a 'gateway mushroom' for new foragers because it is so easy to identify, builds confidence, and tastes excellent. Experienced hunters say if someone cannot recognize verdone, they should not be picking wild mushrooms at all.",
+    "In some parts of China, R. virescens is considered a 'gateway mushroom' for new foragers because of its cracked cap and excellent taste. It is still not a mushroom to pick by its cap alone, because the deadly Death Cap can also be green.",
   ],
   images: [
     {
