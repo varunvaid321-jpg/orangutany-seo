@@ -18,6 +18,7 @@ export function markFor(s?: SpeciesRecord): { edibility: Edibility; label?: stri
   if (!s) return { edibility: undefined };
   if (s.lookalikeWarning) return { edibility: "edible-with-caution", label: "Deadly look-alike" };
   if (s.edibility === "psychoactive") return { edibility: s.edibility, label: s.deadlyLookalikes ? PSYCHOACTIVE_LINE : undefined };
+  if (s.deadlyLookalikes) return { edibility: s.edibility, label: `${MARK[s.edibility].label}. ${PSYCHOACTIVE_LINE}` };
   return { edibility: s.edibility, label: s.psychoactive ? `${MARK[s.edibility].label}, psychoactive` : undefined };
 }
 

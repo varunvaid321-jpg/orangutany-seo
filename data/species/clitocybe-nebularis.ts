@@ -87,7 +87,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "The Czech Grandmother's Rule",
-      text: "Czech mushroom foraging culture has a well-known folk rule for Clitocybe nebularis (locally 'čirůvka mlženka'): boil it first, discard the water, then cook it again. Many Czech and Slovak families have eaten it this way for generations. Boiling and throwing away the water doesn't remove nebularine.",
+      text: "Czech mushroom foraging culture has a well-known folk rule for making Clitocybe nebularis (locally 'čirůvka mlženka') edible. Many Czech and Slovak families have eaten it for generations. The rule doesn't make it safe: boiling doesn't remove nebularine.",
       location: "Czech Republic",
       source: "Czech Mycological Society",
     },
@@ -118,7 +118,7 @@ const species: SpeciesRecord = {
     "Clitocybe nebularis contains nebularine, a naturally occurring nucleoside antibiotic named after the mushroom itself. It was one of the first antifungal/antibacterial compounds isolated from a mushroom and was briefly studied as a potential anti-cancer drug.",
     "The 'clouded' in Clouded Funnel refers to the fine grayish bloom on fresh caps that gives them a misty, cloud-like appearance. This bloom disappears with age and rain, leaving older specimens looking much paler and less distinctive.",
     "Clitocybe nebularis is one of the most prolific fairy ring formers among large mushrooms. A single ring can contain hundreds of fruiting bodies and expand outward by 10–30 cm per year, meaning large rings (15+ meters) can represent mycelial colonies several decades old.",
-    "The edibility of this mushroom varies so dramatically by country that it serves as a case study in cultural mycology. In France and Spain it's a market mushroom; in the UK it's 'avoid'; in the Czech Republic it's eaten after double-boiling; in Sweden it's considered toxic. Same mushroom, wildly different cultural verdicts.",
+    "The edibility of this mushroom varies so dramatically by country that it serves as a case study in cultural mycology. In France and Spain it's a market mushroom; in the UK it's 'avoid'; in the Czech Republic some families still eat it; in Sweden it's considered toxic. Same mushroom, wildly different cultural verdicts.",
     "Clitocybe nebularis has a strong enough smell that experienced foragers can detect a large fruiting before seeing it. The sweetish, mealy odor — sometimes compared to old hay or slightly rancid flour — carries several meters through still autumn air in damp woodland.",
   ],
   images: [

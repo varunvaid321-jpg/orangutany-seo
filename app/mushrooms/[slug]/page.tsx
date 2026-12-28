@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = `${short} (${species.scientificName}) – ${suffix}`;
   const edibilityIntro = species.lookalikeWarning ? "Has a deadly look-alike."
     : species.edibility === "deadly" ? "Deadly."
-    : species.edibility === "toxic" ? "Toxic — not safe to eat."
+    : species.edibility === "toxic" ? (species.deadlyLookalikes ? `Toxic. ${PSYCHOACTIVE_LINE}` : "Toxic — not safe to eat.")
     : species.edibility === "psychoactive" ? (species.deadlyLookalikes ? PSYCHOACTIVE_LINE : "Psychoactive. Not safe to eat.")
     : species.edibility === "edible-with-caution" ? "Edible with caution."
     : species.edibility === "edible" ? "Edible."
