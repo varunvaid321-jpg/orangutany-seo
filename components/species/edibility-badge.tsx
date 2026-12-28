@@ -1,5 +1,12 @@
 /** Wording approved by the owner. Change it here only. */
-export const PSYCHOACTIVE_LINE = "Psychoactive. Not safe to eat: deadly look-alikes.";
+const PSYCHOACTIVE_LINE = "Psychoactive. Not safe to eat: deadly look-alikes.";
+
+/** The whole warning for a psychoactive species with deadly look-alikes. It replaces the short labels, so each place says it once. */
+export function fullWarning(s: { edibility: string; deadlyLookalikes?: boolean }): string | undefined {
+  if (!s.deadlyLookalikes) return undefined;
+  if (s.edibility === "psychoactive") return PSYCHOACTIVE_LINE;
+  return `${s.edibility === "deadly" ? "Deadly" : "Toxic"}: poisonous. ${PSYCHOACTIVE_LINE}`;
+}
 
 const styles: Record<string, { bg: string; text: string; label: string }> = {
   edible: { bg: "bg-green-900/50", text: "text-green-300", label: "Edible" },
@@ -11,6 +18,11 @@ const styles: Record<string, { bg: string; text: string; label: string }> = {
 };
 
 export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning, deadlyLookalikes }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string; deadlyLookalikes?: boolean }) {
+  const warning = fullWarning({ edibility, deadlyLookalikes });
+  if (warning) {
+    const w = styles[edibility];
+    return <span className={`inline-block max-w-full rounded-2xl px-[10px] py-1.5 text-sm font-semibold break-words ${w.bg} ${w.text}`}>{warning}</span>;
+  }
   const s = lookalikeWarning ? { bg: "bg-amber-500", text: "text-black", label: "Deadly look-alike" } : styles[edibility] ?? { bg: "bg-gray-800/50", text: "text-gray-300", label: "Edibility Unknown" };
   const p = psychoactive && edibility !== "psychoactive" ? styles.psychoactive : null;
   return (
@@ -25,7 +37,6 @@ export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning, dead
           {p.label}
         </span>
       )}
-      {deadlyLookalikes && <span className="text-xs text-muted-foreground">{PSYCHOACTIVE_LINE}</span>}
     </span>
   );
 }

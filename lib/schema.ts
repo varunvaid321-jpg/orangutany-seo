@@ -1,6 +1,6 @@
 // Reusable schema.org helpers for structured data.
 import type { SpeciesRecord } from "./types";
-import { PSYCHOACTIVE_LINE } from "@/components/species/edibility-badge";
+import { fullWarning } from "@/components/species/edibility-badge";
 
 const BASE = "https://guide.orangutany.com";
 
@@ -149,12 +149,14 @@ export function speciesFaqSchema(species: SpeciesRecord) {
   } else if (species.edibility === "toxic") {
     questions.push({
       name: `Is ${name} safe to eat?`,
-      text: `No — ${name} (${species.scientificName}) is toxic. ${species.deadlyLookalikes ? `${PSYCHOACTIVE_LINE} ` : ""}${truncate(species.edibilityNote, 280)}`,
+      text: species.deadlyLookalikes
+        ? `No. ${fullWarning(species)} ${truncate(species.edibilityNote, 280)}`
+        : `No — ${name} (${species.scientificName}) is toxic. ${truncate(species.edibilityNote, 280)}`,
     });
   } else if (species.edibility === "psychoactive") {
     questions.push({
       name: `Is ${name} safe to eat?`,
-      text: `No. ${species.deadlyLookalikes ? PSYCHOACTIVE_LINE : "Psychoactive."} ${truncate(species.edibilityNote, 280)}`,
+      text: `No. ${fullWarning(species) ?? "Psychoactive."} ${truncate(species.edibilityNote, 280)}`,
     });
   } else if (species.lookalikeWarning) {
     questions.push({

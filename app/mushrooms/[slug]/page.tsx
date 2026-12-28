@@ -7,7 +7,7 @@ import path from "path";
 import { Metadata } from "next";
 import { allSpecies, getSpeciesBySlug } from "@/data/species";
 import { ImageGallery } from "@/components/species/image-gallery";
-import { EdibilityBadge, PSYCHOACTIVE_LINE } from "@/components/species/edibility-badge";
+import { EdibilityBadge, fullWarning } from "@/components/species/edibility-badge";
 import { DistributionMapSection } from "@/components/species/distribution-map";
 import { FieldViews } from "@/components/species/field-views";
 import { ScanLink } from "@/components/species/scan-link";
@@ -42,6 +42,11 @@ function edibilityWord(edibility: string): string {
 function speciesDescription(species: SpeciesRecord, short: string, edibilityIntro: string): string {
   const lead = leadSentence(species.summary, 110) || `How to identify ${short} (${species.scientificName}).`;
   const names = (species.lookAlikes ?? []).map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
+  // The long warning can leave no room for two names. Then still name the first look-alike.
+  if (species.deadlyLookalikes && names.length >= 2) {
+    const two = fitDescription([lead, edibilityIntro], [`Look-alikes: ${names[0]} and ${names[1]}.`]);
+    return two.includes("Look-alikes:") ? two : fitDescription([lead, edibilityIntro], [`Look-alike: ${names[0]}.`]);
+  }
   return fitDescription(
     [lead, edibilityIntro],
     [names.length >= 2 ? `Look-alikes: ${names[0]} and ${names[1]}.` : "", names.length ? `Look-alike: ${names[0]}.` : ""].filter(
@@ -58,9 +63,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const suffix = `Identification, ${species.lookalikeWarning ? "Safety" : edibilityWord(species.edibility)} & Look-alikes`;
   const title = `${short} (${species.scientificName}) – ${suffix}`;
   const edibilityIntro = species.lookalikeWarning ? "Has a deadly look-alike."
+    : species.deadlyLookalikes ? fullWarning(species)!
     : species.edibility === "deadly" ? "Deadly."
-    : species.edibility === "toxic" ? (species.deadlyLookalikes ? `Toxic. ${PSYCHOACTIVE_LINE}` : "Toxic — not safe to eat.")
-    : species.edibility === "psychoactive" ? (species.deadlyLookalikes ? PSYCHOACTIVE_LINE : "Psychoactive. Not safe to eat.")
+    : species.edibility === "toxic" ? "Toxic — not safe to eat."
+    : species.edibility === "psychoactive" ? "Psychoactive. Not safe to eat."
     : species.edibility === "edible-with-caution" ? "Edible with caution."
     : species.edibility === "edible" ? "Edible."
     : "Not edible.";
@@ -97,9 +103,9 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           {species.lookalikeWarning ? (
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500 px-3 py-1 text-sm font-semibold text-black">! Deadly look-alike</span>
           ) : (
-          <EdibilityBadge edibility={species.edibility} psychoactive={species.psychoactive} />
+          <EdibilityBadge edibility={species.edibility} psychoactive={species.psychoactive} deadlyLookalikes={species.deadlyLookalikes} />
           )}
-          {!species.lookalikeWarning && species.edibility !== "edible" && species.edibility !== "psychoactive" && (
+          {!species.lookalikeWarning && !species.deadlyLookalikes && species.edibility !== "edible" && species.edibility !== "psychoactive" && (
             <span className="text-xs text-muted-foreground">
               {species.edibility === "deadly" && "fatal if ingested"}
               {species.edibility === "toxic" && "causes poisoning"}
@@ -107,7 +113,6 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
               {species.edibility === "inedible" && "not a food mushroom"}
             </span>
           )}
-          {species.deadlyLookalikes && <span className="text-sm font-semibold text-foreground/90">{PSYCHOACTIVE_LINE}</span>}
         </div>
         <p className="mt-1 text-xs text-muted-foreground">
           By {getAuthor(species.slug)} &middot;{" "}
@@ -253,7 +258,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                   return (
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
                     <div className="flex flex-col sm:flex-row gap-0">
-                      <div className="grid grid-cols-2 sm:w-72 flex-shrink-0">
+                      <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))] sm:w-72 flex-shrink-0">
                         <figure className="m-0">
                           <MarkedPhoto
                             src={species.images[0] ? `${imgBase}/${species.images[0].filename}` : undefined}

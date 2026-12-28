@@ -1,5 +1,5 @@
 import type { SpeciesRecord } from "@/lib/types";
-import { PSYCHOACTIVE_LINE } from "./edibility-badge";
+import { fullWarning } from "./edibility-badge";
 
 type Edibility = SpeciesRecord["edibility"] | undefined;
 
@@ -17,9 +17,7 @@ const MARK: Record<string, { icon: string; label: string; cls: string }> = {
 export function markFor(s?: SpeciesRecord): { edibility: Edibility; label?: string } {
   if (!s) return { edibility: undefined };
   if (s.lookalikeWarning) return { edibility: "edible-with-caution", label: "Deadly look-alike" };
-  if (s.edibility === "psychoactive") return { edibility: s.edibility, label: s.deadlyLookalikes ? PSYCHOACTIVE_LINE : undefined };
-  if (s.deadlyLookalikes) return { edibility: s.edibility, label: `${MARK[s.edibility].label}. ${PSYCHOACTIVE_LINE}` };
-  return { edibility: s.edibility, label: s.psychoactive ? `${MARK[s.edibility].label}, psychoactive` : undefined };
+  return { edibility: s.edibility, label: fullWarning(s) ?? (s.psychoactive && s.edibility !== "psychoactive" ? `${MARK[s.edibility].label}, psychoactive` : undefined) };
 }
 
 /**
@@ -32,8 +30,8 @@ export function SafetyMark({ edibility, label, className = "" }: { edibility: Ed
   if (!m) return null;
   return (
     <p className={`m-0 flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold ${m.cls} ${className}`}>
-      {m.icon && <span aria-hidden="true" className="text-sm leading-none">{m.icon}</span>}
-      {label ?? m.label}
+      {m.icon && <span aria-hidden="true" className="shrink-0 text-sm leading-none">{m.icon}</span>}
+      <span className="min-w-0 break-words">{label ?? m.label}</span>
     </p>
   );
 }

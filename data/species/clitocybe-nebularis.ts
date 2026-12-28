@@ -87,7 +87,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "The Czech Grandmother's Rule",
-      text: "Czech mushroom foraging culture has a well-known folk rule for making Clitocybe nebularis (locally 'čirůvka mlženka') edible. Many Czech and Slovak families have eaten it for generations. The rule doesn't make it safe: boiling doesn't remove nebularine.",
+      text: "An old folk belief in Czech mushroom culture says that the 'grandmother's rule' makes Clitocybe nebularis (locally 'čirůvka mlženka') edible. Many Czech and Slovak families have eaten it for generations. The rule doesn't make it safe: boiling doesn't remove nebularine.",
       location: "Czech Republic",
       source: "Czech Mycological Society",
     },
