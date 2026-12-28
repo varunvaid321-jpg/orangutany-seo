@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "The dangerous one to watch for. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is purplish-black even when young — not white. If you slice it open and see anything other than pure white, put it down. Earthballs cause vomiting and gastrointestinal distress.",
+        "The dangerous one to watch for. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and an inside that turns purplish and then blackish with age. A very young one can be nearly white inside, so a white inside does not prove it is a puffball. If you slice it open and see anything other than pure white, put it down. Earthballs cause vomiting and gastrointestinal distress.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -58,7 +58,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible and delicious when young and the interior is uniformly pure white. Slice it open before eating — if there's any yellow, green, or brown discoloration inside, it's past its prime and should not be eaten. Also check that the interior is featureless white flesh with no outline of a developing mushroom inside (which would indicate a young Amanita egg, not a puffball). Commonly sliced into steaks and pan-fried with butter, or breaded and deep-fried.",
+    "Edible and delicious when young and the interior is uniformly pure white. Slice it open before eating — if there's any yellow, green, or brown discoloration inside, it's past its prime and should not be eaten. Also check that the interior is featureless white flesh with no outline of a developing mushroom inside (which would indicate a young Amanita egg, not a puffball). White flesh alone does not prove it is safe, because a very young earthball can be nearly white inside too. Commonly sliced into steaks and pan-fried with butter, or breaded and deep-fried.",
   gbifKey: 2536058,
   stories: [
     {
