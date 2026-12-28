@@ -57,7 +57,6 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   psychoactive: true,
-  deadlyLookalikes: true,
   edibilityNote:
     "Intensely bitter and unpalatable. Some populations contain psilocybin, making it a controlled substance in many jurisdictions. The psychoactive content varies unpredictably by region and population. Also contains bis-noryangonin, which contributes to the extreme bitterness and may have additional pharmacological effects. Not considered a food mushroom under any circumstances. Do not consume.",
   gbifKey: 2533674,
