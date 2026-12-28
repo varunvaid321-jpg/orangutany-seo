@@ -87,7 +87,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "The Czech Grandmother's Rule",
-      text: "Czech mushroom foraging culture has a well-known folk rule for Clitocybe nebularis (locally 'čirůvka mlženka'): boil it first, discard the water, then cook it again. Many Czech and Slovak families have eaten it this way for generations without problems. Boiling and throwing away the water doesn't remove nebularine.",
+      text: "Czech mushroom foraging culture has a well-known folk rule for Clitocybe nebularis (locally 'čirůvka mlženka'): boil it first, discard the water, then cook it again. Many Czech and Slovak families have eaten it this way for generations. Boiling and throwing away the water doesn't remove nebularine.",
       location: "Czech Republic",
       source: "Czech Mycological Society",
     },
