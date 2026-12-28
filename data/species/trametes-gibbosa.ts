@@ -39,6 +39,14 @@ const species: SpeciesRecord = {
     },
     {
       name: "Blushing Bracket (Daedaleopsis confragosa)",
+      image: "lookalike-daedaleopsis-confragosa.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/33789284",
+        author: "Nina Filippova",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
         "Similar shape and slot-like pores, but the pore surface turns pink to red when bruised and the cap is brownish.",
       externalUrl: "https://en.wikipedia.org/wiki/Daedaleopsis_confragosa",
@@ -46,6 +54,14 @@ const species: SpeciesRecord = {
     },
     {
       name: "Hairy Bracket (Trametes hirsuta)",
+      image: "lookalike-trametes-hirsuta.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/189504151",
+        author: "Tyler Bishop",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
         "Hairier, greyer cap and thinner; pores small and round, not slot-like.",
       externalUrl: "https://en.wikipedia.org/wiki/Trametes_hirsuta",
@@ -53,6 +69,14 @@ const species: SpeciesRecord = {
     },
     {
       name: "Birch Mazegill (Lenzites betulinus)",
+      image: "lookalike-trametes-betulina.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/146045189",
+        author: "martin_livezey",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
         "Zoned, hairy caps, but with true gill-like plates underneath instead of pores.",
       externalUrl: "https://en.wikipedia.org/wiki/Lenzites_betulinus",

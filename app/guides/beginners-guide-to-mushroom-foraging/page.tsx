@@ -70,7 +70,7 @@ const SPECIES = [
     image: "/guides/beginners-guide-to-mushroom-foraging/06.jpg",
     imageAlt: "A massive white giant puffball mushroom (Calvatia gigantea) in a grassy meadow",
     imageCaption: 'Giant puffball in a meadow — Photo: Holger Krisp / <a href="https://commons.wikimedia.org/wiki/File:Riesenbovist_Calvatia_gigantea.JPG" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikimedia Commons</a> (CC BY 3.0)',
-    text: `Here's the rule: if it's bigger than your head, round, white, and pure white inside when you slice it open, it's a giant puffball and it's edible. That's it. If the inside has any color (yellow, brown, purple) or if you can see the outline of a tiny mushroom forming inside, put it down. Slice them into steaks and pan-fry in butter. They grow in meadows, lawns, and field edges from late summer into fall.`,
+    text: `Look for one that's bigger than your head, round, white, and pure white inside when you slice it open. A white inside alone doesn't prove it's safe, because a very young poisonous earthball can be nearly white inside too. If the inside has any color (yellow, brown, purple) or if you can see the outline of a tiny mushroom forming inside, put it down. Slice them into steaks and pan-fry in butter. They grow in meadows, lawns, and field edges from late summer into fall.`,
   },
   {
     name: "Oyster Mushroom",

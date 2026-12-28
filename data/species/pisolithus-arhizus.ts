@@ -38,7 +38,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "Similar round shape and tough exterior, but Earthball has a smooth to warty yellowish surface and a solid, dark purple-black interior marbled with white veins. When cut open it looks completely different from Dyeball's mosaic of individual spore compartments. Earthball is toxic and should never be eaten.",
+        "Similar round shape and tough exterior, but Earthball has a smooth to warty yellowish surface and a solid interior that turns dark purple-black, marbled with white veins, with age. A very young one can be nearly white inside. It has no mosaic of individual spore compartments like Dyeball's. Earthball is toxic and should never be eaten.",
       externalUrl:
         "https://www.inaturalist.org/taxa/56065-Scleroderma-citrinum",
       externalSource: "iNaturalist",
@@ -48,7 +48,7 @@ const species: SpeciesRecord = {
       slug: "calvatia-gigantea",
       image: "",
       distinction:
-        "Much larger (up to 50 cm or more), smooth white exterior when young, and a uniform white interior that resembles marshmallow. Giant Puffball grows in grasslands and meadows, not roadsides or disturbed ground. Edible when young and fully white inside.",
+        "Much larger (up to 50 cm or more), smooth white exterior when young, and a uniform white interior that resembles marshmallow. Giant Puffball grows in grasslands and meadows, not roadsides or disturbed ground. An edible species when young, but a white inside alone does not prove it is safe.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Calvatia_gigantea",
       externalSource: "Wikipedia",
