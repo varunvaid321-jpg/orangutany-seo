@@ -58,6 +58,7 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "inedible",
+  psychoactive: true,
   edibilityNote:
     "Inedible due to intensely bitter taste from styrylpyrone compounds and variable psilocybin content. Consumption may cause unpredictable psychoactive effects. Psilocybin concentrations vary greatly between collections, making dosage impossible to estimate. Additionally, confusion with the deadly Galerina marginata — which can fruit on the same substrates — makes foraging for any rusty-spored wood-decay mushroom inherently dangerous. Psilocybin is a controlled substance in most jurisdictions.",
   gbifKey: 3343100,

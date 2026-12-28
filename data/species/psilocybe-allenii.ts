@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
         "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, and rusty-brown gills. The ring can wear off. Funeral Bell is not known to bruise blue, but another Galerina that also makes amatoxins can. Funeral Bell can also grow mixed in with Psilocybe, so no check of colour, spores or bruising makes a wood-chip mushroom safe.",
     },
     {
-      name: "Blue-ringed Webcap (Psilocybe stuntzii)",
+      name: "Blue Ringer (Psilocybe stuntzii)",
       slug: "psilocybe-stuntzii",
       distinction:
         "Another Pacific Northwest wood-chip Psilocybe. Generally smaller, with a more persistent annulus and slightly darker olive-brown cap. Bruises blue but is considered less potent. Shares the same urban wood-chip habitat.",
@@ -57,7 +57,9 @@ const species: SpeciesRecord = {
         "Bright orange-red to red-brown cap, common in wood chips alongside Psilocybe species. Distinguished by its vivid color, lack of blue bruising, and lighter spore print. Not psychoactive.",
     },
   ],
-  edibility: "edible-with-caution",
+  edibility: "psychoactive",
+  psychoactive: true,
+  deadlyLookalikes: true,
   edibilityNote:
     "Psilocybe allenii is a psychoactive mushroom containing psilocybin and psilocin, which are controlled substances in most jurisdictions. Consumption produces significant psychoactive effects and carries legal, psychological, and physiological risks. It must never be confused with the deadly Galerina marginata, which shares the same wood chip habitat and can fruit alongside Psilocybe species. This species is not recommended for consumption as food.",
   gbifKey: 8351552,

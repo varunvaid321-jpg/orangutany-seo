@@ -1,3 +1,6 @@
+/** Wording approved by the owner. Change it here only. */
+export const PSYCHOACTIVE_LINE = "Psychoactive. Not safe to eat: deadly look-alikes.";
+
 const styles: Record<string, { bg: string; text: string; label: string }> = {
   edible: { bg: "bg-green-900/50", text: "text-green-300", label: "Edible" },
   "edible-with-caution": { bg: "bg-yellow-900/50", text: "text-yellow-300", label: "Edible with Caution" },
@@ -7,11 +10,11 @@ const styles: Record<string, { bg: string; text: string; label: string }> = {
   psychoactive: { bg: "bg-purple-900/50", text: "text-purple-300", label: "Psychoactive" },
 };
 
-export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string }) {
+export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning, deadlyLookalikes }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string; deadlyLookalikes?: boolean }) {
   const s = lookalikeWarning ? { bg: "bg-amber-500", text: "text-black", label: "Deadly look-alike" } : styles[edibility] ?? { bg: "bg-gray-800/50", text: "text-gray-300", label: "Edibility Unknown" };
-  const p = psychoactive ? styles.psychoactive : null;
+  const p = psychoactive && edibility !== "psychoactive" ? styles.psychoactive : null;
   return (
-    <span className="inline-flex items-center gap-2">
+    <span className="inline-flex flex-wrap items-center gap-2">
       <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium ${s.bg} ${s.text}`}>
         <span className="inline-block h-2 w-2 rounded-full bg-current" />
         {s.label}
@@ -22,6 +25,7 @@ export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning }: { 
           {p.label}
         </span>
       )}
+      {deadlyLookalikes && <span className="text-xs text-muted-foreground">{PSYCHOACTIVE_LINE}</span>}
     </span>
   );
 }

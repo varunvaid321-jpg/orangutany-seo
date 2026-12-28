@@ -57,7 +57,7 @@ const species: SpeciesRecord = {
       externalSource: "MushroomExpert",
     },
   ],
-  edibility: "edible",
+  edibility: "edible-with-caution",
   edibilityNote:
     "A good edible mushroom, widely prized in Eastern Europe and Scandinavia. Must be cooked thoroughly; there are reports of gastrointestinal upset from undercooked or raw specimens. Best when young and firm. The flesh turns dark gray to black when cooked, which is normal and does not affect flavor. Remove the pore layer on mature specimens. Excellent dried.",
   gbifKey: 2524513,

@@ -31,8 +31,10 @@ export type SpeciesRecord = {
     externalUrl?: string;
     externalSource?: string;
   }[];
-  edibility: "edible" | "edible-with-caution" | "inedible" | "toxic" | "deadly";
+  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly";
   psychoactive?: boolean;
+  /** Shows the approved line PSYCHOACTIVE_LINE next to the label. Set it only when a cited source names a deadly look-alike. */
+  deadlyLookalikes?: boolean;
   edibilityNote: string;
   /** Shown at the top instead of an edibility badge when a deadly look-alike makes any eating signal unsafe (Doof DOOF-127-ENOKI-1602). */
   lookalikeWarning?: string;

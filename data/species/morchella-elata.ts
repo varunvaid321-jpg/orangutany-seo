@@ -48,7 +48,7 @@ const species: SpeciesRecord = {
         "Lighter colored, with yellowish to tan pits and paler ridges. Tends to be rounder and less conical. Both species are excellent edibles. Black morels generally fruit earlier in the season and are more associated with conifers and fire.",
     },
   ],
-  edibility: "edible",
+  edibility: "edible-with-caution",
   edibilityNote:
     "A premier edible mushroom with deep, smoky, earthy flavor. Must be thoroughly cooked before eating; raw morels contain hydrazine compounds that are destroyed by heat. Never eat raw. Excellent sauteed, stuffed, dried, or in cream sauces. Pairs beautifully with asparagus, ramps, and spring onions.",
   gbifKey: 2594626,

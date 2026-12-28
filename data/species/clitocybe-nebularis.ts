@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
       externalSource: "iNaturalist",
     },
   ],
-  edibility: "edible-with-caution",
+  edibility: "inedible",
   edibilityNote:
     "Widely eaten in continental Europe (France, Spain, Poland, Czech Republic) but increasingly flagged as problematic. Contains nebularine, a cytotoxic nucleoside that can cause gastrointestinal upset in some people even after cooking. Must be thoroughly cooked — never eaten raw. First-time consumers should eat only a small amount to test tolerance. Rejected or downgraded in many modern UK and Scandinavian field guides. Some people eat it for years without issue; others react badly every time.",
   gbifKey: 2531072,

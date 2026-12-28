@@ -50,6 +50,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   psychoactive: true,
+  deadlyLookalikes: true,
   edibilityNote:
     "Contains psilocybin and psilocin, classified as controlled substances. EXTREME CAUTION: grows alongside the deadly Galerina marginata in wood chip habitats — misidentification can be fatal. This species is documented for educational identification purposes only.",
   gbifKey: 5242543,

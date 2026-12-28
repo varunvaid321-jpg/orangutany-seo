@@ -114,6 +114,9 @@ function buildDescription(species: typeof allSpecies[0]): string {
     case "toxic":
       parts.push(`${short} is toxic and should never be eaten.`);
       break;
+    case "psychoactive":
+      parts.push(`${short} is psychoactive and not safe to eat.`);
+      break;
     case "edible":
       parts.push(`${short} is a prized edible mushroom found by foragers worldwide.`);
       break;

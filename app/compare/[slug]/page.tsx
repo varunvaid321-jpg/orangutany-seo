@@ -7,7 +7,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
-import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { SafetyMark, markFor, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getCardImage } from "@/lib/card-image";
 import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
 import type { SpeciesRecord } from "@/lib/types";
@@ -57,7 +57,7 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
             loading="eager"
           />
         )}
-        <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
+        <SafetyMark {...markFor(s)} />
       </div>
       <div className="p-4">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
