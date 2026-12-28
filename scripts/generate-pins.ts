@@ -17,6 +17,7 @@
 
 import sharp from "sharp";
 import { allSpecies } from "../data/species/index";
+import { fullWarning } from "../components/species/edibility-badge";
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from "fs";
 import path from "path";
 
@@ -31,7 +32,8 @@ const CREAM = "#f0e4cc";
 const COPPER = "#c8956c";
 const MUTED = "#c4b49a";
 
-function getHook(edibility: string, psychoactive?: boolean, commonName?: string): string {
+function getHook(edibility: string, psychoactive?: boolean, cautionLine?: string): string {
+  if (cautionLine) return `Careful: it ${cautionLine}`;
   if (psychoactive) return "Not what you think it is";
   switch (edibility) {
     case "deadly":
@@ -93,7 +95,7 @@ function buildTitle(commonName: string, scientificName: string, edibility: strin
     case "edible":
       return `${short}: A Forager's Guide to This Edible Mushroom`;
     case "edible-with-caution":
-      return `${short}: Edible But Tricky. Here's What to Know`;
+      return `${short}: Edible With Caution. Here's What to Know`;
     default:
       return `${short} (${scientificName}): Complete ID Guide`;
   }
@@ -106,8 +108,10 @@ function buildDescription(species: typeof allSpecies[0]): string {
 
   const parts: string[] = [];
 
-  // Lead with hook
-  switch (species.edibility) {
+  // Lead with the warning
+  const warning = fullWarning(species);
+  if (warning) parts.push(warning);
+  else switch (species.edibility) {
     case "deadly":
       parts.push(`${short} is one of the most dangerous wild mushrooms.`);
       break;
@@ -121,7 +125,10 @@ function buildDescription(species: typeof allSpecies[0]): string {
       parts.push(`${short} is a prized edible mushroom found by foragers worldwide.`);
       break;
     case "edible-with-caution":
-      parts.push(`${short} is edible when prepared correctly, but mistakes happen.`);
+      parts.push(species.cautionLine ? `${short} ${species.cautionLine}.` : `${short} is edible when prepared correctly, but mistakes happen.`);
+      break;
+    case "inedible":
+      parts.push(`${short} is not edible.`);
       break;
     default:
       parts.push(`${short} is a fascinating wild mushroom worth knowing.`);
@@ -274,7 +281,7 @@ async function generatePin(species: typeof allSpecies[0]): Promise<void> {
     return;
   }
 
-  const hook = getHook(species.edibility, species.psychoactive, species.commonName);
+  const hook = getHook(species.edibility, species.psychoactive, species.cautionLine);
   const overlaySvg = createOverlaySvg(species.commonName, species.scientificName, hook);
 
   // Resize hero to fill pin dimensions, then composite overlay
@@ -324,7 +331,7 @@ async function main() {
       const link = `https://guide.orangutany.com/mushrooms/${s.slug}`;
       const board = getBoard(s.edibility, s.psychoactive);
       const hashtags = buildHashtags(s);
-      const hook = getHook(s.edibility, s.psychoactive, s.commonName);
+      const hook = getHook(s.edibility, s.psychoactive, s.cautionLine);
       const altHook = getAlternateHook(s.edibility, s.lookAlikes.length);
       // CSV escape
       const esc = (v: string) => `"${v.replace(/"/g, '""')}"`;

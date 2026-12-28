@@ -1,0 +1,30 @@
+/**
+ * Safety text that code builds from the species records: question-and-answer data, and which look-alike a warning names.
+ * Run: npm run check:species
+ */
+import { allSpecies, getSpeciesBySlug } from "../data/species/index";
+import { shareWarning } from "../components/species/edibility-badge";
+import { speciesFaqSchema } from "../lib/schema";
+
+const problems: string[] = [];
+
+for (const s of allSpecies) {
+  for (const q of speciesFaqSchema(s).mainEntity) {
+    const text = q.acceptedAnswer.text;
+    if (!/[.!?]["')]*$/.test(text)) problems.push(`${s.slug}: "${q.name}" is cut off: ...${text.slice(-60)}`);
+    // "P. Funeral Bell (Galerina marginata):" is a sentence cut after a genus initial
+    if (/\b[A-Z]\. [^:.]+\([A-Z][a-z]+ [a-z-]+\):/.test(text)) problems.push(`${s.slug}: "${q.name}" is cut after a genus initial`);
+  }
+  if (s.deadlyLookalikes) {
+    if (!s.lookAlikes.some((l) => l.slug && getSpeciesBySlug(l.slug)?.edibility === "deadly")) problems.push(`${s.slug}: warns of deadly look-alikes but names none`);
+    if (!shareWarning(s)?.includes("deadly look-alikes")) problems.push(`${s.slug}: shared text has no look-alike warning`);
+  }
+  if (s.cautionLine && s.edibility !== "edible-with-caution") problems.push(`${s.slug}: cautionLine only shows with "edible-with-caution"`);
+  if (s.cautionLine && !/even after cooking|after cooking/.test(s.edibilityNote) && !/even cooked/.test(s.edibilityNote)) problems.push(`${s.slug}: the eating note doesn't say that cooked ones can cause illness`);
+}
+
+if (problems.length) {
+  console.error(problems.join("\n"));
+  process.exit(1);
+}
+console.log(`Species safety text is complete on ${allSpecies.length} species`);

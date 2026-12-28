@@ -7,7 +7,7 @@ import path from "path";
 import { Metadata } from "next";
 import { allSpecies, getSpeciesBySlug } from "@/data/species";
 import { ImageGallery } from "@/components/species/image-gallery";
-import { EdibilityBadge, fullWarning } from "@/components/species/edibility-badge";
+import { EdibilityBadge, fullWarning, shareWarning } from "@/components/species/edibility-badge";
 import { DistributionMapSection } from "@/components/species/distribution-map";
 import { FieldViews } from "@/components/species/field-views";
 import { ScanLink } from "@/components/species/scan-link";
@@ -38,10 +38,18 @@ function edibilityWord(edibility: string): string {
   }
 }
 
+/** Text for link previews and structured data, which don't show the label: the warning comes first. */
+function sharedSummary(species: SpeciesRecord): string {
+  return [shareWarning(species), species.summary].filter(Boolean).join(" ");
+}
+
 /** Page-specific description: the species' own lead sentence, its rating and its main look-alikes. */
 function speciesDescription(species: SpeciesRecord, short: string, edibilityIntro: string): string {
   const lead = leadSentence(species.summary, 110) || `How to identify ${short} (${species.scientificName}).`;
-  const names = (species.lookAlikes ?? []).map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
+  // A deadly look-alike is named first.
+  const isDeadly = (l: SpeciesRecord["lookAlikes"][number]) => !!l.slug && getSpeciesBySlug(l.slug)?.edibility === "deadly";
+  const lookAlikes = species.deadlyLookalikes ? [...species.lookAlikes].sort((a, b) => Number(isDeadly(b)) - Number(isDeadly(a))) : species.lookAlikes ?? [];
+  const names = lookAlikes.map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
   // The long warning can leave no room for two names. Then still name the first look-alike.
   if (species.deadlyLookalikes && names.length >= 2) {
     const two = fitDescription([lead, edibilityIntro], [`Look-alikes: ${names[0]} and ${names[1]}.`]);
@@ -76,7 +84,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: `/mushrooms/${species.slug}` },
     openGraph: {
       title,
-      description: species.summary,
+      description: sharedSummary(species),
       images: species.images.length > 0
         ? [{ url: `/images/species/${species.slug}/${species.images[0].filename}` }]
         : [],
@@ -109,7 +117,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             <span className="text-xs text-muted-foreground">
               {species.edibility === "deadly" && "fatal if ingested"}
               {species.edibility === "toxic" && "causes poisoning"}
-              {species.edibility === "edible-with-caution" && "must be cooked properly"}
+              {species.edibility === "edible-with-caution" && (species.cautionLine ?? "must be cooked properly")}
               {species.edibility === "inedible" && "not a food mushroom"}
             </span>
           )}
@@ -491,7 +499,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                 image: species.images.length > 0
                   ? `https://guide.orangutany.com/images/species/${species.slug}/${species.images[0].filename}`
                   : undefined,
-                description: species.summary,
+                description: sharedSummary(species),
                 parentTaxon: {
                   "@type": "Taxon",
                   name: species.taxonomy.genus,

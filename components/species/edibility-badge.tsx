@@ -8,6 +8,11 @@ export function fullWarning(s: { edibility: string; deadlyLookalikes?: boolean }
   return `${s.edibility === "deadly" ? "Deadly" : "Toxic"}: poisonous. ${PSYCHOACTIVE_LINE}`;
 }
 
+/** The warning that has to travel with a species when its text is shared without its label. */
+export function shareWarning(s: { edibility: string; deadlyLookalikes?: boolean; cautionLine?: string }): string | undefined {
+  return fullWarning(s) ?? (s.cautionLine ? `Edible with caution: ${s.cautionLine}.` : undefined);
+}
+
 const styles: Record<string, { bg: string; text: string; label: string }> = {
   edible: { bg: "bg-green-900/50", text: "text-green-300", label: "Edible" },
   "edible-with-caution": { bg: "bg-yellow-900/50", text: "text-yellow-300", label: "Edible with Caution" },

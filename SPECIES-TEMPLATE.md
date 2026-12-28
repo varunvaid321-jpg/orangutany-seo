@@ -58,6 +58,8 @@ const species: SpeciesRecord = {
   psychoactive: true,
   // Shows "Psychoactive. Not safe to eat: deadly look-alikes." Only when lookAlikes names the deadly one and a source backs it.
   deadlyLookalikes: true,
+  // Only for "edible-with-caution" when a source says people get ill even after cooking. Replaces "must be cooked properly".
+  cautionLine: "can still make people ill after cooking",
 
   // Explain WHY. For "edible-with-caution", explain what preparation is needed.
   // For "toxic"/"deadly", explain what happens if ingested.
