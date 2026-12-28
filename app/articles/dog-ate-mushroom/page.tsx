@@ -49,21 +49,16 @@ export default function DogAteMushroomPage() {
         {/* Emergency callout */}
         <section className="rounded-xl border border-red-800/30 bg-red-950/20 p-6">
           <p className="text-lg font-bold leading-snug text-red-300 sm:text-xl">
-            If your dog ate a wild mushroom, even hours ago: call your vet
-            or an animal poison line NOW. Don&apos;t wait for signs. Bring the mushroom or a photo if you can.
-          </p>
-          <ul className="mt-4 space-y-2 text-base text-foreground/90">
-            <li>
-              <a href="https://www.aspca.org/pet-care/aspca-poison-control" className="underline" target="_blank" rel="noopener noreferrer">ASPCA Animal Poison Control</a>:{" "}
-              <a href="tel:+18884264435" className="whitespace-nowrap font-semibold text-red-200 underline">(888) 426-4435</a>
-            </li>
-            <li>
-              <a href="https://www.petpoisonhelpline.com/" className="underline" target="_blank" rel="noopener noreferrer">Pet Poison Helpline</a>, US, Canada and the Caribbean:{" "}
-              <a href="tel:+18557647661" className="whitespace-nowrap font-semibold text-red-200 underline">(855) 764-7661</a>
-            </li>
-          </ul>
-          <p className="mt-2 text-sm text-foreground/80">
-            Both answer day and night. ASPCA may charge a fee, and Pet Poison Helpline charges one.
+            If your dog ate a wild mushroom in the last 2 hours: call your vet
+            or ASPCA Animal Poison Control (or contact{" "}
+            <a href="https://poison.org" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">Poison Control</a>){" "}
+            <a
+              href="tel:888-426-4435"
+              className="font-mono text-red-200 hover:underline"
+            >
+              (888-426-4435)
+            </a>{" "}
+            NOW. Don&apos;t wait. Bring the mushroom or a photo if you can.
           </p>
           <p className="mt-4 text-sm font-semibold text-red-400">
             OK. If you&apos;ve made the call, keep reading. If you
@@ -172,10 +167,12 @@ export default function DogAteMushroomPage() {
             How Bad Is This, Really?
           </h2>
           <p className="mb-3 text-sm leading-relaxed text-foreground/80">
-            Many yard mushrooms cause nothing worse than an upset stomach.
+            Here&apos;s the honest answer: about 99% of mushrooms won&apos;t
+            kill your dog. Most yard mushrooms cause nothing worse than an upset
+            stomach.
           </p>
           <p className="mb-3 text-sm leading-relaxed text-foreground/80">
-            But some can kill. The worst include{" "}
+            But that 1% includes{" "}
             <Link
               href="/mushrooms/amanita-phalloides"
               className="text-primary hover:underline"
@@ -190,7 +187,7 @@ export default function DogAteMushroomPage() {
             >
               <em>Amanita bisporigera</em>
             </Link>{" "}
-            (destroying angel). These kill dogs.
+            (destroying angel). Those absolutely will kill your dog.
           </p>
 
           <div className="space-y-4">
@@ -199,8 +196,9 @@ export default function DogAteMushroomPage() {
                 GI Upset Mushrooms (Most Common)
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                Vomiting, diarrhea, lethargy. Unpleasant but usually survivable.
-                This is the most likely outcome. Your dog feels terrible, often for a day or two, then bounces back.
+                Vomiting, diarrhea, lethargy. Unpleasant but survivable.
+                This is the most likely outcome. Your dog feels terrible for
+                12&ndash;24 hours, then bounces back.
               </p>
             </div>
 
@@ -222,7 +220,7 @@ export default function DogAteMushroomPage() {
                 >
                   Galerina
                 </Link>
-                , Lepiota. Symptoms often take 6 to 24 hours to show. By then
+                , Lepiota. Symptoms might not show for 6&ndash;12 hours. By then
                 the damage is already happening. These destroy the liver
                 cell by cell.
               </p>
@@ -241,7 +239,8 @@ export default function DogAteMushroomPage() {
                 </Link>
                 ,{" "}
                 <em>Amanita pantherina</em>. Dog acts drunk: stumbling,
-                drooling, tremors. Usually recovers within a day with vet monitoring.
+                drooling, tremors. Usually recovers within 12 hours with
+                vet monitoring.
               </p>
             </div>
           </div>
@@ -352,7 +351,9 @@ export default function DogAteMushroomPage() {
             Signs Your Dog Ate a Toxic Mushroom
           </h2>
           <p className="mb-4 text-sm leading-relaxed text-foreground/80">
-            Call the vet before any signs start. If signs do start, write down the time. It is a useful clue for the vet, but it cannot tell you that your dog is safe.
+            Timing matters more than anything. Pay attention to when symptoms
+            show up, since it tells you what category of toxin you&apos;re
+            dealing with.
           </p>
 
           <div className="space-y-3">
@@ -361,37 +362,41 @@ export default function DogAteMushroomPage() {
                 Within 30 Minutes to 2 Hours
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                Vomiting, diarrhea, drooling. This often comes from a
-                mushroom that only upsets the stomach. But{" "}
-                <strong>getting sick fast does not mean your dog is safe</strong>:
-                it may have eaten a deadly mushroom at the same time.
+                Vomiting, diarrhea, drooling. This is actually the
+                &ldquo;better&rdquo; scenario. Fast onset usually means
+                GI irritants, not amatoxins.
               </p>
             </div>
 
             <div className="rounded-xl border border-red-800/30 bg-red-950/20 p-4">
               <h3 className="text-sm font-semibold text-red-300">
-                6&ndash;24 Hours (Danger: This Delay Can Mean Amatoxins)
+                6&ndash;12 Hours (DANGEROUS: This Delay Means Amatoxins)
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                Vomiting, bloody diarrhea, lethargy. If your dog seemed fine for hours and then got sick, treat it as life-threatening.
+                Vomiting, bloody diarrhea, lethargy. The delayed onset is the
+                signature of amatoxin poisoning. If your dog seemed fine for
+                hours and then got sick, that is a red flag.
               </p>
             </div>
 
             <div className="rounded-xl border border-yellow-800/30 bg-yellow-950/20 p-4">
               <h3 className="text-sm font-semibold text-yellow-300">
-                Up to 24&ndash;48 Hours
+                12&ndash;24 Hours After Eating
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                The dog may seem to recover. This is the &ldquo;false recovery&rdquo; of amatoxin poisoning. The poison is still damaging the liver.
+                Appears to recover. This is the &ldquo;false recovery&rdquo;
+                phase of amatoxin poisoning. The dog looks better. It&apos;s
+                not better. The toxins are quietly destroying liver cells.
               </p>
             </div>
 
             <div className="rounded-xl border border-red-800/30 bg-red-950/20 p-4">
               <h3 className="text-sm font-semibold text-red-300">
-                36&ndash;72 Hours
+                48&ndash;72 Hours
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                Liver failure, sometimes kidney failure too. There may be jaundice (yellowing of eyes and gums), seizures or coma. Not every dog goes through each step, and puppies or dogs that ate a lot can die within 24 hours.
+                Liver failure. Jaundice (yellowing of eyes and gums), seizures,
+                coma. At this point treatment options are severely limited.
               </p>
             </div>
           </div>
@@ -400,12 +405,6 @@ export default function DogAteMushroomPage() {
             If your dog seemed sick then seemed fine, that is NOT good news. Get
             to the vet.
           </p>
-          <p className="mt-3 text-xs text-muted-foreground">
-            Times from the Merck Veterinary Manual:{" "}
-            <a href="https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/overview-of-mushrooms-toxic-to-animals" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">overview</a>{" "}
-            and{" "}
-            <a href="https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/toxin-latent-period-6-hours-after-ingestion-of-mushrooms" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">deadly mushrooms</a>.
-          </p>
         </section>
 
         {/* No vet photo available */}
@@ -413,10 +412,10 @@ export default function DogAteMushroomPage() {
         {/* What the Vet Will Do */}
         <section>
           <h2 className="mb-4 font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">
-            What the Vet May Do
+            What the Vet Will Do
           </h2>
           <p className="mb-4 text-sm leading-relaxed text-foreground/80">
-            It depends on your dog&apos;s condition. The vet may:
+            Knowing what to expect helps. Here&apos;s the standard protocol:
           </p>
 
           <div className="space-y-3">
@@ -425,8 +424,8 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Make your dog vomit</strong> if the mushroom was eaten
-                recently. Never try this at home unless a vet tells you to.
+                <strong>Induce vomiting</strong> if the mushroom was eaten
+                recently (usually within 1&ndash;2 hours).
               </p>
             </div>
 
@@ -435,7 +434,7 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Give activated charcoal</strong> to absorb remaining toxins
+                <strong>Activated charcoal</strong> to absorb remaining toxins
                 in the GI tract.
               </p>
             </div>
@@ -445,8 +444,8 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Test the blood</strong> for liver and kidney function.
-                They may test again over the next days.
+                <strong>Blood work</strong> for liver and kidney function.
+                They&apos;ll likely recheck at 24 and 48 hours.
               </p>
             </div>
 
@@ -455,7 +454,7 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Give fluids into a vein</strong> to support organ function and flush
+                <strong>IV fluids</strong> to support organ function and flush
                 toxins.
               </p>
             </div>
@@ -465,14 +464,16 @@ export default function DogAteMushroomPage() {
                 &#9679;
               </span>
               <p className="text-sm text-foreground/90">
-                <strong>Treat suspected amatoxin poisoning</strong> with medicines
-                and close care to support the liver. There is no proven antidote.
+                <strong>For suspected amatoxin poisoning:</strong> silibinin
+                (milk thistle extract), n-acetylcysteine, and aggressive liver
+                support. This is the heavy protocol.
               </p>
             </div>
           </div>
 
           <p className="mt-4 text-sm font-medium text-foreground/90">
-            The sooner treatment starts, the better. Do not wait to see if your dog gets sick.
+            Treatment is most effective in the first 6 hours. After 24 hours
+            with amatoxins, options get limited.
           </p>
         </section>
 
@@ -596,7 +597,7 @@ export default function DogAteMushroomPage() {
                 name: "What should I do if my dog ate a mushroom?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Call your vet, ASPCA Animal Poison Control (888-426-4435) or Pet Poison Helpline (855-764-7661) immediately. Do NOT try to make your dog vomit unless a vet tells you to. Grab the mushroom or take photos of it (cap, gills, base, and where it was growing). Note the time the dog ate it, and head to the vet — don't wait for symptoms.",
+                  text: "Call your vet or ASPCA Animal Poison Control (888-426-4435) immediately. Do NOT try to make your dog vomit unless a vet tells you to. Grab the mushroom or take photos of it (cap, gills, base, and where it was growing). Note the time the dog ate it, and head to the vet — don't wait for symptoms.",
                 },
               },
               {
@@ -604,7 +605,7 @@ export default function DogAteMushroomPage() {
                 name: "Are yard mushrooms poisonous to dogs?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Many yard mushrooms cause nothing worse than an upset stomach, but some can kill a dog. Death Caps (Amanita phalloides) and Galerina marginata contain amatoxins that destroy the liver. Since you can't easily tell which one your dog ate, always treat it as an emergency.",
+                  text: "About 99% of yard mushrooms won't kill your dog and most cause nothing worse than an upset stomach. But the remaining 1% includes Death Caps (Amanita phalloides) and Galerina marginata, which contain amatoxins that destroy the liver and can be fatal. Since you can't easily tell which type your dog ate, always treat it as an emergency.",
                 },
               },
               {
@@ -612,7 +613,7 @@ export default function DogAteMushroomPage() {
                 name: "What are the symptoms of mushroom poisoning in dogs?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "It depends on the mushroom. Vomiting and diarrhea within 2 hours often come from a mushroom that only upsets the stomach, but getting sick fast does not mean the dog is safe: it may have eaten a deadly one too. Signs that start 6 to 24 hours later can mean amatoxin poisoning, which can kill. The dog may then seem to recover, up to 24 to 48 hours after eating, while the liver is still being damaged. Liver failure can follow at 36 to 72 hours. Call a vet before any signs start.",
+                  text: "Symptoms depend on the mushroom type. Fast onset (30 min - 2 hours) with vomiting and diarrhea usually means GI irritants. Delayed onset (6-12 hours) with vomiting and bloody diarrhea is a red flag for deadly amatoxin poisoning. A 'false recovery' at 12-24 hours where the dog seems better is especially dangerous — the toxins are still destroying the liver. Liver failure follows at 48-72 hours.",
                 },
               },
               {

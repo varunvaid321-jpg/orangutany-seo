@@ -385,7 +385,7 @@ export default function MushroomsInYourYardPage() {
             </p>
             <p>
               If your dog eats a yard mushroom: grab a sample, take a photo, call
-              your vet, <a href="https://www.aspca.org/pet-care/aspca-poison-control" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">ASPCA Animal Poison Control</a> at <a href="tel:+18884264435" className="whitespace-nowrap text-primary underline">(888) 426-4435</a> or <a href="https://www.petpoisonhelpline.com/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">Pet Poison Helpline</a> at <a href="tel:+18557647661" className="whitespace-nowrap text-primary underline">(855) 764-7661</a>. Don&apos;t wait for symptoms. By the time symptoms show
+              your vet or <a href="https://poison.org" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">Poison Control</a>. Don&apos;t wait for symptoms. By the time symptoms show
               up with amatoxin poisoning, the damage is already happening.
             </p>
           </div>
