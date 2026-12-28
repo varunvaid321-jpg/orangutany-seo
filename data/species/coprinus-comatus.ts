@@ -142,6 +142,15 @@ const species: SpeciesRecord = {
       license: "CC BY-SA 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     },
+    {
+      filename: "06-field.jpg",
+      alt: "Three Shaggy Manes (Coprinus comatus) at different ages: tall pale caps covered in shaggy scales, the oldest turning black at the edge",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/762577864",
+      author: "Allison McCabe",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    },
   ],
 };
 

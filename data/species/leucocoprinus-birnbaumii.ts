@@ -142,6 +142,15 @@ const species: SpeciesRecord = {
       license: "CC0",
       licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     },
+    {
+      filename: "06-whole.jpg",
+      alt: "A grown Flowerpot Parasol (Leucocoprinus birnbaumii): bright yellow scaly cap with a grooved edge, yellow gills, a small ring and a swollen base",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/264983111",
+      author: "Tara Severns",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   ],
 };
 
