@@ -46,7 +46,7 @@ const species: SpeciesRecord = {
       name: "Hypholoma fasciculare (Sulphur Tuft)",
       slug: "hypholoma-fasciculare",
       distinction:
-        "Bitter and mildly toxic. Grows in clusters on wood. Has a sulfur-yellow to greenish-yellow cap (not brown), greenish gills, and a bitter taste. Does not bruise blue. Spore print is purple-brown. The yellow coloring is distinctive.",
+        "Bitter and mildly toxic. Grows in clusters on wood. Has a sulfur-yellow to greenish-yellow cap (not brown), and greenish gills. The flesh is bitter, but never taste a mushroom to identify it. Does not bruise blue. Spore print is purple-brown. The yellow coloring is distinctive.",
     },
   ],
   edibility: "toxic",

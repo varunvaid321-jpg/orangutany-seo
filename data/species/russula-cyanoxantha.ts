@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
     {
       name: "Russula emetica (The Sickener)",
       distinction:
-        "Bright red cap (not the variable purple-green-gray of charcoal burner). Gills are brittle, not flexible. Taste is extremely peppery and hot (charcoal burner is mild). Causes vomiting if eaten. The taste test alone separates them instantly.",
+        "Bright red cap (not the variable purple-green-gray of charcoal burner). Gills are brittle, not flexible. The flesh is extremely peppery and hot. Causes vomiting if eaten. Never taste a piece to tell them apart: compare the cap color and whether the gills bend or break.",
       externalUrl: "https://en.wikipedia.org/wiki/Russula_emetica",
       externalSource: "Wikipedia",
     },
@@ -53,7 +53,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "Considered the best edible Russula worldwide. Mild, nutty flavor with firm, pleasant texture that holds up well to sauteing, grilling, and stewing. The flexible gills make it uniquely identifiable among Russulas. Always confirm with the gill flexibility test before eating any Russula as a charcoal burner. Taste a tiny bit of cap flesh: it should be mild, not peppery.",
+    "Considered the best edible Russula worldwide. Mild, nutty flavor with firm, pleasant texture that holds up well to sauteing, grilling, and stewing. The flexible gills make it uniquely identifiable among Russulas. Always confirm with the gill flexibility test before eating any Russula as a charcoal burner. Never taste a piece as a test: the deadly Death Cap can also have a green cap, and it is reported to taste pleasant.",
   gbifKey: 2551542,
   stories: [
     {

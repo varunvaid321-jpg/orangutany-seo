@@ -23,7 +23,7 @@ const species: SpeciesRecord = {
     stem: "5-10 cm tall, 5-10 mm thick. Tough, fibrous, with a prominent membranous ring. Above ring: pale cream, smooth. Below ring: covered in distinctive dark brown recurved scales (the 'sheath' — key diagnostic feature). This scaly lower stem separates it from the smooth-stemmed deadly Galerina marginata.",
     sporePrint:
       "Reddish-ochre to dark cinnamon-brown.",
-    odor: "Pleasant, mild mushroom smell. Taste mild and nutty.",
+    odor: "Pleasant, mild mushroom smell. Taste mild and nutty, but never taste a mushroom to identify it: the deadly Funeral Bell looks very similar.",
   },
   habitat:
     "Saprobic on dead wood of broad-leaved trees, especially beech (Fagus), birch (Betula), and alder (Alnus). Grows on stumps, fallen logs, and buried roots. Rarely on coniferous wood. Always in dense clusters. Causes white rot in dead wood.",
@@ -42,14 +42,14 @@ const species: SpeciesRecord = {
       name: "Sulphur Tuft (Hypholoma fasciculare)",
       slug: "hypholoma-fasciculare",
       distinction:
-        "Bright sulfur-yellow to greenish-yellow cap and flesh (never brown/cinnamon). Gills greenish-yellow becoming dark purple-brown. Purple-brown spore print (not cinnamon-brown). Lacks a distinct ring. Extremely bitter taste. Causes gastrointestinal poisoning.",
+        "Bright sulfur-yellow to greenish-yellow cap and flesh (never brown/cinnamon). Gills greenish-yellow becoming dark purple-brown. Purple-brown spore print (not cinnamon-brown). Lacks a distinct ring. The flesh is extremely bitter, but never taste a mushroom to identify it. Causes gastrointestinal poisoning.",
     },
     {
       name: "Conifer Tuft (Hypholoma capnoides)",
       externalUrl: "https://www.inaturalist.org/taxa/64071-Hypholoma-capnoides",
       externalSource: "iNaturalist",
       distinction:
-        "Grows almost exclusively on conifer stumps (not hardwood). Cap more uniformly ochre-yellow without the strong two-toned hygrophanous effect. Lacks a prominent ring. Purple-brown to violet-gray spore print. Edible, with mild taste (not bitter like Sulphur Tuft).",
+        "Grows almost exclusively on conifer stumps (not hardwood). Cap more uniformly ochre-yellow without the strong two-toned hygrophanous effect. Lacks a prominent ring. Purple-brown to violet-gray spore print. Edible. Its gills are pale to light grey when young, without the green tint of the toxic Sulphur Tuft.",
     },
   ],
   edibility: "edible-with-caution",
