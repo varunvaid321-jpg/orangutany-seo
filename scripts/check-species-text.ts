@@ -63,6 +63,20 @@ for (const s of allSpecies) {
   }
 }
 
+// Blue bruising is a feature, never proof: a deadly Galerina can bruise blue too.
+// These bolete pages still call it (or its absence) a key feature. Take them off this list when they are reworded.
+const BLUE = /\bblu(e|ish|ing)\b/i;
+const PROOF = /hallmark|diagnostic|gives [^.]* away|helps identify|key (identification|difference)|field clue|never bruises blue|like (all|other) psilocybin|indicates/i;
+const SETTLES = /indicates (the )?(presence of )?psilocybin|absence of blue bruising is|lack of bruising separate/i;
+const BLUE_TO_REWORD = ["imleria-badia", "boletus-edulis", "boletus-pinophilus"];
+for (const s of allSpecies) {
+  if (BLUE_TO_REWORD.includes(s.slug)) continue;
+  const texts = [s.summary, s.description, s.edibilityNote, ...Object.values(s.identification), ...s.lookAlikes.map((l) => l.distinction), ...s.stories.map((x) => x.text), ...s.funFacts];
+  for (const sentence of texts.flatMap((t) => (t ?? "").split(/(?<=[.!?])\s+/))) {
+    if (SETTLES.test(sentence) || (BLUE.test(sentence) && /bruis|reaction|stain/i.test(sentence) && PROOF.test(sentence))) problems.push(`${s.slug}: treats blue bruising as proof: "${sentence}"`);
+  }
+}
+
 if (problems.length) {
   console.error(problems.join("\n"));
   process.exit(1);
