@@ -16,13 +16,19 @@
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
+  /* Breaks a word only when it can't fit on a line of its own. word-break: break-word also squeezed
+     table columns and rows until "Mushroom" broke in the middle. */
   overflow-wrap: break-word;
-  word-break: break-word;
 }
 
 /* Prevent any element from exceeding viewport width */
 img, video, iframe, embed, object, table {
   max-width: 100%;
+}
+
+/* Phone numbers stay on one line */
+a[href^="tel:"] {
+  white-space: nowrap;
 }
 
 /* Ensure pre/code blocks scroll instead of overflowing */
