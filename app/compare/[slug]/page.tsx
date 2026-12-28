@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { PoisonHelp } from "@/components/poison-help";
-import { poisonousWithAlcohol } from "@/lib/poison-lookalikes";
+import { canMakePeopleIll } from "@/lib/poison-lookalikes";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
 import { ScanLink } from "@/components/species/scan-link";
@@ -168,7 +168,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         </div>
       )}
 
-      {(dangerousMixup || poisonousWithAlcohol(a) || poisonousWithAlcohol(b)) && <PoisonHelp />}
+      {(dangerousMixup || canMakePeopleIll(a) || canMakePeopleIll(b)) && <PoisonHelp />}
 
       <ComparisonDisclaimer className="mt-6" />
       <div className="grid gap-4 sm:grid-cols-2">
