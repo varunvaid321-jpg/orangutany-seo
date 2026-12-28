@@ -144,7 +144,7 @@ const species: SpeciesRecord = {
       filename: "06-whole.jpg",
       alt: "Psilocybe allenii laid on grass: caramel caps, brown gills and whitish stems with blue-black marks",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/photos/5748652",
+      sourceUrl: "https://www.inaturalist.org/observations/4742819",
       author: "Alan Rockefeller",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",

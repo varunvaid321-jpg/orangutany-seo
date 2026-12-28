@@ -109,7 +109,7 @@ const species: SpeciesRecord = {
       filename: "06-whole.jpg",
       alt: "Psilocybe stuntzii growing in moss: shiny brown caps on slim brown stems",
       source: "iNaturalist",
-      sourceUrl: "https://www.inaturalist.org/photos/406813783",
+      sourceUrl: "https://www.inaturalist.org/observations/229195969",
       author: "Alan Rockefeller",
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
