@@ -262,8 +262,9 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                     : la.name;
                   return (
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
-                    <div className="flex flex-col sm:flex-row gap-0">
-                      <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))] sm:w-72 flex-shrink-0">
+                    {/* The text moves under the photos when large text leaves it less than 12rem beside them */}
+                    <div className="flex flex-col sm:flex-row sm:flex-wrap gap-0">
+                      <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))] sm:w-72 sm:max-w-full flex-shrink-0">
                         <figure className="m-0">
                           <MarkedPhoto
                             src={species.images[0] ? `${imgBase}/${species.images[0].filename}` : undefined}
@@ -278,7 +279,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
                         </figure>
                       </div>
-                      <div className="flex flex-col justify-center p-3">
+                      <div className="flex flex-col justify-center p-3 sm:min-w-0 sm:flex-1 sm:basis-48">
                         {la.slug && linkedSpecies ? (
                           <Link href={`/mushrooms/${la.slug}`} className="text-sm font-semibold text-primary hover:underline">
                             {la.name}
