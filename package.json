@@ -8,6 +8,7 @@
     "generate-manifest": "npx tsx scripts/generate-guide-manifest.ts",
     "validate-seo": "npx tsx scripts/validate-seo.ts",
     "check:authors": "node scripts/check-author-links.mjs",
+    "precheck": "npx tsx scripts/test-poison-box.ts",
     "check:news": "node --test scripts/check-news-labels.test.mjs && node scripts/check-news-labels.mjs",
     "check:news-page": "node scripts/test-news-labels.mjs",
     "check": "npm run check:news && npm run check:authors && node --test scripts/check-redirects.test.mjs",
