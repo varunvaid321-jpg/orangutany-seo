@@ -62,6 +62,87 @@
    960
   ]
  },
+ "/news/santa-cruz-fungus-fair/blewits-felton.jpg": {
+  "w": 1600,
+  "h": 900,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/chanterelle-ridges-skyline.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/death-cap-cap-wilder-ranch.jpg": {
+  "w": 1600,
+  "h": 1358,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/death-cap-cup-base-ucsc.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/death-cap-gills-ring-ucsc.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/fair-witches-butter.jpg": {
+  "w": 1600,
+  "h": 1200,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/fair-woodland-display.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/fly-agaric-wilder-ranch.jpg": {
+  "w": 1585,
+  "h": 1600,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/forest-nisene-marks.jpg": {
+  "w": 1334,
+  "h": 1600,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
  "/news/toronto-winter-fungi/false-turkey-tail-smooth-underside.jpg": {
   "w": 1600,
   "h": 1200,
