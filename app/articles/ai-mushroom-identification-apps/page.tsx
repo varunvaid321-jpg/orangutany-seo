@@ -142,13 +142,13 @@ export default function AiMushroomIdentificationAppsPage() {
                 one species, also caused mistakes.
               </li>
             </ul>
-            <figure className="my-8">
+            <figure className="mx-auto my-8 max-w-md">
               <img
                 src="/articles/ai-mushroom-identification-apps/young-fly-agaric.jpg"
                 alt="A young fly agaric with a closed cap almost covered in cream-coloured warts, a short white stem and a swollen base"
                 width={1200}
                 height={1600}
-                className="mx-auto h-auto w-full max-w-md rounded-xl"
+                className="h-auto w-full rounded-xl"
                 loading="lazy"
               />
               <figcaption className="mt-2 text-center text-xs text-muted-foreground">
