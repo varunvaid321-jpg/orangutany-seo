@@ -16,7 +16,7 @@ import { getAuthor } from "@/lib/authors";
 import Link from "next/link";
 import { getCardImage } from "@/lib/card-image";
 import { PoisonHelp } from "@/components/poison-help";
-import { hasPoisonousLookAlike, canMakePeopleIll } from "@/lib/poison-lookalikes";
+import { hasPoisonousLookAlike, poisonousWithAlcohol } from "@/lib/poison-lookalikes";
 import { speciesFaqSchema, speciesBreadcrumbSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
@@ -86,10 +86,10 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
   if (!species) notFound();
 
   const imgBase = `/images/species/${species.slug}`;
-  // Someone may be here after a meal: no scan button next to the poison help, and no scan or Pro offer at all on a deadly mushroom's page.
+  // Someone may be here after a meal: a deadly mushroom's page gives poison help where others offer a scan or Pro.
   const deadly = species.edibility === "deadly";
   const poisonHelp = deadly || species.edibility === "toxic" || species.psychoactive || species.lookalikeWarning
-    || canMakePeopleIll(species) || hasPoisonousLookAlike(species);
+    || poisonousWithAlcohol(species) || hasPoisonousLookAlike(species);
 
   return (
     <article className="mx-auto max-w-5xl px-6 py-6">
@@ -131,7 +131,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
               Compare {species.lookAlikes.length} look-alike{species.lookAlikes.length > 1 ? "s" : ""}
             </a>
           )}
-          {!poisonHelp && <ScanLink campaign={species.slug} compact />}
+          {!deadly && <ScanLink campaign={species.slug} compact />}
         </div>
       </div>
 

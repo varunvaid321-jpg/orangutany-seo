@@ -3,7 +3,7 @@
  * Run: npx tsx scripts/test-poison-box.ts
  */
 import { allSpecies, getSpeciesBySlug } from "../data/species";
-import { hasPoisonousLookAlike, isListedAsPoisonous, pageOf, poisonousLookAlikes, canMakePeopleIll } from "../lib/poison-lookalikes";
+import { hasPoisonousLookAlike, isListedAsPoisonous, pageOf, poisonousLookAlikes, poisonousWithAlcohol } from "../lib/poison-lookalikes";
 import type { SpeciesRecord } from "../lib/types";
 
 let checks = 0;
@@ -40,8 +40,8 @@ for (const [what, name, slug] of [
 }
 ok(hasPoisonousLookAlike(invented({ name: "Porcini (Boletus edulis)" }, { name: "Entoloma species" })), "should show: one poisonous among harmless ones");
 
-// Not labelled toxic, but can make people ill
-ok(allSpecies.filter(canMakePeopleIll).length === 3, "Common Ink Cap, Magpie Inkcap and Clouded Funnel should show the numbers");
+// Not a look-alike, but poisonous with alcohol
+ok(allSpecies.filter(poisonousWithAlcohol).length === 1, "Common Ink Cap should show the numbers");
 
 // Not shown
 for (const [what, name, slug] of [
