@@ -18,7 +18,7 @@ const species: SpeciesRecord = {
     "Scleroderma citrinum is the forager's puffball trap. From the outside, it looks like a rough, warty ball sitting on the ground, not unlike a Common Puffball or Giant Puffball in its early stages. But slice it open and the difference is immediately obvious: where edible puffballs have pure white, marshmallow-like flesh inside, the Common Earthball reveals a dense, hard, marbled interior that is dark purple to black, often with white veining. It looks like a tiny geode filled with dark marble. It also smells unpleasant, with a rubbery, chemical odor that most people find off-putting.\n\nThe toxins in the Common Earthball are not fully characterized, but ingestion causes nausea, vomiting, diarrhea, and sometimes dizziness and visual disturbances. The symptoms are typically unpleasant rather than dangerous, but cases of more severe reactions have been reported, particularly when large quantities are consumed. There are unconfirmed reports of the Common Earthball being used historically as a cheap substitute for truffles in sausages and pates; the dark interior does look vaguely truffle-like, though the taste is nothing alike.\n\nThe Common Earthball is one of the most abundant woodland fungi in temperate regions. It fruits from summer through autumn in a wide range of habitats, particularly along woodland paths, in parks, and in gardens with acid soils. It forms mycorrhizal relationships with birch, oak, and pine, and often appears in large groups.",
   identification: {
     cap: "3-10 cm across, roughly spherical, with no true cap or stem structure. Surface is thick (2-3 mm), tough, and leathery, covered in coarse, irregular warts or scales. Color is dirty yellow to ochre-brown. There is no opening at the top like a true puffball; the skin simply cracks irregularly when mature.",
-    gills: "None. Interior (gleba) is initially firm and marbled purple-black with white veins, becoming powdery dark brown-olive spore mass at maturity.",
+    gills: "None. The inside is nearly white when very young, then marbled and purplish, and finally blackish and powdery.",
     stem: "No true stem. May have a short, root-like base attaching it to the soil.",
     sporePrint: "Dark brown to olive-brown (released as spore mass when the skin cracks).",
     odor: "Unpleasant; rubbery, metallic, or chemical. Distinctly different from the mild, pleasant smell of edible puffballs.",
@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Common Puffball (Lycoperdon perlatum)",
       slug: "lycoperdon-perlatum",
       distinction:
-        "The key confusion species. Common Puffballs have thin, papery skin, a white interior that stays white until it turns to olive-brown spore dust, and a distinct pore at the top for spore release. Earthballs have thick, tough skin and a dark purple-black interior from the start. Always cut open before eating.",
+        "The key confusion species. Common Puffballs have thinner skin and an opening at the top when ripe. Both can be white inside when very young, and both darken with age, so cutting one open is not a safety test. Common Earthball is poisonous.",
     },
     {
       name: "Giant Puffball (Calvatia gigantea)",

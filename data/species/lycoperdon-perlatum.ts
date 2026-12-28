@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "This is the dangerous one. Earthballs are rounder, have a thick rubbery skin (not thin and papery), and the interior is dark purple-black even when young — never pure white. Cut it open: if the inside is dark, drop it immediately. Earthballs cause nasty gastrointestinal poisoning.",
+        "This one is poisonous. Earthballs usually have thicker, tougher skin, and the inside turns purplish and then blackish with age. A very young earthball can be nearly white inside, so a white inside does not prove it is a puffball. If the inside is dark, drop it immediately. Earthballs can cause stomach upset, nausea and vomiting.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },

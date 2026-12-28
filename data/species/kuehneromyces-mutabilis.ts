@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "3-8 cm diameter. Convex becoming flat with a low umbo. Strongly hygrophanous — cinnamon-brown when wet, drying to pale buff from the center outward, creating a two-toned dark-rimmed appearance. Surface smooth, slightly greasy when moist.",
     gills:
       "Adnate to slightly decurrent. Medium-spaced, 2-4 mm broad. Pallid when young, maturing to cinnamon-brown.",
-    stem: "5-10 cm tall, 5-10 mm thick. Tough, fibrous, with a prominent membranous ring. Above ring: pale cream, smooth. Below ring: covered in distinctive dark brown recurved scales (the 'sheath' — key diagnostic feature). This scaly lower stem separates it from the smooth-stemmed deadly Galerina marginata.",
+    stem: "5-10 cm tall, 5-10 mm thick. Tough, fibrous, with a prominent membranous ring. Above ring: pale cream, smooth. Below ring: usually covered in dark brown scales. Scales do not rule out the deadly Funeral Bell (Galerina marginata).",
     sporePrint:
       "Reddish-ochre to dark cinnamon-brown.",
     odor: "Pleasant, mild mushroom smell. Taste mild and nutty.",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       name: "Funeral Bell (Galerina marginata)",
       slug: "galerina-marginata",
       distinction:
-        "DEADLY. Smooth or fibrous stem below the ring (no scales). Cap dries from edge inward (opposite pattern). Spores warty and larger (8-12 µm vs smooth 5.5-7.5 µm). Cap turns red with KOH. Often on conifer wood. Contains lethal amatoxins — even a single cap can be fatal.",
+        "DEADLY. Contains lethal amatoxins, and even a single cap can be fatal. It looks very like Sheathed Woodtuft and often has a ring too. Its stem is usually silky below the ring, but stem scales are not a reliable difference. Sometimes only a microscope can separate the two, so never use the stem or the cap colour to rule out Funeral Bell.",
     },
     {
       name: "Sulphur Tuft (Hypholoma fasciculare)",

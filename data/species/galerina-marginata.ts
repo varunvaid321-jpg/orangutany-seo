@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       name: "Sheathed Woodtuft (Kuehneromyces mutabilis)",
       slug: "kuehneromyces-mutabilis",
       distinction:
-        "Grows in similar clusters on wood. Key differences: Kuehneromyces has a scaly stem below the ring (Galerina's stem is smooth or silky), and the cap dries from the center in a distinctive two-tone pattern. However, the two can grow side by side on the same log — expert-level identification only.",
+        "Grows in similar clusters on wood, even side by side on the same log, and the two can look almost the same. Sheathed Woodtuft usually has a scaly stem below the ring, and Funeral Bell is usually silky there, but this is not reliable. Sometimes only a microscope can separate them, so never use the stem or the cap colour to rule out Funeral Bell. Expert-level identification only.",
     },
     {
       name: "Honey Mushroom (Armillaria mellea)",

@@ -258,7 +258,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "galerina-marginata-vs-kuehneromyces-mutabilis": {
     heading: "Look at the ring and the stem",
-    intro: "Funeral Bell is deadly, and the two look very alike: both have brownish gills and often a ring. Funeral Bell can have stem scales too, and its ring can wear off, so neither photo can rule out Funeral Bell.",
+    intro: "Funeral Bell is deadly, and the two look very alike: both have brownish gills and often a ring. Stem scales are not a reliable difference, and the ring of a Funeral Bell can wear off, so neither photo can rule out Funeral Bell.",
     a: {
       src: "/compare/undersides/galerina-marginata-underside.jpg",
       width: 1280,
@@ -402,7 +402,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 11: pairs made only from photos already used and credited on other comparison pages.
   "armillaria-mellea-vs-galerina-marginata": {
     heading: "Look at the ring and the gills",
-    intro: "Funeral Bell is deadly, and it has been found side by side with honey mushrooms on one log. Both often have a ring, so compare how thick it is. The photos are not to the same scale, and the ring of a Funeral Bell can wear off, so these are clues, not proof.",
+    intro: "Funeral Bell is deadly, and it has been found side by side with honey mushrooms on one log. Both often have a ring. The photos are not to the same scale, and the ring of a Funeral Bell can wear off, so neither photo can rule out Funeral Bell.",
     a: {
       src: "/compare/undersides/armillaria-mellea-underside.jpg",
       width: 1280,
