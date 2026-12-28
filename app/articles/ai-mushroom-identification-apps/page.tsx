@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title:
     "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
   description:
-    "In a 2026 study, even the best of 12 mushroom ID tools failed in almost 15% of cases. In a 2023 study, the best of three apps got 49% right. What each number means, and how to use an app without trusting it with your life.",
+    "In a 2026 test of 12 mushroom ID tools, the top scorer gave only the correct species in 6.8% of cases and no correct suggestion in almost 15%. How to use an app without trusting it with your life.",
   alternates: { canonical: "/articles/ai-mushroom-identification-apps" },
   openGraph: {
     title:
       "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
     description:
-      "In a 2026 study, even the best of 12 mushroom ID tools failed in almost 15% of cases. In a 2023 study, the best of three apps got 49% right. What each number means, and how to use an app without trusting it with your life.",
+      "In a 2026 test of 12 mushroom ID tools, the top scorer gave only the correct species in 6.8% of cases and no correct suggestion in almost 15%. How to use an app without trusting it with your life.",
   },
 };
 
@@ -21,7 +21,7 @@ const jsonLd = {
   headline:
     "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
   description:
-    "In a 2026 study, even the best of 12 mushroom ID tools failed in almost 15% of cases. In a 2023 study, the best of three apps got 49% right. What each number means, and how to use an app without trusting it with your life.",
+    "In a 2026 test of 12 mushroom ID tools, the top scorer gave only the correct species in 6.8% of cases and no correct suggestion in almost 15%. How to use an app without trusting it with your life.",
   author: {
     "@type": "Person",
     name: "Mei Lin Chen",
@@ -65,19 +65,12 @@ export default function AiMushroomIdentificationAppsPage() {
         {/* Opening */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
-            Mushroom identification apps promise to tell you what&apos;s
-            growing in your yard from a photo. Two published tests found that
-            they are often wrong.
+            In a 2026 test of 12 mushroom identification tools, the
+            highest-scoring one named the correct species, and nothing else,
+            in just 6.8% of cases.
           </p>
           <p>
-            In February 2026, a study in <a
-                href="https://doi.org/10.1038/s41538-026-00752-4"
-                className="text-primary underline hover:text-primary/80 transition"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <em>npj Science of Food</em>
-              </a> compared well-known identification tools on the same set of photographs. None of them consistently gave a single correct answer.
+            The study, published in <a href="https://doi.org/10.1038/s41538-026-00752-4" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer"><em>npj Science of Food</em></a>, ran the same photographs through well-known apps and websites. None of them consistently gave a single correct answer.
           </p>
           <p>
             This article explains what the two studies measured, what they did
@@ -92,13 +85,15 @@ export default function AiMushroomIdentificationAppsPage() {
 
         <figure className="my-8">
           <img
-            src="/articles/ai-mushroom-identification-apps/01.jpg"
-            alt="A forager crouching in a misty forest examining wild mushrooms"
-            className="w-full rounded-xl"
+            src="/articles/ai-mushroom-identification-apps/death-caps.jpg"
+            alt="Two death caps in leaf litter: a younger one with a domed olive-brown cap and a white sac at its base, and an older one with a wide, pale, open cap and a hanging ring"
+            width={1600}
+            height={1067}
+            className="h-auto w-full rounded-xl"
             loading="lazy"
           />
           <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            A forager looks closely at mushrooms growing on a stump. Photo: Prirodnjak / <a href="https://commons.wikimedia.org/wiki/File:Mushroom_picking_01.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 4.0</a>), resized
+            Death caps (<em>Amanita phalloides</em>) at two ages. Deadly. Photo: Holger Krisp / <a href="https://commons.wikimedia.org/wiki/File:Gr%C3%BCne_Gift-Wulstling_Amanita_phalloides.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 4.0</a>), resized
           </figcaption>
         </figure>
 
@@ -122,14 +117,14 @@ export default function AiMushroomIdentificationAppsPage() {
             </p>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Picture Mushroom had the highest total score. It still failed
-                to give a correct identification in almost 15% of cases. That
-                is not the same as its first answer being right the other 85%
-                of the time.
+                Picture Mushroom had the highest total score. It still gave no
+                correct suggestion in almost 15% of cases. That does not mean
+                its first answer was right the other 85% of the time.
               </li>
               <li>
-                Picture Mushroom gave the correct species as its sole answer in
-                6.8% of cases.
+                Picture Mushroom gave the correct species as its only answer in
+                6.8% of cases. A Chinese app with a lower total score did so in
+                just over 18%.
               </li>
               <li>
                 Young mushrooms were harder. Only 3 of the 12 tools put{" "}
@@ -147,6 +142,19 @@ export default function AiMushroomIdentificationAppsPage() {
                 one species, also caused mistakes.
               </li>
             </ul>
+            <figure className="my-8">
+              <img
+                src="/articles/ai-mushroom-identification-apps/young-fly-agaric.jpg"
+                alt="A young fly agaric with a closed cap almost covered in cream-coloured warts, a short white stem and a swollen base"
+                width={1200}
+                height={1600}
+                className="mx-auto h-auto w-full max-w-md rounded-xl"
+                loading="lazy"
+              />
+              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
+                A young fly agaric (<em>Amanita muscaria</em>), its red cap still mostly covered. Toxic. Photo: Bff / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria20100914_294.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 3.0</a>), resized
+              </figcaption>
+            </figure>
             <p>
               The authors concluded that the tools &ldquo;cannot be trusted for
               definitive life-or-death identification decisions.&rdquo;
@@ -176,7 +184,7 @@ export default function AiMushroomIdentificationAppsPage() {
             </p>
             <div className="rounded-xl border border-border bg-card p-5 space-y-4">
               <h3 className="text-base font-semibold text-foreground">
-                Correct Identifications in the 2023 Study
+                Share of Specimens Each App Named Correctly
               </h3>
               <ul className="list-disc space-y-2 pl-6">
                 <li>
@@ -222,38 +230,13 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              The authors of the 2023 study wrote that they had seen more
-              poisonings after apps wrongly identified poisonous species as
-              edible.
+              The authors of the 2023 study, most of them at a poisons centre,
+              wrote that they had seen more poisonings after apps wrongly
+              identified poisonous species as edible. The study&apos;s summary
+              gives no figures for this.
             </p>
             <p>
-              One case was <a
-                href="https://abc7news.com/post/fungi-mushroom-food-poisoning-intoxication/14240694/"
-                className="text-primary underline hover:text-primary/80 transition"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                reported by CNN
-              </a> in December 2023. A man in Ohio photographed mushrooms in his yard, and a plant identification app called them giant puffballs, an edible kind.
-              The report says it appeared that he had eaten a destroying angel. It does not say that anyone confirmed the species. He was hospitalized with severe poisoning and survived.
-            </p>
-            <p>
-              Several deadly white species share the name destroying angel. One example is <Link href="/mushrooms/amanita-virosa" className="text-primary underline hover:text-primary/80 transition"><em>Amanita virosa</em></Link>.
-            </p>
-            <figure className="my-8">
-              <img
-                src="/articles/ai-mushroom-identification-apps/02.jpg"
-                alt="A collection of various wild foraged mushrooms in a cloth bag"
-                className="w-full rounded-xl"
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-                Wild mushrooms gathered in a mixed alpine forest. Photo: Deodar16 / <a href="https://commons.wikimedia.org/wiki/File:Wild_Edible_Mushrooms.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 4.0</a>), resized
-              </figcaption>
-            </figure>
-
-            <p>
-              An app can show a clear name and a good-looking photo and still be wrong.
+              One case happened in Windham, Ohio, in September 2022. A man photographed mushrooms growing in a yard, and an app identified them as giant puffballs, <a href="https://abc7news.com/post/fungi-mushroom-food-poisoning-intoxication/14240694/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">CNN reported</a>. He ate them and was hospitalized with <a href="https://www.insideedition.com/ohio-man-survives-after-eating-poisonous-mushrooms-from-parents-yard-85788" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">amatoxin poisoning, according to Inside Edition</a>. He survived. Both reports name a destroying angel, but neither says that a specialist examined the mushrooms, so the species remains unconfirmed.
             </p>
           </div>
         </section>
@@ -265,28 +248,10 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              In August 2023, the New York Mycological Society warned that
-              Amazon and other shops had been flooded with AI-written foraging
-              and identification books. Buy only from known authors and
-              foragers, it said, because &ldquo;it can literally mean life or
-              death.&rdquo;
+              In August 2023, the New York Mycological Society warned that Amazon and other shops had been &ldquo;inundated with AI foraging and identification books.&rdquo; Buy only from known authors and foragers, it said, because &ldquo;it can literally mean life or death.&rdquo; The post is reproduced by <a href="https://www.404media.co/ai-generated-mushroom-foraging-books-amazon/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">404 Media</a>, and the society later <a href="https://www.newyorkmyc.org/ai-generated-mushroom-books-life-and-death/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">explained the warning</a>.
             </p>
             <p>
-              After <a
-                href="https://www.404media.co/ai-generated-mushroom-foraging-books-amazon/"
-                className="text-primary underline hover:text-primary/80 transition"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                404 Media
-              </a> asked Amazon about several suspected AI-written books,
-              Amazon deleted three of them.
-            </p>
-            <p>
-              The same caution applies to chatbots. They can write text that
-              sounds right without checking whether it is. Before you rely on a
-              guide, check that the author is a real person with mushroom
-              experience.
+              After 404 Media sent Amazon links to suspected AI-written books, Amazon deleted three of them.
             </p>
           </div>
         </section>
@@ -298,90 +263,46 @@ export default function AiMushroomIdentificationAppsPage() {
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
             <p>
-              Mushrooms are hard to identify from a picture for several reasons.
+              The 2026 study describes several reasons. The death cap and funeral bell examples are ours.
             </p>
             <div className="rounded-xl border border-border bg-card p-5 space-y-4">
               <h3 className="text-base font-semibold text-foreground">
-                1. Sensory Limitations
+                1. A Photo Leaves Things Out
               </h3>
               <p>
-                A trained mycologist also uses clues that a photo usually leaves out: smell (does it smell like anise?
-                radish? bleach?), touch (is it slimy? dry? brittle?), bruising
-                reactions (does it turn blue? yellow? red?), and spore prints.
+                Smell and texture do not show in a picture. Neither, often, do the season, the region and what the mushroom is growing on. Experienced people use all of these.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
-                2. Extreme Morphological Variation
+                2. One Species Can Look Very Different
               </h3>
               <p>
-                A single species can look radically different depending on its
-                age, environment, weather exposure, and genetic variation. A
-                young{" "}
-                <Link
-                  href="/mushrooms/boletus-edulis"
-                  className="text-primary underline hover:text-primary/80 transition"
-                >
-                  porcini (<em>Boletus edulis</em>)
-                </Link>{" "}
-                looks nothing like a mature one. A death cap in dry conditions
-                may lack the greenish tint that makes it recognizable in
-                field guides.
+                Death caps show why this matters. Their caps can be greenish, yellow, pale brown or <a href="https://www.rbg.vic.gov.au/science/herbarium/death-cap/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">almost white, especially before they open</a>. A cap that is not green does not rule out a death cap.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
-                3. Dangerous Lookalike Pairs
+                3. Different Species Can Look Alike
               </h3>
               <p>
-                Many of the most dangerous mushroom confusions involve species
-                that are nearly identical visually.{" "}
-                <Link
-                  href="/mushrooms/galerina-marginata"
-                  className="text-primary underline hover:text-primary/80 transition"
-                >
-                  <em>Galerina marginata</em>
-                </Link>{" "}
-                (deadly) and <em>Kuehneromyces mutabilis</em> (edible) can
-                grow side by side on the same log and be virtually
-                indistinguishable in photographs. The edible{" "}
-                <Link
-                  href="/mushrooms/agaricus-campestris"
-                  className="text-primary underline hover:text-primary/80 transition"
-                >
-                  field mushroom
-                </Link>{" "}
-                and the deadly death cap look similar from above.
+                The deadly <Link href="/mushrooms/galerina-marginata" className="text-primary underline hover:text-primary/80 transition">funeral bell</Link> (<em>Galerina marginata</em>) and the sheathed woodtuft (<em>Kuehneromyces mutabilis</em>) can grow side by side on the same log. The study notes that many fungi cannot be reliably identified by appearance alone and need a DNA test.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
-                4. Training Data Bias
+                4. The Background Matters
               </h3>
               <p>
-                An app can only recognize species it has learned. The authors of the 2026 study noted that less popular species are often underrepresented in training photos. One mushroom sold in Asian markets, <em>Turbinellus matijun</em>, was not recognized by any of the 12 tools.
+                The tools did better with a <Link href="/mushrooms/boletus-edulis" className="text-primary underline hover:text-primary/80 transition">porcini</Link> photographed by flash against a dark background than with one on a colored newspaper under artificial light. Even Picture Mushroom and iNaturalist missed the one on the newspaper.
               </p>
 
               <h3 className="text-base font-semibold text-foreground">
-                5. Missing Context
+                5. Some Species Are Missing From the Training Photos
               </h3>
               <p>
-                An experienced mycologist identifies mushrooms within a web of
-                context: what trees are nearby, what elevation, what time of
-                year, what the mushroom is growing on. Some apps use your location or the date to narrow down the suggestions. That can help, but a dangerous mushroom can also turn up where an app does not expect it.
+                Less popular species are often underrepresented. One mushroom sold in Asian markets, <em>Turbinellus matijun</em>, was not recognized by any of the 12 tools.
               </p>
             </div>
           </div>
         </section>
-
-        <figure className="my-8">
-          <img
-            src="/articles/ai-mushroom-identification-apps/03.jpg"
-            alt="A young fly agaric with a closed orange-red cap and a white stem, coming up through dead leaves"
-            className="w-full rounded-xl"
-            loading="lazy"
-          />
-          <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-            A young fly agaric (<em>Amanita muscaria</em>) coming up through dead leaves. Photo: Quartl / <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_qtl4.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CC BY-SA 3.0</a>), resized
-          </figcaption>
-        </figure>
 
         {/* How to Use Apps Responsibly */}
         <section className="mt-10">
@@ -393,7 +314,6 @@ export default function AiMushroomIdentificationAppsPage() {
               Despite their limitations, mushroom ID apps are not useless. They can narrow down the possibilities and point you to the right section of a field guide.
             </p>
             <ul className="list-disc space-y-2 pl-6">
-              
               <li>
                 <strong>Let an app challenge you, not reassure you.</strong> If it suggests a different or dangerous species, stop and look again. If it agrees with you, that is still not proof.
               </li>
@@ -407,68 +327,19 @@ export default function AiMushroomIdentificationAppsPage() {
                 <strong>Cross-reference with field guides.</strong> Check the suggestion in a regional field guide by a credentialed mycologist.
               </li>
               <li>
-                <strong>Join a local mycological society.</strong> There is no
-                substitute for learning from experienced people in the field.
-                Most local societies offer free or low-cost forays where you can
-                learn to identify mushrooms hands-on.
+                <strong>Join a local mycological society.</strong> Learn from experienced people in the field. The North American Mycological Association has a <a href="https://namyco.org/clubs/" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">list of clubs</a>.
               </li>
             </ul>
           </div>
         </section>
 
-        {/* The Technology's Future */}
-        <section className="mt-10">
-          <h2 className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground sm:text-2xl">
-            Where the Technology Is Heading
-          </h2>
-          <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-            
-            
-            <p>
-              Community-powered platforms like{" "}
-              <a
-                href="https://www.inaturalist.org/"
-                className="text-primary underline hover:text-primary/80 transition"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                iNaturalist
-              </a>{" "}
-              combine AI suggestions with identifications from other people. Those people may or may not be experts, and an answer can take time.
-            </p>
-            <p>
-              We think an app that cannot tell an edible species from a deadly look-alike should say so clearly, not present its best guess as a definite answer.
-            </p>
-            <p>
-              At{" "}
-              <a
-                href="https://orangutany.com"
-                className="text-primary underline hover:text-primary/80 transition"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Orangutany
-              </a>
-              , our AI scan is made for learning. It shows possible matches and links to species pages with look-alikes and toxicity information.
-            </p>
-          </div>
-        </section>
-
         {/* Closing */}
         <section className="mt-10 space-y-4 text-sm leading-relaxed text-foreground/80 sm:text-base sm:leading-relaxed">
-          
           <p>
-            When in doubt, leave it in the ground.
+            <a href="https://orangutany.com" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">Orangutany</a> has an AI scan too. It is made for learning: it shows possible matches and links to species pages with look-alikes and toxicity information. Treat its answers with the same caution.
           </p>
           <p>
-            To practice telling species apart, compare the photos and look-alikes of <Link href="/mushrooms/armillaria-mellea" className="text-primary underline hover:text-primary/80 transition">honey fungus</Link>, <Link href="/mushrooms/cantharellus-cibarius" className="text-primary underline hover:text-primary/80 transition">golden chanterelle</Link> and <Link href="/mushrooms/chlorophyllum-molybdites" className="text-primary underline hover:text-primary/80 transition">green-spored parasol</Link>, or browse our{" "}
-            <Link
-              href="/mushrooms"
-              className="text-primary underline hover:text-primary/80 transition"
-            >
-              species database
-            </Link>
-            .
+            To practice telling species apart, compare the photos and look-alikes of the <Link href="/mushrooms/agaricus-campestris" className="text-primary underline hover:text-primary/80 transition">field mushroom</Link>, the <Link href="/mushrooms/amanita-virosa" className="text-primary underline hover:text-primary/80 transition">European destroying angel</Link>, <Link href="/mushrooms/armillaria-mellea" className="text-primary underline hover:text-primary/80 transition">honey fungus</Link>, the <Link href="/mushrooms/cantharellus-cibarius" className="text-primary underline hover:text-primary/80 transition">golden chanterelle</Link> and the <Link href="/mushrooms/chlorophyllum-molybdites" className="text-primary underline hover:text-primary/80 transition">green-spored parasol</Link>, or browse our <Link href="/mushrooms" className="text-primary underline hover:text-primary/80 transition">species database</Link>.
           </p>
         </section>
       </article>
