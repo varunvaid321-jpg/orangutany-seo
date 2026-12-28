@@ -1,6 +1,7 @@
 name: CI
 
 on:
+  workflow_dispatch:
   pull_request:
   push:
     branches: [main]
@@ -10,12 +11,14 @@ permissions:
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      artifact: ${{ steps.package.outputs.artifact-id }}
 
     steps:
       - name: Checkout
@@ -36,3 +39,70 @@ jobs:
 
       - name: Checks
         run: npm run check
+
+      - name: Package tested site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          test -s out/index.html
+          test -s out/sitemap.xml
+          printf '%s' "$GITHUB_SHA" > out/guide-release.txt
+          tar -czf guide.tar.gz -C out .
+
+      - id: package
+        uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: guide-${{ github.run_id }}-${{ github.run_attempt }}
+          path: guide.tar.gz
+          retention-days: 3
+
+  production:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.validate.outputs.artifact }}
+          merge-multiple: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Confirm release is current
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          tar -xzf guide.tar.gz -C out
+          test "$(cat out/guide-release.txt)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - name: Publish to Cloudflare Pages
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [[ -z "$CLOUDFLARE_ACCOUNT_ID" || -z "$CLOUDFLARE_API_TOKEN" ]]; then
+            echo "::error::Set CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN in Actions secrets, then rerun."
+            exit 1
+          fi
+          npx --yes wrangler@4 pages deploy out --project-name orangutany-guide --branch main --commit-hash "$GITHUB_SHA"
+      - name: Verify public release and scanner link
+        run: |
+          base=https://guide.orangutany.com
+          get() { curl -fsSL --max-time 10 "$1"; }
+          for attempt in {1..15}; do
+            if [[ "$(get "$base/guide-release.txt?v=$GITHUB_SHA")" == "$GITHUB_SHA" ]] &&
+              get "$base/" > home.html &&
+              grep -q 'href="https://orangutany.com' home.html &&
+              get "$base/sitemap.xml" > sitemap.xml &&
+              grep -q '<urlset' sitemap.xml &&
+              get https://orangutany.com/ > scanner.html &&
+              grep -qi 'Orangutany Mushroom ID' scanner.html; then
+              echo "Verified $GITHUB_SHA on $base" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Production verification failed. Check the public site and Cloudflare deployment."
+          exit 1

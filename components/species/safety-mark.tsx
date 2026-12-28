@@ -29,7 +29,7 @@ export function SafetyMark({ edibility, label, className = "" }: { edibility: Ed
   const m = edibility ? MARK[edibility] : undefined;
   if (!m) return null;
   return (
-    <p className={`m-0 flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold ${m.cls} ${className}`}>
+    <p className={`m-0 flex items-center [overflow-wrap:anywhere] gap-1.5 px-2.5 py-1 text-xs font-semibold ${m.cls} ${className}`}>
       {m.icon && <span aria-hidden="true" className="shrink-0 text-sm leading-none">{m.icon}</span>}
       <span className="min-w-0 break-words">{label ?? m.label}</span>
     </p>

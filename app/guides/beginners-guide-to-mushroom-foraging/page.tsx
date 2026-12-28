@@ -320,7 +320,7 @@ export default function BeginnersGuidePage() {
                   <span className="text-xs font-bold text-green-400">
                     #{i + 1}
                   </span>
-                  <h3 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
+                  <h3 className="min-w-0 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
                     <Link
                       href={`/mushrooms/${species.slug}`}
                       className="hover:text-primary transition"

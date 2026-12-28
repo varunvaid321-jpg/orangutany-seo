@@ -231,7 +231,7 @@ export default async function RecipePage({ params }: { params: Promise<{ recipe:
           &larr; All recipes
         </Link>
         {next ? (
-          <Link href={`/articles/cooking-wild-mushrooms/${next.slug}`} className="text-right text-sm text-primary hover:underline">
+          <Link href={`/articles/cooking-wild-mushrooms/${next.slug}`} className="min-w-0 text-right text-sm text-primary hover:underline">
             Next: {next.recipeName}&nbsp;&rarr;
           </Link>
         ) : (
