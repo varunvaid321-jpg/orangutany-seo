@@ -49,7 +49,7 @@ const species: SpeciesRecord = {
       externalSource: "Wikipedia",
     },
     {
-      name: "White Dapperling (Leucoagaricus leucothites)",
+      name: "White Dapperling (Leucocoprinus leucothites)",
       image: "lookalike-leucoagaricus-leucothites.jpg",
       imageCredit: {
         source: "iNaturalist",

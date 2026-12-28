@@ -40,12 +40,13 @@ const species: SpeciesRecord = {
     {
       name: "Blushing Bracket (Daedaleopsis confragosa)",
       image: "lookalike-daedaleopsis-confragosa.jpg",
+      imageAlt: "Blushing Bracket (Daedaleopsis confragosa) from below: long, slot-like pores",
       imageCredit: {
         source: "iNaturalist",
-        sourceUrl: "https://www.inaturalist.org/observations/33789284",
-        author: "Nina Filippova",
-        license: "CC BY 4.0",
-        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+        sourceUrl: "https://www.inaturalist.org/observations/400090984",
+        author: "Gwen Englebach",
+        license: "CC0",
+        licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
       },
       distinction:
         "Similar shape and slot-like pores, but the pore surface turns pink to red when bruised and the cap is brownish.",
@@ -55,10 +56,11 @@ const species: SpeciesRecord = {
     {
       name: "Hairy Bracket (Trametes hirsuta)",
       image: "lookalike-trametes-hirsuta.jpg",
+      imageAlt: "Hairy Bracket (Trametes hirsuta) from below: small, round pores",
       imageCredit: {
         source: "iNaturalist",
-        sourceUrl: "https://www.inaturalist.org/observations/189504151",
-        author: "Tyler Bishop",
+        sourceUrl: "https://www.inaturalist.org/observations/422132592",
+        author: "chrischalfant",
         license: "CC BY 4.0",
         licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
       },
@@ -70,10 +72,11 @@ const species: SpeciesRecord = {
     {
       name: "Birch Mazegill (Lenzites betulinus)",
       image: "lookalike-trametes-betulina.jpg",
+      imageAlt: "Birch Mazegill (Lenzites betulinus) from below: gill-like plates",
       imageCredit: {
         source: "iNaturalist",
-        sourceUrl: "https://www.inaturalist.org/observations/146045189",
-        author: "martin_livezey",
+        sourceUrl: "https://www.inaturalist.org/observations/142214615",
+        author: "Anne Parker",
         license: "CC BY 4.0",
         licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
       },
