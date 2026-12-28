@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Clitocybe",
   },
   summary:
-    "A big, fleshy, grayish-white mushroom with a distinctive sweetish smell that divides opinion like few other fungi. Widely eaten across continental Europe — especially France, Spain, and Eastern Europe — yet increasingly viewed with suspicion by modern mycologists because it contains nebularine, a toxic nucleoside that can cause gastrointestinal distress in a significant minority of people.",
+    "A big, fleshy, grayish-white mushroom with a distinctive sweetish smell that divides opinion like few other fungi. Still eaten by some people across continental Europe — especially France, Spain, and Eastern Europe — yet increasingly viewed with suspicion by modern mycologists because it contains nebularine, a toxic nucleoside that can cause gastrointestinal distress in a significant minority of people.",
   description:
-    "Clitocybe nebularis is the mushroom equivalent of a controversial celebrity: famous, divisive, and impossible to ignore. In autumn, it appears in massive fairy rings in deciduous and coniferous woodland, pushing through deep leaf litter in troops that can number in the hundreds. The caps are large and imposing — up to 20 cm across — with a distinctive cloudy gray color that fades to pale buff with age. The smell is strong, sweetish, and peculiar — some describe it as pleasant, others find it cloying or even nauseating.\n\nThe edibility debate around Clouded Funnel has been raging for decades. In France, it's sold in markets and considered a perfectly good edible if well cooked. In Spain and parts of Eastern Europe, it's eaten without a second thought. But in the UK and Scandinavia, modern field guides increasingly list it as 'not recommended' or 'edible with caution,' and some have moved it to 'avoid.' The reason is nebularine — a cytotoxic nucleoside antibiotic found in the flesh. While thorough cooking appears to break down most of this compound, some people react badly regardless, experiencing nausea, stomach cramps, and diarrhea.\n\nThe taxonomy has also been shuffled around. Some authorities now place it in Lepista rather than Clitocybe (as Lepista nebularis), though Clitocybe nebularis remains the most widely used name. Whatever you call it, it's an unmistakable mushroom once you've learned the combination of large size, gray cap, decurrent gills, strong smell, and habit of growing in fairy rings in deep leaf litter.",
+    "Clitocybe nebularis is the mushroom equivalent of a controversial celebrity: famous, divisive, and impossible to ignore. In autumn, it appears in massive fairy rings in deciduous and coniferous woodland, pushing through deep leaf litter in troops that can number in the hundreds. The caps are large and imposing — up to 20 cm across — with a distinctive cloudy gray color that fades to pale buff with age. The smell is strong, sweetish, and peculiar — some describe it as pleasant, others find it cloying or even nauseating.\n\nThe edibility debate around Clouded Funnel has been raging for decades. Some people in Europe still eat it, but Swiss mushroom inspectors now class it as not edible. In the UK and Scandinavia, modern field guides increasingly list it as 'not recommended' or 'edible with caution,' and some have moved it to 'avoid.' The reason is nebularine — a cytotoxic nucleoside antibiotic found in the flesh. Cooking doesn't remove it, and some people get nausea, stomach cramps and diarrhea.\n\nThe taxonomy has also been shuffled around. Some authorities now place it in Lepista rather than Clitocybe (as Lepista nebularis), though Clitocybe nebularis remains the most widely used name. Whatever you call it, it's an unmistakable mushroom once you've learned the combination of large size, gray cap, decurrent gills, strong smell, and habit of growing in fairy rings in deep leaf litter.",
   identification: {
     cap: "6–20 cm across, convex when young with an inrolled margin, expanding to broadly convex or flat, sometimes with a low central umbo. Surface smooth, dry, covered with a fine grayish bloom when fresh (the 'clouded' look). Color pale gray to gray-brown, fading to whitish-buff with age. Flesh thick and white.",
     gills:
@@ -56,15 +56,15 @@ const species: SpeciesRecord = {
       slug: "clitocybe-nuda",
       image: "lookalike-nuda.jpg",
       distinction:
-        "Similar size and woodland habitat, and also grows in leaf litter. However, Lepista nuda has distinctive violet to purple tints on the cap, gills, and especially the stem — Clitocybe nebularis is gray with no purple whatsoever. The smell is also different: L. nuda has a more floral, perfume-like scent. Both are edible (with caveats).",
+        "Similar size and woodland habitat, and also grows in leaf litter. However, Lepista nuda has distinctive violet to purple tints on the cap, gills, and especially the stem — Clitocybe nebularis is gray with no purple whatsoever. The smell is also different: L. nuda has a more floral, perfume-like scent.",
       externalUrl:
         "https://www.inaturalist.org/taxa/1525548-Collybia-nuda",
       externalSource: "iNaturalist",
     },
   ],
-  edibility: "edible-with-caution",
+  edibility: "inedible",
   edibilityNote:
-    "Widely eaten in continental Europe (France, Spain, Poland, Czech Republic) but increasingly flagged as problematic. Contains nebularine, a cytotoxic nucleoside that can cause gastrointestinal upset in some people even after cooking. Must be thoroughly cooked — never eaten raw. First-time consumers should eat only a small amount to test tolerance. Rejected or downgraded in many modern UK and Scandinavian field guides. Some people eat it for years without issue; others react badly every time.",
+    "Don't eat it, even cooked. Boiling doesn't remove nebularine. It can cause vomiting, diarrhea and stomach cramps. Still eaten by some people in continental Europe (France, Spain, Poland, Czech Republic) but increasingly flagged as problematic. Contains nebularine, a cytotoxic nucleoside that can cause gastrointestinal upset in some people even after cooking. Rejected or downgraded in many modern UK and Scandinavian field guides. Some people react badly every time.",
   gbifKey: 2531072,
   stories: [
     {
@@ -87,7 +87,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "The Czech Grandmother's Rule",
-      text: "Czech mushroom foraging culture has a well-known folk rule for Clitocybe nebularis (locally 'čirůvka mlženka'): boil it first, discard the water, then cook it again. Many Czech and Slovak families have eaten it this way for generations without problems. Whether the double-cooking genuinely removes nebularine or whether Central Europeans simply have more tolerance is still debated by food scientists.",
+      text: "Czech mushroom foraging culture has a well-known folk rule for Clitocybe nebularis (locally 'čirůvka mlženka'): boil it first, discard the water, then cook it again. Many Czech and Slovak families have eaten it this way for generations. Boiling and throwing away the water doesn't remove nebularine.",
       location: "Czech Republic",
       source: "Czech Mycological Society",
     },
@@ -112,7 +112,6 @@ const species: SpeciesRecord = {
     "clitocybe nebularis habitat",
     "clouded funnel mushroom season",
     "clitocybe nebularis vs entoloma sinuatum",
-    "clouded funnel mushroom recipe",
     "clitocybe nebularis uk foraging",
   ],
   funFacts: [

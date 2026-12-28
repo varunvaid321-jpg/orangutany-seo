@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "4–10 cm across, convex when young, flattening with age. Brick-red to reddish-brown, darkest at the center, fading to pale tan or yellowish at the margins. Surface smooth and slightly moist. Young caps often have whitish veil remnants hanging from the edges. The brick-red coloring is the most distinctive feature — Sulphur Tuft is sulfur-yellow, not red.",
     gills:
-      "Attached to the stem (adnate). Pale yellowish-white when young, becoming olive-grey, then purplish-brown as spores mature. This color progression is important — Sulphur Tuft gills turn greenish-black. Crowded and thin.",
+      "Attached to the stem (adnate). Pale yellowish-white when young, becoming olive-grey, then purplish-brown as spores mature. Sulphur Tuft gills turn greenish and then dark too, so gill color alone does not settle it. Crowded and thin.",
     stem: "5–12 cm tall, 0.5–1.5 cm wide. Pale yellowish above, darkening to rusty brown toward the base. No true ring (annulus), but may have a faint fibrous zone from the partial veil. The deadly Funeral Bell often has a thin ring, but the ring can wear off or be missing, so a stem without a ring does not rule it out. If you see a proper ring, stop and re-examine.",
     sporePrint: "Purplish-brown to dark purple-grey.",
     odor: "Mild and pleasant, slightly mushroomy. Not distinctive. Importantly, it lacks the unpleasant bitter smell of Sulphur Tuft.",
@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "hypholoma-fasciculare",
       image: "lookalike-fasciculare.jpg",
       distinction:
-        "The most common confusion species. Cap is sulfur-yellow to greenish-yellow — NOT brick-red. Gills turn greenish-black with age (Brick Cap gills go purplish-brown). Taste is intensely, unmistakably bitter — if you nibble a tiny piece and spit it out, the bitterness is immediate and lingering. Toxic, causing severe gastrointestinal distress and potentially liver damage.",
+        "The most common confusion species. Cap is sulfur-yellow to greenish-yellow — NOT brick-red. Gills turn greenish and then dark. Brick Cap gills go olive-grey and then purple-brown, so the two can look alike at some ages. It tastes very bitter, but it is poisonous, so never taste one to find out. Toxic, causing severe gastrointestinal distress and potentially liver damage.",
       externalUrl:
         "https://www.inaturalist.org/taxa/48767-Hypholoma-fasciculare",
       externalSource: "iNaturalist",
@@ -56,7 +56,7 @@ const species: SpeciesRecord = {
       slug: "armillaria-mellea",
       image: "lookalike-mellea.jpg",
       distinction:
-        "Also grows in dense clusters on wood, but Honey Fungus has a prominent white ring on the stem, white spore print (not purplish-brown), and often has small dark scales on the cap center. Can grow on living trees as well as dead wood — it's a serious tree pathogen. Edible when thoroughly cooked but causes GI upset if undercooked.",
+        "Also grows in dense clusters on wood, but Honey Fungus usually has a pale ring on the stem (it can be hard to see), a white spore print (not purplish-brown), and often has small dark scales on the cap center. Can grow on living trees as well as dead wood — it's a serious tree pathogen. Edible when thoroughly cooked but causes GI upset if undercooked.",
       externalUrl:
         "https://www.inaturalist.org/taxa/55950-Armillaria-mellea",
       externalSource: "iNaturalist",

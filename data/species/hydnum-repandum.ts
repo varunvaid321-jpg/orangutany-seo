@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
       slug: "cantharellus-cibarius",
       image: "lookalike-chanterelle.jpg",
       distinction:
-        "Similar color but has ridges (false gills) running down the stem — NOT spines. A quick flip will settle it instantly: spines vs. ridges. Both are excellent edibles, so this is a happy confusion either way.",
+        "Similar color but has ridges (false gills) running down the stem — NOT spines. Look underneath: spines vs. ridges. That only compares these two. It does not rule out other mushrooms, such as the poisonous Jack O'Lantern, which gets mistaken for a chanterelle.",
       externalUrl:
         "https://www.mushroomexpert.com/cantharellus_cibarius.html",
       externalSource: "MushroomExpert",

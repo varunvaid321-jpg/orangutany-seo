@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { getSpeciesBySlug } from "@/data/species";
-import { SafetyMark } from "@/components/species/safety-mark";
+import { SafetyMark, markFor } from "@/components/species/safety-mark";
 import { NewsImg } from "./news-img";
 
 /**
@@ -15,7 +15,7 @@ export function NewsSpeciesPhoto({ src, alt, species, children }: { src: string;
     <figure className="min-w-0">
       <div className="overflow-hidden rounded-lg border border-border/40">
         <NewsImg src={src} alt={alt} className="block aspect-[4/3] h-auto w-full bg-black/40 object-contain" />
-        {s && <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />}
+        {s && <SafetyMark {...markFor(s)} />}
       </div>
       <figcaption className="mt-2 text-xs text-muted-foreground">{children}</figcaption>
     </figure>

@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "Don't let the size fool you. Galerina marginata is a tiny, innocent-looking brown mushroom that grows on rotting wood — and it contains the exact same amatoxins that make the Death Cap one of the deadliest organisms on Earth. It's responsible for multiple documented fatalities and is regularly confused with edible species.",
   description:
-    "If the Death Cap is the notorious serial killer of the mushroom world, the Funeral Bell is the quiet one nobody suspects. It's small, brown, and utterly unremarkable-looking — the kind of mushroom you'd walk past a thousand times without a second glance. But gram for gram, it's just as lethal as Amanita phalloides. The amatoxins it produces destroy your liver and kidneys over the course of several agonizing days, and by the time symptoms appear (6-12 hours after eating), the damage is often irreversible.\n\nWhat makes Galerina marginata especially dangerous is what it looks like. It grows in clusters on decaying wood — exactly like the popular edible Sheathed Woodtuft (Kuehneromyces mutabilis), a favorite of European foragers. It also bears an uncomfortable resemblance to Honey Mushrooms and, critically, to certain Psilocybe species that grow on wood chips. Every few years, someone looking for a psychedelic trip ends up in the ICU instead. A faint ring on the stem and a rusty brown spore print are clues, but the ring can fall off and neither one can prove which mushroom you have.\n\nIt fruits year-round in mild climates, peaking in autumn, and is found on every continent except Antarctica. It's one of the most widespread deadly mushrooms on the planet, and its ordinariness is exactly what makes it so dangerous. Mycologists have a saying: \"When in doubt, throw it out.\" Galerina marginata is the reason that saying exists.",
+    "If the Death Cap is the notorious serial killer of the mushroom world, the Funeral Bell is the quiet one nobody suspects. It's small, brown, and utterly unremarkable-looking — the kind of mushroom you'd walk past a thousand times without a second glance. But gram for gram, it's just as lethal as Amanita phalloides. The amatoxins it produces destroy your liver and kidneys over the course of several agonizing days, and symptoms appear 6-12 hours after eating. If someone may have eaten it, call a poison centre at once. Don't wait for symptoms.\n\nWhat makes Galerina marginata especially dangerous is what it looks like. It grows in clusters on decaying wood — exactly like the popular edible Sheathed Woodtuft (Kuehneromyces mutabilis), a favorite of European foragers. It also bears an uncomfortable resemblance to Honey Mushrooms and, critically, to certain Psilocybe species that grow on wood chips. Every few years, someone looking for a psychedelic trip ends up in the ICU instead. A faint ring on the stem and a rusty brown spore print are clues, but the ring can fall off and neither one can prove which mushroom you have.\n\nIt fruits year-round in mild climates, peaking in autumn, and is found on every continent except Antarctica. It's one of the most widespread deadly mushrooms on the planet, and its ordinariness is exactly what makes it so dangerous. Mycologists have a saying: \"When in doubt, throw it out.\" Galerina marginata is the reason that saying exists.",
   identification: {
     cap: "1.5-5 cm across. Convex when young, flattening with age. Honey-brown to tawny when moist, drying to a pale tan from the center outward (hygrophanous). Smooth, slightly sticky when wet. Margin often shows faint striations when moist.",
     gills: "Attached to slightly decurrent. Crowded, yellowish-brown becoming rusty brown as spores mature. Edges may appear slightly lighter.",
@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       name: "Sheathed Woodtuft (Kuehneromyces mutabilis)",
       slug: "kuehneromyces-mutabilis",
       distinction:
-        "Grows in similar clusters on wood. Key differences: Kuehneromyces has a scaly stem below the ring (Galerina's stem is smooth or silky), and the cap dries from the center in a distinctive two-tone pattern. However, the two can grow side by side on the same log — expert-level identification only.",
+        "Grows in similar clusters on wood, even side by side on the same log, and the two can look almost the same. Sheathed Woodtuft usually has a scaly stem below the ring, and Funeral Bell is usually silky there, but this is not reliable. Sometimes only a microscope can separate them, so never use the stem or the cap colour to rule out Funeral Bell. Expert-level identification only.",
     },
     {
       name: "Honey Mushroom (Armillaria mellea)",
@@ -140,13 +140,13 @@ const species: SpeciesRecord = {
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     },
     {
-      filename: "04-field.jpg",
-      alt: "Funeral Bell (Galerina marginata) wild specimen",
-      source: "Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Galerina_marginata_Point_Reyes.jpg",
-      author: "Alan Rockefeller",
+      filename: "05-gills.jpg",
+      alt: "Three Funeral Bells seen from below: tan gills, a thin ring near the cap and dark brown stems with white fibres",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/330789976",
+      author: "Gilles San Martin",
       license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     },
   ],
 };

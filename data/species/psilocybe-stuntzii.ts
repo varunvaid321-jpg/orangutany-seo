@@ -50,6 +50,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   psychoactive: true,
+  deadlyLookalikes: true,
   edibilityNote:
     "Contains psilocybin and psilocin, classified as controlled substances. EXTREME CAUTION: grows alongside the deadly Galerina marginata in wood chip habitats — misidentification can be fatal. This species is documented for educational identification purposes only.",
   gbifKey: 5242543,
@@ -103,6 +104,15 @@ const species: SpeciesRecord = {
       author: "Caleb Brown (Mushroom Observer)",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    },
+    {
+      filename: "06-whole.jpg",
+      alt: "Psilocybe stuntzii growing in moss: shiny brown caps on slim brown stems",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/229195969",
+      author: "Alan Rockefeller",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
   ],
 };

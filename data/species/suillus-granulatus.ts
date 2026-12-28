@@ -131,6 +131,15 @@ const species: SpeciesRecord = {
       license: "CC BY 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
+    {
+      filename: "whole-and-pores.jpg",
+      alt: "Two Weeping Boletes (Suillus granulatus): one shows the shiny orange-brown cap, the other the pale yellow pores and a stem without a ring",
+      source: "Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Suillus-granulatus.jpg",
+      author: "Holger Krisp",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    },
   ],
 };
 

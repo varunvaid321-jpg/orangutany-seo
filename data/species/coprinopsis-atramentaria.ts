@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       slug: "coprinus-comatus",
       image: "lookalike-comatus.jpg",
       distinction:
-        "Taller and more cylindrical with shaggy, upturned white scales covering the cap — looks like a lawyer's wig. Does NOT contain coprine, so it's safe with alcohol. One of the best-known edible mushrooms. If the cap is shaggy and white, it's not the Common Ink Cap.",
+        "Taller and more cylindrical with shaggy, upturned white scales covering the cap — looks like a lawyer's wig. One of the best-known edible mushrooms. Both start egg-shaped and turn black with age, so young or old ones can be mixed up. If you are not sure which one you have, do not eat it, with or without alcohol.",
       externalUrl: "https://www.inaturalist.org/taxa/47392-Coprinus-comatus",
       externalSource: "iNaturalist",
     },

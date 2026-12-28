@@ -22,7 +22,7 @@ const species: SpeciesRecord = {
       "Adnate to sinuate, close. Pale brown when young, darkening to purple-brown to dark violet-brown at maturity. Edges slightly lighter.",
     stem: "4-9 cm tall, 3-7 mm thick. White, silky fibrous surface. Bruises blue readily. Partial veil leaves a fragile, often evanescent annular zone that darkens with spore deposit.",
     sporePrint: "Dark purple-brown to violet-brown.",
-    odor: "Farinaceous (flour-like) when fresh. Bluing reaction: all parts bruise blue to blue-green within minutes of handling — a key diagnostic feature caused by psilocin oxidation.",
+    odor: "Farinaceous (flour-like) when fresh. Bluing reaction: all parts bruise blue to blue-green within minutes of handling, caused by psilocin oxidation. Bluing does not show that a mushroom is safe.",
   },
   habitat:
     "Urban and suburban landscapes with wood chip mulch, garden beds, park trails, highway medians, and commercial landscaping. Strongly associated with hardwood chips (alder, maple, eucalyptus, oak). Occasionally on woody debris in disturbed soils. Rarely in undisturbed forest.",
@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
         "DEADLY. Small brown wood-chip mushroom containing amatoxins. Has a brown spore print (not purple-brown), a membranous ring, and rusty-brown gills. The ring can wear off. Funeral Bell is not known to bruise blue, but another Galerina that also makes amatoxins can. Funeral Bell can also grow mixed in with Psilocybe, so no check of colour, spores or bruising makes a wood-chip mushroom safe.",
     },
     {
-      name: "Blue-ringed Webcap (Psilocybe stuntzii)",
+      name: "Blue Ringer (Psilocybe stuntzii)",
       slug: "psilocybe-stuntzii",
       distinction:
         "Another Pacific Northwest wood-chip Psilocybe. Generally smaller, with a more persistent annulus and slightly darker olive-brown cap. Bruises blue but is considered less potent. Shares the same urban wood-chip habitat.",
@@ -57,7 +57,9 @@ const species: SpeciesRecord = {
         "Bright orange-red to red-brown cap, common in wood chips alongside Psilocybe species. Distinguished by its vivid color, lack of blue bruising, and lighter spore print. Not psychoactive.",
     },
   ],
-  edibility: "edible-with-caution",
+  edibility: "psychoactive",
+  psychoactive: true,
+  deadlyLookalikes: true,
   edibilityNote:
     "Psilocybe allenii is a psychoactive mushroom containing psilocybin and psilocin, which are controlled substances in most jurisdictions. Consumption produces significant psychoactive effects and carries legal, psychological, and physiological risks. It must never be confused with the deadly Galerina marginata, which shares the same wood chip habitat and can fruit alongside Psilocybe species. This species is not recommended for consumption as food.",
   gbifKey: 8351552,
@@ -137,6 +139,15 @@ const species: SpeciesRecord = {
       author: "Alan Rockefeller",
       license: "CC BY-SA 3.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    },
+    {
+      filename: "06-whole.jpg",
+      alt: "Psilocybe allenii laid on grass: caramel caps, brown gills and whitish stems with blue-black marks",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/4742819",
+      author: "Alan Rockefeller",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     },
   ],
 };

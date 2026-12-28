@@ -7740,22 +7740,22 @@
     {
       "imageId": "galerina-marginata-gallery-004",
       "speciesSlug": "galerina-marginata",
-      "source": "wikimedia",
-      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Galerina_marginata_Point_Reyes.jpg",
+      "source": "inaturalist",
+      "sourcePageUrl": "https://www.inaturalist.org/observations/330789976",
       "fileUrl": "",
-      "localPath": "/images/species/galerina-marginata/04-field.jpg",
-      "creator": "Alan Rockefeller",
+      "localPath": "/images/species/galerina-marginata/05-gills.jpg",
+      "creator": "Gilles San Martin",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "attributionText": "Photo by Alan Rockefeller",
-      "width": 0,
-      "height": 0,
-      "orientation": "unknown",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attributionText": "Photo by Gilles San Martin",
+      "width": 2000,
+      "height": 1466,
+      "orientation": "landscape",
       "imageClass": [
         "gallery_general"
       ],
       "showsFeatures": [
-        "cap_top"
+        "gills"
       ],
       "speciesConfidence": "high",
       "sectionRelevance": {

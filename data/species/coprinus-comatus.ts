@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "coprinopsis-atramentaria",
       image: "lookalike-atramentaria.jpg",
       distinction:
-        "Also deliquesces into ink, but the cap is smooth and gray-brown — no shaggy scales. Shorter and stubbier overall. The big danger: it causes violent nausea and heart palpitations if you drink alcohol within several days of eating it (contains coprine, which blocks alcohol metabolism like Antabuse).",
+        "Also deliquesces into ink, but the cap is mostly smooth and gray-brown. Both start egg-shaped, so young ones are easier to mix up. The big danger: it causes violent nausea and heart palpitations if you drink alcohol within several days of eating it (contains coprine, which blocks alcohol metabolism like Antabuse).",
       externalUrl:
         "https://www.inaturalist.org/taxa/48521-Coprinopsis-atramentaria",
       externalSource: "iNaturalist",
@@ -141,6 +141,15 @@ const species: SpeciesRecord = {
       author: "Dr. Hans-Günter Wagner",
       license: "CC BY-SA 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    },
+    {
+      filename: "06-field.jpg",
+      alt: "Three Shaggy Manes (Coprinus comatus) at different ages: tall pale caps covered in shaggy scales, the oldest turning black at the edge",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/photos/762577864",
+      author: "Allison McCabe",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     },
   ],
 };

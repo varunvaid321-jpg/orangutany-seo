@@ -36,7 +36,7 @@ const species: SpeciesRecord = {
       slug: "cantharellus-cibarius",
       image: "lookalike-cibarius.jpg",
       distinction:
-        "The prized original that the False Chanterelle imitates. Golden Chanterelle has thick, blunt, ridge-like FALSE gills (not thin blade gills), firmer and thicker flesh, a fruity apricot-like aroma, and grows from the ground via mycorrhizal roots — never on rotting wood. The false gills vs. true gills difference is the single most reliable field character.",
+        "The prized original that the False Chanterelle imitates. Golden Chanterelle has thick, blunt, ridge-like FALSE gills (not thin blade gills), firmer and thicker flesh, a fruity apricot-like aroma, and grows from the ground with living tree roots. Blunt ridges against thin gills is the most useful clue, but not proof.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Cantharellus_cibarius",
       externalSource: "Wikipedia",

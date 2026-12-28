@@ -40,7 +40,7 @@ const species: SpeciesRecord = {
       name: "Shaggy Parasol (Chlorophyllum rhacodes)",
       slug: "chlorophyllum-rhacodes",
       distinction:
-        "Can cause stomach upset in some people. Very similar shape, but has a WHITE spore print and the flesh stains orange-red when cut. C. molybdites flesh does not turn reddish. Spore print color remains the definitive test.",
+        "Can cause stomach upset in some people. Very similar shape, but has a WHITE spore print and the flesh stains orange-red when cut. The stem base of C. molybdites can stain reddish too, so staining does not settle it. A green spore print points to the poisonous one, but a pale print does not make a mushroom safe.",
     },
     {
       name: "Agaricus campestris (Meadow Mushroom)",

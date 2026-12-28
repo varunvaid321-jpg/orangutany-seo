@@ -13,12 +13,12 @@ const species: SpeciesRecord = {
     genus: "Lycoperdon",
   },
   summary:
-    "The Common Puffball is nature's tiny smoke bomb — squeeze a mature one and it fires a cloud of spores into the air. When young and pure white inside, it's a perfectly good edible mushroom that tastes mild and earthy.",
+    "The Common Puffball is nature's tiny smoke bomb — squeeze a mature one and it fires a cloud of spores into the air. It is an edible species when young, but a white inside alone does not prove that a mushroom is safe to eat.",
   description:
-    "If you grew up anywhere near woods, you've probably stomped on one of these. Kids have been kicking puffballs since forever, watching the brown spore dust erupt like a tiny mushroom volcano. The Latin name \"perlatum\" means \"widespread,\" but it might as well mean \"covered in pearls\" — each young puffball is studded with tiny gem-like warts that give it a sparkly, almost bedazzled look. These little spines rub off easily, leaving a faint net-like pattern on the surface. It's like nature's own disco ball, but make it fungus.\n\nForagers love them because they're easy to identify when you follow one rule: slice it in half. If the inside is pure, marshmallow-white all the way through — no hint of color, no outline of a tiny mushroom forming inside — you're good to eat it. That cross-section check is critical because some seriously dangerous species (like young Amanita \"death cap\" buttons) can look similar from the outside. The moment the interior turns yellowish or olive, the puffball has started producing spores and the texture goes from firm tofu to gross cotton candy. Pass.\n\nThey pop up everywhere — forest trails, lawns, mulched garden beds, even gravel paths. You'll often find them in clusters after autumn rains, sometimes in fairy-ring formations. In traditional medicine, the spore dust was used as a wound dressing to stop bleeding, and some Native American groups called them \"devil's snuffbox.\" Modern research has confirmed that puffball spore dust actually does have mild hemostatic (blood-stopping) properties. Not bad for something most people just kick.",
+    "If you grew up anywhere near woods, you've probably stomped on one of these. Kids have been kicking puffballs since forever, watching the brown spore dust erupt like a tiny mushroom volcano. The Latin name \"perlatum\" means \"widespread,\" but it might as well mean \"covered in pearls\" — each young puffball is studded with tiny gem-like warts that give it a sparkly, almost bedazzled look. These little spines rub off easily, leaving a faint net-like pattern on the surface. It's like nature's own disco ball, but make it fungus.\n\nAlways slice one in half. If there is any hint of color, or the outline of a tiny mushroom forming inside, throw it away. But a pure, marshmallow-white inside does not prove it is safe, because a very young earthball can be nearly white inside too. That cross-section check is still critical because some seriously dangerous species (like young Amanita \"death cap\" buttons) can look similar from the outside. The moment the interior turns yellowish or olive, the puffball has started producing spores and the texture goes from firm tofu to gross cotton candy. Pass.\n\nThey pop up everywhere — forest trails, lawns, mulched garden beds, even gravel paths. You'll often find them in clusters after autumn rains, sometimes in fairy-ring formations. In traditional medicine, the spore dust was used as a wound dressing to stop bleeding, and some Native American groups called them \"devil's snuffbox.\" Modern research has confirmed that puffball spore dust actually does have mild hemostatic (blood-stopping) properties. Not bad for something most people just kick.",
   identification: {
     cap: "2-6 cm across, 3-7 cm tall. Pear-shaped to club-shaped (wider on top, tapering to a stem-like base). White when young, aging to yellowish-brown. Surface covered with short conical spines or \"gems\" (tiny warts) that rub off easily, leaving a faint reticulated pattern underneath. Mature specimens develop an opening (ostiole) at the top where spores puff out.",
-    gills: "No gills. The interior (gleba) is the spore-producing tissue. When young and edible, it's solid white like a marshmallow. As spores mature, the interior turns yellow, then olive-green, then brown and powdery. A mature puffball is basically a bag of spore dust.",
+    gills: "No gills. The interior (gleba) is the spore-producing tissue. When young and edible, it's solid white like a marshmallow. A white inside alone does not prove it is safe. As spores mature, the interior turns yellow, then olive-green, then brown and powdery. A mature puffball is basically a bag of spore dust.",
     stem: "Not a true stem — the lower portion is a sterile base that's more spongy and dense. It persists after the spore mass has dispersed, often seen as empty brown cups on the forest floor in winter.",
     sporePrint: "Olive-brown spore mass (not a traditional spore print — you'd collect the spore dust directly).",
     odor: "Mild and pleasant when young. Older specimens smell musty or slightly unpleasant.",
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "This is the dangerous one. Earthballs are rounder, have a thick rubbery skin (not thin and papery), and the interior is dark purple-black even when young — never pure white. Cut it open: if the inside is dark, drop it immediately. Earthballs cause nasty gastrointestinal poisoning.",
+        "This one is poisonous. Earthballs usually have thicker, tougher skin, and the inside turns purplish and then blackish with age. A very young earthball can be nearly white inside, so a white inside does not prove it is a puffball. If the inside is dark, drop it immediately. Earthballs can cause stomach upset, nausea and vomiting.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -43,7 +43,7 @@ const species: SpeciesRecord = {
       name: "Pear-shaped Puffball (Apioperdon pyriforme)",
       image: "lookalike-pyriforme.jpg",
       distinction:
-        "Grows exclusively on rotting wood (stumps, logs, buried wood) rather than soil. Smoother surface without the prominent gem-like warts. Slightly smaller on average. If it's growing on wood, it's the pear-shaped species.",
+        "Grows exclusively on rotting wood (stumps, logs, buried wood) rather than soil. Smoother surface without the prominent gem-like warts. Slightly smaller on average. Growing on wood is a clue, not proof.",
       externalUrl: "https://www.inaturalist.org/taxa/972793-Apioperdon-pyriforme",
       externalSource: "iNaturalist",
     },
@@ -52,14 +52,14 @@ const species: SpeciesRecord = {
       slug: "calvatia-gigantea",
       image: "lookalike-calvatia.jpg",
       distinction:
-        "Hard to confuse once mature — Giant Puffballs can reach soccer-ball size or larger. But small young specimens could overlap in size. Giants are perfectly round (no stem-like base), have a smooth white surface without gem-like warts, and grow in open grasslands. Also edible when white inside.",
+        "Hard to confuse once mature — Giant Puffballs can reach soccer-ball size or larger. But small young specimens could overlap in size. Giants are perfectly round (no stem-like base), have a smooth white surface without gem-like warts, and grow in open grasslands. Also an edible species when young, but a white inside alone does not prove it is safe.",
       externalUrl: "https://www.mushroomexpert.com/calvatia_gigantea.html",
       externalSource: "MushroomExpert",
     },
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible and good when young — the interior must be pure white and firm throughout. Always slice in half to check. If there's any yellow, olive, or brown discoloration, or if you can see the outline of a developing mushroom inside (which would mean it's a young Amanita, not a puffball), do not eat it. Mild flavor, takes on seasonings well. Slice and saute in butter.",
+    "Edible and good when young — the interior must be pure white and firm throughout. Always slice it in half, but only to reject it: a white inside does not prove it is safe, because a very young poisonous earthball can be nearly white inside too. If there's any yellow, olive, or brown discoloration, or if you can see the outline of a developing mushroom inside (which would mean it's a young Amanita, not a puffball), do not eat it. Mild flavor, takes on seasonings well. Slice and saute in butter.",
   gbifKey: 5243258,
   stories: [
     {
@@ -70,14 +70,14 @@ const species: SpeciesRecord = {
     },
     {
       title: "A Reddit Forager's First Find",
-      text: "A user on r/foraging posted their first-ever wild mushroom harvest in 2021 — a bag full of Common Puffballs from a Vermont trail. They sliced each one in half to verify the white interior, breaded and fried them, and described them as 'like mild mozzarella sticks but earthier.'",
+      text: "A user on r/foraging posted their first-ever wild mushroom harvest in 2021 — a bag full of Common Puffballs from a Vermont trail. They sliced each one in half to verify the white interior, breaded and fried them, and described them as 'like mild mozzarella sticks but earthier.' A white inside alone does not prove a puffball is safe.",
       location: "Vermont, USA",
       source: "r/foraging",
       sourceUrl: "https://www.reddit.com/r/foraging/",
     },
     {
       title: "Earthball Mix-Up Sends Couple to Hospital",
-      text: "In 2018, a couple in Devon, England mistook Common Earthballs for puffballs and cooked them into a risotto. Both experienced severe vomiting and stomach cramps within an hour. The key mistake: they didn't slice them open first — the dark interior would have been an instant giveaway.",
+      text: "In 2018, a couple in Devon, England mistook Common Earthballs for puffballs and cooked them into a risotto. Both experienced severe vomiting and stomach cramps within an hour. They didn't slice them open first. A dark interior is a reason to throw one away, but a very young earthball can be nearly white inside.",
       location: "Devon, England",
       source: "BBC News",
     },

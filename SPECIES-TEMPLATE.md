@@ -52,7 +52,12 @@ const species: SpeciesRecord = {
     // 3 look-alikes, each with a DIFFERENT externalSource
   ],
 
-  edibility: "edible" | "edible-with-caution" | "inedible" | "toxic" | "deadly",
+  // Psilocybin mushrooms: "psychoactive", never an edible value. If a species is "toxic" or "deadly", keep that.
+  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly",
+  // Only for psychoactive species, whatever the value above. Needs a source that found the compound in this species.
+  psychoactive: true,
+  // Shows "Psychoactive. Not safe to eat: deadly look-alikes." Only when lookAlikes names the deadly one and a source backs it.
+  deadlyLookalikes: true,
 
   // Explain WHY. For "edible-with-caution", explain what preparation is needed.
   // For "toxic"/"deadly", explain what happens if ingested.
