@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Sheathed Woodtuft (Kuehneromyces mutabilis)",
       slug: "kuehneromyces-mutabilis",
       distinction:
-        "Also grows in clusters on dead wood. Sheathed Woodtuft has a distinctive ring on the stem, a two-toned cap (dark when wet, pale when dry), and brown (not purple-brown) spore print. Gills never have the greenish tinge. The ring is the key feature.",
+        "Also grows in clusters on dead wood. It usually has a ring on the stem, a two-toned cap (dark when wet, pale when dry), and brown gills and spores without a green tinge. The ring can wear off, and the deadly Funeral Bell looks very similar, so none of this makes a mushroom safe.",
     },
     {
       name: "Brick Cap (Hypholoma lateritium)",
