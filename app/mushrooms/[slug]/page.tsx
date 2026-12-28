@@ -15,6 +15,8 @@ import { MarkedPhoto, ComparisonDisclaimer } from "@/components/species/safety-m
 import { getAuthor } from "@/lib/authors";
 import Link from "next/link";
 import { getCardImage } from "@/lib/card-image";
+import { PoisonHelp } from "@/components/poison-help";
+import { hasPoisonousLookAlike, poisonousWithAlcohol } from "@/lib/poison-lookalikes";
 import { speciesFaqSchema, speciesBreadcrumbSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
@@ -82,6 +84,10 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
   if (!species) notFound();
 
   const imgBase = `/images/species/${species.slug}`;
+  // Someone may be here after a meal: a deadly mushroom's page gives poison help where others offer a scan or Pro.
+  const deadly = species.edibility === "deadly";
+  const poisonHelp = deadly || species.edibility === "toxic" || species.psychoactive || species.lookalikeWarning
+    || poisonousWithAlcohol(species) || hasPoisonousLookAlike(species);
 
   return (
     <article className="mx-auto max-w-5xl px-6 py-6">
@@ -115,13 +121,14 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             {species.lookalikeWarning}
           </p>
         )}
+        {poisonHelp && <PoisonHelp />}
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {species.lookAlikes.length > 0 && (
             <a href="#look-alikes" className="inline-flex min-h-[44px] items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-foreground hover:border-primary">
               Compare {species.lookAlikes.length} look-alike{species.lookAlikes.length > 1 ? "s" : ""}
             </a>
           )}
-          <ScanLink campaign={species.slug} compact />
+          {!deadly && <ScanLink campaign={species.slug} compact />}
         </div>
       </div>
 
@@ -318,7 +325,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           </section>
 
           {/* Scan entry point: possible matches only, never an eating decision */}
-          <TryAndUpgrade campaign={species.slug} />
+          {deadly ? <PoisonHelp /> : <TryAndUpgrade campaign={species.slug} />}
 
           {/* Related Species */}
           {(() => {

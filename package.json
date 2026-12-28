@@ -10,7 +10,8 @@
     "check:authors": "node scripts/check-author-links.mjs",
     "check:news": "node --test scripts/check-news-labels.test.mjs && node scripts/check-news-labels.mjs",
     "check:news-page": "node scripts/test-news-labels.mjs",
-    "check": "npm run check:news && npm run check:authors",
+    "check:poison-box": "npx tsx scripts/test-poison-box.ts",
+    "check": "npm run check:news && npm run check:authors && npm run check:poison-box",
     "start": "next start"
   },
   "dependencies": {

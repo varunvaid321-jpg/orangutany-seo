@@ -50,15 +50,20 @@ export default function DogAteMushroomPage() {
         <section className="rounded-xl border border-red-800/30 bg-red-950/20 p-6">
           <p className="text-lg font-bold leading-snug text-red-300 sm:text-xl">
             If your dog ate a wild mushroom, even hours ago: call your vet
-            or ASPCA Animal Poison Control (or contact{" "}
-            <a href="https://poison.org" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">Poison Control</a>){" "}
-            <a
-              href="tel:888-426-4435"
-              className="font-mono text-red-200 hover:underline"
-            >
-              (888-426-4435)
-            </a>{" "}
-            NOW. Don&apos;t wait. Bring the mushroom or a photo if you can.
+            or an animal poison line NOW. Don&apos;t wait for signs. Bring the mushroom or a photo if you can.
+          </p>
+          <ul className="mt-4 space-y-2 text-base text-foreground/90">
+            <li>
+              <a href="https://www.aspca.org/pet-care/aspca-poison-control" className="underline" target="_blank" rel="noopener noreferrer">ASPCA Animal Poison Control</a>:{" "}
+              <a href="tel:+18884264435" className="whitespace-nowrap font-semibold text-red-200 underline">(888) 426-4435</a>
+            </li>
+            <li>
+              <a href="https://www.petpoisonhelpline.com/" className="underline" target="_blank" rel="noopener noreferrer">Pet Poison Helpline</a>, US, Canada and the Caribbean:{" "}
+              <a href="tel:+18557647661" className="whitespace-nowrap font-semibold text-red-200 underline">(855) 764-7661</a>
+            </li>
+          </ul>
+          <p className="mt-2 text-sm text-foreground/80">
+            Both answer day and night. ASPCA may charge a fee, and Pet Poison Helpline charges one.
           </p>
           <p className="mt-4 text-sm font-semibold text-red-400">
             OK. If you&apos;ve made the call, keep reading. If you
@@ -185,7 +190,7 @@ export default function DogAteMushroomPage() {
             >
               <em>Amanita bisporigera</em>
             </Link>{" "}
-            (destroying angel). These can kill a dog.
+            (destroying angel). These kill dogs.
           </p>
 
           <div className="space-y-4">
@@ -194,9 +199,8 @@ export default function DogAteMushroomPage() {
                 GI Upset Mushrooms (Most Common)
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                Vomiting, diarrhea, lethargy. Unpleasant but survivable.
-                This is the most likely outcome. Your dog feels terrible for
-                12&ndash;24 hours, then bounces back.
+                Vomiting, diarrhea, lethargy. Unpleasant but usually survivable.
+                This is the most likely outcome. Your dog feels terrible, often for a day or two, then bounces back.
               </p>
             </div>
 
@@ -237,8 +241,7 @@ export default function DogAteMushroomPage() {
                 </Link>
                 ,{" "}
                 <em>Amanita pantherina</em>. Dog acts drunk: stumbling,
-                drooling, tremors. Usually recovers within 12 hours with
-                vet monitoring.
+                drooling, tremors. Usually recovers within a day with vet monitoring.
               </p>
             </div>
           </div>
@@ -388,7 +391,7 @@ export default function DogAteMushroomPage() {
                 36&ndash;72 Hours
               </h3>
               <p className="mt-1 text-sm text-foreground/80">
-                Liver failure, sometimes kidney failure too. Not every dog goes through each step, and puppies or dogs that ate a lot can die within 24 hours.
+                Liver failure, sometimes kidney failure too. There may be jaundice (yellowing of eyes and gums), seizures or coma. Not every dog goes through each step, and puppies or dogs that ate a lot can die within 24 hours.
               </p>
             </div>
           </div>
@@ -469,7 +472,7 @@ export default function DogAteMushroomPage() {
           </div>
 
           <p className="mt-4 text-sm font-medium text-foreground/90">
-            The sooner treatment starts, the better.
+            The sooner treatment starts, the better. Do not wait to see if your dog gets sick.
           </p>
         </section>
 
@@ -593,7 +596,7 @@ export default function DogAteMushroomPage() {
                 name: "What should I do if my dog ate a mushroom?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Call your vet or ASPCA Animal Poison Control (888-426-4435) immediately. Do NOT try to make your dog vomit unless a vet tells you to. Grab the mushroom or take photos of it (cap, gills, base, and where it was growing). Note the time the dog ate it, and head to the vet — don't wait for symptoms.",
+                  text: "Call your vet, ASPCA Animal Poison Control (888-426-4435) or Pet Poison Helpline (855-764-7661) immediately. Do NOT try to make your dog vomit unless a vet tells you to. Grab the mushroom or take photos of it (cap, gills, base, and where it was growing). Note the time the dog ate it, and head to the vet — don't wait for symptoms.",
                 },
               },
               {
