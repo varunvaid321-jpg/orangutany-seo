@@ -52,7 +52,7 @@ const species: SpeciesRecord = {
       slug: "galerina-marginata",
       image: "lookalike-marginata.jpg",
       distinction:
-        "DEADLY. Some Galerina species contain amatoxins — the same liver-destroying compounds found in Death Caps. The photo shows one of them, Funeral Bell. It has a similar brown cap, often with a ring on the stem that can wear off, but usually grows on decaying wood, with a rusty-brown spore print (not purple-brown). Confusing a deadly Galerina with a Psilocybe can be fatal. Funeral Bell is not known to bruise blue, but another Galerina that also makes amatoxins can. No check of colour, spores, bruising or where it grows makes a brown mushroom safe.",
+        "DEADLY. Funeral Bell contains amatoxins — the same liver-destroying compounds found in Death Caps. So do some other Galerina species. The photo shows Funeral Bell. It has a similar brown cap, often with a ring on the stem that can wear off, but usually grows on decaying wood, with a rusty-brown spore print (not purple-brown). Confusing a deadly Galerina with a Psilocybe can be fatal. Funeral Bell is not known to bruise blue, but another Galerina that also makes amatoxins can. No check of colour, spores, bruising or where it grows makes a brown mushroom safe.",
       externalUrl: "https://www.mushroomexpert.com/galerina_marginata.html",
       externalSource: "MushroomExpert",
     },
@@ -60,7 +60,7 @@ const species: SpeciesRecord = {
   edibility: "toxic",
   psychoactive: true,
   deadlyLookalikes: true,
-  searchText: "The world's most famous psychoactive mushroom. Toxic: poisonous. Psychoactive. Not safe to eat: deadly look-alikes. Also resembles Liberty Cap and Blue Meanie.",
+  searchText: "The world's most famous psychoactive mushroom. Toxic: poisonous. Not safe to eat: deadly look-alikes. Resembles deadly Galerina, Liberty Cap and Blue Meanie.",
   edibilityNote:
     "Contains psilocybin and psilocin, which are Schedule I controlled substances in the United States and illegal in most countries worldwide. Effects include visual hallucinations, altered perception of time, euphoria, and anxiety. While psilocybin has a relatively low physiological toxicity and fatal overdoses are extremely rare, it is not a food mushroom. Psychological risks include panic attacks, psychotic episodes, and dangerous behavior during intoxication. Do not consume this mushroom.",
   gbifKey: 5242510,

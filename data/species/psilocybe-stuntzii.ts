@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
   edibility: "toxic",
   psychoactive: true,
   deadlyLookalikes: true,
-  searchText: "Contains psilocybin; illegal in most places. Toxic: poisonous. Psychoactive. Not safe to eat: deadly look-alikes (Deadly Galerina). Also resembles Wavy Cap.",
+  searchText: "Contains psilocybin. Toxic: poisonous. Psychoactive. Not safe to eat: deadly look-alikes (Deadly Galerina). Also resembles Wavy Cap.",
   edibilityNote:
     "Contains psilocybin and psilocin, classified as controlled substances. EXTREME CAUTION: grows alongside the deadly Galerina marginata in wood chip habitats — misidentification can be fatal. This species is documented for educational identification purposes only.",
   gbifKey: 5242543,

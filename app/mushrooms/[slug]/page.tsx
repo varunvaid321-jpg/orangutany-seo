@@ -256,6 +256,10 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                   const laImage = linkedSpecies && linkedSpecies.images.length > 0
                     ? `/images/species/${la.slug}/${linkedSpecies.images[0].filename}`
                     : la.image && existsSync(path.join(process.cwd(), "public", imgBase, la.image)) ? `${imgBase}/${la.image}` : undefined;
+                  // The photo is the linked species' own, so name that species when the entry covers a wider group.
+                  const laAlt = linkedSpecies && !la.name.includes(linkedSpecies.scientificName) && !la.name.includes(linkedSpecies.commonName)
+                    ? `${linkedSpecies.commonName} (${linkedSpecies.scientificName})`
+                    : la.name;
                   return (
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
                     <div className="flex flex-col sm:flex-row gap-0">
@@ -270,7 +274,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">{titleName(species.commonName)}</figcaption>
                         </figure>
                         <figure className="m-0">
-                          <MarkedPhoto src={laImage} alt={la.name} {...markFor(linkedSpecies)} className="aspect-square" />
+                          <MarkedPhoto src={laImage} alt={laAlt} {...markFor(linkedSpecies)} className="aspect-square" />
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
                         </figure>
                       </div>
