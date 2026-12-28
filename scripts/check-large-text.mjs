@@ -1,10 +1,11 @@
 /**
- * Large text on a phone: is anything worse than in another build of the site?
- * Opens every page at 320 and 390 px with 100, 150 and 200 percent text, and counts the pieces of text that run
- * past the screen or are cut off by their box. At 100 percent it also looks for words broken in the middle.
+ * Large text: is anything worse than in another build of the site?
+ * Opens every page at phone, tablet and desktop widths (320, 390, 768 and 1280 px) with 100, 150 and 200 percent
+ * text. A page is worse if a piece of text runs past the screen or is cut off by its box and did not in the old
+ * build. At 100 percent it is also worse if more words are broken in the middle.
  *
  * Run: node scripts/check-large-text.mjs <old out folder> <new out folder> [only pages with this in the address]
- * Needs Playwright with Chromium, which is not a dependency of this site. Takes about a minute.
+ * Needs Playwright with Chromium, which is not a dependency of this site. Takes a few minutes.
  */
 import { createServer } from "node:http";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
@@ -16,7 +17,7 @@ if (!oldDir || !newDir) {
   console.error("Usage: node scripts/check-large-text.mjs <old out folder> <new out folder> [part of an address]");
   process.exit(2);
 }
-const WIDTHS = [320, 390];
+const WIDTHS = [320, 390, 768, 1280];
 const SIZES = [100, 150, 200];
 const TYPES = { ".html": "text/html", ".css": "text/css", ".woff2": "font/woff2" };
 const PIXEL = Buffer.from("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", "base64");
@@ -101,10 +102,18 @@ await Promise.all(Array.from({ length: 4 }, async () => {
       t.oldBroken += before[key].broken.length > 0;
       t.newBroken += after[key].broken.length > 0;
       const normal = key.endsWith(" 100%");
-      if (after[key].past.length > before[key].past.length || (normal && after[key].broken.length > before[key].broken.length)) {
+      // By the words themselves, not the count: one label newly cut off must not hide behind another that got fixed.
+      const left = [...before[key].past];
+      const added = after[key].past.filter((x) => {
+        const i = left.indexOf(x);
+        if (i < 0) return true;
+        left.splice(i, 1);
+        return false;
+      });
+      if (added.length || (normal && after[key].broken.length > before[key].broken.length)) {
         worse++;
         console.log(`WORSE ${file} at ${key}: ${before[key].past.length} -> ${after[key].past.length} past the edge`,
-          JSON.stringify(after[key].past.filter((x) => !before[key].past.includes(x)).slice(0, 4)),
+          JSON.stringify(added.slice(0, 4)),
           normal && after[key].broken.length ? `broken: ${after[key].broken.slice(0, 4)}` : "");
       }
     }
