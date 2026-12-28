@@ -94,7 +94,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "Why Taste Does Not Tell Them Apart",
-      text: "Sulphur Tuft is very bitter, so tasting a piece can sound like an easy way to rule it out. It is not. The First Nature guide says Brick Cap can taste either mild or bitter, and that taste is no help in identifying it. Michigan State University Extension adds that some deadly Amanita mushrooms are reported to taste good. Compare the gills instead: Sulphur Tuft gills turn olive-green, while Brick Cap gills turn olive-grey and then purplish brown.",
+      text: "Sulphur Tuft is very bitter, so tasting a piece can sound like an easy way to rule it out. It is not. The First Nature guide says Brick Cap can taste either mild or bitter, and that taste is no help in identifying it. Michigan State University Extension adds that some deadly Amanita mushrooms are reported to taste good. Gill color is a better clue, but not proof: Sulphur Tuft gills turn olive-green, while Brick Cap gills turn olive-grey and then purplish brown. If you are not sure which one you have, do not eat it.",
       location: "United Kingdom and Michigan, USA",
       source: "First Nature, Hypholoma lateritium",
       sourceUrl: "https://www.first-nature.com/fungi/hypholoma-lateritium.php",

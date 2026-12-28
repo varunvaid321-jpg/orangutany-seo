@@ -49,7 +49,7 @@ const species: SpeciesRecord = {
       externalUrl: "https://www.inaturalist.org/taxa/64071-Hypholoma-capnoides",
       externalSource: "iNaturalist",
       distinction:
-        "Grows almost exclusively on conifer stumps (not hardwood). Cap more uniformly ochre-yellow without the strong two-toned hygrophanous effect. Lacks a prominent ring. Purple-brown to violet-gray spore print. Edible. Its gills are pale to light grey when young, without the green tint of the toxic Sulphur Tuft.",
+        "Grows almost exclusively on conifer stumps (not hardwood). Cap more uniformly ochre-yellow without the strong two-toned hygrophanous effect. Lacks a prominent ring. Purple-brown to violet-gray spore print. Generally considered edible, but easily confused with poisonous mushrooms, including the deadly Funeral Bell. Its gills are pale grey when young, without the green tint of the toxic Sulphur Tuft.",
     },
   ],
   edibility: "edible-with-caution",

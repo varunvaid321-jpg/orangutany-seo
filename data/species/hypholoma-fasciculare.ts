@@ -21,7 +21,7 @@ const species: SpeciesRecord = {
     gills: "Adnate (broadly attached to the stem). Start sulfur-yellow, then turn greenish-yellow, and finally darken to purple-brown as spores mature. The green tinge in mid-development is distinctive.",
     stem: "5-10 cm tall, slender, curved, sulfur-yellow above and brownish below. Fibrous, often with faint ring zone from the veil. Hollow or stuffed. Grows in dense clusters with stems fused at the base.",
     sporePrint: "Purple-brown to dark violet-brown.",
-    odor: "Mushroomy but not distinctive. The flesh is intensely bitter, but never taste a mushroom to identify it. Check the gill color and spore print instead.",
+    odor: "Mushroomy but not distinctive. The flesh is intensely bitter, but never taste a mushroom to identify it. Gill color and spore print are useful clues, but they do not prove that a look-alike is safe: the deadly Funeral Bell also grows on wood.",
   },
   habitat:
     "Saprotrophic on dead wood, especially stumps, fallen logs, and buried roots of both broadleaf and coniferous trees. One of the most common wood-decay fungi in temperate forests. Found in all types of woodland, parks, and gardens wherever dead wood is present.",
@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
       name: "Brick Cap (Hypholoma lateritium)",
       slug: "hypholoma-lateritium",
       distinction:
-        "A related species. Brick Cap has a brick-red to reddish-brown cap center (not orange-brown), and lacks the greenish gill tinge. Brick Cap can be mild or bitter, so taste does not tell them apart. Also grows in clusters on dead wood.",
+        "A related species. Brick Cap has a brick-red to reddish-brown cap center (not orange-brown), and gills that turn olive-grey and then purplish brown. Brick Cap can be mild or bitter, so taste does not tell them apart. Also grows in clusters on dead wood.",
     },
     {
       name: "Honey Fungus (Armillaria mellea)",
