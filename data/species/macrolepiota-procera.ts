@@ -86,7 +86,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "Polish Grandmother's Foraging Rule",
-      text: "A popular post on r/foraging described a Polish grandmother's ironclad rule: 'If the ring slides, you eat. If it doesn't slide, you leave it.' She was referring to the movable ring on the Parasol's stem — a useful feature, but not a safe rule. The poisonous Green-Spored Parasol has a ring too and is easily confused with the Parasol, so never decide by the ring. Take a spore print: the poisonous one's is green.",
+      text: "A popular post on r/foraging described a Polish grandmother's ironclad rule: 'If the ring slides, you eat. If it doesn't slide, you leave it.' She was referring to the movable ring on the Parasol's stem — a useful feature, but not a safe rule. The poisonous Green-Spored Parasol has a ring too and is easily confused with the Parasol, so never decide by the ring. Take a spore print: the Green-Spored Parasol's is greenish. A white print is not proof either, because the deadly Death Cap has one too.",
       location: "Poland",
       source: "r/foraging",
       sourceUrl: "https://www.reddit.com/r/foraging/",
@@ -116,7 +116,7 @@ const species: SpeciesRecord = {
     "breaded parasol mushroom cap",
   ],
   funFacts: [
-    "The Parasol's stem ring is movable — you can literally slide it up and down like a bracelet. It is a useful feature, but a ring does not make a mushroom safe: the poisonous Green-Spored Parasol has a ring too, so always take a spore print.",
+    "The Parasol's stem ring is movable — you can literally slide it up and down like a bracelet. It is a useful feature, but a ring does not make a mushroom safe: the poisonous Green-Spored Parasol has a ring too. Always take a spore print, but a white print is not proof either, because the deadly Death Cap has one too.",
     "In Central Europe, people bread and fry the massive caps like a Wiener Schnitzel. A single large Parasol cap can cover an entire dinner plate.",
     "The name 'procera' means 'tall' in Latin — fitting for a mushroom that can stand over 30 cm, making it one of the tallest common mushrooms in Europe.",
     "Parasol Mushrooms are saprotrophic, meaning they eat dead plant matter instead of partnering with tree roots. This is why you find them in open grasslands and meadows, not just in forests.",

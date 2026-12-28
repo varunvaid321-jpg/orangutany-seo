@@ -8,7 +8,16 @@ import { speciesFaqSchema } from "../lib/schema";
 
 const problems: string[] = [];
 
+// Tasting is never a way to tell a mushroom from a poisonous one. The bolete pages still suggest it
+// against the Bitter Bolete, which is not poisonous. Take them off this list when they are reworded.
+const TASTE_TEST = /taste[- ]test|tongue test|nibbl|(tiny|small|little) (taste|bite?) |taste a (tiny|small|little)|spit it out|taste[^.]*(key identification|useful identification|separates)/i;
+const BOLETES_TO_REWORD = ["tylopilus-felleus", "boletus-edulis", "boletus-pinophilus", "boletus-reticulatus", "imleria-badia"];
+
 for (const s of allSpecies) {
+  if (!BOLETES_TO_REWORD.includes(s.slug)) {
+    const texts = [s.description, s.edibilityNote, ...Object.values(s.identification), ...s.lookAlikes.map((l) => l.distinction), ...s.stories.flatMap((x) => [x.title, x.text]), ...s.funFacts];
+    for (const t of texts) if (t && TASTE_TEST.test(t)) problems.push(`${s.slug}: suggests tasting to identify: "${t.match(TASTE_TEST)![0]}"`);
+  }
   for (const q of speciesFaqSchema(s).mainEntity) {
     const text = q.acceptedAnswer.text;
     if (!/[.!?]["')]*$/.test(text)) problems.push(`${s.slug}: "${q.name}" is cut off: ...${text.slice(-60)}`);
