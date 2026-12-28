@@ -37,6 +37,16 @@ for (const s of allSpecies) {
   if (s.cautionLine && !/after cooking|even cooked|well-cooked/.test(s.edibilityNote)) problems.push(`${s.slug}: the eating note doesn't say that cooked ones can cause illness`);
 }
 
+// A page that lists a poisonous look-alike can't also say that there is none, or that it can't be confused.
+const DANGER = /deadly|fatal|toxic|poisonous|death cap/i;
+const DENIAL = /\b(no|few|without) (known |real |serious |truly )?(dangerous |deadly |toxic |poisonous )?(look-?alikes|doubles)|never confuse (it|them)|hard to mistake(?! for)|unlike anything else in the forest/i;
+for (const s of allSpecies) {
+  const listsDanger = s.lookAlikes.some((l) => DANGER.test(`${l.name} ${l.distinction}`) || ["deadly", "toxic"].includes((l.slug && getSpeciesBySlug(l.slug)?.edibility) || ""));
+  if (!listsDanger) continue;
+  const texts = [s.summary, s.description, s.edibilityNote, ...Object.values(s.identification), ...s.lookAlikes.map((l) => l.distinction), ...s.stories.map((x) => x.text), ...s.funFacts];
+  for (const t of texts) if (t && DENIAL.test(t)) problems.push(`${s.slug}: lists a poisonous look-alike but says "${t.match(DENIAL)![0]}"`);
+}
+
 if (problems.length) {
   console.error(problems.join("\n"));
   process.exit(1);

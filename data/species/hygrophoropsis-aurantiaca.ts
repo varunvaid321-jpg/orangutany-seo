@@ -69,7 +69,7 @@ const species: SpeciesRecord = {
   stories: [
     {
       title: "The Chanterelle Hunter's Rite of Passage",
-      text: "Ask any experienced chanterelle forager about False Chanterelles and they'll smile knowingly. Getting fooled by Hygrophoropsis aurantiaca at least once is practically a rite of passage. The moment you get home, slice one open, see the thin gills and limp flesh, and realize you don't have chanterelles — that's the lesson that sticks. After that, you never confuse them again.",
+      text: "Ask any experienced chanterelle forager about False Chanterelles and they'll smile knowingly. Getting fooled by Hygrophoropsis aurantiaca at least once is practically a rite of passage. The moment you get home, slice one open, see the thin gills and limp flesh, and realize you don't have chanterelles — that's the lesson that sticks. Keep checking every one, though: the toxic Jack O'Lantern looks similar too.",
       location: "Foraging communities worldwide",
       source: "Mushroom foraging folklore",
     },
