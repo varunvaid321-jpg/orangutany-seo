@@ -82,7 +82,7 @@ export default function BestEdiblePage() {
                 loading="lazy"
               />
             )}
-            <div className="flex flex-col justify-center py-4 pr-4">
+            <div className="flex flex-col justify-center py-4 pr-2 sm:pr-4 [overflow-wrap:anywhere]">
               <span className="text-xs font-bold text-green-400">#{i + 1}</span>
               <h2 className="text-lg font-semibold text-foreground group-hover:text-primary transition">
                 {species!.commonName}

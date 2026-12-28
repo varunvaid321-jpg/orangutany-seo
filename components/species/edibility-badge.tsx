@@ -11,7 +11,7 @@ export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning }: { 
   const s = lookalikeWarning ? { bg: "bg-amber-500", text: "text-black", label: "Deadly look-alike" } : styles[edibility] ?? { bg: "bg-gray-800/50", text: "text-gray-300", label: "Edibility Unknown" };
   const p = psychoactive ? styles.psychoactive : null;
   return (
-    <span className="inline-flex items-center gap-2">
+    <span className="inline-flex flex-wrap items-center gap-2 [overflow-wrap:anywhere]">
       <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium ${s.bg} ${s.text}`}>
         <span className="inline-block h-2 w-2 rounded-full bg-current" />
         {s.label}

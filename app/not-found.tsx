@@ -14,7 +14,7 @@ export default function NotFound() {
       <p className="mb-8 text-lg text-muted-foreground">
         This page doesn&apos;t exist. It may have been moved or removed.
       </p>
-      <div className="flex gap-4">
+      <div className="flex flex-wrap justify-center gap-4">
         <Link
           href="/"
           className="rounded-lg bg-primary px-6 py-3 font-medium text-background transition hover:bg-primary/90"

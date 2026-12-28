@@ -338,7 +338,7 @@ const STYLES: { num: number; tag: string; render: () => React.ReactNode }[] = [
 
 export default function LogoPage() {
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-[#f0e4cc]">
+    <div className="min-h-screen bg-[#0a0a0a] text-[#f0e4cc] [word-break:break-word]">
 
       {/* ─── Sticky Section Nav ─── */}
       <nav className="sticky top-0 z-50 border-b border-[rgba(100,140,100,0.1)] bg-[#0a0a0a]/95 backdrop-blur-sm">

@@ -26,9 +26,18 @@ img, video, iframe, embed, object, table {
   max-width: 100%;
 }
 
-/* Phone numbers stay on one line */
-a[href^="tel:"] {
-  white-space: nowrap;
+@layer base {
+  /* Grid columns may get narrower than their longest word, so large text on a phone wraps instead of running
+     off the screen. In flex rows, add min-w-0 or [overflow-wrap:anywhere] where long text needs it. */
+  :where(.grid) > * {
+    min-width: 0;
+  }
+
+  /* Phone numbers stay on one line, unless the number alone is wider than the line */
+  a[href^="tel:"] {
+    display: inline-block;
+    max-width: 100%;
+  }
 }
 
 /* Ensure pre/code blocks scroll instead of overflowing */

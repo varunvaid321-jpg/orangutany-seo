@@ -93,7 +93,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Do NOT try to make your dog vomit</strong> unless a vet
                 tells you to. Hydrogen peroxide gets thrown around on forums. It
                 can cause chemical burns in the esophagus. Wait for professional
@@ -105,7 +105,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>
                   Grab the mushroom (or whatever&apos;s left).
                 </strong>{" "}
@@ -119,7 +119,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Take photos.</strong> The whole mushroom. The gills
                 underneath. The base where it meets the ground. Where it was
                 growing: grass, mulch, under a tree. All of this helps
@@ -131,7 +131,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Note what time the dog ate it.</strong> The vet needs
                 this. If you&apos;re not sure, give your best estimate.
               </p>
@@ -141,7 +141,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Head to the vet.</strong> Don&apos;t Google first. Go.
                 You can read the rest of this article in the waiting room.
               </p>
@@ -423,7 +423,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Induce vomiting</strong> if the mushroom was eaten
                 recently (usually within 1&ndash;2 hours).
               </p>
@@ -433,7 +433,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Activated charcoal</strong> to absorb remaining toxins
                 in the GI tract.
               </p>
@@ -443,7 +443,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Blood work</strong> for liver and kidney function.
                 They&apos;ll likely recheck at 24 and 48 hours.
               </p>
@@ -453,7 +453,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>IV fluids</strong> to support organ function and flush
                 toxins.
               </p>
@@ -463,7 +463,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>For suspected amatoxin poisoning:</strong> silibinin
                 (milk thistle extract), n-acetylcysteine, and aggressive liver
                 support. This is the heavy protocol.
@@ -488,7 +488,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Walk your yard daily</strong>, especially after rain.
                 Mushrooms can pop up overnight. One morning your yard is clear,
                 the next morning there&apos;s a dozen.
@@ -499,7 +499,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Pick mushrooms before your dog can.</strong> Morning
                 rounds. Get out there before you let the dog out. Takes less
                 than 5 minutes.
@@ -510,7 +510,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Keep dogs on leash</strong> in wooded areas during
                 mushroom season (fall and spring, mainly).
               </p>
@@ -520,7 +520,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Train the &ldquo;leave it&rdquo; command.</strong>{" "}
                 Seriously. This saves dogs. It takes less time than you think to
                 teach and it works on mushrooms, chicken bones, dead squirrels
@@ -532,7 +532,7 @@ export default function DogAteMushroomPage() {
               <span className="mt-0.5 flex-shrink-0 text-muted-foreground">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Consider a muzzle</strong> for chronic mushroom-eating
                 dogs on walks. Not punishment, protection. Some dogs just
                 will not stop eating things off the ground.

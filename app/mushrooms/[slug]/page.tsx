@@ -151,7 +151,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
               </h2>
               <ul className="space-y-2">
                 {species.funFacts.map((fact, i) => (
-                  <li key={i} className="flex gap-3 rounded-lg border border-border bg-card p-3 text-sm text-foreground/85">
+                  <li key={i} className="flex gap-3 rounded-lg border border-border bg-card p-3 text-sm text-foreground/85 [overflow-wrap:anywhere]">
                     <span className="mt-0.5 flex-shrink-0 text-primary">&#9679;</span>
                     {fact}
                   </li>
@@ -171,7 +171,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                   <div key={i} className="rounded-lg border border-border bg-card p-4">
                     <h3 className="text-sm font-semibold text-foreground">{story.title}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-foreground/80">{story.text}</p>
-                    <div className="mt-2 flex flex-wrap gap-3 text-xs text-muted-foreground">
+                    <div className="mt-2 flex flex-wrap gap-3 text-xs text-muted-foreground [overflow-wrap:anywhere]">
                       <span>{story.location}</span>
                       {story.source && (
                         <>
@@ -288,7 +288,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                             href={la.externalUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="mt-2 inline-flex items-center gap-1 text-xs text-primary hover:underline"
+                            className="mt-2 inline-flex items-center gap-1 text-xs text-primary hover:underline [overflow-wrap:anywhere]"
                           >
                             Read more on {la.externalSource} &rarr;
                           </a>
@@ -433,7 +433,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
               </h3>
               <div className="flex flex-wrap gap-2">
                 {species.seoQueries.map((q) => (
-                  <span key={q} className="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                  <span key={q} className="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground [overflow-wrap:anywhere]">
                     {q}
                   </span>
                 ))}
@@ -464,7 +464,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             <h3 className="mb-2 mt-4 text-xs font-semibold uppercase tracking-wider text-primary">Taxonomy</h3>
             <dl className="space-y-1 text-xs">
               {Object.entries(species.taxonomy).map(([key, val]) => (
-                <div key={key} className="flex justify-between">
+                <div key={key} className="flex flex-wrap justify-between [overflow-wrap:anywhere]">
                   <dt className="capitalize text-muted-foreground">{key}</dt>
                   <dd className="text-foreground/90">{val}</dd>
                 </div>

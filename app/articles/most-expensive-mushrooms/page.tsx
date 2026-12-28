@@ -94,7 +94,7 @@ export default function MostExpensiveMushroomsPage() {
               </Link>
             </li>
             <li>/</li>
-            <li className="text-foreground/60">Most Expensive Mushrooms</li>
+            <li className="min-w-0 text-foreground/60">Most Expensive Mushrooms</li>
           </ol>
         </nav>
 
