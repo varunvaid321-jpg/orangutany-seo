@@ -554,14 +554,7 @@ export default function DogAteMushroomPage() {
             look like, and have your vet&apos;s number saved in your phone.
           </p>
           <p className="mt-3 text-sm text-foreground/70">
-            Need to identify a mushroom your dog found?{" "}
-            <a
-              href="https://orangutany.com"
-              className="text-primary hover:underline"
-            >
-              Orangutany
-            </a>{" "}
-            can help you ID it from a photo.
+            If your dog may have eaten a mushroom, don&apos;t stop to identify it. Call your vet or an animal poison line first.
           </p>
         </section>
 
