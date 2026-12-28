@@ -30,7 +30,7 @@ const jsonLd = {
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": `https://orangutany.com/articles/${slug}`,
+    "@id": `https://guide.orangutany.com/articles/${slug}`,
   },
 };
 
