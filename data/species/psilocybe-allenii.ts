@@ -60,6 +60,7 @@ const species: SpeciesRecord = {
   edibility: "psychoactive",
   psychoactive: true,
   deadlyLookalikes: true,
+  searchText: "How to identify Allen's Psilocybe (Psilocybe allenii). Psychoactive. Not safe to eat: deadly look-alikes such as Funeral Bell. Also resembles Wavy Cap.",
   edibilityNote:
     "Psilocybe allenii is a psychoactive mushroom containing psilocybin and psilocin, which are controlled substances in most jurisdictions. Consumption produces significant psychoactive effects and carries legal, psychological, and physiological risks. It must never be confused with the deadly Galerina marginata, which shares the same wood chip habitat and can fruit alongside Psilocybe species. This species is not recommended for consumption as food.",
   gbifKey: 8351552,

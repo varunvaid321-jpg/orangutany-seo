@@ -19,8 +19,13 @@ for (const s of allSpecies) {
     if (!s.lookAlikes.some((l) => l.slug && getSpeciesBySlug(l.slug)?.edibility === "deadly")) problems.push(`${s.slug}: warns of deadly look-alikes but names none`);
     if (!shareWarning(s)?.includes("deadly look-alikes")) problems.push(`${s.slug}: shared text has no look-alike warning`);
   }
+  if (s.searchText) {
+    if (s.searchText.length > 160) problems.push(`${s.slug}: searchText is ${s.searchText.length} characters`);
+    if (s.deadlyLookalikes && !s.searchText.includes("deadly look-alikes")) problems.push(`${s.slug}: searchText has no look-alike warning`);
+    if (s.cautionLine && !s.searchText.toLowerCase().includes(s.cautionLine.toLowerCase())) problems.push(`${s.slug}: searchText leaves out the cautionLine`);
+  }
   if (s.cautionLine && s.edibility !== "edible-with-caution") problems.push(`${s.slug}: cautionLine only shows with "edible-with-caution"`);
-  if (s.cautionLine && !/even after cooking|after cooking/.test(s.edibilityNote) && !/even cooked/.test(s.edibilityNote)) problems.push(`${s.slug}: the eating note doesn't say that cooked ones can cause illness`);
+  if (s.cautionLine && !/after cooking|even cooked|well-cooked/.test(s.edibilityNote)) problems.push(`${s.slug}: the eating note doesn't say that cooked ones can cause illness`);
 }
 
 if (problems.length) {

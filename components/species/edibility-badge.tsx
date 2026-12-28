@@ -8,7 +8,7 @@ export function fullWarning(s: { edibility: string; deadlyLookalikes?: boolean }
   return `${s.edibility === "deadly" ? "Deadly" : "Toxic"}: poisonous. ${PSYCHOACTIVE_LINE}`;
 }
 
-/** The warning that has to travel with a species when its text is shared without its label. */
+/** The whole warning for a species: under its photos, and wherever its text is shared without its label. */
 export function shareWarning(s: { edibility: string; deadlyLookalikes?: boolean; cautionLine?: string }): string | undefined {
   return fullWarning(s) ?? (s.cautionLine ? `Edible with caution: ${s.cautionLine}.` : undefined);
 }
@@ -22,8 +22,8 @@ const styles: Record<string, { bg: string; text: string; label: string }> = {
   psychoactive: { bg: "bg-purple-900/50", text: "text-purple-300", label: "Psychoactive" },
 };
 
-export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning, deadlyLookalikes }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string; deadlyLookalikes?: boolean }) {
-  const warning = fullWarning({ edibility, deadlyLookalikes });
+export function EdibilityBadge({ edibility, psychoactive, lookalikeWarning, deadlyLookalikes, cautionLine }: { edibility: string; psychoactive?: boolean; lookalikeWarning?: string; deadlyLookalikes?: boolean; cautionLine?: string }) {
+  const warning = shareWarning({ edibility, deadlyLookalikes, cautionLine });
   if (warning) {
     const w = styles[edibility];
     return <span className={`inline-block max-w-full rounded-2xl px-[10px] py-1.5 text-sm font-semibold break-words ${w.bg} ${w.text}`}>{warning}</span>;

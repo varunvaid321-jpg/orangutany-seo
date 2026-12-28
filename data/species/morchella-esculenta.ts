@@ -13,7 +13,7 @@ const species: SpeciesRecord = {
     genus: "Morchella",
   },
   summary:
-    "Morels turn normal people into treasure hunters every spring, but even cooked ones make some people ill. Eat one raw and you could spend the night in the bathroom. It is still one of the most prized ingredients in fine dining.",
+    "Common Morels send people hunting every spring, but true morels can make people ill even after cooking. Raw ones can cause vomiting, cramps, and diarrhea. They are still among the most prized ingredients in fine dining.",
   description:
     "Every April, something strange happens across North America and Europe: otherwise rational adults start sneaking into forests at dawn, guarding GPS coordinates like state secrets, and lying to their neighbors about where they've been. The common morel does this to people. It's one of the most prized wild mushrooms on the planet, with a honeycomb-like cap that looks like something designed by an architect on a fever dream. French cuisine has been obsessed with them for centuries — morilles a la creme is a classic — and dried morels sell for $20-50 per ounce at specialty stores.\n\nMorels have a fascinating relationship with fire. They famously fruit in huge numbers the spring after a forest fire, which has led to an entire subculture of 'burn morel' hunters who chase wildfires across the Pacific Northwest. The science behind it isn't fully understood, but the theory is that fire stress triggers the underground mycelium to fruit aggressively before it dies. Some of the biggest commercial harvests in history have come from burned forests in British Columbia and Idaho.\n\nHere's the catch: you absolutely must cook morels before eating them, and even that is no guarantee. Raw morels can make you seriously ill, and their toxins aren't fully understood. Even after cooking, some people have adverse reactions, especially when paired with alcohol. Morels sauteed in butter with a pinch of salt still have devoted fans.",
   identification: {
@@ -52,16 +52,17 @@ const species: SpeciesRecord = {
       slug: "morchella-elata",
       image: "lookalike-morchella-elata.jpg",
       distinction:
-        "Also a true morel, but a different species. Both can make people ill, even after cooking. Darker ridges (brown to nearly black) with more vertically oriented pits. Tends to fruit slightly earlier and in more coniferous habitats. Some foragers prefer the flavor. The main reason to distinguish them is for your own records.",
+        "Also a true morel, but a different species. True morels can make people ill, even after cooking. Darker ridges (brown to nearly black) with more vertically oriented pits. Tends to fruit slightly earlier and in more coniferous habitats. Some foragers prefer the flavor. The main reason to distinguish them is for your own records.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Morchella_elata",
       externalSource: "Wikipedia",
     },
   ],
   edibility: "edible-with-caution",
-  cautionLine: "can still make people ill after cooking",
+  cautionLine: "true morels can still make people ill after cooking",
+  searchText: "Common Morel: edible with caution. True morels can still make people ill after cooking. Look-alikes: Early Morel and False Morel (can be deadly).",
   edibilityNote:
-    "Never eat morels raw. Raw or undercooked morels can cause vomiting, cramps, and diarrhea. Thorough cooking lowers the risk but doesn't remove it: even cooked, some people react poorly, especially when consuming alcohol alongside. Eating more raises the risk. Highly prized for their flavor.",
+    "Never eat morels raw. Raw or undercooked morels can cause vomiting, cramps, and diarrhea. Thorough cooking lowers the risk but doesn't remove it: even cooked, some people react poorly, especially when consuming alcohol alongside. In a 2023 outbreak in Montana, linked to another true morel (Morchella sextelata), people who ate more were more likely to become ill. Highly prized for their flavor.",
   gbifKey: 2594602,
   stories: [
     {

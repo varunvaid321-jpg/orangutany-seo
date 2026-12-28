@@ -33,7 +33,7 @@ const COPPER = "#c8956c";
 const MUTED = "#c4b49a";
 
 function getHook(edibility: string, psychoactive?: boolean, cautionLine?: string): string {
-  if (cautionLine) return `Careful: it ${cautionLine}`;
+  if (cautionLine) return `Careful: ${cautionLine}`;
   if (psychoactive) return "Not what you think it is";
   switch (edibility) {
     case "deadly":
@@ -125,7 +125,7 @@ function buildDescription(species: typeof allSpecies[0]): string {
       parts.push(`${short} is a prized edible mushroom found by foragers worldwide.`);
       break;
     case "edible-with-caution":
-      parts.push(species.cautionLine ? `${short} ${species.cautionLine}.` : `${short} is edible when prepared correctly, but mistakes happen.`);
+      parts.push(species.cautionLine ? `${short} is edible with caution: ${species.cautionLine}.` : `${short} is edible when prepared correctly, but mistakes happen.`);
       break;
     case "inedible":
       parts.push(`${short} is not edible.`);

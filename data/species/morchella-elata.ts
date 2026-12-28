@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "The dark, smoky cousin of the common morel. Black morels are among the first mushrooms to emerge in spring, and their association with forest fires has created an entire subculture of burn-site foragers who chase last year's wildfires across the western landscape.",
   description:
-    "Black morels are one of the most sought-after wild mushrooms in North America, and their connection to fire has turned morel hunting into something between a sport and a treasure hunt. The year after a forest fire, black morels can erupt in staggering quantities across the burned landscape, drawing commercial pickers who set up camp for weeks and fill truck beds with mushrooms worth more per pound than most cuts of steak.\n\nEven outside burn sites, black morels appear reliably in spring across conifer forests, riparian areas, and disturbed ground. They are typically the first morel species to emerge each season, sometimes pushing through soil while patches of snow still linger nearby. The dark honeycomb cap, ridged and pitted like a tiny cathedral, is unmistakable once you have seen one.\n\nBlack morels should never be eaten raw, and illness can still happen after cooking. The flavor of black morels is deeper and smokier than yellow morels, with an earthy intensity that stands up to bold preparations. They are spectacular stuffed with cream cheese and herbs, sauteed with wild ramps, or dried and ground into a powder that transforms any dish it touches. In the Pacific Northwest, burn morel season draws thousands of foragers each spring, creating a transient community of pickers, buyers, and camp cooks.",
+    "Black morels are one of the most sought-after wild mushrooms in North America, and their connection to fire has turned morel hunting into something between a sport and a treasure hunt. The year after a forest fire, black morels can erupt in staggering quantities across the burned landscape, drawing commercial pickers who set up camp for weeks and fill truck beds with mushrooms worth more per pound than most cuts of steak.\n\nEven outside burn sites, black morels appear reliably in spring across conifer forests, riparian areas, and disturbed ground. They are typically the first morel species to emerge each season, sometimes pushing through soil while patches of snow still linger nearby. The dark honeycomb cap, ridged and pitted like a tiny cathedral, is unmistakable once you have seen one.\n\nBlack morels should never be eaten raw, and true morels can make people ill even after cooking. The flavor of black morels is deeper and smokier than yellow morels, with an earthy intensity that stands up to bold preparations. They are spectacular stuffed with cream cheese and herbs, sauteed with wild ramps, or dried and ground into a powder that transforms any dish it touches. In the Pacific Northwest, burn morel season draws thousands of foragers each spring, creating a transient community of pickers, buyers, and camp cooks.",
   identification: {
     cap: "3-10 cm tall, conical to elongated-conical. Surface covered in a honeycomb pattern of pits and ridges. Ridges are dark brown to black, pits are lighter brown to grayish. The cap is attached directly to the stem at the base (not hanging free like a Verpa). Completely hollow inside.",
     gills: "None. Morels are ascomycetes, not gilled mushrooms. Spores are produced on the inner surfaces of the pits.",
@@ -45,13 +45,14 @@ const species: SpeciesRecord = {
       name: "Morchella esculenta (Yellow Morel)",
       slug: "morchella-esculenta",
       distinction:
-        "Lighter colored, with yellowish to tan pits and paler ridges. Tends to be rounder and less conical. Both can make people ill, even after cooking. Black morels generally fruit earlier in the season and are more associated with conifers and fire.",
+        "Lighter colored, with yellowish to tan pits and paler ridges. Tends to be rounder and less conical. True morels can make people ill, even after cooking. Black morels generally fruit earlier in the season and are more associated with conifers and fire.",
     },
   ],
   edibility: "edible-with-caution",
-  cautionLine: "can still make people ill after cooking",
+  cautionLine: "true morels can still make people ill after cooking",
+  searchText: "Black Morel: edible with caution. True morels can still make people ill after cooking. Look-alikes: Gyromitra esculenta (can be deadly) and Verpa bohemica.",
   edibilityNote:
-    "Never eat it raw. Thorough cooking lowers the risk but doesn't remove it, and illness can still happen after cooking. The toxins in morels aren't fully understood. Popular for its deep, smoky, earthy flavor, and often sauteed, stuffed, dried, or used in cream sauces with asparagus, ramps, and spring onions.",
+    "Never eat it raw. Thorough cooking lowers the risk but doesn't remove it: true morels can make people ill even after cooking. The toxins in morels aren't fully understood. Popular for its deep, smoky, earthy flavor, and often sauteed, stuffed, dried, or used in cream sauces with asparagus, ramps, and spring onions.",
   gbifKey: 2594626,
   stories: [
     {

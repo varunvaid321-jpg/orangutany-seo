@@ -1,5 +1,5 @@
 import type { SpeciesRecord } from "@/lib/types";
-import { fullWarning } from "./edibility-badge";
+import { shareWarning } from "./edibility-badge";
 
 type Edibility = SpeciesRecord["edibility"] | undefined;
 
@@ -17,7 +17,7 @@ const MARK: Record<string, { icon: string; label: string; cls: string }> = {
 export function markFor(s?: SpeciesRecord): { edibility: Edibility; label?: string } {
   if (!s) return { edibility: undefined };
   if (s.lookalikeWarning) return { edibility: "edible-with-caution", label: "Deadly look-alike" };
-  return { edibility: s.edibility, label: fullWarning(s) ?? (s.psychoactive && s.edibility !== "psychoactive" ? `${MARK[s.edibility].label}, psychoactive` : undefined) };
+  return { edibility: s.edibility, label: shareWarning(s) ?? (s.psychoactive && s.edibility !== "psychoactive" ? `${MARK[s.edibility].label}, psychoactive` : undefined) };
 }
 
 /**

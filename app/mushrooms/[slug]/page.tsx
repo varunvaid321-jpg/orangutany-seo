@@ -45,16 +45,9 @@ function sharedSummary(species: SpeciesRecord): string {
 
 /** Page-specific description: the species' own lead sentence, its rating and its main look-alikes. */
 function speciesDescription(species: SpeciesRecord, short: string, edibilityIntro: string): string {
+  if (species.searchText) return species.searchText;
   const lead = leadSentence(species.summary, 110) || `How to identify ${short} (${species.scientificName}).`;
-  // A deadly look-alike is named first.
-  const isDeadly = (l: SpeciesRecord["lookAlikes"][number]) => !!l.slug && getSpeciesBySlug(l.slug)?.edibility === "deadly";
-  const lookAlikes = species.deadlyLookalikes ? [...species.lookAlikes].sort((a, b) => Number(isDeadly(b)) - Number(isDeadly(a))) : species.lookAlikes ?? [];
-  const names = lookAlikes.map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
-  // The long warning can leave no room for two names. Then still name the first look-alike.
-  if (species.deadlyLookalikes && names.length >= 2) {
-    const two = fitDescription([lead, edibilityIntro], [`Look-alikes: ${names[0]} and ${names[1]}.`]);
-    return two.includes("Look-alikes:") ? two : fitDescription([lead, edibilityIntro], [`Look-alike: ${names[0]}.`]);
-  }
+  const names = (species.lookAlikes ?? []).map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
   return fitDescription(
     [lead, edibilityIntro],
     [names.length >= 2 ? `Look-alikes: ${names[0]} and ${names[1]}.` : "", names.length ? `Look-alike: ${names[0]}.` : ""].filter(
