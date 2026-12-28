@@ -1,11 +1,12 @@
 import type { SpeciesImage } from "@/lib/types";
 
-const ORDER = ["full", "cap", "underside", "stem", "habitat"] as const;
+const ORDER = ["full", "cap", "underside", "stem", "cut", "habitat"] as const;
 const LABEL: Record<(typeof ORDER)[number], string> = {
   full: "Full specimen",
   cap: "Cap",
   underside: "Underside",
   stem: "Stem and base",
+  cut: "Cut open",
   habitat: "Habitat",
 };
 
@@ -16,7 +17,7 @@ const LABEL: Record<(typeof ORDER)[number], string> = {
 export function FieldViews({ images, slug }: { images: SpeciesImage[]; slug: string }) {
   const views = ORDER.map((v) => ({ v, img: images.find((i) => i.view === v) })).filter((x) => x.img);
   if (views.length === 0) return null;
-  const missing = ORDER.filter((v) => !views.some((x) => x.v === v));
+  const missing = ORDER.filter((v) => v !== "cut" && !views.some((x) => x.v === v));
   return (
     <section aria-labelledby="field-views">
       <h2 id="field-views" className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">

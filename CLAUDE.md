@@ -64,7 +64,7 @@ Then commit the updated `species-lookup.json` in the amushroom repo. Also add a 
 
 ## MANDATORY: Before Adding a Species
 Before creating ANY new species file, check if it already exists:
-1. Search `data/species/index.ts` and `data/species/*.ts` for the species name (common and scientific)
+1. Run `npm run species:find -- "name"` for the common, scientific and older names. The whole list is `docs/SPECIES-LIST.md`. After adding a species, run `npm run species:update`. `npm run check` fails on a duplicate
 2. If it exists, tell the user immediately — do NOT silently rewrite it
 3. Confirm with the user whether they want to improve the existing page or meant a different species
 4. Common name confusion happens (e.g., "Blushing Bride" = A. novinupta, NOT "The Blusher" = A. rubescens) — always verify the exact species before starting work
@@ -113,6 +113,7 @@ When spawning sub-agents (research, image download, etc.), they do NOT read CLAU
 16. No overclaimed medicinal properties — "studied for" not "cures"
 
 ### Data Completeness
+**New species pages follow `SPECIES-TEMPLATE.md` exactly and must pass `npm run check:species`.** Items 17 and 18 apply only to pages written before it.
 17. 15+ SEO queries including "X vs Y" look-alike comparisons
 18. 5 stories with verifiable sources, 5 fun facts
 19. Correct edibility category

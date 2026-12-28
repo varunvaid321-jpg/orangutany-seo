@@ -10,7 +10,10 @@
     "check:authors": "node scripts/check-author-links.mjs",
     "check:news": "node --test scripts/check-news-labels.test.mjs && node scripts/check-news-labels.mjs",
     "check:news-page": "node scripts/test-news-labels.mjs",
-    "check:species": "npx tsx scripts/check-species-text.ts",
+    "check:species": "npx tsx scripts/check-species-text.ts && npx tsx --test scripts/check-species-template.test.ts scripts/species-list.test.ts && npx tsx scripts/species-list.ts --check && npx tsx scripts/check-species-template.ts",
+    "species:list": "npx tsx scripts/species-list.ts --print",
+    "species:find": "npx tsx scripts/species-list.ts --find",
+    "species:update": "npx tsx scripts/species-list.ts --update",
     "check": "npm run check:news && npm run check:authors && node --test scripts/check-redirects.test.mjs && npm run check:species",
     "start": "next start"
   },

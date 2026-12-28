@@ -15,6 +15,7 @@ import { MarkedPhoto, ComparisonDisclaimer, markFor } from "@/components/species
 import { getAuthor } from "@/lib/authors";
 import Link from "next/link";
 import { getCardImage } from "@/lib/card-image";
+import { SpeciesTemplatePage } from "@/components/species/species-template-page";
 import { speciesFaqSchema, speciesBreadcrumbSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
@@ -65,6 +66,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = `${short} (${species.scientificName}) – ${suffix}`;
   const edibilityIntro = species.lookalikeWarning ? "Has a deadly look-alike."
     : species.deadlyLookalikes ? fullWarning(species)!
+    : species.template === 2 && species.edibility === "edible" ? "Compare it with its look-alikes."
     : species.edibility === "deadly" ? "Deadly."
     : species.edibility === "toxic" ? "Toxic — not safe to eat."
     : species.edibility === "psychoactive" ? "Psychoactive. Not safe to eat."
@@ -89,6 +91,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const species = getSpeciesBySlug(slug);
   if (!species) notFound();
+  if (species.template === 2) return <SpeciesTemplatePage species={species} />;
 
   const imgBase = `/images/species/${species.slug}`;
 

@@ -1,0 +1,60 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+import { allSpecies } from "../data/species";
+import allowed from "../data/species/known-name-clashes.json";
+import saved from "../data/species/species-names.json";
+import { check, find, findClashes, pick, plain, render, type Allowed, type Names, type Page } from "./species-list";
+
+const names = saved as Record<string, Names>;
+const known = allowed as Allowed[];
+const add = (p: Partial<Page>, scientific: string[] = []) => {
+  const page = { slug: "genus-species", commonName: "New Mushroom", scientificName: "Genus species", ...p };
+  const pages: Page[] = [...allSpecies, page];
+  const all = { ...names, [page.slug]: { inatId: 1, scientific, common: [] } };
+  return check(pages, all, known, render(pages, all)).join("\n");
+};
+
+test("today's pages pass, and so does a mushroom we don't have", () => {
+  assert.deepEqual(check(allSpecies, names, known, render(allSpecies, names)), []);
+  assert.equal(add({}), "");
+});
+test("same scientific name under another address", () => assert.match(add({ scientificName: "lepista  NUDA" }), /clitocybe-nuda and genus-species share the scientific name/));
+test("new page under an older name of a page we have", () => assert.match(add({ scientificName: "Collybia nuda" }), /clitocybe-nuda/));
+test("new page whose older name is the name of a page we have", () => assert.match(add({}, ["Amanita phalloides"]), /amanita-phalloides/));
+test("same common name, also as half of a double name, and without The", () => {
+  assert.match(add({ commonName: "Death cap" }), /share the common name/);
+  assert.match(add({ commonName: "Something / King Stropharia" }), /stropharia-rugosoannulata/);
+  assert.match(add({ commonName: "Sickener" }), /russula-emetica/);
+  assert.match(add({ commonName: "Teonanacatl" }), /psilocybe-mexicana/);
+});
+test("the same address twice", () => assert.match(check([...allSpecies, allSpecies[0]], names, known, "").join(), /twice/));
+test("a new page without looked-up names, and a stale list", () => {
+  assert.match(check([...allSpecies, { slug: "a-b", commonName: "X", scientificName: "A b" }], names, known, "").join(), /a-b: its older names haven't been looked up/);
+  assert.match(check(allSpecies, names, known, "old").join(), /out of date/);
+});
+test("an allowed clash covers only its own two pages and name, and needs a reason", () => {
+  assert.match(add({}, ["Agaricus aureus"]), /genus-species/);
+  assert.equal(check(allSpecies, names, known.map((a) => ({ ...a, why: "" })), "").length, findClashes(allSpecies, names).length);
+  for (const a of known) assert.ok(findClashes(allSpecies, names).some((c) => c.pages.join() === [...a.pages].sort().join() && plain(c.name) === plain(a.name)), `${a.name} is no longer shared: remove it`);
+});
+test("find: older name, other English name, moved genus, only in a text, nothing", () => {
+  const f = (q: string) => find(q, allSpecies, names);
+  assert.match(f("Tricholoma nudum").found.join(), /clitocybe-nuda/);
+  assert.match(f("Penny Bun").found.join(), /boletus-edulis/);
+  assert.match(f("Newgenus nebularis").similar.join(), /clitocybe-nebularis/);
+  assert.match(f("Galerina autumnalis").mentioned.join(), /galerina-marginata/);
+  assert.deepEqual(f("Xyz qwerty"), { found: [], similar: [], mentioned: [] });
+  assert.deepEqual(f(" - "), { found: [], similar: [], mentioned: [] });
+});
+test("look-up takes only a single exact match", () => {
+  const taxon = (id: number, name: string, sci: string[] = []) => ({ id, name, names: sci.map((n) => ({ name: n, locale: "sci" })) });
+  assert.equal(pick([taxon(1, "A bc", ["A b"]), taxon(2, "A b")], "A b")?.inatId, 2);
+  assert.deepEqual(pick([taxon(3, "C b", ["A b [as 'x']"])], "A b")?.scientific, ["A b", "C b"]);
+  assert.equal(pick([taxon(1, "A c", ["A b"]), taxon(2, "A d", ["A b"])], "A b"), null);
+  assert.equal(pick([taxon(1, "A bc")], "A b"), null);
+});
+test("the list on disk names every page", () => {
+  const md = readFileSync(new URL("../docs/SPECIES-LIST.md", import.meta.url), "utf8");
+  for (const s of allSpecies) assert.ok(md.includes(`| /mushrooms/${s.slug} |`), s.slug);
+});

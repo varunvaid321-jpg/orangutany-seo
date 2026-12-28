@@ -1,0 +1,1776 @@
+{
+ "agaricus-arvensis": {
+  "inatId": 58699,
+  "scientific": [
+   "Agaricus amanitaeformis",
+   "Agaricus arvensis",
+   "Psalliota arvensis"
+  ],
+  "common": [
+   "Horse Mushroom"
+  ]
+ },
+ "agaricus-bisporus": {
+  "inatId": 61395,
+  "scientific": [
+   "Agaricus bisporus",
+   "Agaricus brunnescens",
+   "Agaricus hortensis"
+  ],
+  "common": [
+   "Crimini Mushroom",
+   "cultivated mushroom",
+   "Portobello Mushroom",
+   "White Button Mushroom"
+  ]
+ },
+ "agaricus-campestris": {
+  "inatId": 143563,
+  "scientific": [
+   "Agaricus campester",
+   "Agaricus campestris",
+   "Agaricus campestris campestris",
+   "Psalliota campestris"
+  ],
+  "common": [
+   "Field Mushroom",
+   "Meadow Mushroom"
+  ]
+ },
+ "agaricus-xanthodermus": {
+  "inatId": 118394,
+  "scientific": [
+   "Agaricus velenovskyi",
+   "Agaricus xanthoderma",
+   "Agaricus xanthodermis",
+   "Agaricus xanthodermus",
+   "Psalliota xanthoderma"
+  ],
+  "common": [
+   "Yellow Stainer",
+   "Yellowing Mushroom"
+  ]
+ },
+ "agrocybe-pediades": {
+  "inatId": 118393,
+  "scientific": [
+   "Agaricus semiorbicularis",
+   "Agrocybe arenicola",
+   "Agrocybe imaii",
+   "Agrocybe pediades",
+   "Agrocybe temulenta",
+   "Naucoria pediades"
+  ],
+  "common": [
+   "Common Fieldcap"
+  ]
+ },
+ "agrocybe-praecox": {
+  "inatId": 1468920,
+  "scientific": [
+   "Agrocybe praecox"
+  ],
+  "common": []
+ },
+ "amanita-caesarea": {
+  "inatId": 204588,
+  "scientific": [
+   "Agaricus aureus",
+   "Amanita aurantia",
+   "Amanita caesarea"
+  ],
+  "common": [
+   "Caesar",
+   "Caesar's mushroom"
+  ]
+ },
+ "amanita-citrina": {
+  "inatId": 63271,
+  "scientific": [
+   "Agaricus mappa",
+   "Amanita citrina"
+  ],
+  "common": [
+   "False Death-cap"
+  ]
+ },
+ "amanita-fulva": {
+  "inatId": 1499889,
+  "scientific": [
+   "Amanita fulva"
+  ],
+  "common": []
+ },
+ "amanita-gemmata": {
+  "inatId": 350046,
+  "scientific": [
+   "Amanita junquillea"
+  ],
+  "common": []
+ },
+ "amanita-jacksonii": {
+  "inatId": 204589,
+  "scientific": [
+   "Amanita jacksonii",
+   "Amanita tullossii"
+  ],
+  "common": [
+   "American Caesar's Mushroom",
+   "American slender caesar",
+   "Jackson's amanita",
+   "Jackson's slender Caesar"
+  ]
+ },
+ "amanita-muscaria": {
+  "inatId": 48715,
+  "scientific": [
+   "Amanita gemmata",
+   "Amanita muscaria",
+   "Amanita muscaria alba",
+   "Amanita puella"
+  ],
+  "common": [
+   "Euro-Asian Fly Agaric",
+   "Fly Agaric",
+   "Fly Amanita"
+  ]
+ },
+ "amanita-novinupta": {
+  "inatId": 57691,
+  "scientific": [
+   "Amanita novinupta"
+  ],
+  "common": [
+   "Blushing Bride Amanita",
+   "New Bride Blusher"
+  ]
+ },
+ "amanita-pantherina": {
+  "inatId": 48418,
+  "scientific": [
+   "Amanita muscaria eu-umbrina",
+   "Amanita pantherina"
+  ],
+  "common": [
+   "European Panther",
+   "Panthercap"
+  ]
+ },
+ "amanita-phalloides": {
+  "inatId": 52135,
+  "scientific": [
+   "Amanita dunensis",
+   "Amanita phalloides"
+  ],
+  "common": [
+   "Death Cap",
+   "Deathcap",
+   "Euro-Asian Death Cap"
+  ]
+ },
+ "amanita-rubescens": {
+  "inatId": 1678242,
+  "scientific": [
+   "Amanita amerirubescens",
+   "Amanita rubescens"
+  ],
+  "common": [
+   "Blushing Amanitas"
+  ]
+ },
+ "amanita-virosa": {
+  "inatId": 58685,
+  "scientific": [
+   "Amanita virosa"
+  ],
+  "common": [
+   "European Destroying Angel"
+  ]
+ },
+ "armillaria-mellea": {
+  "inatId": 55950,
+  "scientific": [
+   "Armillaria (\"mellea\")",
+   "Armillaria melleus",
+   "Armillaria montagnei",
+   "Armillariella mellea"
+  ],
+  "common": [
+   "Honey Fungus",
+   "Honey Mushroom"
+  ]
+ },
+ "artomyces-pyxidatus": {
+  "inatId": 334704,
+  "scientific": [
+   "Artomyces pyxidatus",
+   "Clavaria coronata",
+   "Clavaria pyxidata",
+   "Clavicorona pyxidata"
+  ],
+  "common": [
+   "crown-tipped coral",
+   "crown-tipped coral fungus"
+  ]
+ },
+ "auricularia-auricula-judae": {
+  "inatId": 1138427,
+  "scientific": [
+   "Auricularia auricula-judae"
+  ],
+  "common": []
+ },
+ "bolbitius-titubans": {
+  "inatId": 55474,
+  "scientific": [
+   "Bolbitius titubans",
+   "Bolbitius vitellinus",
+   "Bolbitius vitellinus titubans"
+  ],
+  "common": [
+   "sunny side up mushroom",
+   "yellow fieldcap"
+  ]
+ },
+ "boletus-edulis": {
+  "inatId": 48701,
+  "scientific": [
+   "Boletus betulicola",
+   "Boletus edulis",
+   "Boletus pinetorum"
+  ],
+  "common": [
+   "Cep",
+   "King Bolete",
+   "Penny Bun",
+   "Porcini"
+  ]
+ },
+ "boletus-pinophilus": {
+  "inatId": 335942,
+  "scientific": [
+   "Boletus pinicola",
+   "Boletus pinophilus"
+  ],
+  "common": [
+   "Pine Bolete"
+  ]
+ },
+ "boletus-reticulatus": {
+  "inatId": 350216,
+  "scientific": [
+   "Boletus aestivalis",
+   "Boletus reticulatus"
+  ],
+  "common": [
+   "Summer Bolete",
+   "summer cep"
+  ]
+ },
+ "calocybe-gambosa": {
+  "inatId": 450829,
+  "scientific": [
+   "Calocybe gambosa"
+  ],
+  "common": [
+   "Majska kolobarica",
+   "St. George's Mushroom"
+  ]
+ },
+ "calvatia-gigantea": {
+  "inatId": 57692,
+  "scientific": [
+   "Calvatia gigantea",
+   "Calvatia maxima",
+   "Langermannia gigantea",
+   "Langermannia maxima",
+   "Lycoperdon gigantea",
+   "Lycoperdon giganteum"
+  ],
+  "common": [
+   "giant puffball"
+  ]
+ },
+ "cantharellus-cibarius": {
+  "inatId": 47347,
+  "scientific": [
+   "Cantharellus cibarius",
+   "Cantharellus cibarius cibarius"
+  ],
+  "common": [
+   "Chanterelle",
+   "Golden Chanterelle"
+  ]
+ },
+ "cantharellus-cinnabarinus": {
+  "inatId": 143393,
+  "scientific": [
+   "Agaricus cinnabarinus",
+   "Cantharellus cinnabarinus"
+  ],
+  "common": [
+   "Cinnabar-red Chanterelle",
+   "Red Chanterelle"
+  ]
+ },
+ "cantharellus-formosus": {
+  "inatId": 120443,
+  "scientific": [
+   "Cantharellus formosus"
+  ],
+  "common": [
+   "Pacific Golden Chanterelle"
+  ]
+ },
+ "cerioporus-squamosus": {
+  "inatId": 940028,
+  "scientific": [
+   "Boletus squamosus",
+   "Cerioporus squamosus",
+   "Heteroporus biennis flabelliformis",
+   "Polyporus squamosus"
+  ],
+  "common": [
+   "dryads saddle",
+   "pheasant's back mushroom",
+   "pheasant's back polypore"
+  ]
+ },
+ "chlorociboria-aeruginascens": {
+  "inatId": 122329,
+  "scientific": [
+   "Chlorociboria aeruginascens",
+   "Chlorosplenium aeruginascens",
+   "Dothiorina tulasnei"
+  ],
+  "common": [
+   "Green Elfcup",
+   "Green Wood Cup"
+  ]
+ },
+ "chlorophyllum-molybdites": {
+  "inatId": 117308,
+  "scientific": [
+   "Chlorophyllum esculentum",
+   "Chlorophyllum molybdites",
+   "Lepiota molybdites"
+  ],
+  "common": [
+   "false parasol",
+   "Green-spored Parasol",
+   "vomiter"
+  ]
+ },
+ "chlorophyllum-rhacodes": {
+  "inatId": 56535,
+  "scientific": [
+   "Chlorophyllum rachodes",
+   "Chlorophyllum rhacodes",
+   "Lepiota rachodes",
+   "Lepiota rachodes rachodes",
+   "Lepiota rhacodes",
+   "Macrolepiota rachodes",
+   "Macrolepiota rhacodes",
+   "Macrolepiota venenata"
+  ],
+  "common": [
+   "Shaggy Parasol"
+  ]
+ },
+ "clathrus-ruber": {
+  "inatId": 56534,
+  "scientific": [
+   "Clathrus cancellatus",
+   "Clathrus ruber"
+  ],
+  "common": [
+   "basket stinkhorn",
+   "latticed stinkhorn",
+   "Red Cage Stinkhorn",
+   "red-cage fungus"
+  ]
+ },
+ "clitocybe-dealbata": {
+  "inatId": 1525535,
+  "scientific": [
+   "Clitocybe dealbata",
+   "Collybia dealbata"
+  ],
+  "common": [
+   "Ivory Funnel"
+  ]
+ },
+ "clitocybe-nebularis": {
+  "inatId": 63255,
+  "scientific": [
+   "Agaricus nebularis",
+   "Clitocybe nebularis",
+   "Lepista nebularis"
+  ],
+  "common": [
+   "Clouded Agaric",
+   "Clouded Funnel",
+   "Cloudy Clitocybe",
+   "Cloudy funnelcap"
+  ]
+ },
+ "clitocybe-nuda": {
+  "inatId": 1525548,
+  "scientific": [
+   "Clitocybe nuda",
+   "Collybia nuda",
+   "Lepista nuda",
+   "Tricholoma nudum",
+   "Tricholoma personatum"
+  ],
+  "common": [
+   "Blewit",
+   "Wood Blewit"
+  ]
+ },
+ "conocybe-filaris": {
+  "inatId": 1665287,
+  "scientific": [
+   "Conocybe filaris",
+   "Pholiotina filaris"
+  ],
+  "common": [
+   "fool's conecap"
+  ]
+ },
+ "coprinellus-micaceus": {
+  "inatId": 56318,
+  "scientific": [
+   "Coprinellus micacei",
+   "Coprinellus micaceus",
+   "Coprinus micaceus"
+  ],
+  "common": [
+   "glistening inkcap",
+   "mica cap"
+  ]
+ },
+ "coprinopsis-atramentaria": {
+  "inatId": 48521,
+  "scientific": [
+   "Coprinopsis atramentaria",
+   "Coprinus atramentarius",
+   "Coprinus plicatus"
+  ],
+  "common": [
+   "Alcohol Inky Cap",
+   "Common Ink Cap"
+  ]
+ },
+ "coprinus-comatus": {
+  "inatId": 47392,
+  "scientific": [
+   "Coprinus comatus"
+  ],
+  "common": [
+   "Lawyer's-wig",
+   "Shaggy Ink Cap",
+   "Shaggy Inkcap",
+   "Shaggy Mane"
+  ]
+ },
+ "coprinus-picaceus": {
+  "inatId": 63224,
+  "scientific": [
+   "Coprinopsis picacea",
+   "Coprinus picaceus"
+  ],
+  "common": [
+   "Magpie Inkcap"
+  ]
+ },
+ "cordyceps-militaris": {
+  "inatId": 119118,
+  "scientific": [
+   "Cordyceps militaris"
+  ],
+  "common": [
+   "Scarlet Caterpillar Club"
+  ]
+ },
+ "cortinarius-orellanus": {
+  "inatId": 337849,
+  "scientific": [
+   "Cortinarius orellanus"
+  ],
+  "common": [
+   "fool's webcap"
+  ]
+ },
+ "cortinarius-rubellus": {
+  "inatId": 500053,
+  "scientific": [
+   "Cortinarius rainierensis",
+   "Cortinarius rubellus",
+   "Cortinarius speciosissimus"
+  ],
+  "common": [
+   "deadly webcap"
+  ]
+ },
+ "cortinarius-vanduzerensis": {
+  "inatId": 196528,
+  "scientific": [
+   "Cortinarius vanduzerensis"
+  ],
+  "common": []
+ },
+ "craterellus-cornucopioides": {
+  "inatId": 48607,
+  "scientific": [
+   "Cantharellus cornucopioides",
+   "Craterellus cornucopioides"
+  ],
+  "common": [
+   "Black Trumpet",
+   "Horn-of-plenty"
+  ]
+ },
+ "craterellus-tubaeformis": {
+  "inatId": 350511,
+  "scientific": [
+   "Cantharellus infundibuliformis",
+   "Cantharellus tubaeformis",
+   "Craterellus tubaeformis"
+  ],
+  "common": [
+   "Funnel Chanterelle",
+   "Trumpet Chanterelle",
+   "Winter Chanterelle",
+   "Yellowfoot"
+  ]
+ },
+ "cyclocybe-aegerita": {
+  "inatId": 578456,
+  "scientific": [
+   "Agaricus piopparello",
+   "Agrocybe aegerita",
+   "Agrocybe cylindracea",
+   "Cyclocybe aegerita",
+   "Cyclocybe cylindracea"
+  ],
+  "common": [
+   "Poplar Fieldcap"
+  ]
+ },
+ "daldinia-concentrica": {
+  "inatId": 1146657,
+  "scientific": [
+   "Daldinia concentrica"
+  ],
+  "common": [
+   "Daldinia concentrica group"
+  ]
+ },
+ "entoloma-sinuatum": {
+  "inatId": 510199,
+  "scientific": [
+   "Agaricus sinuatus",
+   "Entoloma eulividum",
+   "Entoloma lividum",
+   "Entoloma sinuatum"
+  ],
+  "common": [
+   "livid pinkgill"
+  ]
+ },
+ "fistulina-hepatica": {
+  "inatId": 123897,
+  "scientific": [
+   "Fistulina hepatica"
+  ],
+  "common": [
+   "Beefsteak Fungus",
+   "Beefsteak Polypore"
+  ]
+ },
+ "flammulina-velutipes": {
+  "inatId": 67594,
+  "scientific": [
+   "Collybia velutipes",
+   "Flammulina velutipes",
+   "Flammulina velutipes velutipes"
+  ],
+  "common": [
+   "Enoki Mushroom",
+   "Velvet Foot",
+   "Velvet shank"
+  ]
+ },
+ "fomes-fomentarius": {
+  "inatId": 127510,
+  "scientific": [
+   "Fomes fomentarius",
+   "Polyporus fomentarius"
+  ],
+  "common": [
+   "Hoof Fungus",
+   "Ice Man Fungus",
+   "Tinder Conk",
+   "White Spongy Trunk Rot"
+  ]
+ },
+ "fomitopsis-betulina": {
+  "inatId": 775410,
+  "scientific": [
+   "Fomitopsis betulina",
+   "Piptoporus betulinus",
+   "Polyporus betulinus"
+  ],
+  "common": [
+   "birch polypore",
+   "Brown Cubical Rot of Birch"
+  ]
+ },
+ "fomitopsis-mounceae": {
+  "inatId": 877361,
+  "scientific": [
+   "Fomitopsis mounceae"
+  ],
+  "common": [
+   "Northern Red Belt"
+  ]
+ },
+ "galerina-marginata": {
+  "inatId": 1672638,
+  "scientific": [
+   "Galerina marginata"
+  ],
+  "common": []
+ },
+ "ganoderma-applanatum": {
+  "inatId": 48473,
+  "scientific": [
+   "Fomes applanatus",
+   "Fomes leucophaeus",
+   "Ganoderma applanatum",
+   "Ganoderma lipsiense",
+   "Polyporus applanatus",
+   "Polyporus lipsiensis"
+  ],
+  "common": [
+   "artist's bracket",
+   "artist's conk",
+   "artist's fungus"
+  ]
+ },
+ "ganoderma-lucidum": {
+  "inatId": 1581188,
+  "scientific": [
+   "Ganoderma lucidum",
+   "Lucidum"
+  ],
+  "common": []
+ },
+ "gliophorus-chromolimoneus": {
+  "inatId": 1455540,
+  "scientific": [
+   "Gliophorus chromolimoneus",
+   "Gloioxanthomyces chromolimoneus",
+   "Hygrocybe chromolimonea",
+   "Hygrophorus chromolimoneus"
+  ],
+  "common": []
+ },
+ "grifola-frondosa": {
+  "inatId": 53714,
+  "scientific": [
+   "Grifola frondosa",
+   "Grifola intybacea",
+   "Polyporus frondosus"
+  ],
+  "common": [
+   "hen of the woods"
+  ]
+ },
+ "gymnopilus-junonius": {
+  "inatId": 1155105,
+  "scientific": [
+   "Gymnopilus junonius"
+  ],
+  "common": [
+   "Spectacular Rustgill Complex"
+  ]
+ },
+ "gymnopilus-luteofolius": {
+  "inatId": 350919,
+  "scientific": [
+   "Gymnopilus luteofolius"
+  ],
+  "common": [
+   "Yellow-gilled Gymnopilus"
+  ]
+ },
+ "gymnopilus-viridans": {
+  "inatId": 500164,
+  "scientific": [
+   "Gymnopilus viridans"
+  ],
+  "common": []
+ },
+ "gyromitra-esculenta": {
+  "inatId": 85120,
+  "scientific": [
+   "Gyromitra esculenta"
+  ],
+  "common": [
+   "False Morel"
+  ]
+ },
+ "hericium-coralloides": {
+  "inatId": 49162,
+  "scientific": [
+   "Hericium caput-ursi",
+   "Hericium coralloides",
+   "Hericium laciniatum",
+   "Hericium ramosum",
+   "Hydnum caput-ursi",
+   "Hydnum coralloides",
+   "Hydnum laciniatum"
+  ],
+  "common": [
+   "Coral tooth fungus"
+  ]
+ },
+ "hericium-erinaceus": {
+  "inatId": 1520823,
+  "scientific": [
+   "Hericium erinaceus"
+  ],
+  "common": []
+ },
+ "hydnellum-peckii": {
+  "inatId": 154949,
+  "scientific": [
+   "Hydnellum peckii",
+   "Hydnum peckii"
+  ],
+  "common": [
+   "Bleeding tooth fungus",
+   "Devil's Tooth",
+   "Red-juice Tooth"
+  ]
+ },
+ "hydnum-repandum": {
+  "inatId": 48641,
+  "scientific": [
+   "Dentinum repandum",
+   "Hydnum diffractum",
+   "Hydnum repandum"
+  ],
+  "common": [
+   "Sweet Tooth",
+   "Wood Hedgehog"
+  ]
+ },
+ "hygrocybe-coccinea": {
+  "inatId": 55245,
+  "scientific": [
+   "Hygrocybe coccinea",
+   "Hygrophorus coccineus"
+  ],
+  "common": [
+   "Scarlet Hood",
+   "Scarlet Waxcap",
+   "Scarlet Waxy Cap"
+  ]
+ },
+ "hygrophoropsis-aurantiaca": {
+  "inatId": 63538,
+  "scientific": [
+   "Cantharellus aurantiacus",
+   "Clitocybe aurantiaca",
+   "Hygrophoropsis aurantiaca"
+  ],
+  "common": [
+   "False Chanterelle"
+  ]
+ },
+ "hypholoma-fasciculare": {
+  "inatId": 48767,
+  "scientific": [
+   "Hypholoma fasciculare",
+   "Hypholoma fasiculare",
+   "Hypholoma sulphureum",
+   "Naematoloma capnoides pusillum",
+   "Naematoloma fasciculare",
+   "Nematoloma fasciculare",
+   "Psilocybe fascicularis"
+  ],
+  "common": [
+   "sulfur tuft",
+   "Sulphur Tuft"
+  ]
+ },
+ "hypholoma-lateritium": {
+  "inatId": 130203,
+  "scientific": [
+   "Agaricus sublateritius",
+   "Hypholoma lateritium",
+   "Hypholoma perplexum",
+   "Hypholoma sublateritium",
+   "Naematoloma sublateritium"
+  ],
+  "common": [
+   "Brick Cap",
+   "Brick Tops"
+  ]
+ },
+ "hypomyces-lactifluorum": {
+  "inatId": 48215,
+  "scientific": [
+   "Hypomyces lactifluorum"
+  ],
+  "common": [
+   "lobster mushroom"
+  ]
+ },
+ "imleria-badia": {
+  "inatId": 510854,
+  "scientific": [
+   "Boletus badius",
+   "Boletus badius glaber",
+   "Boletus badius glutinosus",
+   "Boletus badius macrostipitatus",
+   "Boletus badius vaccinus",
+   "Imleria badia",
+   "Xerocomus badius"
+  ],
+  "common": [
+   "Bay Bolete"
+  ]
+ },
+ "inocybe-aeruginascens": {
+  "inatId": 981442,
+  "scientific": [
+   "Inocybe aeruginascens"
+  ],
+  "common": []
+ },
+ "inocybe-erubescens": {
+  "inatId": 1112491,
+  "scientific": [
+   "Inocybe erubescens",
+   "Inocybe patouillardii",
+   "Inosperma erubescens"
+  ],
+  "common": [
+   "deadly fibrecap"
+  ]
+ },
+ "inonotus-obliquus": {
+  "inatId": 127021,
+  "scientific": [
+   "Inonotus obliquus"
+  ],
+  "common": [
+   "chaga",
+   "Chaga fungus",
+   "chaga mushroom",
+   "Sterile Conk Trunk Rot of Birch"
+  ]
+ },
+ "kuehneromyces-mutabilis": {
+  "inatId": 153033,
+  "scientific": [
+   "Kuehneromyces mutabilis",
+   "Pholiota mutabilis"
+  ],
+  "common": [
+   "Sheathed Woodtuft",
+   "Velvet Toughshank"
+  ]
+ },
+ "laccaria-amethystina": {
+  "inatId": 55899,
+  "scientific": [
+   "Laccaria amethystea",
+   "Laccaria amethystea amethystea",
+   "Laccaria amethystea vinosostriata",
+   "Laccaria amethystina",
+   "Laccaria laccata amethystea"
+  ],
+  "common": [
+   "Amethyst Deceiver"
+  ]
+ },
+ "laccaria-laccata": {
+  "inatId": 63236,
+  "scientific": [
+   "Agaricus farinaceus",
+   "Clitocybe laccata",
+   "Laccaria laccata"
+  ],
+  "common": [
+   "deceiver",
+   "lackluster laccaria",
+   "waxy laccaria"
+  ]
+ },
+ "lactarius-deliciosus": {
+  "inatId": 155197,
+  "scientific": [
+   "Lactarius deliciosus"
+  ],
+  "common": [
+   "Delicious Milk Cap",
+   "Red Pine Mushroom",
+   "saffron milk cap",
+   "saffron milkcap"
+  ]
+ },
+ "lactarius-indigo": {
+  "inatId": 1366733,
+  "scientific": [
+   "Lactarius indigo"
+  ],
+  "common": []
+ },
+ "lactarius-torminosus": {
+  "inatId": 351313,
+  "scientific": [
+   "Lactarius torminosus"
+  ],
+  "common": [
+   "Bearded Milk Cap",
+   "Woolly Milkcap"
+  ]
+ },
+ "laetiporus-sulphureus": {
+  "inatId": 53713,
+  "scientific": [
+   "Boletus tenax",
+   "Laetiporus sulfureus",
+   "Laetiporus sulphuratus",
+   "Laetiporus sulphureus",
+   "Polyporus sulphureus",
+   "Sporotrichum versisporum"
+  ],
+  "common": [
+   "chicken of the woods",
+   "Crab of the woods",
+   "Ojishtad",
+   "sulfur shelf",
+   "Sulphur polypore",
+   "sulphur shelf",
+   "sulphur shelf mushroom"
+  ]
+ },
+ "leccinum-aurantiacum": {
+  "inatId": 124085,
+  "scientific": [
+   "Leccinum aurantiacum",
+   "Leccinum populinum",
+   "Leccinum quercinum"
+  ],
+  "common": [
+   "Copper-Top",
+   "Orange Bolete",
+   "Orange Oak Bolete",
+   "Orange-capped Bolete",
+   "Red-capped Scaber Stalk"
+  ]
+ },
+ "leccinum-scabrum": {
+  "inatId": 63232,
+  "scientific": [
+   "Boletus niveus",
+   "Boletus scaber",
+   "Leccinum roseofractum",
+   "Leccinum scabrum"
+  ],
+  "common": [
+   "Brown Birch-bolete"
+  ]
+ },
+ "lentinula-edodes": {
+  "inatId": 123351,
+  "scientific": [
+   "Lentinula edodes",
+   "Lentinus edodes"
+  ],
+  "common": [
+   "Shiitake",
+   "Shitake Mushroom"
+  ]
+ },
+ "lepiota-brunneoincarnata": {
+  "inatId": 515954,
+  "scientific": [
+   "Lepiota brunneoincarnata",
+   "Lepiota patouillardi"
+  ],
+  "common": [
+   "deadly dapperling"
+  ]
+ },
+ "lepiota-cristata": {
+  "inatId": 58694,
+  "scientific": [
+   "Agaricus miamensis",
+   "Lepiota cristata",
+   "Lepiota felinoides"
+  ],
+  "common": [
+   "Stinking Dapperling"
+  ]
+ },
+ "lepista-saeva": {
+  "inatId": 1525550,
+  "scientific": [
+   "Agaricus personatus",
+   "Clitocybe saeva",
+   "Collybia personata",
+   "Lepista personata",
+   "Lepista saeva",
+   "Tricholoma personatum"
+  ],
+  "common": [
+   "Field Blewit"
+  ]
+ },
+ "leucocoprinus-birnbaumii": {
+  "inatId": 85398,
+  "scientific": [
+   "Agaricus aureus",
+   "Lepiota aurea",
+   "Lepiota citrina",
+   "Lepiota lutea",
+   "Leucoagaricus birnbaumii",
+   "Leucocoprinus birnbaumii",
+   "Leucocoprinus flos-sulphuris",
+   "Leucocoprinus flos-sulphuris flos-sulphuris",
+   "Leucocoprinus luteus"
+  ],
+  "common": [
+   "flowerpot parasol",
+   "plantpot dapperling",
+   "yellow flowerpot fungus"
+  ]
+ },
+ "lycoperdon-perlatum": {
+  "inatId": 48443,
+  "scientific": [
+   "Lycoperdon gemmatum",
+   "Lycoperdon perlatum",
+   "Lycoperdon perlatum bonordenii",
+   "Lycoperdon perlatum perlatum"
+  ],
+  "common": [
+   "common puffball",
+   "devil's snuffbox",
+   "Gem-studded Puffball",
+   "warted puffball"
+  ]
+ },
+ "lycoperdon-pyriforme": {
+  "inatId": 972793,
+  "scientific": [
+   "Apioperdon pyriforme",
+   "Lycoperdon piriforme",
+   "Lycoperdon pyriforme",
+   "Morganella pyriformis"
+  ],
+  "common": [
+   "Pear-shaped Puffball",
+   "Stump Puffball"
+  ]
+ },
+ "macrolepiota-dolichaula": {
+  "inatId": 354648,
+  "scientific": [
+   "Macrolepiota dolichaula"
+  ],
+  "common": []
+ },
+ "macrolepiota-procera": {
+  "inatId": 63401,
+  "scientific": [
+   "Lepiota permixta",
+   "Lepiota procera",
+   "Lepiota procera fuliginosa",
+   "Lepiota procera procera",
+   "Lepiota procera rubescens",
+   "Macrolepiota fuliginosa",
+   "Macrolepiota permixta",
+   "Macrolepiota procera",
+   "Macrolepiota procera crassipes",
+   "Macrolepiota procera fuliginosa",
+   "Macrolepiota procera macrolepis",
+   "Macrolepiota procera macrospora",
+   "Macrolepiota procera mediterranea",
+   "Macrolepiota procera multisquamulosa",
+   "Macrolepiota procera pallida",
+   "Macrolepiota procera procera"
+  ],
+  "common": [
+   "Parasol"
+  ]
+ },
+ "marasmius-oreades": {
+  "inatId": 118240,
+  "scientific": [
+   "Marasmius oreades"
+  ],
+  "common": [
+   "Fairy Ring Champignon",
+   "fairy ring marasmius",
+   "fairy ring mushroom",
+   "scotch bonnet"
+  ]
+ },
+ "morchella-elata": {
+  "inatId": 1467061,
+  "scientific": [
+   "Morchella elata",
+   "Morchella hortensis"
+  ],
+  "common": []
+ },
+ "morchella-esculenta": {
+  "inatId": 58682,
+  "scientific": [
+   "Morchella esculenta",
+   "Morchella esculenta aurantiaca",
+   "Morchella esculenta rubroris",
+   "Morchella ochraceoviridis",
+   "Morchella ovalis minor",
+   "Morchella rotunda"
+  ],
+  "common": [
+   "Common Morel",
+   "Yellow Morel"
+  ]
+ },
+ "mutinus-caninus": {
+  "inatId": 63580,
+  "scientific": [
+   "Cynophallus caninus",
+   "Ithyphallus inodorus",
+   "Mutinus caninus"
+  ],
+  "common": [
+   "dog stinkhorn"
+  ]
+ },
+ "mycena-galericulata": {
+  "inatId": 63446,
+  "scientific": [
+   "Agaricus galericulatus",
+   "Agaricus rugosus",
+   "Collybia ligniaria",
+   "Mycena galericulata",
+   "Mycena radicatella",
+   "Mycena rugulosiceps"
+  ],
+  "common": [
+   "bonnet mycena",
+   "common bonnet",
+   "common mycena"
+  ]
+ },
+ "mycena-haematopus": {
+  "inatId": 63460,
+  "scientific": [
+   "Mycena haematopoda",
+   "Mycena haematopus"
+  ],
+  "common": [
+   "Bleeding Fairy Helmet",
+   "Burgundydrop Bonnet"
+  ]
+ },
+ "omphalotus-olearius": {
+  "inatId": 64021,
+  "scientific": [
+   "Clitocybe olearia",
+   "Omphalotus olearius",
+   "Omphalotus olearius olearius",
+   "Pleurotus phosphoreus"
+  ],
+  "common": [
+   "European jack-o'-lantern",
+   "European jack-o'-lantern mushroom",
+   "jack-o'-lantern mushroom"
+  ]
+ },
+ "ophiocordyceps-sinensis": {
+  "inatId": 179202,
+  "scientific": [
+   "Cordyceps sinensis",
+   "Ophiocordyceps sinensis"
+  ],
+  "common": [
+   "Chinese Caterpillar Fungus"
+  ]
+ },
+ "panaeolus-cyanescens": {
+  "inatId": 179100,
+  "scientific": [
+   "Copelandia cyanescens",
+   "Panaeolus cyanescens"
+  ],
+  "common": [
+   "Blue Meanies",
+   "Pan Cyans"
+  ]
+ },
+ "paxillus-involutus": {
+  "inatId": 55941,
+  "scientific": [
+   "Paxillus involutus"
+  ],
+  "common": [
+   "Brown Roll-Rim"
+  ]
+ },
+ "phallus-hadriani": {
+  "inatId": 128521,
+  "scientific": [
+   "Phallus hadriani",
+   "Phallus hadrianii"
+  ],
+  "common": [
+   "dune stinkhorn",
+   "Hadrian's Stinkhorn",
+   "Purple-egg Stinkhorn",
+   "sand stinkhorn"
+  ]
+ },
+ "phallus-impudicus": {
+  "inatId": 54594,
+  "scientific": [
+   "Phallus impudicus"
+  ],
+  "common": [
+   "common stinkhorn",
+   "Pandas Thumb",
+   "Pricke Mushroom",
+   "wood witch"
+  ]
+ },
+ "phlebia-tremellosa": {
+  "inatId": 179113,
+  "scientific": [
+   "Merulius tremellosus",
+   "Phlebia tremellosa",
+   "Phlebia tremellosus"
+  ],
+  "common": [
+   "Jelly Rot",
+   "Trembling Crust",
+   "Trembling Phlebia"
+  ]
+ },
+ "phyllotopsis-nidulans": {
+  "inatId": 52529,
+  "scientific": [
+   "Agaricus nidulans",
+   "Claudopus nidulans",
+   "Phyllotopsis nidulans"
+  ],
+  "common": [
+   "Mock Oyster Mushroom",
+   "Stinking Orange Oyster"
+  ]
+ },
+ "pisolithus-arhizus": {
+  "inatId": 1366812,
+  "scientific": [
+   "Pisolithus arhizus"
+  ],
+  "common": []
+ },
+ "pleurotus-ostreatus": {
+  "inatId": 1196165,
+  "scientific": [
+   "Pleurotus ostreatus"
+  ],
+  "common": []
+ },
+ "pleurotus-pulmonarius": {
+  "inatId": 136399,
+  "scientific": [
+   "Pleurotus pulmonarius"
+  ],
+  "common": [
+   "pale oyster"
+  ]
+ },
+ "pluteus-salicinus": {
+  "inatId": 1617456,
+  "scientific": [
+   "Pluteus salicinus"
+  ],
+  "common": []
+ },
+ "podostroma-cornu-damae": {
+  "inatId": 894836,
+  "scientific": [
+   "Podostroma cornu-damae",
+   "Trichoderma cornu-damae"
+  ],
+  "common": [
+   "poison fire coral"
+  ]
+ },
+ "psathyrella-candolleana": {
+  "inatId": 1179954,
+  "scientific": [
+   "Agaricus candolleanus",
+   "Agaricus felinus",
+   "Candolleomyces candolleanus",
+   "Hypholoma candolleanum",
+   "Psathyrella candoleana",
+   "Psathyrella candolleana",
+   "Psathyrella condolleana"
+  ],
+  "common": [
+   "Pale Brittlestem"
+  ]
+ },
+ "psilocybe-allenii": {
+  "inatId": 348831,
+  "scientific": [
+   "Psilocybe allenii"
+  ],
+  "common": [
+   "Cyclone Psilocybe"
+  ]
+ },
+ "psilocybe-azurescens": {
+  "inatId": 179652,
+  "scientific": [
+   "Psilocybe azurescens"
+  ],
+  "common": [
+   "Flying Saucers"
+  ]
+ },
+ "psilocybe-caerulescens": {
+  "inatId": 206124,
+  "scientific": [
+   "Psilocybe bispora",
+   "Psilocybe caerulescens",
+   "Psilocybe caerulescens caerulescens",
+   "Psilocybe caerulescens ombrophila",
+   "Psilocybe caribaea",
+   "Psilocybe mixaeensis"
+  ],
+  "common": []
+ },
+ "psilocybe-cubensis": {
+  "inatId": 328244,
+  "scientific": [
+   "Naematoloma caerulescens",
+   "Psilocybe cubensis"
+  ],
+  "common": [
+   "Boomers",
+   "Cubes",
+   "Cubies",
+   "Golden Caps",
+   "Golden Halos",
+   "Golden Teachers",
+   "Golden Tops",
+   "Magic Mushroom",
+   "Mushies",
+   "Penis Envy"
+  ]
+ },
+ "psilocybe-cyanescens": {
+  "inatId": 179085,
+  "scientific": [
+   "Psilocybe cyanescens"
+  ],
+  "common": [
+   "blueleg brownie",
+   "Wavy Cap"
+  ]
+ },
+ "psilocybe-mexicana": {
+  "inatId": 206138,
+  "scientific": [
+   "Psilocybe armandii",
+   "Psilocybe galindoi",
+   "Psilocybe mexicana"
+  ],
+  "common": []
+ },
+ "psilocybe-semilanceata": {
+  "inatId": 54025,
+  "scientific": [
+   "Psilocybe semilanceata"
+  ],
+  "common": [
+   "Liberty Cap",
+   "Magic Mushroom"
+  ]
+ },
+ "psilocybe-stuntzii": {
+  "inatId": 320923,
+  "scientific": [
+   "Psilocybe stuntzii"
+  ],
+  "common": []
+ },
+ "psilocybe-tampanensis": {
+  "inatId": 518958,
+  "scientific": [
+   "Psilocybe tampanensis"
+  ],
+  "common": []
+ },
+ "ramaria-botrytis": {
+  "inatId": 48800,
+  "scientific": [
+   "Clavaria botrytis",
+   "Ramaria botrytis"
+  ],
+  "common": [
+   "rosso coral"
+  ]
+ },
+ "rubroboletus-satanas": {
+  "inatId": 544554,
+  "scientific": [
+   "Boletus satanas",
+   "Rubroboletus satanas"
+  ],
+  "common": [
+   "Devil's Bolete"
+  ]
+ },
+ "russula-brevipes": {
+  "inatId": 118179,
+  "scientific": [
+   "Russula brevipes"
+  ],
+  "common": [
+   "Short-stemmed Russula"
+  ]
+ },
+ "russula-cyanoxantha": {
+  "inatId": 194437,
+  "scientific": [
+   "Russula cyanoxantha"
+  ],
+  "common": [
+   "Charcoal Burner",
+   "Variegated Russula"
+  ]
+ },
+ "russula-emetica": {
+  "inatId": 49449,
+  "scientific": [
+   "Russula emetica"
+  ],
+  "common": [
+   "emetic russula",
+   "the sickener"
+  ]
+ },
+ "russula-virescens": {
+  "inatId": 1640754,
+  "scientific": [
+   "Russula virescens"
+  ],
+  "common": []
+ },
+ "sarcomyxa-serotina": {
+  "inatId": 63585,
+  "scientific": [
+   "Acanthocystis serotinus",
+   "Agaricus almeni",
+   "Agaricus serotinus",
+   "Dendrosarcus almeni",
+   "Dendrosarcus serotinus",
+   "Hohenbuehelia serotina",
+   "Panellus serotinus",
+   "Panus serotinus",
+   "Pleurotus almeni",
+   "Pleurotus serotinus",
+   "Sarcomyxa serotina"
+  ],
+  "common": [
+   "Late Fall Oyster Mushroom",
+   "Late Oyster",
+   "Olive Oysterling"
+  ]
+ },
+ "schizophyllum-commune": {
+  "inatId": 54573,
+  "scientific": [
+   "Schizophyllum commune",
+   "Schizophyllum radiatum",
+   "Schizophylum commune",
+   "Schyzophyllum commune"
+  ],
+  "common": [
+   "common porecrust",
+   "Split Gill Fungus",
+   "splitgill mushroom"
+  ]
+ },
+ "scleroderma-citrinum": {
+  "inatId": 55927,
+  "scientific": [
+   "Scleroderma citrina",
+   "Scleroderma citrinum",
+   "Scleroderma vulgare"
+  ],
+  "common": [
+   "common earthball",
+   "Pigskin Poison Puffball"
+  ]
+ },
+ "sparassis-crispa": {
+  "inatId": 63014,
+  "scientific": [
+   "Clavaria crispa",
+   "Sparassis crispa",
+   "Sparassis crispa crispa"
+  ],
+  "common": [
+   "Cauliflower Fungus"
+  ]
+ },
+ "stereum-hirsutum": {
+  "inatId": 55501,
+  "scientific": [
+   "Stereum hirsutum"
+  ],
+  "common": [
+   "false turkey-tail",
+   "hairy curtain crust"
+  ]
+ },
+ "stropharia-rugosoannulata": {
+  "inatId": 119151,
+  "scientific": [
+   "Hypholoma puiggarii",
+   "Stropharia rugosoannulata"
+  ],
+  "common": [
+   "Wine-cap Stropharia",
+   "Wine-red Stropharia"
+  ]
+ },
+ "suillus-granulatus": {
+  "inatId": 179065,
+  "scientific": [
+   "Boletus granulatus",
+   "Suillus granulatus"
+  ],
+  "common": [
+   "Dotted-stalked Suillus",
+   "Weeping Bolete"
+  ]
+ },
+ "suillus-luteus": {
+  "inatId": 53488,
+  "scientific": [
+   "Boletus luteus",
+   "Suillus luteus"
+  ],
+  "common": [
+   "Purple-veiled Slippery Jack",
+   "Slippery Jack"
+  ]
+ },
+ "trametes-gibbosa": {
+  "inatId": 410641,
+  "scientific": [
+   "Pseudotrametes gibbosa",
+   "Trametes gibbosa"
+  ],
+  "common": [
+   "Lumpy Bracket"
+  ]
+ },
+ "trametes-versicolor": {
+  "inatId": 1153556,
+  "scientific": [
+   "Trametes versicolor"
+  ],
+  "common": []
+ },
+ "tremella-fuciformis": {
+  "inatId": 143384,
+  "scientific": [
+   "Tremella fuciformis"
+  ],
+  "common": [
+   "bela drhtavka",
+   "Silver ear",
+   "snow fungus"
+  ]
+ },
+ "tremella-mesenterica": {
+  "inatId": 48529,
+  "scientific": [
+   "Tremella albida",
+   "Tremella candida",
+   "Tremella lutescens",
+   "Tremella mesenterica"
+  ],
+  "common": [
+   "witch's butter",
+   "Witches' Butter",
+   "Yellow Brain",
+   "Yellow Brain-fungus"
+  ]
+ },
+ "trichaptum-biforme": {
+  "inatId": 125705,
+  "scientific": [
+   "Coriolus biformis",
+   "Hirschioporus pargamenus",
+   "Polyporus biformis",
+   "Polyporus pergamenus",
+   "Polystictus biformis",
+   "Polystictus pargamenus",
+   "Polystictus pergamenus",
+   "Polystictus prolificans",
+   "Trichaptum biforme",
+   "Trichaptum biformis"
+  ],
+  "common": [
+   "Purple Tree Fungus",
+   "violet-toothed polypore"
+  ]
+ },
+ "tricholoma-equestre": {
+  "inatId": 118215,
+  "scientific": [
+   "Tricholoma auratum",
+   "Tricholoma equestre",
+   "Tricholoma flavovirens"
+  ],
+  "common": [
+   "Man-on-Horseback",
+   "Yellow Knight"
+  ]
+ },
+ "tricholoma-matsutake": {
+  "inatId": 62486,
+  "scientific": [
+   "Tricholoma matsutake",
+   "Tricholoma nauseosum"
+  ],
+  "common": [
+   "Matsutake"
+  ]
+ },
+ "tuber-aestivum": {
+  "inatId": 352626,
+  "scientific": [
+   "Rhizopogon aestivus",
+   "Tuber aestivum",
+   "Tuber uncinatum"
+  ],
+  "common": [
+   "Summer Truffle"
+  ]
+ },
+ "tuber-borchii": {
+  "inatId": 384607,
+  "scientific": [
+   "Tuber borchii"
+  ],
+  "common": []
+ },
+ "tuber-magnatum": {
+  "inatId": 123453,
+  "scientific": [
+   "Tuber magnatum"
+  ],
+  "common": [
+   "White Truffle"
+  ]
+ },
+ "tuber-melanosporum": {
+  "inatId": 120281,
+  "scientific": [
+   "Tuber melanosporum"
+  ],
+  "common": [
+   "Black Périgord Truffle",
+   "Black Truffle"
+  ]
+ },
+ "tylopilus-felleus": {
+  "inatId": 63489,
+  "scientific": [
+   "Boletus felleus",
+   "Tylopilus felleus"
+  ],
+  "common": [
+   "Bitter Bolete"
+  ]
+ },
+ "verpa-bohemica": {
+  "inatId": 126131,
+  "scientific": [
+   "Morchella bohemica",
+   "Ptychoverpa bohemica",
+   "Verpa bohemica"
+  ],
+  "common": [
+   "early false morel",
+   "wrinkled thimble morel",
+   "wrinkled thimble-cap morel"
+  ]
+ },
+ "volvariella-volvacea": {
+  "inatId": 179054,
+  "scientific": [
+   "Volvariella volvacea"
+  ],
+  "common": [
+   "paddy straw mushroom"
+  ]
+ },
+ "xerocomellus-chrysenteron": {
+  "inatId": 438013,
+  "scientific": [
+   "Boletus chrysenteron",
+   "Boletus chrysenteron gracilis",
+   "Xerocomellus chrysenteron",
+   "Xerocomellus chrysenteron aereomaculatus",
+   "Xerocomellus chrysenteron crassipes",
+   "Xerocomus chrysenteron",
+   "Xerocomus chrysenteron gracilis"
+  ],
+  "common": [
+   "Red-cracking Bolete"
+  ]
+ },
+ "xeromphalina-campanella": {
+  "inatId": 56251,
+  "scientific": [
+   "Omphalia campanella",
+   "Omphalina campanella",
+   "Xeromphalina campanella"
+  ],
+  "common": [
+   "Fuzzy Foot",
+   "Pinewood Gingertail"
+  ]
+ },
+ "xylaria-polymorpha": {
+  "inatId": 58698,
+  "scientific": [
+   "Xylaria polymorpha",
+   "Xylosphaera polymorpha"
+  ],
+  "common": [
+   "dead man's fingers"
+  ]
+ }
+}
