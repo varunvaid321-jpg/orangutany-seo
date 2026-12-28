@@ -1,4 +1,6 @@
 import { Fragment } from "react";
+import { PoisonHelp } from "@/components/poison-help";
+import { canMakePeopleIll } from "@/lib/poison-lookalikes";
 import { leadSentence, fitDescription } from "@/lib/meta-text";
 import { notFound } from "next/navigation";
 import { ScanLink } from "@/components/species/scan-link";
@@ -111,6 +113,9 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
     (DANGEROUS.has(b.edibility) && !DANGEROUS.has(a.edibility)) ||
     (DANGEROUS.has(a.edibility) && DANGEROUS.has(b.edibility));
 
+  // Someone may be here after a meal: a page about a deadly mushroom gives poison help where others offer a scan or Pro.
+  const deadly = a.edibility === "deadly" || b.edibility === "deadly";
+
   const traitRows = TRAIT_ROWS.filter((r) => a.identification[r.key] || b.identification[r.key]);
 
   return (
@@ -140,7 +145,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
       </h1>
       <p className="mt-1 text-sm text-muted-foreground">
         <span className="italic">{a.scientificName}</span> compared with{" "}
-        <span className="italic">{b.scientificName}</span> — how to tell them apart in the field.
+        <span className="italic">{b.scientificName}</span>. These are clues, not proof.
       </p>
       {COMPARISON_UNDERSIDES[pair.slug] && (
         <a
@@ -157,11 +162,13 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             This is a dangerous confusion.
           </p>
           <p className="mt-1 text-sm text-foreground/80">
-            At least one of these species is {DANGEROUS.has(a.edibility) && DANGEROUS.has(b.edibility) ? "toxic" : a.edibility === "deadly" || b.edibility === "deadly" ? "potentially deadly" : "toxic"}.
+            At least one of these species is {deadly ? "deadly" : "toxic"}.
             Never eat a wild mushroom based on a photo comparison alone — verify with local experts.
           </p>
         </div>
       )}
+
+      {(dangerousMixup || canMakePeopleIll(a) || canMakePeopleIll(b)) && <PoisonHelp />}
 
       <ComparisonDisclaimer className="mt-6" />
       <div className="grid gap-4 sm:grid-cols-2">
@@ -188,9 +195,11 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
       )}
 
       {/* Right under the photos: the only other scan offer on the page is near the very end */}
-      <div className="mt-8">
-        <ScanLink campaign={`compare-${pair.slug}`} />
-      </div>
+      {!deadly && (
+        <div className="mt-8">
+          <ScanLink campaign={`compare-${pair.slug}`} />
+        </div>
+      )}
 
       {(pair.aboutB || pair.aboutA) && (
         <section className="mt-8">
@@ -248,7 +257,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      <section className="mt-8 rounded-xl border border-border bg-card p-5 text-center">
+      {!deadly && <section className="mt-8 rounded-xl border border-border bg-card p-5 text-center">
         <p className="text-sm text-foreground/80">
           Found one of these in the wild? Don&apos;t rely on memory —{" "}
           <a
@@ -259,7 +268,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           </a>{" "}
           and check it against both species before you touch it.
         </p>
-      </section>
+      </section>}
 
       <section className="mt-8">
         <h2 className="mb-3 font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
@@ -274,7 +283,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           </Link>
         </div>
       </section>
-      <TryAndUpgrade campaign={`compare-${slug}`} />
+      {deadly ? <PoisonHelp className="mt-10" /> : <TryAndUpgrade campaign={`compare-${slug}`} />}
     </article>
   );
 }
