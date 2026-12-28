@@ -3,6 +3,7 @@ import { Manrope, Sora } from "next/font/google";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ConsentBanner } from "@/components/layout/consent-banner";
+import { AdsenseLoader } from "@/components/analytics/adsense-loader";
 import { GuideTracker } from "@/components/analytics/guide-tracker";
 import { websiteSchema } from "@/lib/schema";
 import "./globals.css";
@@ -55,9 +56,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             family and test accounts carry the orangutany_internal cookie (set by orangutany.com) and are sent
             as traffic_type=internal so GA's Internal Traffic filter drops them. Page changes are
             counted by GA4's enhanced measurement (browser history events).
-            The Analytics and AdSense tags are loaded BY this script, after the consent defaults, never as
-            <script async> tags: React hoists those above inline scripts (Doof finding, Dec 20 2026). AdSense is skipped inside the
-            Orangutany iOS/Android apps (user-agent tag OrangutanyApp/): AdSense is not allowed in app web views. */}
+            The Analytics tag is loaded BY this script, after the consent defaults, never as a
+            <script async> tag: React hoists those above inline scripts (Doof finding, Dec 20 2026). AdSense starts
+            later, in AdsenseLoader, once React has taken over the page. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -65,7 +66,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
 try{var c=localStorage.getItem('orangutany_consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
 gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/.test(document.cookie)?{traffic_type:'internal'}:{});
-[['https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4',0],['https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592460485592025',1]].forEach(function(t){if(t[1]&&/OrangutanyApp\\//.test(navigator.userAgent))return;var e=document.createElement('script');e.async=true;e.src=t[0];if(t[1])e.crossOrigin='anonymous';document.head.appendChild(e);});`,
+var e=document.createElement('script');e.async=true;e.src='https://www.googletagmanager.com/gtag/js?id=G-380PQVW3Q4';document.head.appendChild(e);`,
           }}
         />
       </head>
@@ -79,6 +80,7 @@ gtag('js',new Date());gtag('config','G-380PQVW3Q4',/(^|; )orangutany_internal=1/
         <Footer />
         <ConsentBanner />
         <GuideTracker />
+        <AdsenseLoader />
       </body>
     </html>
   );

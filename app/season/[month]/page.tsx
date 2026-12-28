@@ -50,7 +50,7 @@ export default async function MonthPage({ params }: { params: Promise<{ month: s
   const other = sp.filter((s) => s.edibility === "inedible");
   return (
     <article className="mx-auto max-w-6xl px-6 py-8">
-      <nav className="mb-2 flex justify-between text-sm">
+      <nav className="mb-2 flex flex-wrap justify-between gap-x-3 text-sm">
         <Link href={`/season/${prev}`} className="text-primary hover:underline">&larr; {monthLabel(prev)}</Link>
         <Link href="/season" className="text-primary hover:underline">All months</Link>
         <Link href={`/season/${next}`} className="text-primary hover:underline">{monthLabel(next)} &rarr;</Link>

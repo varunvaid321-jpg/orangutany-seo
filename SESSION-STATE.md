@@ -128,7 +128,7 @@ On the MAIN site (orangutany.com), the hamburger menu should link:
 
 ## Deployment Plan (Not Yet Done)
 1. Build: `npx next build`
-2. Generate sitemap: `npx tsx scripts/generate-sitemap.ts`
+2. The build makes the sitemap (`app/sitemap.ts`) and stops if it lists a redirected or missing page
 3. Deploy `out/` to Cloudflare Pages at guide.orangutany.com
 4. Add DNS: CNAME guide -> cloudflare pages URL
 5. Submit sitemap to Google Search Console
