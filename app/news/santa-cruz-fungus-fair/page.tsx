@@ -146,20 +146,6 @@ export default function SantaCruzFungusFairPage() {
             If all you have is a photo of the cap, it is rarely enough. The cap could belong to several species, and in
             Santa Cruz County one of them is the death cap, which can kill.
           </p>
-          <div className="rounded-xl border-2 border-red-700/70 bg-red-950/30 p-4 text-sm text-foreground sm:text-base">
-            <p className="font-semibold">
-              <span className="mr-2 inline-block rounded-full bg-red-800 px-2.5 py-0.5 text-xs font-bold text-white">{"\u2620\uFE0E"} DEADLY</span>
-              Death caps grow in Santa Cruz County.
-            </p>
-            <p className="mt-2">
-              Never eat a wild mushroom because of a photo, an app or an article, and never because of a
-              cap alone. If someone may have swallowed a wild mushroom: call{" "}
-              <a href="tel:911" className={`${link} whitespace-nowrap`}>911</a> immediately if they have collapsed, had a
-              seizure, have trouble breathing or cannot be woken. Otherwise call Poison Help at{" "}
-              <a href="tel:18002221222" className={`${link} whitespace-nowrap`}>1-800-222-1222</a> right away, even if they
-              have no symptoms.
-            </p>
-          </div>
         </section>
 
         {/* At a glance */}
@@ -307,7 +293,6 @@ export default function SantaCruzFungusFairPage() {
             <li>Fungus Federation of Santa Cruz, <a href={PHOTO_ID} {...ext} className={link}>Photography for ID purposes</a>.</li>
             <li>Fungus Federation of Santa Cruz box office, <a href={TICKETS} {...ext} className={link}>Ticket Tailor event page</a>.</li>
             <li>California Poison Control System, <a href={CALPOISON} {...ext} className={link}>Plants and mushrooms</a> (death cap).</li>
-            <li>America&apos;s Poison Centers, <a href="https://www.poisonhelp.org/" {...ext} className={link}>Poison Help</a> (when to call 911).</li>
           </ol>
           <p className="mt-3 text-xs text-muted-foreground">All sources checked December 28, 2026.</p>
         </section>
