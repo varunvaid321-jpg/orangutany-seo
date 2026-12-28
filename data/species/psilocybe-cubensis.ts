@@ -59,7 +59,6 @@ const species: SpeciesRecord = {
   ],
   edibility: "toxic",
   psychoactive: true,
-  deadlyLookalikes: true,
   edibilityNote:
     "Contains psilocybin and psilocin, which are Schedule I controlled substances in the United States and illegal in most countries worldwide. Effects include visual hallucinations, altered perception of time, euphoria, and anxiety. While psilocybin has a relatively low physiological toxicity and fatal overdoses are extremely rare, it is not a food mushroom. Psychological risks include panic attacks, psychotic episodes, and dangerous behavior during intoxication. Do not consume this mushroom.",
   gbifKey: 5242510,
