@@ -112,7 +112,6 @@ const species: SpeciesRecord = {
     "clitocybe nebularis habitat",
     "clouded funnel mushroom season",
     "clitocybe nebularis vs entoloma sinuatum",
-    "clouded funnel mushroom recipe",
     "clitocybe nebularis uk foraging",
   ],
   funFacts: [
