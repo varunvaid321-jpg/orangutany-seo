@@ -43,7 +43,8 @@ test("find: older name, other English name, moved genus, only in a text, nothing
   assert.match(f("Tricholoma nudum").found.join(), /clitocybe-nuda/);
   assert.match(f("Penny Bun").found.join(), /boletus-edulis/);
   assert.match(f("Newgenus nebularis").similar.join(), /clitocybe-nebularis/);
-  assert.match(f("Galerina autumnalis").mentioned.join(), /galerina-marginata/);
+  assert.match(f("Galerina autumnalis").found.join(), /galerina-marginata/);
+  assert.match(f("Ganoderma tsugae").mentioned.join(), /ganoderma-lucidum/);
   assert.deepEqual(f("Xyz qwerty"), { found: [], similar: [], mentioned: [] });
   assert.deepEqual(f(" - "), { found: [], similar: [], mentioned: [] });
 });
