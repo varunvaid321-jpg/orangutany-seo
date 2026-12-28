@@ -82,8 +82,8 @@ const species: SpeciesRecord = {
       source: "Badische Zeitung",
     },
     {
-      title: "Nebularine: The Antibiotic That Survives Cooking",
-      text: "Nebularine was first isolated from Clitocybe nebularis in the 1940s. Researchers studying antibiotics later heated mushroom extracts to 120 °C, and the nebularine was still fully active. Swiss mushroom inspectors say that boiling the mushroom and throwing away the water doesn't remove it.",
+      title: "Nebularine: The Antibiotic That Boiling Doesn't Remove",
+      text: "Nebularine was first isolated from Clitocybe nebularis in the 1940s. In a 1990 study, Clouded Funnel culture liquid and mycelium extracts still inhibited bacterial growth after 20 minutes at 120 °C. Separately, the Swiss mushroom inspectors' association, VAPKO, says that boiling the mushroom and throwing away the water doesn't remove it.",
       location: "Laboratory studies",
       source: "Zeitschrift für Mykologie 56 (1990)",
       sourceUrl: "https://www.zobodat.at/pdf/Z-Mykologie_56_1990_0167-0186.pdf",
