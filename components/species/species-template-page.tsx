@@ -138,9 +138,9 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
         <h2 id="glance" className={H2}>At a glance</h2>
         <dl className="divide-y divide-border rounded-xl border border-border bg-card text-sm">
           {glance.map(([label, value]) => (
-            <div key={label} className="grid grid-cols-[7rem_1fr] gap-3 px-4 py-2.5">
-              <dt className="text-muted-foreground">{label}</dt>
-              <dd className="m-0 text-foreground/90">{value}</dd>
+            <div key={label} className="flex flex-wrap gap-x-3 px-4 py-2.5">
+              <dt className="w-28 max-w-full text-muted-foreground">{label}</dt>
+              <dd className="m-0 min-w-0 flex-1 basis-28 text-foreground/90 [overflow-wrap:anywhere]">{value}</dd>
             </div>
           ))}
         </dl>
