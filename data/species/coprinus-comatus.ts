@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "coprinopsis-atramentaria",
       image: "lookalike-atramentaria.jpg",
       distinction:
-        "Also deliquesces into ink, but the cap is smooth and gray-brown — no shaggy scales. Shorter and stubbier overall. The big danger: it causes violent nausea and heart palpitations if you drink alcohol within several days of eating it (contains coprine, which blocks alcohol metabolism like Antabuse).",
+        "Also deliquesces into ink, but the cap is mostly smooth and gray-brown. Both start egg-shaped, so young ones are easier to mix up. The big danger: it causes violent nausea and heart palpitations if you drink alcohol within several days of eating it (contains coprine, which blocks alcohol metabolism like Antabuse).",
       externalUrl:
         "https://www.inaturalist.org/taxa/48521-Coprinopsis-atramentaria",
       externalSource: "iNaturalist",

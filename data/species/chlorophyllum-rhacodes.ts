@@ -20,7 +20,7 @@ const species: SpeciesRecord = {
     cap: "10-20 cm across, sometimes up to 30 cm. Starts as a smooth, pale brown egg shape, then expands into a broad parasol. The surface cracks into large, coarse, upturned brown scales on a pale cream background — giving it that signature shaggy look. Flesh bruises vivid saffron-orange when cut or damaged.",
     gills: "White to cream, free (not attached to the stem), densely packed. They bruise orange-brown when touched. In older specimens they may develop a slight pinkish tint.",
     stem: "10-15 cm tall, up to 2 cm thick. Smooth, white to pale brown, with a bulbous base. Has a thick, movable double ring (annulus) that slides up and down the stem. Flesh inside the stem turns orange-red when sliced — a key identification feature.",
-    sporePrint: "White to cream. This is critical — a green spore print means you have the toxic Chlorophyllum molybdites instead.",
+    sporePrint: "White to cream. A green spore print means you have the toxic Chlorophyllum molybdites instead. A pale print does not make a mushroom safe.",
     odor: "Pleasant, mildly mushroomy. Nothing alarming.",
   },
   habitat:
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
-        "The most dangerous look-alike and the #1 cause of mushroom poisonings in North America. Nearly identical when young. Key difference: its spore print is greenish (vs. white for the Shaggy Parasol), and mature gills develop a green tint. Does NOT bruise orange-red when cut. Always do a spore print.",
+        "The most dangerous look-alike and the #1 cause of mushroom poisonings in North America. Nearly identical when young. Key difference: its spore print is greenish (vs. white for the Shaggy Parasol), and mature gills develop a green tint. The base of its stem can stain reddish brown to pinkish red too, so staining does not rule it out. A green spore print means it is the poisonous one, but a pale print does not make any mushroom safe.",
       externalUrl:
         "https://www.inaturalist.org/taxa/117308-Chlorophyllum-molybdites",
       externalSource: "iNaturalist",

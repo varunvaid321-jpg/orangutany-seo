@@ -21,7 +21,7 @@ const species: SpeciesRecord = {
     gills: "Adnate (broadly attached to the stem). Start sulfur-yellow, then turn greenish-yellow, and finally darken to purple-brown as spores mature. The green tinge in mid-development is distinctive.",
     stem: "5-10 cm tall, slender, curved, sulfur-yellow above and brownish below. Fibrous, often with faint ring zone from the veil. Hollow or stuffed. Grows in dense clusters with stems fused at the base.",
     sporePrint: "Purple-brown to dark violet-brown.",
-    odor: "Mushroomy but not distinctive. The intensely bitter taste is a more useful identification feature than the smell.",
+    odor: "Mushroomy but not distinctive. It tastes very bitter, but it is poisonous, so never taste it.",
   },
   habitat:
     "Saprotrophic on dead wood, especially stumps, fallen logs, and buried roots of both broadleaf and coniferous trees. One of the most common wood-decay fungi in temperate forests. Found in all types of woodland, parks, and gardens wherever dead wood is present.",
@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
       name: "Brick Cap (Hypholoma lateritium)",
       slug: "hypholoma-lateritium",
       distinction:
-        "A related species. Brick Cap has a brick-red to reddish-brown cap center (not orange-brown), lacks the greenish gill tinge, and has a milder (not intensely bitter) taste. Also grows in clusters on dead wood.",
+        "A related species. Brick Cap has a brick-red to reddish-brown cap center (not orange-brown), and gills that go olive-grey rather than greenish, which can look alike at some ages. Never taste one to tell them apart. Also grows in clusters on dead wood.",
     },
     {
       name: "Honey Fungus (Armillaria mellea)",
