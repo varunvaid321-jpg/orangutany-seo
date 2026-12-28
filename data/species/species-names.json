@@ -1,10 +1,20 @@
 {
  "agaricus-arvensis": {
   "inatId": 58699,
+  "gbifKey": 5243403,
   "scientific": [
    "Agaricus amanitaeformis",
    "Agaricus arvensis",
-   "Psalliota arvensis"
+   "Agaricus exquisitus",
+   "Agaricus fissuratus",
+   "Agaricus leucotrichus",
+   "Agaricus parkensis",
+   "Agaricus vaporarius",
+   "Fungus arvensis",
+   "Pratella arvensis",
+   "Psalliota arvensis",
+   "Psalliota fissurata",
+   "Psalliota leucotricha"
   ],
   "common": [
    "Horse Mushroom"
@@ -12,10 +22,14 @@
  },
  "agaricus-bisporus": {
   "inatId": 61395,
+  "gbifKey": 5243447,
   "scientific": [
    "Agaricus bisporus",
    "Agaricus brunnescens",
-   "Agaricus hortensis"
+   "Agaricus cookeanus",
+   "Agaricus hortensis",
+   "Psalliota bispora",
+   "Psalliota hortensis"
   ],
   "common": [
    "Crimini Mushroom",
@@ -26,11 +40,26 @@
  },
  "agaricus-campestris": {
   "inatId": 143563,
+  "gbifKey": 5243458,
   "scientific": [
    "Agaricus campester",
    "Agaricus campestris",
    "Agaricus campestris campestris",
-   "Psalliota campestris"
+   "Agaricus setiger",
+   "Agaricus villaticus",
+   "Amanita campestris",
+   "Fungus campestris",
+   "Fungus setiger",
+   "Fungus villaticus",
+   "Hypophyllum campestre",
+   "Pluteus campestris",
+   "Pratella campestris",
+   "Pratella pratensis",
+   "Pratella setigera",
+   "Pratella villatica",
+   "Psalliota campestris",
+   "Psalliota flocculosa",
+   "Psalliota villatica"
   ],
   "common": [
    "Field Mushroom",
@@ -39,11 +68,18 @@
  },
  "agaricus-xanthodermus": {
   "inatId": 118394,
+  "gbifKey": 5243412,
   "scientific": [
+   "Agaricus pearsonianus",
+   "Agaricus pseudocretaceus",
    "Agaricus velenovskyi",
    "Agaricus xanthoderma",
    "Agaricus xanthodermis",
    "Agaricus xanthodermus",
+   "Fungus xanthodermus",
+   "Pratella xanthoderma",
+   "Psalliota flavescens",
+   "Psalliota grisea",
    "Psalliota xanthoderma"
   ],
   "common": [
@@ -53,13 +89,33 @@
  },
  "agrocybe-pediades": {
   "inatId": 118393,
+  "gbifKey": 9050242,
   "scientific": [
+   "Agaricus arenicola",
+   "Agaricus pediades",
    "Agaricus semiorbicularis",
+   "Agaricus temulentus",
+   "Agrocybe arenaria",
    "Agrocybe arenicola",
    "Agrocybe imaii",
    "Agrocybe pediades",
+   "Agrocybe semiorbicularis",
+   "Agrocybe subpediades",
    "Agrocybe temulenta",
-   "Naucoria pediades"
+   "Derminus pediades",
+   "Derminus semiorbicularis",
+   "Hylophila semiorbicularis",
+   "Hylophila temulenta",
+   "Naucoria arenaria",
+   "Naucoria arenicola",
+   "Naucoria pediades",
+   "Naucoria semiorbicularis",
+   "Naucoria subpediades",
+   "Naucoria temulenta",
+   "Nolanea pediades",
+   "Pseudodeconica semiorbicularis",
+   "Simocybe pediades",
+   "Simocybe semiorbicularis"
   ],
   "common": [
    "Common Fieldcap"
@@ -67,17 +123,61 @@
  },
  "agrocybe-praecox": {
   "inatId": 1468920,
+  "gbifKey": 8997022,
   "scientific": [
-   "Agrocybe praecox"
+   "Agaricus britzelmayrii",
+   "Agaricus candicans",
+   "Agaricus cereolus",
+   "Agaricus gibberosus",
+   "Agaricus mesodactylus",
+   "Agaricus niveobrunneus",
+   "Agaricus niveoflavens",
+   "Agaricus praecox",
+   "Agaricus sphaleromorphus",
+   "Agaricus togularis",
+   "Agrocybe gibberosa",
+   "Agrocybe praecox",
+   "Agrocybe sphaleromorpha",
+   "Conocybe togularis",
+   "Cyclopus praecox",
+   "Dryophila praecox",
+   "Dryophila sphaleromorpha",
+   "Dryophila togularis",
+   "Galera togularis",
+   "Hylophila praecox",
+   "Hylophila sphaleromorpha",
+   "Hylophila togularis",
+   "Hypholoma britzelmayrii",
+   "Naucoria praecox",
+   "Pholiota gibberosa",
+   "Pholiota praecox",
+   "Pholiota sphaleromorpha",
+   "Pholiota togularis",
+   "Pholiotella gibberosa",
+   "Pholiotina togularis",
+   "Pratella praecox",
+   "Togaria praecox",
+   "Togaria sphaleromorpha",
+   "Togaria togularis"
   ],
   "common": []
  },
  "amanita-caesarea": {
   "inatId": 204588,
+  "gbifKey": 5240269,
   "scientific": [
+   "Agaricus aurantiacus",
+   "Agaricus aurantius",
    "Agaricus aureus",
+   "Agaricus caesareus",
    "Amanita aurantia",
-   "Amanita caesarea"
+   "Amanita aurantiaca",
+   "Amanita caesarea",
+   "Fungus caesareus",
+   "Helvella ciceronis",
+   "Hypophyllum caesareum",
+   "Venenarius caesareus",
+   "Volvoamanita caesarea"
   ],
   "common": [
    "Caesar",
@@ -86,9 +186,17 @@
  },
  "amanita-citrina": {
   "inatId": 63271,
+  "gbifKey": 3328320,
   "scientific": [
+   "Agaricus bulbosus",
+   "Agaricus citrinus",
    "Agaricus mappa",
-   "Amanita citrina"
+   "Agaricus olivaceus",
+   "Amanita bulbosa",
+   "Amanita citrina",
+   "Amanita mappa",
+   "Amanitina citrina",
+   "Venenarius mappa"
   ],
   "common": [
    "False Death-cap"
@@ -96,23 +204,47 @@
  },
  "amanita-fulva": {
   "inatId": 1499889,
+  "gbifKey": 7765582,
   "scientific": [
-   "Amanita fulva"
+   "Agaricus fulvus",
+   "Amanita fulva",
+   "Amanitopsis fulva",
+   "Vaginata fulva"
   ],
   "common": []
  },
  "amanita-gemmata": {
-  "inatId": 350046,
+  "inatId": null,
+  "gbifKey": 5240292,
   "scientific": [
-   "Amanita junquillea"
+   "Agaricus adnatus",
+   "Agaricus gemmatus",
+   "Agaricus junquilleus",
+   "Amanita adnata",
+   "Amanita amici",
+   "Amanita gemmata",
+   "Amanita godeyi",
+   "Amanita junquillea",
+   "Amanitaria gemmata",
+   "Amanitopsis adnata",
+   "Amanitopsis gemmata",
+   "Amanitopsis godeyi",
+   "Pseudofarinaceus gemmatus",
+   "Pseudofarinaceus godeyi",
+   "Vaginata gemmata",
+   "Vaginata godeyi",
+   "Venenarius gemmatus",
+   "Venenarius junquilleus"
   ],
   "common": []
  },
  "amanita-jacksonii": {
   "inatId": 204589,
+  "gbifKey": 5452395,
   "scientific": [
    "Amanita jacksonii",
-   "Amanita tullossii"
+   "Amanita tullossii",
+   "Amanita umbonata"
   ],
   "common": [
    "American Caesar's Mushroom",
@@ -123,11 +255,24 @@
  },
  "amanita-muscaria": {
   "inatId": 48715,
+  "gbifKey": 8168319,
   "scientific": [
+   "Agaricus aureolus",
+   "Agaricus imperialis",
+   "Agaricus muscarius",
+   "Agaricus nobilis",
+   "Agaricus pseudoaurantiacus",
+   "Agaricus puellus",
+   "Amanita aureola",
+   "Amanita circinnata",
+   "Amanita formosa",
    "Amanita gemmata",
    "Amanita muscaria",
    "Amanita muscaria alba",
-   "Amanita puella"
+   "Amanita puella",
+   "Amanitaria muscaria",
+   "Hypophyllum muscarium",
+   "Venenarius muscarius"
   ],
   "common": [
    "Euro-Asian Fly Agaric",
@@ -137,6 +282,7 @@
  },
  "amanita-novinupta": {
   "inatId": 57691,
+  "gbifKey": 5452054,
   "scientific": [
    "Amanita novinupta"
   ],
@@ -147,9 +293,17 @@
  },
  "amanita-pantherina": {
   "inatId": 48418,
+  "gbifKey": 8961574,
   "scientific": [
+   "Agaricus herpeticus",
+   "Agaricus pantherinus",
+   "Agaricus ruderatus",
+   "Amanita abietum",
    "Amanita muscaria eu-umbrina",
-   "Amanita pantherina"
+   "Amanita pantherina",
+   "Amanitaria pantherina",
+   "Hypophyllum margaritiferum",
+   "Venenarius pantherinus"
   ],
   "common": [
    "European Panther",
@@ -158,9 +312,22 @@
  },
  "amanita-phalloides": {
   "inatId": 52135,
+  "gbifKey": 5240325,
   "scientific": [
+   "Agaricus insidiosus",
+   "Agaricus phalloides",
+   "Agaricus virosus",
+   "Amanita andaryi",
    "Amanita dunensis",
-   "Amanita phalloides"
+   "Amanita insidiosa",
+   "Amanita ochroleuca",
+   "Amanita phalloides",
+   "Amanita viridis",
+   "Amanitaria phalloides",
+   "Amanitina phalloides",
+   "Amanitopsis insidiosa",
+   "Fungus phalloides",
+   "Venenarius phalloides"
   ],
   "common": [
    "Death Cap",
@@ -170,9 +337,22 @@
  },
  "amanita-rubescens": {
   "inatId": 1678242,
+  "gbifKey": 7496350,
   "scientific": [
+   "Agaricus magnificus",
+   "Agaricus rubens",
+   "Agaricus rubescens",
+   "Agaricus verrucosus",
    "Amanita amerirubescens",
-   "Amanita rubescens"
+   "Amanita annulosulfurea",
+   "Amanita annulosulphurea",
+   "Amanita magnifica",
+   "Amanita rubens",
+   "Amanita rubescens",
+   "Amanita verrucosa",
+   "Amplariella rubescens",
+   "Lepiota magnifica",
+   "Limacium rubescens"
   ],
   "common": [
    "Blushing Amanitas"
@@ -180,8 +360,11 @@
  },
  "amanita-virosa": {
   "inatId": 58685,
+  "gbifKey": 5240323,
   "scientific": [
-   "Amanita virosa"
+   "Agaricus virosus",
+   "Amanita virosa",
+   "Amanitina virosa"
   ],
   "common": [
    "European Destroying Angel"
@@ -189,11 +372,28 @@
  },
  "armillaria-mellea": {
   "inatId": 55950,
+  "gbifKey": 2536891,
   "scientific": [
+   "Agaricites melleus",
+   "Agaricus annularis",
+   "Agaricus annularius",
+   "Agaricus melleus",
+   "Agaricus sulphureus",
+   "Agaricus versicolor",
    "Armillaria (\"mellea\")",
    "Armillaria melleus",
    "Armillaria montagnei",
-   "Armillariella mellea"
+   "Armillariella cerasi",
+   "Armillariella mellea",
+   "Armillariella nigritula",
+   "Clitocybe mellea",
+   "Fungus versicolor",
+   "Geophila versicolor",
+   "Lepiota mellea",
+   "Mastoleucomyces melleus",
+   "Omphalia mellea",
+   "Polymyces melleus",
+   "Stropharia versicolor"
   ],
   "common": [
    "Honey Fungus",
@@ -202,11 +402,17 @@
  },
  "artomyces-pyxidatus": {
   "inatId": 334704,
+  "gbifKey": 2550493,
   "scientific": [
    "Artomyces pyxidatus",
+   "Calocera digitata",
    "Clavaria coronata",
+   "Clavaria petersii",
    "Clavaria pyxidata",
-   "Clavicorona pyxidata"
+   "Clavicorona coronata",
+   "Clavicorona pyxidata",
+   "Merisma pyxidatum",
+   "Ramaria pyxidata"
   ],
   "common": [
    "crown-tipped coral",
@@ -215,17 +421,68 @@
  },
  "auricularia-auricula-judae": {
   "inatId": 1138427,
+  "gbifKey": 5249271,
   "scientific": [
-   "Auricularia auricula-judae"
+   "Auricula auricularis",
+   "Auricula tremellosa",
+   "Auricularia albicans",
+   "Auricularia auricula",
+   "Auricularia auricula-judae",
+   "Auricularia auricularis",
+   "Auricularia judae",
+   "Auricularia lactea",
+   "Auricularia nidiformis",
+   "Auricularia sambuci",
+   "Auricularia sambucina",
+   "Auricularia tremellosa",
+   "Exidia auricula",
+   "Exidia auricula-judae",
+   "Gyraria auricularis",
+   "Hirneola auricula",
+   "Hirneola auricula-judae",
+   "Hirneola auricularis",
+   "Hirneola nidiformis",
+   "Laschia tremellosa",
+   "Merulius auricula",
+   "Peziza auricula",
+   "Peziza auricula-judae",
+   "Tremella auricula",
+   "Tremella auricula-judae",
+   "Tremella caraganae"
   ],
   "common": []
  },
  "bolbitius-titubans": {
   "inatId": 55474,
+  "gbifKey": 9127230,
   "scientific": [
+   "Agaricus boltonii",
+   "Agaricus equestris",
+   "Agaricus flavidus",
+   "Agaricus fragilis",
+   "Agaricus luteolus",
+   "Agaricus titubans",
+   "Agaricus vitellinus",
+   "Amanita fragilis",
+   "Bolbitius boltonii",
+   "Bolbitius flavidus",
+   "Bolbitius fragilis",
+   "Bolbitius luteolus",
    "Bolbitius titubans",
+   "Bolbitius variecolor",
+   "Bolbitius variicolor",
    "Bolbitius vitellinus",
-   "Bolbitius vitellinus titubans"
+   "Bolbitius vitellinus titubans",
+   "Coprinus vitellinus",
+   "Cortinarius vitellinus",
+   "Hylophila boltonii",
+   "Mycena fragilis",
+   "Mycena variicolor",
+   "Pluteolus fragilis",
+   "Pluteolus titubans",
+   "Pluteolus vitellinus",
+   "Prunulus boltonii",
+   "Prunulus titubans"
   ],
   "common": [
    "sunny side up mushroom",
@@ -234,10 +491,31 @@
  },
  "boletus-edulis": {
   "inatId": 48701,
+  "gbifKey": 5954958,
   "scientific": [
    "Boletus betulicola",
+   "Boletus bulbosus",
+   "Boletus citrinus",
+   "Boletus clavipes",
    "Boletus edulis",
-   "Boletus pinetorum"
+   "Boletus elephantinus",
+   "Boletus esculentus",
+   "Boletus filiae",
+   "Boletus persoonii",
+   "Boletus pinetorum",
+   "Boletus quercicola",
+   "Boletus slovenicus",
+   "Boletus solidus",
+   "Boletus venturii",
+   "Ceriomyces crassus",
+   "Dictyopus edulis",
+   "Gyrodon filiae",
+   "Leccinum edule",
+   "Leccinum elephantinum",
+   "Suillus citrinus",
+   "Suillus edulis",
+   "Suillus esculentus",
+   "Tubiporus edulis"
   ],
   "common": [
    "Cep",
@@ -248,7 +526,9 @@
  },
  "boletus-pinophilus": {
   "inatId": 335942,
+  "gbifKey": 5954949,
   "scientific": [
+   "Boletus fuscoruber",
    "Boletus pinicola",
    "Boletus pinophilus"
   ],
@@ -258,9 +538,18 @@
  },
  "boletus-reticulatus": {
   "inatId": 350216,
+  "gbifKey": 5954691,
   "scientific": [
    "Boletus aestivalis",
-   "Boletus reticulatus"
+   "Boletus carpinaceus",
+   "Boletus mutabilis",
+   "Boletus reticulatus",
+   "Dictyopus aestivalis",
+   "Suillus aestivalis",
+   "Suillus reticulatus",
+   "Tubiporus aestivalis",
+   "Versipellis aestivalis",
+   "Xerocomus reticulatus"
   ],
   "common": [
    "Summer Bolete",
@@ -269,8 +558,24 @@
  },
  "calocybe-gambosa": {
   "inatId": 450829,
+  "gbifKey": 8936224,
   "scientific": [
-   "Calocybe gambosa"
+   "Agaricus albellus",
+   "Agaricus aromaticus",
+   "Agaricus gambosus",
+   "Agaricus georgii",
+   "Amanita georgii",
+   "Calocybe gambosa",
+   "Calocybe georgii",
+   "Gyrophila georgii",
+   "Gyrophila palumbina",
+   "Lyophyllum gambosum",
+   "Lyophyllum georgii",
+   "Tricholoma gambosum",
+   "Tricholoma georgii",
+   "Tricholoma graveolens",
+   "Tricholoma mouceron",
+   "Tricholoma palumbinum"
   ],
   "common": [
    "Majska kolobarica",
@@ -279,11 +584,17 @@
  },
  "calvatia-gigantea": {
   "inatId": 57692,
+  "gbifKey": 2536058,
   "scientific": [
+   "Bovista gigantea",
+   "Bovistaria gigantea",
    "Calvatia gigantea",
    "Calvatia maxima",
+   "Globaria gigantea",
    "Langermannia gigantea",
+   "Langermannia gigantia",
    "Langermannia maxima",
+   "Lasiosphaera gigantea",
    "Lycoperdon gigantea",
    "Lycoperdon giganteum"
   ],
@@ -293,9 +604,31 @@
  },
  "cantharellus-cibarius": {
   "inatId": 47347,
+  "gbifKey": 5249504,
   "scientific": [
+   "Agaricus alectorolophoides",
+   "Agaricus cantharellus",
+   "Agaricus chantarellus",
+   "Agaricus chanterellus",
+   "Alectorolophoides cibarius",
+   "Cantharellus carneoalbus",
    "Cantharellus cibarius",
-   "Cantharellus cibarius cibarius"
+   "Cantharellus cibarius cibarius",
+   "Cantharellus edulis",
+   "Cantharellus flavescens",
+   "Cantharellus luteus",
+   "Cantharellus neglectus",
+   "Cantharellus rufipes",
+   "Cantharellus vulgaris",
+   "Chanterel alectorolophoides",
+   "Chanterel cantharellus",
+   "Chanterel chantarellus",
+   "Craterellus cibarius",
+   "Hyponevris cantharella",
+   "Merulius alectorolophoides",
+   "Merulius cantharellus",
+   "Merulius chantarellus",
+   "Merulius cibarius"
   ],
   "common": [
    "Chanterelle",
@@ -304,9 +637,13 @@
  },
  "cantharellus-cinnabarinus": {
   "inatId": 143393,
+  "gbifKey": 5249599,
   "scientific": [
    "Agaricus cinnabarinus",
-   "Cantharellus cinnabarinus"
+   "Cantharellus cinnabarinus",
+   "Chanterel cinnabarinus",
+   "Hygrophorus cinnabarinus",
+   "Mastocephalus cinnabarinus"
   ],
   "common": [
    "Cinnabar-red Chanterelle",
@@ -315,6 +652,7 @@
  },
  "cantharellus-formosus": {
   "inatId": 120443,
+  "gbifKey": 5466954,
   "scientific": [
    "Cantharellus formosus"
   ],
@@ -324,11 +662,50 @@
  },
  "cerioporus-squamosus": {
   "inatId": 940028,
+  "gbifKey": 2547092,
   "scientific": [
+   "Agarico-pulpa ulmi",
+   "Boletus cellulosus",
+   "Boletus juglandis",
+   "Boletus maximus",
+   "Boletus michelii",
+   "Boletus platyporus",
+   "Boletus polymorphus",
    "Boletus squamosus",
+   "Boletus testaceus",
+   "Bresadolia caucasica",
+   "Bresadolia paradoxa",
+   "Bresadolia squamosa",
+   "Cerioporus michelii",
+   "Cerioporus rostkowii",
    "Cerioporus squamosus",
+   "Favolus squamosus",
    "Heteroporus biennis flabelliformis",
-   "Polyporus squamosus"
+   "Leucoporus lepidus",
+   "Melanopus squamosus",
+   "Polyporellus rostkowii",
+   "Polyporellus squamatus",
+   "Polyporellus squamosus",
+   "Polyporus alpinus",
+   "Polyporus clusianus",
+   "Polyporus dissectus",
+   "Polyporus flabelliformis",
+   "Polyporus infundibiliformis",
+   "Polyporus infundibuliformis",
+   "Polyporus juglandis",
+   "Polyporus michelii",
+   "Polyporus pallidus",
+   "Polyporus retirugis",
+   "Polyporus retirugus",
+   "Polyporus rostkowii",
+   "Polyporus squamatus",
+   "Polyporus squamosus",
+   "Polyporus tigrinus",
+   "Polyporus ulmi",
+   "Polyporus westii",
+   "Scenidium pallidum",
+   "Trametes retirugis",
+   "Trametes retirugus"
   ],
   "common": [
    "dryads saddle",
@@ -338,10 +715,15 @@
  },
  "chlorociboria-aeruginascens": {
   "inatId": 122329,
+  "gbifKey": 8411734,
   "scientific": [
+   "Chlorencoelia aeruginascens",
    "Chlorociboria aeruginascens",
    "Chlorosplenium aeruginascens",
-   "Dothiorina tulasnei"
+   "Chlorosplenium brasiliense",
+   "Dothiorina tulasnei",
+   "Helotium aeruginascens",
+   "Peziza aeruginascens"
   ],
   "common": [
    "Green Elfcup",
@@ -350,10 +732,18 @@
  },
  "chlorophyllum-molybdites": {
   "inatId": 117308,
+  "gbifKey": 5243168,
   "scientific": [
+   "Agaricus congolensis",
+   "Agaricus guadelupensis",
+   "Agaricus molybdites",
    "Chlorophyllum esculentum",
    "Chlorophyllum molybdites",
-   "Lepiota molybdites"
+   "Lepiota esculenta",
+   "Lepiota molybdites",
+   "Leucocoprinus molybdites",
+   "Macrolepiota molybdites",
+   "Mastocephalus molybdites"
   ],
   "common": [
    "false parasol",
@@ -363,12 +753,16 @@
  },
  "chlorophyllum-rhacodes": {
   "inatId": 56535,
+  "gbifKey": 5955395,
   "scientific": [
+   "Agaricus rhacodes",
    "Chlorophyllum rachodes",
    "Chlorophyllum rhacodes",
    "Lepiota rachodes",
    "Lepiota rachodes rachodes",
    "Lepiota rhacodes",
+   "Lepiotophyllum rhacodes",
+   "Leucocoprinus rhacodes",
    "Macrolepiota rachodes",
    "Macrolepiota rhacodes",
    "Macrolepiota venenata"
@@ -379,9 +773,14 @@
  },
  "clathrus-ruber": {
   "inatId": 56534,
+  "gbifKey": 5239476,
   "scientific": [
    "Clathrus cancellatus",
-   "Clathrus ruber"
+   "Clathrus flavescens",
+   "Clathrus kusanoi",
+   "Clathrus nicaensis",
+   "Clathrus ruber",
+   "Clathrus volvaceus"
   ],
   "common": [
    "basket stinkhorn",
@@ -392,9 +791,15 @@
  },
  "clitocybe-dealbata": {
   "inatId": 1525535,
+  "gbifKey": 2531052,
   "scientific": [
+   "Agaricus dealbatus",
+   "Agaricus rivulosus",
    "Clitocybe dealbata",
-   "Collybia dealbata"
+   "Clitocybe rivulosa",
+   "Collybia dealbata",
+   "Omphalia dealbata",
+   "Omphalia rivulosa"
   ],
   "common": [
    "Ivory Funnel"
@@ -402,10 +807,15 @@
  },
  "clitocybe-nebularis": {
   "inatId": 63255,
+  "gbifKey": 2531072,
   "scientific": [
    "Agaricus nebularis",
+   "Clitocybe alba",
    "Clitocybe nebularis",
-   "Lepista nebularis"
+   "Clitocybe stenophylla",
+   "Gymnopus nebularis",
+   "Lepista nebularis",
+   "Omphalia nebularis"
   ],
   "common": [
    "Clouded Agaric",
@@ -416,10 +826,24 @@
  },
  "clitocybe-nuda": {
   "inatId": 1525548,
+  "gbifKey": 5242048,
   "scientific": [
+   "Agaricus bicolor",
+   "Agaricus bulbosus",
+   "Agaricus nudus",
+   "Agaricus tyrianthinus",
    "Clitocybe nuda",
+   "Clitocybe tyrianthina",
+   "Collybia lilacea",
    "Collybia nuda",
+   "Cortinarius bicolor",
+   "Cortinarius nudus",
+   "Gyrophila nuda",
    "Lepista nuda",
+   "Omphalia tyrianthina",
+   "Paxillus nudus",
+   "Rhodopaxillus nudus",
+   "Tricholoma lilaceum",
    "Tricholoma nudum",
    "Tricholoma personatum"
   ],
@@ -430,8 +854,12 @@
  },
  "conocybe-filaris": {
   "inatId": 1665287,
+  "gbifKey": 2529789,
   "scientific": [
    "Conocybe filaris",
+   "Galera pusilla",
+   "Pholiota filaris",
+   "Pholiota pusilla",
    "Pholiotina filaris"
   ],
   "common": [
@@ -440,9 +868,12 @@
  },
  "coprinellus-micaceus": {
   "inatId": 56318,
+  "gbifKey": 2534578,
   "scientific": [
+   "Agaricus micaceus",
    "Coprinellus micacei",
    "Coprinellus micaceus",
+   "Coprinopsis micaceus",
    "Coprinus micaceus"
   ],
   "common": [
@@ -452,10 +883,23 @@
  },
  "coprinopsis-atramentaria": {
   "inatId": 48521,
+  "gbifKey": 5242740,
   "scientific": [
+   "Agaricus atramentarius",
+   "Agaricus fuscescens",
+   "Agaricus luridus",
+   "Agaricus plicatus",
+   "Agaricus sobolifer",
    "Coprinopsis atramentaria",
    "Coprinus atramentarius",
-   "Coprinus plicatus"
+   "Coprinus fuscescens",
+   "Coprinus luridus",
+   "Coprinus plicatus",
+   "Coprinus sobolifer",
+   "Coprinus soboliferus",
+   "Hypophyllum atramentarium",
+   "Pselliophora atramentaria",
+   "Pselliophora sobolifera"
   ],
   "common": [
    "Alcohol Inky Cap",
@@ -464,8 +908,18 @@
  },
  "coprinus-comatus": {
   "inatId": 47392,
+  "gbifKey": 7987658,
   "scientific": [
-   "Coprinus comatus"
+   "Agaricus comatus",
+   "Agaricus cylindricus",
+   "Agaricus fimetarius",
+   "Agaricus ovatus",
+   "Coprinus clavatus",
+   "Coprinus comatus",
+   "Coprinus ovatus",
+   "Oncopus comatus",
+   "Pselliophora comata",
+   "Pselliophora ovata"
   ],
   "common": [
    "Lawyer's-wig",
@@ -476,7 +930,9 @@
  },
  "coprinus-picaceus": {
   "inatId": 63224,
+  "gbifKey": 5242777,
   "scientific": [
+   "Agaricus picaceus",
    "Coprinopsis picacea",
    "Coprinus picaceus"
   ],
@@ -486,8 +942,23 @@
  },
  "cordyceps-militaris": {
   "inatId": 119118,
+  "gbifKey": 7567077,
   "scientific": [
-   "Cordyceps militaris"
+   "Clavaria granulosa",
+   "Clavaria militaris",
+   "Clavaria squamosa",
+   "Coralloides clavata",
+   "Cordyceps militaris",
+   "Cordyceps norvegica",
+   "Cordylia militaris",
+   "Corynesphaera militaris",
+   "Hypoxylon militare",
+   "Hypoxylon militaris",
+   "Kentrosporium militare",
+   "Kentrosporium militaris",
+   "Sphaeria militaris",
+   "Torrubia militaris",
+   "Xylaria militaris"
   ],
   "common": [
    "Scarlet Caterpillar Club"
@@ -495,8 +966,12 @@
  },
  "cortinarius-orellanus": {
   "inatId": 337849,
+  "gbifKey": 2528684,
   "scientific": [
-   "Cortinarius orellanus"
+   "Cortinarius orellanus",
+   "Cortinarius rutilans",
+   "Dermocybe orellana",
+   "Gomphos orellanus"
   ],
   "common": [
    "fool's webcap"
@@ -504,10 +979,15 @@
  },
  "cortinarius-rubellus": {
   "inatId": 500053,
+  "gbifKey": 2528663,
   "scientific": [
+   "Cortinarius orellanoides",
    "Cortinarius rainierensis",
    "Cortinarius rubellus",
-   "Cortinarius speciosissimus"
+   "Cortinarius speciosissimus",
+   "Cortinarius speciosus",
+   "Dermocybe orellanoides",
+   "Telamonia rubella"
   ],
   "common": [
    "deadly webcap"
@@ -515,6 +995,7 @@
  },
  "cortinarius-vanduzerensis": {
   "inatId": 196528,
+  "gbifKey": 3349103,
   "scientific": [
    "Cortinarius vanduzerensis"
   ],
@@ -522,9 +1003,30 @@
  },
  "craterellus-cornucopioides": {
   "inatId": 48607,
+  "gbifKey": 2554662,
   "scientific": [
+   "Agaricus cinereus",
+   "Cantharellus cornucopiae",
    "Cantharellus cornucopioides",
-   "Craterellus cornucopioides"
+   "Cantharellus konradii",
+   "Craterella cornucopioides",
+   "Craterella nigrescens",
+   "Craterellus cornucopioides",
+   "Craterellus fallax",
+   "Craterellus konradii",
+   "Craterellus ochrosporus",
+   "Dendrosarcus cornucopioides",
+   "Helvella cornucopioides",
+   "Helvella punctata",
+   "Merulius cornucopioides",
+   "Merulius pezizoides",
+   "Merulius purpureus",
+   "Octospora cornucopioides",
+   "Pezicula cornucopioides",
+   "Peziza cornucopioides",
+   "Pleurotus cornucopioides",
+   "Sterbeeckia cornucopioides",
+   "Trombetta cornucopioides"
   ],
   "common": [
    "Black Trumpet",
@@ -533,10 +1035,34 @@
  },
  "craterellus-tubaeformis": {
   "inatId": 350511,
+  "gbifKey": 2554536,
   "scientific": [
+   "Agaricus cantharelloides",
+   "Agaricus pruinatus",
+   "Cantharellus cantharelloides",
    "Cantharellus infundibuliformis",
    "Cantharellus tubaeformis",
-   "Craterellus tubaeformis"
+   "Cantharellus xanthopus",
+   "Chanterel infundibuliformis",
+   "Craterellus cantharelloides",
+   "Craterellus tubaeformis",
+   "Craterellus xanthopus",
+   "Helvella cantharelloides",
+   "Helvella tubaeformis",
+   "Helvella tubiformis",
+   "Hyponevris pruinata",
+   "Merulius cantharelloides",
+   "Merulius fuligineus",
+   "Merulius helvelloides",
+   "Merulius infundibularis",
+   "Merulius infundibuliformis",
+   "Merulius lutescens",
+   "Merulius pruinatus",
+   "Merulius tubiformis",
+   "Merulius villosus",
+   "Merulius xanthopus",
+   "Peziza undulata",
+   "Trombetta lutescens"
   ],
   "common": [
    "Funnel Chanterelle",
@@ -547,12 +1073,16 @@
  },
  "cyclocybe-aegerita": {
   "inatId": 578456,
+  "gbifKey": 7941167,
   "scientific": [
+   "Agaricus aegerita",
    "Agaricus piopparello",
    "Agrocybe aegerita",
    "Agrocybe cylindracea",
    "Cyclocybe aegerita",
-   "Cyclocybe cylindracea"
+   "Cyclocybe cylindracea",
+   "Dryophila aegerita",
+   "Pholiota aegerita"
   ],
   "common": [
    "Poplar Fieldcap"
@@ -560,8 +1090,26 @@
  },
  "daldinia-concentrica": {
   "inatId": 1146657,
+  "gbifKey": 2576893,
   "scientific": [
-   "Daldinia concentrica"
+   "Daldinia atra",
+   "Daldinia concentrica",
+   "Daldinia tuberosa",
+   "Fungus fraxineus",
+   "Gamosphaera concentrica",
+   "Hemisphaeria concentrica",
+   "Hemisphaeria tuberosa",
+   "Hypoxylon concentricum",
+   "Hypoxylon tuberosum",
+   "Lycoperdon atrum",
+   "Lycoperdon fraxineum",
+   "Peripherostoma concentricum",
+   "Sphaeria concentrica",
+   "Sphaeria fraxinea",
+   "Sphaeria tuberosa",
+   "Sphaeria tunicata",
+   "Stromatosphaeria concentrica",
+   "Valsa tuberosa"
   ],
   "common": [
    "Daldinia concentrica group"
@@ -569,11 +1117,20 @@
  },
  "entoloma-sinuatum": {
   "inatId": 510199,
+  "gbifKey": 2539308,
   "scientific": [
+   "Agaricus arenarius",
+   "Agaricus lividus",
+   "Agaricus phonospermus",
    "Agaricus sinuatus",
+   "Entoloma camelinum",
    "Entoloma eulividum",
    "Entoloma lividum",
-   "Entoloma sinuatum"
+   "Entoloma sinuatum",
+   "Hyporrhodius lividus",
+   "Hyporrhodius sinuatus",
+   "Rhodophyllus lividus",
+   "Rhodophyllus sinuatus"
   ],
   "common": [
    "livid pinkgill"
@@ -581,8 +1138,22 @@
  },
  "fistulina-hepatica": {
   "inatId": 123897,
+  "gbifKey": 2531012,
   "scientific": [
-   "Fistulina hepatica"
+   "Agarico-carnis lingua-bovis",
+   "Boletus buglossum",
+   "Boletus bulliardii",
+   "Boletus hepaticus",
+   "Buglossus quercinus",
+   "Ceriomyces hepaticus",
+   "Confistulina hepatica",
+   "Fistulina buglossoides",
+   "Fistulina buglossum",
+   "Fistulina endoxantha",
+   "Fistulina hepatica",
+   "Fistulina sarcoides",
+   "Hypodrys hepaticus",
+   "Ptychogaster hepaticus"
   ],
   "common": [
    "Beefsteak Fungus",
@@ -591,10 +1162,24 @@
  },
  "flammulina-velutipes": {
   "inatId": 67594,
+  "gbifKey": 3341441,
   "scientific": [
+   "Agaricus atropes",
+   "Agaricus fuscipes",
+   "Agaricus nigripes",
+   "Agaricus sphinx",
+   "Agaricus velutipes",
+   "Collybia eriocephala",
+   "Collybia lactea",
+   "Collybia veluticeps",
    "Collybia velutipes",
+   "Collybidium velutipes",
    "Flammulina velutipes",
-   "Flammulina velutipes velutipes"
+   "Flammulina velutipes velutipes",
+   "Gymnopus velutipes",
+   "Myxocollybia velutipes",
+   "Paxillus veluticeps",
+   "Pleurotus velutipes"
   ],
   "common": [
    "Enoki Mushroom",
@@ -604,9 +1189,33 @@
  },
  "fomes-fomentarius": {
   "inatId": 127510,
+  "gbifKey": 8068867,
   "scientific": [
+   "Agaricus fomentarius",
+   "Boletus fomentarius",
+   "Boletus ungulatus",
+   "Elfvingia fomentaria",
+   "Elfvingiella fomentaria",
+   "Fomes excavatus",
    "Fomes fomentarius",
-   "Polyporus fomentarius"
+   "Fomes introstuppeus",
+   "Fomes inzengae",
+   "Fomes mirus",
+   "Ochroporus fomentarius",
+   "Placodes fomentarius",
+   "Polyporus fomentarius",
+   "Polyporus introstuppeus",
+   "Polyporus inzengae",
+   "Polyporus mirus",
+   "Polyporus populinus",
+   "Pyrenium fomentarium",
+   "Pyropolyporus fomentarius",
+   "Scindalma fomentarium",
+   "Scindalma introstuppeum",
+   "Scindalma mirum",
+   "Ungularia albescens",
+   "Ungularia populina",
+   "Ungulina fomentaria"
   ],
   "common": [
    "Hoof Fungus",
@@ -617,10 +1226,21 @@
  },
  "fomitopsis-betulina": {
   "inatId": 775410,
+  "gbifKey": 9819973,
   "scientific": [
+   "Agarico-pulpa pseudoagaricon",
+   "Agaricum conchatum",
+   "Boletus betulinus",
+   "Boletus suberosus",
+   "Buglossoporus betulinus",
+   "Fomes betulinus",
    "Fomitopsis betulina",
    "Piptoporus betulinus",
-   "Polyporus betulinus"
+   "Placodes betulinus",
+   "Polyporus betulinus",
+   "Suillus betulinus",
+   "Ungularia betulina",
+   "Ungulina betulina"
   ],
   "common": [
    "birch polypore",
@@ -629,6 +1249,7 @@
  },
  "fomitopsis-mounceae": {
   "inatId": 877361,
+  "gbifKey": 10825597,
   "scientific": [
    "Fomitopsis mounceae"
   ],
@@ -638,20 +1259,82 @@
  },
  "galerina-marginata": {
   "inatId": 1672638,
+  "gbifKey": 8118872,
   "scientific": [
-   "Galerina marginata"
+   "Agaricus autumnalis",
+   "Agaricus marginatus",
+   "Agaricus unicolor",
+   "Dryophila marginata",
+   "Dryophila unicolor",
+   "Flammula marginata",
+   "Galera marginata",
+   "Galera unicolor",
+   "Galerina autumnalis",
+   "Galerina marginata",
+   "Galerina unicolor",
+   "Galerula marginata",
+   "Galerula unicolor",
+   "Gymnopilus autumnalis",
+   "Naucoria autumnalis",
+   "Pholiota autumnalis",
+   "Pholiota marginata",
+   "Pholiota praticola",
+   "Pholiota unicolor",
+   "Ryssospora marginata"
   ],
   "common": []
  },
  "ganoderma-applanatum": {
   "inatId": 48473,
+  "gbifKey": 2549834,
   "scientific": [
+   "Agaricus flabelliformis",
+   "Boletus applanatus",
+   "Elfvingia applanata",
+   "Elfvingia megaloma",
    "Fomes applanatus",
+   "Fomes concentricus",
+   "Fomes gelsicola",
+   "Fomes incrassatus",
    "Fomes leucophaeus",
+   "Fomes longoporus",
+   "Fomes megaloma",
+   "Fomes nigroporus",
+   "Fomes stevenii",
+   "Fomes vegetus",
+   "Friesia applanata",
+   "Friesia vegeta",
    "Ganoderma applanatum",
+   "Ganoderma flabelliforme",
+   "Ganoderma gelsicola",
+   "Ganoderma incrassatum",
+   "Ganoderma leucophaeum",
    "Ganoderma lipsiense",
+   "Ganoderma megaloma",
+   "Ganoderma vegetum",
+   "Phaeoporus applanatus",
+   "Phaeoporus vegetus",
+   "Placodes applanatus",
+   "Placodes rubiginosus",
+   "Placodes vegetus",
    "Polyporus applanatus",
-   "Polyporus lipsiensis"
+   "Polyporus concentricus",
+   "Polyporus incrassatus",
+   "Polyporus leucophaeus",
+   "Polyporus lipsiensis",
+   "Polyporus megaloma",
+   "Polyporus merismoides",
+   "Polyporus stevenii",
+   "Polyporus subganodermicus",
+   "Polyporus vegetus",
+   "Scindalma concentricum",
+   "Scindalma gelsicola",
+   "Scindalma incrassatum",
+   "Scindalma leucophaeum",
+   "Scindalma megaloma",
+   "Scindalma stevenii",
+   "Scindalma vegetum",
+   "Ungularia subganodermica"
   ],
   "common": [
    "artist's bracket",
@@ -661,14 +1344,45 @@
  },
  "ganoderma-lucidum": {
   "inatId": 1581188,
+  "gbifKey": 2549730,
   "scientific": [
+   "Agarico-igniarium trulla",
+   "Agaricus lignosus",
+   "Agaricus pseudoboletus",
+   "Boletus castaneus",
+   "Boletus crustatus",
+   "Boletus flabelliformis",
+   "Boletus laccatus",
+   "Boletus lucidus",
+   "Boletus rugosus",
+   "Boletus supinus",
+   "Boletus verniceus",
+   "Boletus vernicosus",
+   "Fomes japonicus",
+   "Fomes lucidus",
+   "Ganoderma japonicum",
+   "Ganoderma laccatum",
    "Ganoderma lucidum",
-   "Lucidum"
+   "Ganoderma mongolicum",
+   "Ganoderma nitens",
+   "Ganoderma ostreatum",
+   "Ganoderma pseudoboletus",
+   "Grifola lucida",
+   "Lucidum",
+   "Phaeoporus lucidus",
+   "Placodes lucidus",
+   "Polyporites lucidus",
+   "Polyporus japonicus",
+   "Polyporus laccatus",
+   "Polyporus lucidus",
+   "Pyrenium vernicosum",
+   "Scindalma japonicum"
   ],
   "common": []
  },
  "gliophorus-chromolimoneus": {
   "inatId": 1455540,
+  "gbifKey": 2538851,
   "scientific": [
    "Gliophorus chromolimoneus",
    "Gloioxanthomyces chromolimoneus",
@@ -679,10 +1393,30 @@
  },
  "grifola-frondosa": {
   "inatId": 53714,
+  "gbifKey": 2540800,
   "scientific": [
+   "Agaricus frondosus",
+   "Boletus cristatus",
+   "Boletus elegans",
+   "Boletus frondosus",
+   "Boletus intybaceus",
+   "Caloporus frondosus",
+   "Caloporus intybaceus",
+   "Cladodendron frondosum",
+   "Cladomeris frondosa",
+   "Cladomeris intybacea",
+   "Fungus squamatin-incumbens",
+   "Grifola albicans",
    "Grifola frondosa",
    "Grifola intybacea",
-   "Polyporus frondosus"
+   "Merisma frondosum",
+   "Merisma intybaceus",
+   "Polypilus frondosus",
+   "Polypilus intybaceus",
+   "Polyporus albicans",
+   "Polyporus barrelieri",
+   "Polyporus frondosus",
+   "Polyporus intybaceus"
   ],
   "common": [
    "hen of the woods"
@@ -690,8 +1424,21 @@
  },
  "gymnopilus-junonius": {
   "inatId": 1155105,
+  "gbifKey": 2533674,
   "scientific": [
-   "Gymnopilus junonius"
+   "Agaricus aureus",
+   "Agaricus junonius",
+   "Agaricus spectabilis",
+   "Dryophila junonia",
+   "Fungus aureus",
+   "Gymnopilus junonius",
+   "Gymnopilus spectabilis",
+   "Lepiota aurea",
+   "Pholiota grandis",
+   "Pholiota junonia",
+   "Pholiota spectabilis",
+   "Rozites spectabilis",
+   "Tricholoma aureum"
   ],
   "common": [
    "Spectacular Rustgill Complex"
@@ -699,8 +1446,11 @@
  },
  "gymnopilus-luteofolius": {
   "inatId": 350919,
+  "gbifKey": 3343100,
   "scientific": [
-   "Gymnopilus luteofolius"
+   "Agaricus luteofolius",
+   "Gymnopilus luteofolius",
+   "Pholiota luteofolia"
   ],
   "common": [
    "Yellow-gilled Gymnopilus"
@@ -708,15 +1458,21 @@
  },
  "gymnopilus-viridans": {
   "inatId": 500164,
+  "gbifKey": 3343088,
   "scientific": [
+   "Flammula viridans",
    "Gymnopilus viridans"
   ],
   "common": []
  },
  "gyromitra-esculenta": {
   "inatId": 85120,
+  "gbifKey": 5258510,
   "scientific": [
-   "Gyromitra esculenta"
+   "Gyromitra esculenta",
+   "Helvella esculenta",
+   "Helvella phalloides",
+   "Physomitra esculenta"
   ],
   "common": [
    "False Morel"
@@ -724,14 +1480,36 @@
  },
  "hericium-coralloides": {
   "inatId": 49162,
+  "gbifKey": 5248532,
   "scientific": [
+   "Clavaria madreporaeformis",
+   "Dryodon acicularis",
+   "Dryodon caput-ursi",
+   "Dryodon coralloides",
+   "Friesites caput-ursi",
+   "Friesites coralloides",
+   "Hericium abietinum",
    "Hericium caput-ursi",
    "Hericium coralloides",
    "Hericium laciniatum",
    "Hericium ramosum",
+   "Hericium ramosus",
+   "Hericium reichii",
+   "Hericium stalactiticum",
+   "Hydnum abietinum",
+   "Hydnum aciculare",
    "Hydnum caput-ursi",
    "Hydnum coralloides",
-   "Hydnum laciniatum"
+   "Hydnum laciniatum",
+   "Hydnum mycoides",
+   "Hydnum novae-zelandiae",
+   "Hydnum ramosum",
+   "Hydnum reichii",
+   "Hydnum stalactiticum",
+   "Manina caput-ursi",
+   "Manina coralloides",
+   "Medusina coralloides",
+   "Merisma coralloides"
   ],
   "common": [
    "Coral tooth fungus"
@@ -739,15 +1517,58 @@
  },
  "hericium-erinaceus": {
   "inatId": 1520823,
+  "gbifKey": 5248508,
   "scientific": [
-   "Hericium erinaceus"
+   "Clavaria caput-medusae",
+   "Clavaria conferta",
+   "Clavaria erinaceus",
+   "Dryodon caput-medusae",
+   "Dryodon erinaceus",
+   "Dryodon hystrix",
+   "Dryodon juranus",
+   "Hericium caput-medusae",
+   "Hericium cardium",
+   "Hericium commune",
+   "Hericium echinus",
+   "Hericium erinaceus",
+   "Hericium grande",
+   "Hericium hystricinum",
+   "Hericium hystrix",
+   "Hericium notarisii",
+   "Hericium strictum",
+   "Hericium unguiculatum",
+   "Hydnum agaricum",
+   "Hydnum caput-medusae",
+   "Hydnum echinus",
+   "Hydnum erinaceus",
+   "Hydnum grande",
+   "Hydnum hystricinum",
+   "Hydnum hystrix",
+   "Hydnum juranum",
+   "Hydnum notarisii",
+   "Hydnum omasum",
+   "Hydnum unguiculatum",
+   "Manina cordiformis",
+   "Martella echinus",
+   "Martella hystricinum",
+   "Martella hystrix",
+   "Martella notarisii",
+   "Medusina patula",
+   "Merisma caput-medusae",
+   "Merisma hystrix",
+   "Steccherinum quercinum"
   ],
   "common": []
  },
  "hydnellum-peckii": {
   "inatId": 154949,
+  "gbifKey": 2522210,
   "scientific": [
+   "Calodon diabolus",
+   "Calodon peckii",
+   "Hydnellum diabolus",
    "Hydnellum peckii",
+   "Hydnum diabolus",
    "Hydnum peckii"
   ],
   "common": [
@@ -758,10 +1579,30 @@
  },
  "hydnum-repandum": {
   "inatId": 48641,
+  "gbifKey": 2554716,
   "scientific": [
    "Dentinum repandum",
+   "Fungus erinaceus",
+   "Hydnum album",
+   "Hydnum aurantium",
+   "Hydnum bicolor",
+   "Hydnum bulbosum",
+   "Hydnum clandestinum",
    "Hydnum diffractum",
-   "Hydnum repandum"
+   "Hydnum flavidum",
+   "Hydnum medium",
+   "Hydnum pallidum",
+   "Hydnum portae",
+   "Hydnum repandum",
+   "Hydnum roseum",
+   "Hydnum rufescens",
+   "Hydnum washingtonianum",
+   "Hypothele repanda",
+   "Lophium medium",
+   "Sarcodon abietinus",
+   "Sarcodon repandus",
+   "Sarcodon rufescens",
+   "Tyrodon repandus"
   ],
   "common": [
    "Sweet Tooth",
@@ -770,9 +1611,16 @@
  },
  "hygrocybe-coccinea": {
   "inatId": 55245,
+  "gbifKey": 2538445,
   "scientific": [
+   "Agaricus coccineus",
+   "Agaricus miniatus",
+   "Gymnopus coccineus",
    "Hygrocybe coccinea",
-   "Hygrophorus coccineus"
+   "Hygrocybe marchii",
+   "Hygrocybe miniata",
+   "Hygrophorus coccineus",
+   "Pseudohygrocybe coccinea"
   ],
   "common": [
    "Scarlet Hood",
@@ -782,10 +1630,24 @@
  },
  "hygrophoropsis-aurantiaca": {
   "inatId": 63538,
+  "gbifKey": 2525710,
   "scientific": [
+   "Agaricus aurantiacus",
+   "Agaricus subcantharellus",
    "Cantharellus aurantiacus",
+   "Cantharellus brachypodes",
+   "Cantharellus brachypodus",
+   "Cantharellus lacteus",
+   "Cantharellus ravenelii",
+   "Cantharellus rufescens",
    "Clitocybe aurantiaca",
-   "Hygrophoropsis aurantiaca"
+   "Hygrophoropsis aurantiaca",
+   "Merulius aurantiacus",
+   "Merulius brachypodis",
+   "Merulius brachypodus",
+   "Merulius nigripes",
+   "Merulius ravenelii",
+   "Merulius rufescens"
   ],
   "common": [
    "False Chanterelle"
@@ -793,14 +1655,33 @@
  },
  "hypholoma-fasciculare": {
   "inatId": 48767,
+  "gbifKey": 3293632,
   "scientific": [
+   "Agaricus elaeodes",
+   "Agaricus fascicularis",
+   "Agaricus praticola",
+   "Agaricus sadleri",
+   "Agaricus subviridis",
+   "Clitocybe sadleri",
+   "Dryophila fascicularis",
+   "Dryophyila fascicularis",
+   "Geophila fascicularis",
+   "Hypholoma elaeodes",
    "Hypholoma fasciculare",
    "Hypholoma fasiculare",
+   "Hypholoma megapotamicum",
+   "Hypholoma subviride",
    "Hypholoma sulphureum",
+   "Naemateloma fasciculare",
    "Naematoloma capnoides pusillum",
+   "Naematoloma elaeodes",
    "Naematoloma fasciculare",
+   "Naematoloma subviride",
+   "Nematoloma elaeodes",
    "Nematoloma fasciculare",
-   "Psilocybe fascicularis"
+   "Pratella fascicularis",
+   "Psilocybe fascicularis",
+   "Psilocybe subviridis"
   ],
   "common": [
    "sulfur tuft",
@@ -809,12 +1690,25 @@
  },
  "hypholoma-lateritium": {
   "inatId": 130203,
+  "gbifKey": 2533424,
   "scientific": [
+   "Agaricus carneolus",
+   "Agaricus lateritius",
+   "Agaricus pomposus",
    "Agaricus sublateritius",
+   "Deconica squamosa",
+   "Dryophila sublateritia",
+   "Geophila sublateritia",
    "Hypholoma lateritium",
    "Hypholoma perplexum",
    "Hypholoma sublateritium",
-   "Naematoloma sublateritium"
+   "Hypophyllum lateritium",
+   "Naematoloma lateritium",
+   "Naematoloma sublateritium",
+   "Nematoloma sublateritium",
+   "Pratella lateritia",
+   "Psilocybe lateritia",
+   "Psilocybe sublateritia"
   ],
   "common": [
    "Brick Cap",
@@ -823,8 +1717,11 @@
  },
  "hypomyces-lactifluorum": {
   "inatId": 48215,
+  "gbifKey": 2561802,
   "scientific": [
-   "Hypomyces lactifluorum"
+   "Hypolyssus lactifluorum",
+   "Hypomyces lactifluorum",
+   "Sphaeria lactifluorum"
   ],
   "common": [
    "lobster mushroom"
@@ -832,13 +1729,27 @@
  },
  "imleria-badia": {
   "inatId": 510854,
+  "gbifKey": 7832732,
   "scientific": [
    "Boletus badius",
    "Boletus badius glaber",
    "Boletus badius glutinosus",
    "Boletus badius macrostipitatus",
    "Boletus badius vaccinus",
+   "Boletus glutinosus",
+   "Boletus limatulus",
+   "Boletus messanensis",
+   "Boletus paludosa",
+   "Boletus stejskalii",
+   "Boletus vaccinus",
    "Imleria badia",
+   "Ixocomus badius",
+   "Rostkovites badius",
+   "Suillus badius",
+   "Suillus limatulus",
+   "Suillus vaccinus",
+   "Tubiporus vaccinus",
+   "Viscipellis badia",
    "Xerocomus badius"
   ],
   "common": [
@@ -847,6 +1758,7 @@
  },
  "inocybe-aeruginascens": {
   "inatId": 981442,
+  "gbifKey": 3331845,
   "scientific": [
    "Inocybe aeruginascens"
   ],
@@ -854,6 +1766,7 @@
  },
  "inocybe-erubescens": {
   "inatId": 1112491,
+  "gbifKey": 10776858,
   "scientific": [
    "Inocybe erubescens",
    "Inocybe patouillardii",
@@ -865,8 +1778,22 @@
  },
  "inonotus-obliquus": {
   "inatId": 127021,
+  "gbifKey": 2521089,
   "scientific": [
-   "Inonotus obliquus"
+   "Boletus obliquus",
+   "Fomes obliquus",
+   "Fuscoporia obliqua",
+   "Inonotus obliquus",
+   "Mucronoporus obliqua",
+   "Mucronoporus obliquus",
+   "Phaeoporus obliquus",
+   "Phellinus obliquus",
+   "Physisporus obliquus",
+   "Polyporus obliquus",
+   "Poria obliqua",
+   "Scindalma obliquum",
+   "Xanthochrous obliquus",
+   "Xanthoporia obliqua"
   ],
   "common": [
    "chaga",
@@ -877,8 +1804,15 @@
  },
  "kuehneromyces-mutabilis": {
   "inatId": 153033,
+  "gbifKey": 2533962,
   "scientific": [
+   "Agaricus mutabilis",
+   "Dryophila mutabilis",
+   "Galerina leucolepidota",
+   "Galerina mutabilis",
+   "Kuehneromyces leucolepidotus",
    "Kuehneromyces mutabilis",
+   "Lepiota caudicina",
    "Pholiota mutabilis"
   ],
   "common": [
@@ -888,11 +1822,17 @@
  },
  "laccaria-amethystina": {
   "inatId": 55899,
+  "gbifKey": 2530983,
   "scientific": [
+   "Agaricus amethystinus",
+   "Agaricus lividopurpureus",
+   "Clitocybe amethystina",
+   "Collybia amethystina",
    "Laccaria amethystea",
    "Laccaria amethystea amethystea",
    "Laccaria amethystea vinosostriata",
    "Laccaria amethystina",
+   "Laccaria hudsonii",
    "Laccaria laccata amethystea"
   ],
   "common": [
@@ -901,10 +1841,31 @@
  },
  "laccaria-laccata": {
   "inatId": 63236,
+  "gbifKey": 2530926,
   "scientific": [
+   "Agaricus amethysteus",
    "Agaricus farinaceus",
+   "Agaricus incanus",
+   "Agaricus janthinus",
+   "Agaricus laccatus",
+   "Agaricus rosellus",
+   "Agaricus roseus",
+   "Camarophyllus laccatus",
+   "Clitocybe amethystea",
    "Clitocybe laccata",
-   "Laccaria laccata"
+   "Collybia laccata",
+   "Laccaria affinis",
+   "Laccaria amethystea",
+   "Laccaria anglica",
+   "Laccaria carbonicola",
+   "Laccaria farinacea",
+   "Laccaria laccata",
+   "Laccaria scotica",
+   "Omphalia amethystea",
+   "Omphalia farinacea",
+   "Omphalia laccata",
+   "Omphalia rosella",
+   "Russuliopsis laccata"
   ],
   "common": [
    "deceiver",
@@ -914,8 +1875,16 @@
  },
  "lactarius-deliciosus": {
   "inatId": 155197,
+  "gbifKey": 5248629,
   "scientific": [
-   "Lactarius deliciosus"
+   "Agaricus deliciosus",
+   "Amanita deliciosa",
+   "Galorrheus deliciosus",
+   "Lactarius deliciosus",
+   "Lactarius laeticolor",
+   "Lactarius lamelliporus",
+   "Lactarius lateritius",
+   "Lactifluus deliciosus"
   ],
   "common": [
    "Delicious Milk Cap",
@@ -926,15 +1895,30 @@
  },
  "lactarius-indigo": {
   "inatId": 1366733,
+  "gbifKey": 7240044,
   "scientific": [
-   "Lactarius indigo"
+   "Agaricus indigo",
+   "Lactarius indigo",
+   "Lactifluus indigo"
   ],
   "common": []
  },
  "lactarius-torminosus": {
   "inatId": 351313,
+  "gbifKey": 8122710,
   "scientific": [
-   "Lactarius torminosus"
+   "Agaricus cilicioides",
+   "Agaricus intermedius",
+   "Agaricus torminosus",
+   "Galorrheus cilicioides",
+   "Galorrheus torminosus",
+   "Lactarius cilicioides",
+   "Lactarius intermedius",
+   "Lactarius nordmanensis",
+   "Lactarius torminosus",
+   "Lactifluus cilicioides",
+   "Lactifluus intermedius",
+   "Lactifluus torminosus"
   ],
   "common": [
    "Bearded Milk Cap",
@@ -943,13 +1927,64 @@
  },
  "laetiporus-sulphureus": {
   "inatId": 53713,
+  "gbifKey": 9072021,
   "scientific": [
+   "Agarico-carnis flammula",
+   "Agarico-pulpa styptica",
+   "Agaricus speciosus",
+   "Boletus amaricans",
+   "Boletus caudicinus",
+   "Boletus citrinus",
+   "Boletus coriaceus",
+   "Boletus lingua-cervina",
+   "Boletus ramosus",
+   "Boletus sulphureus",
    "Boletus tenax",
+   "Calvatia versispora",
+   "Cerinomyces aurantiacus",
+   "Ceriomyces aurantiacus",
+   "Ceriomyces neumanii",
+   "Cladomeris casearius",
+   "Cladomeris sulphurea",
+   "Cladoporus fulvus",
+   "Cladoporus ramosus",
+   "Cladoporus sulphureus",
+   "Cladosporus fulvus",
+   "Grifola sulphurea",
+   "Laetiporus cincinnatus",
+   "Laetiporus speciosus",
    "Laetiporus sulfureus",
    "Laetiporus sulphuratus",
    "Laetiporus sulphureus",
+   "Laetiporus versisporus",
+   "Leptoporus casearius",
+   "Leptoporus caudicinus",
+   "Leptoporus ramosus",
+   "Leptoporus sulphureus",
+   "Merisma sulphureum",
+   "Polypilus casearius",
+   "Polypilus caudicinus",
+   "Polypilus sulphureus",
+   "Polyporellus caudicinus",
+   "Polyporellus rubricus",
+   "Polyporus candicinus",
+   "Polyporus casearius",
+   "Polyporus caudicinus",
+   "Polyporus ceratoniae",
+   "Polyporus cincinnatus",
+   "Polyporus citrinus",
+   "Polyporus ramosus",
+   "Polyporus rostafinskii",
+   "Polyporus rubricus",
    "Polyporus sulphureus",
-   "Sporotrichum versisporum"
+   "Polyporus todarii",
+   "Ptychogaster aurantiacus",
+   "Ptychogaster aureus",
+   "Ptychogaster versisporus",
+   "Sistotrema sulphureum",
+   "Sporotrichum versisporum",
+   "Stereum speciosum",
+   "Tyromyces sulphureus"
   ],
   "common": [
    "chicken of the woods",
@@ -963,10 +1998,32 @@
  },
  "leccinum-aurantiacum": {
   "inatId": 124085,
+  "gbifKey": 2524513,
   "scientific": [
+   "Boletopsis rufa",
+   "Boletus aurantiacus",
+   "Boletus orantiacus",
+   "Boletus quercinus",
+   "Boletus rufus",
+   "Boletus salicola",
+   "Boletus sanguinescens",
+   "Gyroporus rufus",
+   "Krombholzia aurantiaca",
+   "Krombholziella aurantiaca",
+   "Krombholziella quercina",
+   "Krombholziella rufa",
+   "Krombholziella salicicola",
+   "Krombholziella salicola",
    "Leccinum aurantiacum",
+   "Leccinum decipiens",
    "Leccinum populinum",
-   "Leccinum quercinum"
+   "Leccinum quercinum",
+   "Leccinum rufum",
+   "Leccinum salicicola",
+   "Leccinum salicola",
+   "Suillus aurantiacus",
+   "Trachypus aurantiacus",
+   "Tubiporus rufus"
   ],
   "common": [
    "Copper-Top",
@@ -978,11 +2035,45 @@
  },
  "leccinum-scabrum": {
   "inatId": 63232,
+  "gbifKey": 9141390,
   "scientific": [
+   "Boletus albus",
+   "Boletus avellaneus",
+   "Boletus gilletii",
    "Boletus niveus",
+   "Boletus oxydabilis",
+   "Boletus roseofractus",
+   "Boletus rotundifoliae",
+   "Boletus rotundifolius",
    "Boletus scaber",
+   "Ceriomyces scaber",
+   "Gyroporus scaber",
+   "Krombholzia nivea",
+   "Krombholzia oxydabilis",
+   "Krombholzia rotundifoliae",
+   "Krombholzia rufa",
+   "Krombholzia scabra",
+   "Krombholziella avellanea",
+   "Krombholziella melaena",
+   "Krombholziella nivea",
+   "Krombholziella oxydabilis",
+   "Krombholziella roseofracta",
+   "Krombholziella rotundifoliae",
+   "Krombholziella scabra",
+   "Leccinum avellaneum",
+   "Leccinum melaenum",
+   "Leccinum niveum",
+   "Leccinum oxydabile",
+   "Leccinum rigidipes",
    "Leccinum roseofractum",
-   "Leccinum scabrum"
+   "Leccinum rotundifoliae",
+   "Leccinum scabrum",
+   "Leccinum subcinnamomeum",
+   "Suillus albus",
+   "Suillus gilletii",
+   "Suillus scaber",
+   "Trachypus scaber",
+   "Tubiporus scaber"
   ],
   "common": [
    "Brown Birch-bolete"
@@ -990,9 +2081,21 @@
  },
  "lentinula-edodes": {
   "inatId": 123351,
+  "gbifKey": 2537743,
   "scientific": [
+   "Agaricus edodes",
+   "Armillaria edodes",
+   "Collybia shiitake",
+   "Cortinellus edodes",
+   "Cortinellus shiitake",
    "Lentinula edodes",
-   "Lentinus edodes"
+   "Lentinus edodes",
+   "Lentinus mellianus",
+   "Lentinus shiitake",
+   "Lentinus tonkinensis",
+   "Lepiota shiitake",
+   "Mastoleucomyces edodes",
+   "Tricholoma shiitake"
   ],
   "common": [
    "Shiitake",
@@ -1001,9 +2104,13 @@
  },
  "lepiota-brunneoincarnata": {
   "inatId": 515954,
+  "gbifKey": 2535390,
   "scientific": [
+   "Lepiota barlae",
+   "Lepiota barlaeana",
    "Lepiota brunneoincarnata",
-   "Lepiota patouillardi"
+   "Lepiota patouillardi",
+   "Lepiota patouillardii"
   ],
   "common": [
    "deadly dapperling"
@@ -1011,10 +2118,20 @@
  },
  "lepiota-cristata": {
   "inatId": 58694,
+  "gbifKey": 2535471,
   "scientific": [
+   "Agaricus cristatus",
+   "Agaricus granulatus",
    "Agaricus miamensis",
+   "Agaricus miculatus",
+   "Agaricus punctatus",
+   "Gyrophila miculata",
    "Lepiota cristata",
-   "Lepiota felinoides"
+   "Lepiota felinoides",
+   "Lepiota subfelinoides",
+   "Lepiotula cristata",
+   "Tricholoma granulatum",
+   "Tricholoma miculatum"
   ],
   "common": [
    "Stinking Dapperling"
@@ -1022,13 +2139,21 @@
  },
  "lepista-saeva": {
   "inatId": 1525550,
+  "gbifKey": 5242070,
   "scientific": [
+   "Agaricus anserinus",
    "Agaricus personatus",
    "Clitocybe saeva",
    "Collybia personata",
+   "Entoloma personatum",
    "Lepista personata",
    "Lepista saeva",
-   "Tricholoma personatum"
+   "Paxillus personatus",
+   "Rhodopaxillus personatus",
+   "Rhodopaxillus saevus",
+   "Tricholoma anserinum",
+   "Tricholoma personatum",
+   "Tricholoma saevum"
   ],
   "common": [
    "Field Blewit"
@@ -1036,13 +2161,20 @@
  },
  "leucocoprinus-birnbaumii": {
   "inatId": 85398,
+  "gbifKey": 2535598,
   "scientific": [
    "Agaricus aureus",
+   "Agaricus birnbaumii",
+   "Agaricus flos-sulfuris",
+   "Agaricus luteus",
+   "Bolbitius birnbaumii",
    "Lepiota aurea",
    "Lepiota citrina",
    "Lepiota lutea",
+   "Lepiota pseudolicmophora",
    "Leucoagaricus birnbaumii",
    "Leucocoprinus birnbaumii",
+   "Leucocoprinus flos-sulfuris",
    "Leucocoprinus flos-sulphuris",
    "Leucocoprinus flos-sulphuris flos-sulphuris",
    "Leucocoprinus luteus"
@@ -1055,11 +2187,16 @@
  },
  "lycoperdon-perlatum": {
   "inatId": 48443,
+  "gbifKey": 5243258,
   "scientific": [
+   "Lycoperdon bonordenii",
    "Lycoperdon gemmatum",
+   "Lycoperdon hirtum",
+   "Lycoperdon lacunosum",
    "Lycoperdon perlatum",
    "Lycoperdon perlatum bonordenii",
-   "Lycoperdon perlatum perlatum"
+   "Lycoperdon perlatum perlatum",
+   "Utraria gemmata"
   ],
   "common": [
    "common puffball",
@@ -1070,11 +2207,17 @@
  },
  "lycoperdon-pyriforme": {
   "inatId": 972793,
+  "gbifKey": 10852503,
   "scientific": [
    "Apioperdon pyriforme",
+   "Lycoperdon betulinum",
+   "Lycoperdon oviforme",
    "Lycoperdon piriforme",
    "Lycoperdon pyriforme",
-   "Morganella pyriformis"
+   "Lycoperdon saccatum",
+   "Lycoperdon serotinum",
+   "Morganella pyriformis",
+   "Utraria pyriformis"
   ],
   "common": [
    "Pear-shaped Puffball",
@@ -1083,19 +2226,33 @@
  },
  "macrolepiota-dolichaula": {
   "inatId": 354648,
+  "gbifKey": 2536755,
   "scientific": [
+   "Agaricus dolichaulus",
+   "Lepiota dolichaula",
+   "Leucocoprinus dolichaulus",
    "Macrolepiota dolichaula"
   ],
   "common": []
  },
  "macrolepiota-procera": {
   "inatId": 63401,
+  "gbifKey": 8914748,
   "scientific": [
+   "Agaricus annulatus",
+   "Agaricus antiquatus",
+   "Agaricus colubrinus",
+   "Agaricus concentricus",
+   "Agaricus procerus",
+   "Agaricus squamosus",
+   "Amanita procera",
    "Lepiota permixta",
    "Lepiota procera",
    "Lepiota procera fuliginosa",
    "Lepiota procera procera",
    "Lepiota procera rubescens",
+   "Lepiotophyllum procerum",
+   "Leucocoprinus procerus",
    "Macrolepiota fuliginosa",
    "Macrolepiota permixta",
    "Macrolepiota procera",
@@ -1106,7 +2263,8 @@
    "Macrolepiota procera mediterranea",
    "Macrolepiota procera multisquamulosa",
    "Macrolepiota procera pallida",
-   "Macrolepiota procera procera"
+   "Macrolepiota procera procera",
+   "Mastocephalus procerus"
   ],
   "common": [
    "Parasol"
@@ -1114,8 +2272,24 @@
  },
  "marasmius-oreades": {
   "inatId": 118240,
+  "gbifKey": 2537250,
   "scientific": [
-   "Marasmius oreades"
+   "Agaricus caryophyllaceus",
+   "Agaricus caryophylleus",
+   "Agaricus coriaceus",
+   "Agaricus oreades",
+   "Agaricus pratensis",
+   "Agaricus pseudomouceron",
+   "Chamaeceras albidus",
+   "Chamaeceras caryophylleus",
+   "Collybia oreades",
+   "Gymnopus pratensis",
+   "Marasmius caryophyllaceus",
+   "Marasmius caryophylleus",
+   "Marasmius caryophyllus",
+   "Marasmius oreades",
+   "Pleurotus caryophylleus",
+   "Scorteus oreades"
   ],
   "common": [
    "Fairy Ring Champignon",
@@ -1126,21 +2300,48 @@
  },
  "morchella-elata": {
   "inatId": 1467061,
+  "gbifKey": 2594626,
   "scientific": [
    "Morchella elata",
-   "Morchella hortensis"
+   "Morchella hortensis",
+   "Phalloboletus elatus"
   ],
   "common": []
  },
  "morchella-esculenta": {
   "inatId": 58682,
+  "gbifKey": 2594602,
   "scientific": [
+   "Coelomorum esculentum",
+   "Helvella esculenta",
+   "Morchella abietina",
+   "Morchella conica",
+   "Morchella cylindrica",
+   "Morchella distans",
+   "Morchella dunensis",
    "Morchella esculenta",
    "Morchella esculenta aurantiaca",
    "Morchella esculenta rubroris",
+   "Morchella lutescens",
    "Morchella ochraceoviridis",
    "Morchella ovalis minor",
-   "Morchella rotunda"
+   "Morchella prunarii",
+   "Morchella pseudorigida",
+   "Morchella pubescens",
+   "Morchella rigida",
+   "Morchella rotunda",
+   "Morchella tremelloides",
+   "Morchella umbrina",
+   "Morchella viridis",
+   "Morchella vulgaris",
+   "Morellus esculentus",
+   "Morilla conica",
+   "Morilla esculenta",
+   "Morilla tremelloides",
+   "Morilla villica",
+   "Phalloboletus esculentus",
+   "Phallus esculentus",
+   "Phallus tremelloides"
   ],
   "common": [
    "Common Morel",
@@ -1149,10 +2350,14 @@
  },
  "mutinus-caninus": {
   "inatId": 63580,
+  "gbifKey": 5239473,
   "scientific": [
+   "Aedycia canina",
    "Cynophallus caninus",
    "Ithyphallus inodorus",
-   "Mutinus caninus"
+   "Mutinus caninus",
+   "Phallus caninus",
+   "Phallus inodorus"
   ],
   "common": [
    "dog stinkhorn"
@@ -1160,13 +2365,25 @@
  },
  "mycena-galericulata": {
   "inatId": 63446,
+  "gbifKey": 2526880,
   "scientific": [
+   "Agaricus conicus",
+   "Agaricus crispus",
    "Agaricus galericulatus",
+   "Agaricus hiemalis",
+   "Agaricus nubigenus",
+   "Agaricus radicatellus",
    "Agaricus rugosus",
    "Collybia ligniaria",
+   "Collybia rugulosiceps",
+   "Mycena berkeleyi",
    "Mycena galericulata",
+   "Mycena nubigena",
    "Mycena radicatella",
-   "Mycena rugulosiceps"
+   "Mycena rugosa",
+   "Mycena rugulosiceps",
+   "Prunulus galericulatus",
+   "Prunulus radicatellus"
   ],
   "common": [
    "bonnet mycena",
@@ -1176,7 +2393,10 @@
  },
  "mycena-haematopus": {
   "inatId": 63460,
+  "gbifKey": 2526942,
   "scientific": [
+   "Agaricus haematopus",
+   "Galactopus haematopus",
    "Mycena haematopoda",
    "Mycena haematopus"
   ],
@@ -1187,11 +2407,23 @@
  },
  "omphalotus-olearius": {
   "inatId": 64021,
+  "gbifKey": 2538088,
   "scientific": [
+   "Agaricus farneus",
+   "Agaricus olearius",
+   "Armillariella olearia",
    "Clitocybe olearia",
+   "Clitocybe phosphorea",
+   "Crepidotus olearius",
+   "Dryophila olearia",
+   "Dryophila phosphorea",
+   "Flammula phosphorea",
    "Omphalotus olearius",
    "Omphalotus olearius olearius",
-   "Pleurotus phosphoreus"
+   "Panus farneus",
+   "Pleurotus olearius",
+   "Pleurotus phosphoreus",
+   "Polymyces phosphoreus"
   ],
   "common": [
    "European jack-o'-lantern",
@@ -1201,9 +2433,13 @@
  },
  "ophiocordyceps-sinensis": {
   "inatId": 179202,
+  "gbifKey": 2560562,
   "scientific": [
    "Cordyceps sinensis",
-   "Ophiocordyceps sinensis"
+   "Hirsutella sinensis",
+   "Ophiocordyceps sinensis",
+   "Sphaeria sinensis",
+   "Torrubia sinensis"
   ],
   "common": [
    "Chinese Caterpillar Fungus"
@@ -1211,8 +2447,12 @@
  },
  "panaeolus-cyanescens": {
   "inatId": 179100,
+  "gbifKey": 2526769,
   "scientific": [
+   "Agaricus cyanescens",
+   "Copelandia cyanascens",
    "Copelandia cyanescens",
+   "Panaeolus bubalorum",
    "Panaeolus cyanescens"
   ],
   "common": [
@@ -1222,8 +2462,16 @@
  },
  "paxillus-involutus": {
   "inatId": 55941,
+  "gbifKey": 5240002,
   "scientific": [
-   "Paxillus involutus"
+   "Agaricus adscendibus",
+   "Agaricus contiguus",
+   "Agaricus involutus",
+   "Omphalia involuta",
+   "Paxillus involutus",
+   "Paxillus leptopus",
+   "Rhymovis involuta",
+   "Tapinia involuta"
   ],
   "common": [
    "Brown Roll-Rim"
@@ -1231,9 +2479,17 @@
  },
  "phallus-hadriani": {
   "inatId": 128521,
+  "gbifKey": 2524103,
   "scientific": [
+   "Hymenophallus hadriani",
+   "Phallus arenarius",
+   "Phallus clusianus",
    "Phallus hadriani",
-   "Phallus hadrianii"
+   "Phallus hadrianii",
+   "Phallus imperialis",
+   "Phallus iosmos",
+   "Phallus iosmus",
+   "Phallus isomus"
   ],
   "common": [
    "dune stinkhorn",
@@ -1244,8 +2500,19 @@
  },
  "phallus-impudicus": {
   "inatId": 54594,
+  "gbifKey": 3314876,
   "scientific": [
-   "Phallus impudicus"
+   "Hymenophallus togatus",
+   "Ithyphallus impudicus",
+   "Ithyphallus mauritianus",
+   "Ityphallus impudicus",
+   "Kirchbaumia imperialis",
+   "Morellus impudicus",
+   "Phallus foetidus",
+   "Phallus impudicus",
+   "Phallus mauritianus",
+   "Phallus volvatus",
+   "Phallus vulgaris"
   ],
   "common": [
    "common stinkhorn",
@@ -1256,10 +2523,14 @@
  },
  "phlebia-tremellosa": {
   "inatId": 179113,
+  "gbifKey": 2544300,
   "scientific": [
+   "Merulius imbricatus",
    "Merulius tremellosus",
    "Phlebia tremellosa",
-   "Phlebia tremellosus"
+   "Phlebia tremellosus",
+   "Sesia tremellosa",
+   "Xylomyzon tremellosum"
   ],
   "common": [
    "Jelly Rot",
@@ -1269,10 +2540,27 @@
  },
  "phyllotopsis-nidulans": {
   "inatId": 52529,
+  "gbifKey": 2531625,
   "scientific": [
+   "Agaricus jonquilla",
+   "Agaricus junquilla",
    "Agaricus nidulans",
    "Claudopus nidulans",
-   "Phyllotopsis nidulans"
+   "Crepidotus jonquilla",
+   "Crepidotus junquilla",
+   "Crepidotus nidulans",
+   "Dendrosarcus nidulans",
+   "Lentinus stevensonii",
+   "Panellus nidulans",
+   "Panus foetens",
+   "Panus nidulans",
+   "Panus stevensonii",
+   "Phyllotopsis nidulans",
+   "Phyllotus nidulans",
+   "Pleuropus nidulans",
+   "Pleurotus nidulans",
+   "Pleurotus stevensonii",
+   "Pocillaria stevensonii"
   ],
   "common": [
    "Mock Oyster Mushroom",
@@ -1281,21 +2569,88 @@
  },
  "pisolithus-arhizus": {
   "inatId": 1366812,
+  "gbifKey": 2525455,
   "scientific": [
-   "Pisolithus arhizus"
+   "Cauloglossum novozelandicum",
+   "Endacinus tinctorius",
+   "Lycoperdodes arhizon",
+   "Lycoperdodes australe",
+   "Lycoperdodes conglomeratum",
+   "Lycoperdodes crassipes",
+   "Lycoperdodes tinctorium",
+   "Lycoperdodes tuberosum",
+   "Lycoperdodes turgidum",
+   "Lycoperdon arhizon",
+   "Melanogaster tuberosum",
+   "Pisocarpium arhizum",
+   "Pisocarpium clavatum",
+   "Pisocarpium crassipes",
+   "Pisolithus arhizus",
+   "Pisolithus australis",
+   "Pisolithus crassipes",
+   "Pisolithus tinctorius",
+   "Pisolithus tuberosus",
+   "Pisolithus turgidus",
+   "Polysaccum acaule",
+   "Polysaccum arenarium",
+   "Polysaccum arhizum",
+   "Polysaccum australe",
+   "Polysaccum conglomeratum",
+   "Polysaccum cranium",
+   "Polysaccum crassipes",
+   "Polysaccum olivaceum",
+   "Polysaccum pisocarpium",
+   "Polysaccum pisocarpum",
+   "Polysaccum subarrhizum",
+   "Polysaccum tuberosum",
+   "Polysaccum turgidum",
+   "Scleroderma arhizum",
+   "Scleroderma tinctorium"
   ],
   "common": []
  },
  "pleurotus-ostreatus": {
   "inatId": 1196165,
+  "gbifKey": 2526530,
   "scientific": [
-   "Pleurotus ostreatus"
+   "Agaricus convivarum",
+   "Agaricus fuligineus",
+   "Agaricus glandulosus",
+   "Agaricus limpidus",
+   "Agaricus macropus",
+   "Agaricus ochraceus",
+   "Agaricus ostreatus",
+   "Agaricus reticulatus",
+   "Agaricus revolutus",
+   "Agaricus salignus",
+   "Agaricus spodoleucus",
+   "Clitocybe ostreata",
+   "Clitocybe saligna",
+   "Crepidopus ostreatus",
+   "Dendrosarcus ostreatus",
+   "Dendrosarcus revolutus",
+   "Panus carpathicus",
+   "Pleuropus atroalbus",
+   "Pleuropus ostreatus",
+   "Pleurotus columbrinus",
+   "Pleurotus glandulosus",
+   "Pleurotus limpidus",
+   "Pleurotus ostreatus",
+   "Pleurotus revolutus",
+   "Pleurotus salignus",
+   "Pleurotus spodoleucus",
+   "Pleurotus suberis"
   ],
   "common": []
  },
  "pleurotus-pulmonarius": {
   "inatId": 136399,
+  "gbifKey": 2526548,
   "scientific": [
+   "Agaricus pulmonarius",
+   "Dendrosarcus pulmonarius",
+   "Pleurotus araucariicola",
+   "Pleurotus florida",
    "Pleurotus pulmonarius"
   ],
   "common": [
@@ -1304,15 +2659,25 @@
  },
  "pluteus-salicinus": {
   "inatId": 1617456,
+  "gbifKey": 5241274,
   "scientific": [
-   "Pluteus salicinus"
+   "Agaricus salicinus",
+   "Gymnopus salicinus",
+   "Hyporrhodius salicinus",
+   "Pluteus beryllus",
+   "Pluteus salicinus",
+   "Rhodosporus salicinus"
   ],
   "common": []
  },
  "podostroma-cornu-damae": {
   "inatId": 894836,
+  "gbifKey": 9698565,
   "scientific": [
+   "Hypocrea cornu-damae",
+   "Podocrea cornu-damae",
    "Podostroma cornu-damae",
+   "Protocrea cornu-damae",
    "Trichoderma cornu-damae"
   ],
   "common": [
@@ -1321,14 +2686,38 @@
  },
  "psathyrella-candolleana": {
   "inatId": 1179954,
+  "gbifKey": 12008655,
   "scientific": [
+   "Agaricus appendiculatus",
    "Agaricus candolleanus",
+   "Agaricus catarius",
+   "Agaricus coronatus",
+   "Agaricus egenulus",
    "Agaricus felinus",
+   "Agaricus vinosus",
+   "Agaricus violaceolamellatus",
    "Candolleomyces candolleanus",
+   "Drosophila appendiculata",
+   "Drosophila candolleana",
+   "Drosophila cataria",
+   "Hypholoma appendiculatum",
    "Hypholoma candolleanum",
+   "Hypholoma catarium",
+   "Hypholoma egenulum",
+   "Hypholoma felinum",
+   "Hypholomopsis appendiculatum",
+   "Psathyra appendiculata",
+   "Psathyra candolleana",
+   "Psathyra tuberosa",
+   "Psathyrella appendiculata",
    "Psathyrella candoleana",
    "Psathyrella candolleana",
-   "Psathyrella condolleana"
+   "Psathyrella candolliana",
+   "Psathyrella condolleana",
+   "Psathyrella egenula",
+   "Psathyrella elegans",
+   "Psathyrella microlepidota",
+   "Psathyrella proxima"
   ],
   "common": [
    "Pale Brittlestem"
@@ -1336,6 +2725,7 @@
  },
  "psilocybe-allenii": {
   "inatId": 348831,
+  "gbifKey": 8351552,
   "scientific": [
    "Psilocybe allenii"
   ],
@@ -1345,6 +2735,7 @@
  },
  "psilocybe-azurescens": {
   "inatId": 179652,
+  "gbifKey": 5242469,
   "scientific": [
    "Psilocybe azurescens"
   ],
@@ -1354,21 +2745,31 @@
  },
  "psilocybe-caerulescens": {
   "inatId": 206124,
+  "gbifKey": 5242497,
   "scientific": [
    "Psilocybe bispora",
    "Psilocybe caerulescens",
    "Psilocybe caerulescens caerulescens",
    "Psilocybe caerulescens ombrophila",
    "Psilocybe caribaea",
-   "Psilocybe mixaeensis"
+   "Psilocybe heliconiae",
+   "Psilocybe mixaeensis",
+   "Psilocybe subannulata",
+   "Psilocybe villarrealiae",
+   "Psilocybe weilii",
+   "Psilocybe wrightii"
   ],
   "common": []
  },
  "psilocybe-cubensis": {
   "inatId": 328244,
+  "gbifKey": 5242510,
   "scientific": [
+   "Hypholoma caerulescens",
    "Naematoloma caerulescens",
-   "Psilocybe cubensis"
+   "Psilocybe cubensis",
+   "Stropharia cubensis",
+   "Stropharia cyanescens"
   ],
   "common": [
    "Boomers",
@@ -1385,7 +2786,9 @@
  },
  "psilocybe-cyanescens": {
   "inatId": 179085,
+  "gbifKey": 5242465,
   "scientific": [
+   "Psilocybe cyanascens",
    "Psilocybe cyanescens"
   ],
   "common": [
@@ -1395,17 +2798,26 @@
  },
  "psilocybe-mexicana": {
   "inatId": 206138,
+  "gbifKey": 5242538,
   "scientific": [
    "Psilocybe armandii",
    "Psilocybe galindoi",
-   "Psilocybe mexicana"
+   "Psilocybe mexicana",
+   "Psilocybe pileocystidiata",
+   "Psilocybe subacutipilea"
   ],
   "common": []
  },
  "psilocybe-semilanceata": {
   "inatId": 54025,
+  "gbifKey": 5242507,
   "scientific": [
-   "Psilocybe semilanceata"
+   "Agaricus semilanceatus",
+   "Coprinarius semilanceatus",
+   "Geophila semilanceata",
+   "Panaeolus semilanceatus",
+   "Psilocybe semilanceata",
+   "Stropharia semilanceata"
   ],
   "common": [
    "Liberty Cap",
@@ -1414,6 +2826,7 @@
  },
  "psilocybe-stuntzii": {
   "inatId": 320923,
+  "gbifKey": 5242543,
   "scientific": [
    "Psilocybe stuntzii"
   ],
@@ -1421,6 +2834,7 @@
  },
  "psilocybe-tampanensis": {
   "inatId": 518958,
+  "gbifKey": 5242500,
   "scientific": [
    "Psilocybe tampanensis"
   ],
@@ -1428,9 +2842,20 @@
  },
  "ramaria-botrytis": {
   "inatId": 48800,
+  "gbifKey": 7486196,
   "scientific": [
+   "Clavaria acroporphyrea",
+   "Clavaria acroporphyria",
    "Clavaria botrytis",
-   "Ramaria botrytis"
+   "Clavaria plebeja",
+   "Clavaria purpurascens",
+   "Corallium botrytis",
+   "Merisma botrytis",
+   "Ramaria acroporphyrea",
+   "Ramaria botrytis",
+   "Ramaria inquinata",
+   "Ramaria pseudobotrys",
+   "Ramaria pseudobotrytis"
   ],
   "common": [
    "rosso coral"
@@ -1438,9 +2863,17 @@
  },
  "rubroboletus-satanas": {
   "inatId": 544554,
+  "gbifKey": 7722553,
   "scientific": [
+   "Boletus crataegi",
+   "Boletus foetidus",
+   "Boletus marmoreus",
    "Boletus satanas",
-   "Rubroboletus satanas"
+   "Boletus satanus",
+   "Rubroboletus satanas",
+   "Suillellus satanas",
+   "Suillus satanas",
+   "Tubiporus satanas"
   ],
   "common": [
    "Devil's Bolete"
@@ -1448,6 +2881,7 @@
  },
  "russula-brevipes": {
   "inatId": 118179,
+  "gbifKey": 7240188,
   "scientific": [
    "Russula brevipes"
   ],
@@ -1457,8 +2891,20 @@
  },
  "russula-cyanoxantha": {
   "inatId": 194437,
+  "gbifKey": 2551542,
   "scientific": [
-   "Russula cyanoxantha"
+   "Agaricus cyanoxanthus",
+   "Hypophyllum virens",
+   "Russula angustata",
+   "Russula cutefracta",
+   "Russula cutifracta",
+   "Russula cyanoxantha",
+   "Russula flavoviridis",
+   "Russula furcata",
+   "Russula lilacina",
+   "Russula peltereaui",
+   "Russula subacerba",
+   "Russula variata"
   ],
   "common": [
    "Charcoal Burner",
@@ -1467,8 +2913,23 @@
  },
  "russula-emetica": {
   "inatId": 49449,
+  "gbifKey": 2551213,
   "scientific": [
-   "Russula emetica"
+   "Agaricus emeticus",
+   "Agaricus fallax",
+   "Agaricus ruber",
+   "Agaricus silvaticus",
+   "Amanita rubra",
+   "Russula alnijorullensis",
+   "Russula alpestris",
+   "Russula alpina",
+   "Russula atropurpurina",
+   "Russula clusii",
+   "Russula emetica",
+   "Russula fallax",
+   "Russula gregaria",
+   "Russula rubra",
+   "Russula truncigena"
   ],
   "common": [
    "emetic russula",
@@ -1477,23 +2938,32 @@
  },
  "russula-virescens": {
   "inatId": 1640754,
+  "gbifKey": 2551423,
   "scientific": [
-   "Russula virescens"
+   "Agaricus virescens",
+   "Russula virescens",
+   "Russula viridirubrolimbata"
   ],
   "common": []
  },
  "sarcomyxa-serotina": {
   "inatId": 63585,
+  "gbifKey": 11011338,
   "scientific": [
    "Acanthocystis serotinus",
    "Agaricus almeni",
+   "Agaricus almenii",
    "Agaricus serotinus",
+   "Crepidopus serotinus",
    "Dendrosarcus almeni",
    "Dendrosarcus serotinus",
    "Hohenbuehelia serotina",
    "Panellus serotinus",
+   "Panus mollis",
    "Panus serotinus",
+   "Pleuropus serotinus",
    "Pleurotus almeni",
+   "Pleurotus almenii",
    "Pleurotus serotinus",
    "Sarcomyxa serotina"
   ],
@@ -1505,9 +2975,24 @@
  },
  "schizophyllum-commune": {
   "inatId": 54573,
+  "gbifKey": 5241128,
   "scientific": [
+   "Agaricus alneus",
+   "Agaricus multifidus",
+   "Agaricus villosocanescens",
+   "Apus alneus",
+   "Daedalea commune",
+   "Hyponevris alneus",
+   "Merulius alneus",
+   "Merulius communis",
+   "Pleuropus alneus",
+   "Scaphophoeum agaricoides",
+   "Scaphophorum agaricoides",
+   "Schizophyllum alneum",
    "Schizophyllum commune",
+   "Schizophyllum multifidum",
    "Schizophyllum radiatum",
+   "Schizophyllus communis",
    "Schizophylum commune",
    "Schyzophyllum commune"
   ],
@@ -1519,9 +3004,15 @@
  },
  "scleroderma-citrinum": {
   "inatId": 55927,
+  "gbifKey": 5239982,
   "scientific": [
+   "Lycoperdon aurantiacum",
+   "Lycoperdon aurantium",
+   "Scleroderma aurantiacum",
+   "Scleroderma aurantium",
    "Scleroderma citrina",
    "Scleroderma citrinum",
+   "Scleroderma macrorhizum",
    "Scleroderma vulgare"
   ],
   "common": [
@@ -1531,10 +3022,18 @@
  },
  "sparassis-crispa": {
   "inatId": 63014,
+  "gbifKey": 2550247,
   "scientific": [
    "Clavaria crispa",
+   "Elvela ramosa",
+   "Elvella ramosa",
+   "Helvella ramosa",
+   "Manina crispa",
+   "Masseeola crispa",
+   "Merisma crispum",
    "Sparassis crispa",
-   "Sparassis crispa crispa"
+   "Sparassis crispa crispa",
+   "Sparassis ramosa"
   ],
   "common": [
    "Cauliflower Fungus"
@@ -1542,8 +3041,32 @@
  },
  "stereum-hirsutum": {
   "inatId": 55501,
+  "gbifKey": 2553128,
   "scientific": [
-   "Stereum hirsutum"
+   "Auricularia aurantiaca",
+   "Auricularia laevis",
+   "Auricularia reflexa",
+   "Boletus auriformis",
+   "Corticium reisneri",
+   "Helvella acaulis",
+   "Helvella agaricus",
+   "Helvella hirsute",
+   "Stereum amoenum",
+   "Stereum aratae",
+   "Stereum hepaticum",
+   "Stereum hirsutum",
+   "Stereum kalchbrenneri",
+   "Stereum neuwirthii",
+   "Stereum ochraceum",
+   "Stereum persoonianum",
+   "Stereum rameale",
+   "Stereum reflexum",
+   "Stereum sarmienti",
+   "Thelephora hepatica",
+   "Thelephora hirsuta",
+   "Thelephora papyracea",
+   "Thelephora ramealis",
+   "Thelephora reflexa"
   ],
   "common": [
    "false turkey-tail",
@@ -1552,8 +3075,15 @@
  },
  "stropharia-rugosoannulata": {
   "inatId": 119151,
+  "gbifKey": 2533347,
   "scientific": [
+   "Geophila rugosoannulata",
    "Hypholoma puiggarii",
+   "Naematoloma ferrei",
+   "Naematoloma rugosoannulatum",
+   "Nematoloma ferrei",
+   "Psilocybe rugosoannulata",
+   "Stropharia ferrii",
    "Stropharia rugosoannulata"
   ],
   "common": [
@@ -1563,9 +3093,28 @@
  },
  "suillus-granulatus": {
   "inatId": 179065,
+  "gbifKey": 8146046,
   "scientific": [
+   "Agaricus granulatus",
+   "Boletus campanulatus",
+   "Boletus flavorufus",
    "Boletus granulatus",
-   "Suillus granulatus"
+   "Boletus heterosporus",
+   "Boletus lactifluus",
+   "Boletus longisporus",
+   "Boletus meridionalis",
+   "Boletus miramar",
+   "Boletus pictilis",
+   "Boletus rufopunctatus",
+   "Boletus violaceopunctatus",
+   "Ixocomus granulatus",
+   "Ixocomus leptopus",
+   "Ixocomus pictilis",
+   "Leccinum lactifluum",
+   "Rostkovites granulatus",
+   "Suillus granulatus",
+   "Suillus lactifluus",
+   "Viscipellis granulata"
   ],
   "common": [
    "Dotted-stalked Suillus",
@@ -1574,9 +3123,18 @@
  },
  "suillus-luteus": {
   "inatId": 53488,
+  "gbifKey": 7777157,
   "scientific": [
+   "Boletopsis lutea",
+   "Boletus annularius",
    "Boletus luteus",
-   "Suillus luteus"
+   "Boletus volvatus",
+   "Cricunopus luteus",
+   "Ixocomus luteus",
+   "Solenia lutea",
+   "Suillus annulatus",
+   "Suillus luteus",
+   "Viscipellis lutea"
   ],
   "common": [
    "Purple-veiled Slippery Jack",
@@ -1585,9 +3143,26 @@
  },
  "trametes-gibbosa": {
   "inatId": 410641,
+  "gbifKey": 9208081,
   "scientific": [
+   "Agarico-suber scalptum",
+   "Agaricus tectulum",
+   "Boletus sinuosus",
+   "Bulliardia virescens",
+   "Daedalea gibbosa",
+   "Daedalea sinuosa",
+   "Daedalea virescens",
+   "Lenzites gibbosus",
+   "Merulius gibbosus",
+   "Microporus kalchbrenneri",
+   "Polyporus gibbosus",
+   "Polyporus kalchbrenneri",
+   "Polystictus kalchbrenneri",
    "Pseudotrametes gibbosa",
-   "Trametes gibbosa"
+   "Trametes crenulata",
+   "Trametes gibbosa",
+   "Trametes kalchbrenneri",
+   "Trametes nigrescens"
   ],
   "common": [
    "Lumpy Bracket"
@@ -1595,15 +3170,43 @@
  },
  "trametes-versicolor": {
   "inatId": 1153556,
+  "gbifKey": 2548311,
   "scientific": [
+   "Agarico-suber versicolor",
+   "Agaricus versicolor",
+   "Bjerkandera versicolor",
+   "Boletus versicolor",
+   "Coriolus antarcticus",
+   "Coriolus versicolor",
+   "Hansenia versicolor",
+   "Microporus antarcticus",
+   "Microporus fuscatus",
+   "Microporus nigricans",
+   "Microporus versicolor",
+   "Pleuropus versicolor",
+   "Polyporus antarcticus",
+   "Polyporus argyraceus",
+   "Polyporus fuscatus",
+   "Polyporus nigricans",
+   "Polyporus versicolor",
+   "Polystictus aequus",
+   "Polystictus antarcticus",
+   "Polystictus fuscatus",
+   "Polystictus nigricans",
+   "Polystictus versicolor",
+   "Poria versicolor",
+   "Sistotrema versicolor",
    "Trametes versicolor"
   ],
   "common": []
  },
  "tremella-fuciformis": {
   "inatId": 143384,
+  "gbifKey": 5237434,
   "scientific": [
-   "Tremella fuciformis"
+   "Nakaiomyces nipponicus",
+   "Tremella fuciformis",
+   "Tremella nipponica"
   ],
   "common": [
    "bela drhtavka",
@@ -1613,8 +3216,11 @@
  },
  "tremella-mesenterica": {
   "inatId": 48529,
+  "gbifKey": 11945016,
   "scientific": [
+   "Helvella mesenterica",
    "Tremella albida",
+   "Tremella brasiliensis",
    "Tremella candida",
    "Tremella lutescens",
    "Tremella mesenterica"
@@ -1628,17 +3234,79 @@
  },
  "trichaptum-biforme": {
   "inatId": 125705,
+  "gbifKey": 5247228,
   "scientific": [
+   "Bjerkandera biformis",
    "Coriolus biformis",
+   "Coriolus elongatus",
+   "Coriolus friesii",
+   "Coriolus laceratus",
+   "Coriolus pargamenus",
+   "Coriolus pergamenus",
+   "Coriolus prolificans",
+   "Coriolus sartwellii",
+   "Coriolus sublimitatus",
+   "Heteroporus pargamenus",
+   "Heteroporus pergamenus",
+   "Hirschioporus elongatus",
+   "Hirschioporus friesii",
    "Hirschioporus pargamenus",
+   "Hirschioporus pergamenus",
+   "Irpex elongatus",
+   "Leucoporus xalapensis",
+   "Microporellus friesii",
+   "Microporus biformis",
+   "Microporus candicans",
+   "Microporus elongatus",
+   "Microporus evolvens",
+   "Microporus friesii",
+   "Microporus inquinatus",
+   "Microporus laceratus",
+   "Microporus pargamenus",
+   "Microporus pergamenus",
+   "Microporus prolificans",
+   "Microporus sartwellii",
    "Polyporus biformis",
+   "Polyporus candicans",
+   "Polyporus ehretiae",
+   "Polyporus elongatus",
+   "Polyporus evolvens",
+   "Polyporus friesii",
+   "Polyporus hodgkinsoniae",
+   "Polyporus inquinatus",
+   "Polyporus laceratus",
+   "Polyporus menandianus",
+   "Polyporus pargamenus",
    "Polyporus pergamenus",
+   "Polyporus prolificans",
+   "Polyporus pseudopargamenus",
+   "Polyporus pseudopergamenus",
+   "Polyporus sartwellii",
+   "Polyporus simulans",
+   "Polyporus xalapensis",
    "Polystictus biformis",
+   "Polystictus candicans",
+   "Polystictus elongatus",
+   "Polystictus evolvens",
+   "Polystictus friesii",
+   "Polystictus hodgkinsoniae",
+   "Polystictus inquinatus",
+   "Polystictus laceratus",
+   "Polystictus menandianus",
    "Polystictus pargamenus",
    "Polystictus pergamenus",
    "Polystictus prolificans",
+   "Polystictus sartwellii",
+   "Polystictus sublimitatus",
+   "Spongipellis lacerata",
+   "Trametes biformis",
+   "Trametes friesii",
+   "Trametes pargamenus",
+   "Trametes pergamena",
    "Trichaptum biforme",
-   "Trichaptum biformis"
+   "Trichaptum biformis",
+   "Trichaptum pargamenum",
+   "Trichaptum pergamenum"
   ],
   "common": [
    "Purple Tree Fungus",
@@ -1647,10 +3315,24 @@
  },
  "tricholoma-equestre": {
   "inatId": 118215,
+  "gbifKey": 3324883,
   "scientific": [
+   "Agaricus auratus",
+   "Agaricus aureus",
+   "Agaricus equestre",
+   "Agaricus equestris",
+   "Agaricus flavovirens",
+   "Amanita equestris",
+   "Gymnopus flavovirens",
+   "Gyrophila aurata",
+   "Gyrophila equestris",
+   "Hypophyllum equestre",
+   "Melanoleuca equestris",
+   "Tricholoma arenarium",
    "Tricholoma auratum",
    "Tricholoma equestre",
-   "Tricholoma flavovirens"
+   "Tricholoma flavovirens",
+   "Trocholoma equestre"
   ],
   "common": [
    "Man-on-Horseback",
@@ -1659,7 +3341,11 @@
  },
  "tricholoma-matsutake": {
   "inatId": 62486,
+  "gbifKey": 5241820,
   "scientific": [
+   "Agaricus nauseosus",
+   "Armillaria matsutake",
+   "Armillaria nauseosa",
    "Tricholoma matsutake",
    "Tricholoma nauseosum"
   ],
@@ -1669,9 +3355,13 @@
  },
  "tuber-aestivum": {
   "inatId": 352626,
+  "gbifKey": 7364443,
   "scientific": [
+   "Hymenangium aestivum",
+   "Lycoperdon aestivum",
    "Rhizopogon aestivus",
    "Tuber aestivum",
+   "Tuber blotii",
    "Tuber uncinatum"
   ],
   "common": [
@@ -1680,14 +3370,24 @@
  },
  "tuber-borchii": {
   "inatId": 384607,
+  "gbifKey": 5258463,
   "scientific": [
-   "Tuber borchii"
+   "Rhizopogon borchii",
+   "Tartufa albida",
+   "Tuber aestivum",
+   "Tuber albidum",
+   "Tuber borchii",
+   "Tuber borschii",
+   "Tuber mixtum"
   ],
   "common": []
  },
  "tuber-magnatum": {
   "inatId": 123453,
+  "gbifKey": 5258456,
   "scientific": [
+   "Rhizopogon magnatus",
+   "Tuber griseum",
    "Tuber magnatum"
   ],
   "common": [
@@ -1696,8 +3396,11 @@
  },
  "tuber-melanosporum": {
   "inatId": 120281,
+  "gbifKey": 5258468,
   "scientific": [
-   "Tuber melanosporum"
+   "Tuber hiemalbum",
+   "Tuber melanosporum",
+   "Tuber nigrum"
   ],
   "common": [
    "Black Périgord Truffle",
@@ -1706,9 +3409,18 @@
  },
  "tylopilus-felleus": {
   "inatId": 63489,
+  "gbifKey": 2524910,
   "scientific": [
+   "Boletus alutarius",
    "Boletus felleus",
-   "Tylopilus felleus"
+   "Dictyopus felleus",
+   "Rhodoporus alutarius",
+   "Rhodoporus felleus",
+   "Suillus alutarius",
+   "Suillus felleus",
+   "Tylopilus alutarius",
+   "Tylopilus felleus",
+   "Tylopius alutarius"
   ],
   "common": [
    "Bitter Bolete"
@@ -1716,9 +3428,16 @@
  },
  "verpa-bohemica": {
   "inatId": 126131,
+  "gbifKey": 5259057,
   "scientific": [
+   "Mitrophora bohemica",
+   "Morchella bispora",
    "Morchella bohemica",
+   "Morchella gigaspora",
+   "Phalloboletus bisporus",
+   "Phalloboletus bohemicus",
    "Ptychoverpa bohemica",
+   "Verpa bispora",
    "Verpa bohemica"
   ],
   "common": [
@@ -1729,8 +3448,19 @@
  },
  "volvariella-volvacea": {
   "inatId": 179054,
+  "gbifKey": 5241445,
   "scientific": [
-   "Volvariella volvacea"
+   "Agaricus rhodomelas",
+   "Agaricus virgatus",
+   "Agaricus volvaceus",
+   "Amanita virgata",
+   "Locellina hiatuloides",
+   "Vaginata virgata",
+   "Volvaria rhodomelaena",
+   "Volvaria virgata",
+   "Volvaria volvacea",
+   "Volvariella volvacea",
+   "Volvariopsis volvacea"
   ],
   "common": [
    "paddy straw mushroom"
@@ -1738,14 +3468,22 @@
  },
  "xerocomellus-chrysenteron": {
   "inatId": 438013,
+  "gbifKey": 2519413,
   "scientific": [
+   "Boletus briosianum",
    "Boletus chrysenteron",
    "Boletus chrysenteron gracilis",
+   "Boletus communis",
+   "Ceriomyces communis",
+   "Suillus chrysenteron",
+   "Tylopilus sphagnorum",
+   "Versipellis chrysenteron",
    "Xerocomellus chrysenteron",
    "Xerocomellus chrysenteron aereomaculatus",
    "Xerocomellus chrysenteron crassipes",
    "Xerocomus chrysenteron",
-   "Xerocomus chrysenteron gracilis"
+   "Xerocomus chrysenteron gracilis",
+   "Xerocomus communis"
   ],
   "common": [
    "Red-cracking Bolete"
@@ -1753,9 +3491,17 @@
  },
  "xeromphalina-campanella": {
   "inatId": 56251,
+  "gbifKey": 2527302,
   "scientific": [
+   "Agaricus campanella",
+   "Agaricus fragilis",
+   "Cantharellus valentini",
+   "Micromphale fragile",
    "Omphalia campanella",
+   "Omphalia fragilis",
    "Omphalina campanella",
+   "Omphalopsis campanella",
+   "Xeromphalia campanella",
    "Xeromphalina campanella"
   ],
   "common": [
@@ -1765,9 +3511,19 @@
  },
  "xylaria-polymorpha": {
   "inatId": 58698,
+  "gbifKey": 8956209,
   "scientific": [
+   "Cordyceps polymorpha",
+   "Cordylia polymorpha",
+   "Hypoxylon polymorphum",
+   "Sphaeria digitata",
+   "Sphaeria polymorpha",
+   "Xylaria clavata",
+   "Xylaria corrugata",
    "Xylaria polymorpha",
-   "Xylosphaera polymorpha"
+   "Xylaria rugosa",
+   "Xylosphaera polymorpha",
+   "Xylosphaeria polymorpha"
   ],
   "common": [
    "dead man's fingers"

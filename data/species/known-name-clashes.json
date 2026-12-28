@@ -1,26 +1,18 @@
 [
  {
   "pages": [
-   "amanita-caesarea",
-   "leucocoprinus-birnbaumii"
-  ],
-  "name": "Agaricus aureus",
-  "why": "Different mushrooms. iNaturalist lists this old name under both."
- },
- {
-  "pages": [
-   "clitocybe-nuda",
-   "lepista-saeva"
-  ],
-  "name": "Tricholoma personatum",
-  "why": "Wood Blewit and Field Blewit are different mushrooms. iNaturalist lists this old name under both."
- },
- {
-  "pages": [
    "amanita-gemmata",
    "amanita-muscaria"
   ],
   "name": "Amanita gemmata",
   "why": "Different mushrooms. iNaturalist lists the name under the Fly Agaric by mistake."
+ },
+ {
+  "pages": [
+   "tuber-aestivum",
+   "tuber-borchii"
+  ],
+  "name": "Tuber aestivum",
+  "why": "Different truffles, each with its own GBIF record. GBIF lists a second, older use of the name under Bianchetto Truffle."
  }
 ]

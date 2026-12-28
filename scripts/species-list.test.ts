@@ -4,14 +4,14 @@ import { test } from "node:test";
 import { allSpecies } from "../data/species";
 import allowed from "../data/species/known-name-clashes.json";
 import saved from "../data/species/species-names.json";
-import { check, find, findClashes, pick, plain, render, type Allowed, type Names, type Page } from "./species-list";
+import { check, find, findClashes, gbifNames, pick, plain, render, type Allowed, type Names, type Page } from "./species-list";
 
 const names = saved as Record<string, Names>;
 const known = allowed as Allowed[];
-const add = (p: Partial<Page>, scientific: string[] = []) => {
+const add = (p: Partial<Page>, scientific: string[] = [], gbifKey: number | null = 1) => {
   const page = { slug: "genus-species", commonName: "New Mushroom", scientificName: "Genus species", ...p };
   const pages: Page[] = [...allSpecies, page];
-  const all = { ...names, [page.slug]: { inatId: 1, scientific, common: [] } };
+  const all = { ...names, [page.slug]: { inatId: 1, gbifKey, scientific, common: [] } };
   return check(pages, all, known, render(pages, all)).join("\n");
 };
 
@@ -34,7 +34,7 @@ test("a new page without looked-up names, and a stale list", () => {
   assert.match(check(allSpecies, names, known, "old").join(), /out of date/);
 });
 test("an allowed clash covers only its own two pages and name, and needs a reason", () => {
-  assert.match(add({}, ["Agaricus aureus"]), /genus-species/);
+  assert.match(add({}, ["Tuber aestivum"]), /genus-species/);
   assert.equal(check(allSpecies, names, known.map((a) => ({ ...a, why: "" })), "").length, findClashes(allSpecies, names).length);
   for (const a of known) assert.ok(findClashes(allSpecies, names).some((c) => c.pages.join() === [...a.pages].sort().join() && plain(c.name) === plain(a.name)), `${a.name} is no longer shared: remove it`);
 });
@@ -46,6 +46,16 @@ test("find: older name, other English name, moved genus, only in a text, nothing
   assert.match(f("Galerina autumnalis").mentioned.join(), /galerina-marginata/);
   assert.deepEqual(f("Xyz qwerty"), { found: [], similar: [], mentioned: [] });
   assert.deepEqual(f(" - "), { found: [], similar: [], mentioned: [] });
+});
+test("the same GBIF record is the same mushroom, whatever its name", () =>
+  assert.match(add({}, [], names["galerina-marginata"].gbifKey), /galerina-marginata and genus-species share the record/));
+test("one old name given to two mushrooms is not a duplicate", () => assert.equal(add({}, ["Agaricus aureus"]), ""));
+test("Galerina autumnalis is refused as the Funeral Bell", () => assert.match(add({ scientificName: "Galerina autumnalis" }), /galerina-marginata/));
+test("GBIF: accepted name and species-level synonyms only, and only for an exact match", () => {
+  const syn = [{ canonicalName: "C d", rank: "SPECIES" }, { canonicalName: "C d e", rank: "VARIETY" }];
+  const match = { usageKey: 5, acceptedUsageKey: 7, species: "A b", rank: "SPECIES", matchType: "EXACT" };
+  assert.deepEqual(gbifNames(match, syn), { gbifKey: 7, scientific: ["A b", "C d"] });
+  assert.equal(gbifNames({ ...match, matchType: "HIGHERRANK" }, syn), null);
 });
 test("look-up takes only a single exact match", () => {
   const taxon = (id: number, name: string, sci: string[] = []) => ({ id, name, names: sci.map((n) => ({ name: n, locale: "sci" })) });
