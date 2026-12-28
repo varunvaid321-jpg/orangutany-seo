@@ -1,11 +1,12 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { NewsImg } from "@/components/news/news-img";
+import { NewsSpeciesPhoto } from "@/components/news/news-species-photo";
 import { PHOTOS, LICENSE_URL, type Photo } from "./photos";
 
-const TITLE = "Santa Cruz Fungus Fair 2027: Can a Phone Photo Tell the Experts Enough?";
+const TITLE = "Santa Cruz Fungus Fair Returns January 8–10, 2027, With Experts to Look at Your Finds";
 const DEK =
-  "The fair returns January 8–10, 2027, with hundreds of local wild mushrooms on display and experts who will look at what you found. Here is how to get there with the right photos, and why the cap alone is rarely enough.";
+  "Volunteers are about to collect hundreds of species of local fungi for the display. What to know about tickets and talks, and which photos to bring if you want help with a find.";
 const SLUG = "/news/santa-cruz-fungus-fair";
 const URL = `https://guide.orangutany.com${SLUG}`;
 
@@ -28,8 +29,8 @@ const jsonLd = {
   headline: TITLE,
   description: DEK,
   image: [`https://guide.orangutany.com${PHOTOS.hero.src}`],
-  datePublished: "2026-12-21T09:00:00-08:00",
-  dateModified: "2026-12-21T09:00:00-08:00",
+  datePublished: "2026-12-28T09:00:00-08:00",
+  dateModified: "2026-12-28T09:00:00-08:00",
   author: { "@type": "Person", name: "Puja Vaid", url: "https://guide.orangutany.com/authors/puja-vaid" },
   publisher: {
     "@type": "Organization",
@@ -90,6 +91,15 @@ function Figure({ p, priority = false, sizes, aspect }: { p: Photo; priority?: b
   );
 }
 
+function DeathCapPhoto({ p }: { p: Photo }) {
+  return (
+    <NewsSpeciesPhoto src={p.src} alt={p.alt} species="amanita-phalloides">
+      {p.caption}
+      <Credit p={p} />
+    </NewsSpeciesPhoto>
+  );
+}
+
 const HALF = "(max-width: 640px) 92vw, 416px";
 const FULL = "(max-width: 640px) 92vw, 848px";
 
@@ -113,7 +123,7 @@ export default function SantaCruzFungusFairPage() {
               Puja Vaid
             </Link>
             <span className="text-muted-foreground">
-              {" "}· <time dateTime="2026-12-21">December 21, 2026</time> · Sources checked December 20, 2026
+              {" "}· <time dateTime="2026-12-28">December 28, 2026</time> · Sources checked December 27, 2026
             </span>
           </p>
         </header>
@@ -125,16 +135,15 @@ export default function SantaCruzFungusFairPage() {
         {/* Hook */}
         <section className={`mt-8 ${body}`}>
           <p className="text-lg leading-relaxed text-foreground/90 sm:text-xl">
-            You found it on a damp morning under the oaks: a smooth, greenish cap, perfectly fresh. You took one
-            photo from above, the way everyone does, and walked on. Now you are standing at an identification table
-            in Santa Cruz, holding out your phone to someone who has spent decades with these mushrooms. The question
-            is simple. Is that one picture enough?
+            In the days before the Santa Cruz Fungus Fair, volunteers collect hundreds of species of local fungi, then
+            identify and label each one. The result goes on show at the London Nelson Community Center from January 8
+            to 10, 2027, and the fair&apos;s <a href={FAIR} {...ext} className={link}>science advisors</a> will also
+            look at wild mushrooms that visitors have found themselves.
           </p>
           <p>
-            Usually it is not. The cap in that photo could belong to several species, and in this part of California
-            one of them is the death cap. The detail that tells them apart is often hidden under the cap or below the
-            soil line, exactly where a quick photo never looks. The Santa Cruz Fungus Fair is one of the best places
-            on the West Coast to learn that lesson in person, with the real mushrooms laid out in front of you.
+            If all you have is a photo, one picture of the cap is rarely enough. The cap could belong to several
+            species, and in Santa Cruz County one of them is the death cap. The features that help tell them apart are
+            often under the cap or below the soil line.
           </p>
         </section>
 
@@ -145,7 +154,8 @@ export default function SantaCruzFungusFairPage() {
             <li><strong>When:</strong> Friday to Sunday, January 8–10, 2027.</li>
             <li><strong>Where:</strong> London Nelson Community Center, 301 Center Street, Santa Cruz, CA 95060.</li>
             <li><strong>Organisers:</strong> the Fungus Federation of Santa Cruz and the Santa Cruz Museum of Natural History.</li>
-            <li><strong>Tickets:</strong> sold online through the organisers&apos; <a href={TICKETS} {...ext} className={link}>Ticket Tailor box office</a>. Check it for prices and daily opening times, which we have not listed here because the organisers had not published them in one place when we checked.</li>
+            <li><strong>Hours:</strong> the box office lists Friday 2:00 pm to Sunday 5:00 pm. It does not give hours for each day.</li>
+            <li><strong>Tickets:</strong> timed entry, sold through the organisers&apos; <a href={TICKETS} {...ext} className={link}>Ticket Tailor box office</a>. Children under 12 get in free. We found no price on the organisers&apos; own pages, so check the box office.</li>
             <li><strong>Bring:</strong> clear photos of anything you found (see below). If you want to bring a specimen, ask the Fungus Federation first.</li>
           </ul>
         </section>
@@ -155,9 +165,7 @@ export default function SantaCruzFungusFairPage() {
           <h2 className={h2}>Step one happens in the forest</h2>
           <p>
             The mushrooms on the display tables were growing in the region only days earlier: the organisers say
-            volunteers collect hundreds of species of local fungi before the fair, then identify and label them. The
-            fair falls in January because the winter rains are when Santa Cruz County&apos;s redwood, oak and tanoak
-            forests are at their busiest with mushrooms.
+            the collecting happens in the days before the fair.
           </p>
           <Figure p={PHOTOS.forest} sizes={FULL} />
           <p>
@@ -172,17 +180,17 @@ export default function SantaCruzFungusFairPage() {
         <section className={`mt-10 ${body}`}>
           <h2 className={h2}>Why the cap alone is rarely enough</h2>
           <p>
-            Here is the death cap the way most phone photos show it: from above. Smooth, olive-green, nothing
-            alarming. Now look at the same species from two other angles.
+            This death cap photo shows a smooth, pale greenish cap and not much else. Now look at the same species from
+            two other angles.
           </p>
-          <Figure p={PHOTOS.deathCap} sizes={FULL} />
+          <DeathCapPhoto p={PHOTOS.deathCap} />
           <div className="grid gap-4 sm:grid-cols-2">
-            <Figure p={PHOTOS.deathCapGills} sizes={HALF} aspect="aspect-[3/4]" />
-            <Figure p={PHOTOS.deathCapBase} sizes={HALF} aspect="aspect-[3/4]" />
+            <DeathCapPhoto p={PHOTOS.deathCapGills} />
+            <DeathCapPhoto p={PHOTOS.deathCapBase} />
           </div>
           <p>
-            White gills, a thin skirt on the stem, and a white, sac-like cup at the base: none of that is visible from
-            above, and the cup is often still underground. The Fungus Federation says plainly that identifying
+            White gills, a thin skirt on the stem, and a white, sac-like cup at the base: none of that shows in a
+            photo taken from above, and the cup is often still underground. The Fungus Federation says plainly that identifying
             mushrooms from photographs alone is harder than from specimens, because experts often also need the smell,
             the texture, colour changes when the flesh is cut or bruised, and habitat details that close-up photos miss.
           </p>
@@ -234,9 +242,8 @@ export default function SantaCruzFungusFairPage() {
           <h2 className={h2}>At the fair: the forest indoors</h2>
           <p>
             The fair&apos;s centrepiece is the Great Hall, where the collected mushrooms are laid out in a recreated
-            woodland, grouped by habitat and labelled. It is the closest most people will get to seeing a whole
-            season of fungi side by side: fly agarics with their red caps and white patches, jelly fungi, boletes
-            and many more.
+            woodland and labelled. The photos below show fly agaric, which is also in the display at the top of this
+            page, and witch&apos;s butter at an earlier fair.
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
             <Figure p={PHOTOS.flyAgaric} sizes={HALF} aspect="aspect-square" />
@@ -273,7 +280,7 @@ export default function SantaCruzFungusFairPage() {
         <section className={`mt-10 ${body}`}>
           <h2 className={h2}>Before you go: learn the look-alikes</h2>
           <p>
-            Read up on the species you are most likely to see on the tables:{" "}
+            Our pages on species shown in this article:{" "}
             <Link href="/mushrooms/amanita-phalloides" className={link}>death cap</Link>,{" "}
             <Link href="/mushrooms/amanita-muscaria" className={link}>fly agaric</Link>,{" "}
             <Link href="/mushrooms/clitocybe-nuda" className={link}>blewit</Link> and{" "}
@@ -310,7 +317,7 @@ export default function SantaCruzFungusFairPage() {
             <li>City of Santa Cruz, <a href={VENUE} {...ext} className={link}>London Nelson Community Center</a> (address).</li>
             <li>America&apos;s Poison Centers, <a href="https://www.poisonhelp.org/" {...ext} className={link}>Poison Help</a> (when to call 911).</li>
           </ol>
-          <p className="mt-3 text-xs text-muted-foreground">All sources checked December 20, 2026.</p>
+          <p className="mt-3 text-xs text-muted-foreground">All sources checked December 27, 2026.</p>
         </section>
       </article>
     </>

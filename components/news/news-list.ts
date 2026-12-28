@@ -14,10 +14,10 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
   {
     slug: "/news/santa-cruz-fungus-fair",
-    title: "Santa Cruz Fungus Fair 2027: Can a Phone Photo Tell the Experts Enough?",
-    dek: "The fair returns January 8–10, 2027, with hundreds of local wild mushrooms on display and experts who will look at what you found. Here is how to get there with the right photos, and why the cap alone is rarely enough.",
-    date: "2026-12-21",
-    dateLabel: "December 21, 2026",
+    title: "Santa Cruz Fungus Fair Returns January 8–10, 2027, With Experts to Look at Your Finds",
+    dek: "Volunteers are about to collect hundreds of species of local fungi for the display. What to know about tickets and talks, and which photos to bring if you want help with a find.",
+    date: "2026-12-28",
+    dateLabel: "December 28, 2026",
     image: "/news/santa-cruz-fungus-fair/fair-woodland-display.jpg",
     imageAlt: "A recreated woodland floor at the Santa Cruz Fungus Fair, covered in labelled wild mushrooms including red-and-white fly agarics, beside a green sign reading Oaks",
     region: "Santa Cruz, California",

@@ -40,7 +40,7 @@ export const PHOTOS = {
   deathCap: {
     src: `${DIR}/death-cap-cap-wilder-ranch.jpg`,
     alt: "The smooth olive-green cap of a death cap mushroom in oak leaf litter",
-    caption: "A death cap from above at Wilder Ranch State Park in January. From the top it is just a smooth greenish cap.",
+    caption: "A death cap at Wilder Ranch State Park in January. Leaves hide the base, so the photo shows little more than a smooth, greenish cap.",
     author: "hllrnnr",
     site: "iNaturalist",
     sourcePage: "https://www.inaturalist.org/observations/257212338",
@@ -49,7 +49,7 @@ export const PHOTOS = {
   deathCapGills: {
     src: `${DIR}/death-cap-gills-ring-ucsc.jpg`,
     alt: "Close side view of a death cap showing white gills under the cap and a thin white skirt hanging on the stem",
-    caption: "The same species from the side on the UC Santa Cruz campus: white gills and a thin skirt on the stem.",
+    caption: "The same species from the side on the UC Santa Cruz campus: white gills and a thin skirt on the stem, torn here.",
     author: "reago",
     site: "iNaturalist",
     sourcePage: "https://www.inaturalist.org/observations/195635484",
