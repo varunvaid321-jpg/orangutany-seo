@@ -145,7 +145,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 6 (DOOF-0005, DOOF-0033, DOOF-0204): same body part in both photos, close up.
   "armillaria-mellea-vs-hypholoma-fasciculare": {
     heading: "Look at the gills and the stem",
-    intro: "Start with the gills, then look for a ring on the stem. The photos are not to the same scale, gills change colour with age and a ring can fall off, so these are clues, not proof.",
+    intro: "Start with the gills, then look for a ring on the stem. The photos are not to the same scale, gills change colour with age and the ring can be hard to see, so these are clues, not proof.",
     a: {
       src: "/compare/undersides/armillaria-mellea-underside.jpg",
       width: 1280,
@@ -202,7 +202,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 10: both seen from below, two or three caps, same scale.
   "galerina-marginata-vs-psilocybe-cyanescens": {
     heading: "Look at the gills, the ring and the stem",
-    intro: "Funeral Bell is deadly, and the two can grow in the same place. Its stem can also be pale, and its ring can wear off, so neither photo can rule out Funeral Bell.",
+    intro: "Funeral Bell is deadly, and the two can grow in the same place. The top of its stem can also be pale, and its ring can wear off, so neither photo can rule out Funeral Bell.",
     a: {
       src: "/compare/undersides/galerina-marginata-gills.jpg",
       width: 1280,
@@ -230,7 +230,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "galerina-marginata-vs-psilocybe-allenii": {
     heading: "Look at the gills, the ring and the stem",
-    intro: "Funeral Bell is deadly, and the two can grow in the same place. Its stem can also be pale, and its ring can wear off, so neither photo can rule out Funeral Bell.",
+    intro: "Funeral Bell is deadly, and both can grow on wood chips. The top of its stem can also be pale, and its ring can wear off, so neither photo can rule out Funeral Bell.",
     a: {
       src: "/compare/undersides/galerina-marginata-gills.jpg",
       width: 1280,
@@ -258,7 +258,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "galerina-marginata-vs-kuehneromyces-mutabilis": {
     heading: "Look at the ring and the stem",
-    intro: "Funeral Bell is deadly, and the two look very alike: both have brownish gills and often a ring. Rings and stem scales can wear off, so neither photo can rule out Funeral Bell.",
+    intro: "Funeral Bell is deadly, and the two look very alike: both have brownish gills and often a ring. Funeral Bell can have stem scales too, and its ring can wear off, so neither photo can rule out Funeral Bell.",
     a: {
       src: "/compare/undersides/galerina-marginata-underside.jpg",
       width: 1280,
@@ -287,7 +287,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 7 (DOOF-COMPARE-IMAGES-211): same body part in both photos, close up.
   "boletus-edulis-vs-tylopilus-felleus": {
     heading: "Look at the net on the stem",
-    intro: "Both have a net pattern on the stem, so compare its colour. It can be faint or worn, and other boletes have nets too, so this is a clue, not proof.",
+    intro: "Both have a net pattern on the stem, so compare its colour. It can be faint, and other boletes have nets too, so this is a clue, not proof.",
     a: {
       src: "/compare/undersides/boletus-edulis-stem.jpg",
       width: 1280,
@@ -373,7 +373,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 9: both upright from the side, showing cap, ring, stem and base.
   "amanita-pantherina-vs-amanita-rubescens": {
     heading: "Look at the ring, stem and base",
-    intro: "This Panther Cap has a white stem and a round, swollen base with a rim around its top. This Blusher has a creamy stem with pinkish-red stains. Stains can be faint or missing and the base can break off in the soil, so none of this rules out a Panther Cap.",
+    intro: "This Panther Cap has a white stem and a round, swollen base with a rim around its top. This Blusher has a creamy stem with pinkish-red stains. Stains can be pale and slow to show. These are clues, not proof, and none of this rules out a Panther Cap.",
     a: {
       src: "/compare/undersides/amanita-pantherina-ring-and-base.jpg",
       width: 1180,
@@ -402,7 +402,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   // Batch 11: pairs made only from photos already used and credited on other comparison pages.
   "armillaria-mellea-vs-galerina-marginata": {
     heading: "Look at the ring and the gills",
-    intro: "Funeral Bell is deadly, and both can grow on the same log. Both often have a ring, so compare how thick it is. The photos are not to the same scale and a ring can fall off, so these are clues, not proof.",
+    intro: "Funeral Bell is deadly, and it has been found side by side with honey mushrooms on one log. Both often have a ring, so compare how thick it is. The photos are not to the same scale, and the ring of a Funeral Bell can wear off, so these are clues, not proof.",
     a: {
       src: "/compare/undersides/armillaria-mellea-underside.jpg",
       width: 1280,
@@ -514,7 +514,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "armillaria-mellea-vs-cortinarius-rubellus": {
     heading: "Look at the gills and the stem",
-    intro: "Deadly Webcap can destroy the kidneys. Its gills start yellowish and turn rusty. Honey Fungus gills can spot brown with age and its ring can fall off, so these are clues, not proof.",
+    intro: "Deadly Webcap can destroy the kidneys. Its gills start yellowish and turn rusty. Honey Fungus gills can get rusty spots with age and its ring can be hard to see, so these are clues, not proof.",
     a: {
       src: "/compare/undersides/armillaria-mellea-underside.jpg",
       width: 1280,
@@ -572,7 +572,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "agaricus-campestris-vs-agaricus-xanthodermus": {
     heading: "Compare staining and gills",
-    intro: "Yellow Stainer makes many people ill. It often turns yellow where it is scratched, above all at the base of the stem, but the yellow can be weak or missing. The gills of both kinds turn dark brown with age. Staining is not a safety test.",
+    intro: "Yellow Stainer makes many people ill. It often turns yellow where it is scratched, above all at the base of the stem, but the yellow is weaker in older ones and fades to brown. The gills of both kinds turn dark brown with age. Staining is not a safety test.",
     a: {
       src: "/compare/undersides/agaricus-campestris-whole-and-gills.jpg",
       width: 1600,
@@ -600,7 +600,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "agaricus-arvensis-vs-agaricus-xanthodermus": {
     heading: "Compare staining and gills",
-    intro: "Yellow Stainer makes many people ill. Horse Mushroom can turn a little yellow too, and the yellow of a Yellow Stainer can be weak or missing. The gills of both kinds turn dark brown with age. Staining is not a safety test.",
+    intro: "Yellow Stainer makes many people ill. Horse Mushroom can turn a little yellow too, and the yellow of a Yellow Stainer is weaker in older ones and fades to brown. The gills of both kinds turn dark brown with age. Staining is not a safety test.",
     a: {
       src: "/compare/undersides/agaricus-arvensis-collection.jpg",
       width: 1280,
@@ -628,7 +628,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "armillaria-mellea-vs-omphalotus-olearius": {
     heading: "Look at the gills and the stem",
-    intro: "Jack O'Lantern is poisonous. Compare the gills, and look for a ring. A Honey Fungus ring can fall off, so these are clues, not proof.",
+    intro: "Jack O'Lantern is poisonous. Compare the gills, and look for a ring. A Honey Fungus ring can be hard to see, so these are clues, not proof.",
     a: {
       src: "/compare/undersides/armillaria-mellea-underside.jpg",
       width: 1280,
@@ -656,7 +656,7 @@ export const COMPARISON_UNDERSIDES: Record<string, UndersidePair> = {
   },
   "hypholoma-fasciculare-vs-kuehneromyces-mutabilis": {
     heading: "Look at the gills and the ring",
-    intro: "Sulphur Tuft is poisonous. Sheathed Woodtuft also looks very like the deadly Funeral Bell. A ring can wear off and gills darken with age, so none of this makes a mushroom safe.",
+    intro: "Sulphur Tuft is poisonous. Sheathed Woodtuft also looks very like the deadly Funeral Bell, which often has a ring too. Gills darken with age, so none of this makes a mushroom safe.",
     a: {
       src: "/compare/undersides/hypholoma-fasciculare-underside.jpg",
       width: 1211,
