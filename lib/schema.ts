@@ -1,5 +1,7 @@
 // Reusable schema.org helpers for structured data.
 import type { SpeciesRecord } from "./types";
+import { sentences } from "./meta-text";
+import { fullWarning } from "@/components/species/edibility-badge";
 
 const BASE = "https://guide.orangutany.com";
 
@@ -123,15 +125,14 @@ export function speciesBreadcrumbSchema(species: { commonName: string; slug: str
   };
 }
 
-/** Truncate to first N sentences, max chars */
+/** The first whole sentences that fit in maxChars, and always at least one: an answer is never cut in the middle. */
 function truncate(text: string, maxChars: number): string {
-  const sentences = text.match(/[^.!?]+[.!?]+/g) || [text];
   let result = "";
-  for (const s of sentences) {
-    if ((result + s).length > maxChars) break;
-    result += s;
+  for (const s of sentences(text)) {
+    if (result && `${result} ${s}`.length > maxChars) break;
+    result = result ? `${result} ${s}` : s;
   }
-  return result.trim() || text.slice(0, maxChars).trim();
+  return result;
 }
 
 /** Auto-generate FAQPage schema from species data fields */
@@ -148,7 +149,14 @@ export function speciesFaqSchema(species: SpeciesRecord) {
   } else if (species.edibility === "toxic") {
     questions.push({
       name: `Is ${name} safe to eat?`,
-      text: `No — ${name} (${species.scientificName}) is toxic. ${truncate(species.edibilityNote, 280)}`,
+      text: species.deadlyLookalikes
+        ? `No. ${fullWarning(species)} ${truncate(species.edibilityNote, 280)}`
+        : `No — ${name} (${species.scientificName}) is toxic. ${truncate(species.edibilityNote, 280)}`,
+    });
+  } else if (species.edibility === "psychoactive") {
+    questions.push({
+      name: `Is ${name} safe to eat?`,
+      text: `No. ${fullWarning(species) ?? "Psychoactive."} ${truncate(species.edibilityNote, 280)}`,
     });
   } else if (species.lookalikeWarning) {
     questions.push({

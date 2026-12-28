@@ -7,7 +7,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
 import { EdibilityBadge } from "@/components/species/edibility-badge";
-import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { SafetyMark, markFor, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { getCardImage } from "@/lib/card-image";
 import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
 import type { SpeciesRecord } from "@/lib/types";
@@ -57,16 +57,19 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
             loading="eager"
           />
         )}
-        <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
+        <SafetyMark {...markFor(s)} />
       </div>
       <div className="p-4">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground">
           {s.commonName}
         </h2>
         <p className="text-sm italic text-muted-foreground">{s.scientificName}</p>
-        <div className="mt-2">
-          <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
-        </div>
+        {/* With deadly look-alikes, the strip above already gives the whole warning. */}
+        {!s.deadlyLookalikes && (
+          <div className="mt-2">
+            <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} lookalikeWarning={s.lookalikeWarning} />
+          </div>
+        )}
       </div>
     </Link>
   );

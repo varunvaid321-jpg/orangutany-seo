@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { SpeciesRecord } from "@/lib/types";
 import { getCardImage } from "@/lib/card-image";
 import { getSpeciesBySlug } from "@/data/species";
-import { SafetyMark } from "@/components/species/safety-mark";
+import { SafetyMark, markFor } from "@/components/species/safety-mark";
 import { getComparisonBySlug } from "@/lib/comparisons";
 
 /** Photo card used by library pages (genus, season, region). */
@@ -13,7 +13,7 @@ export function SpeciesCard({ s, detail }: { s: SpeciesRecord; detail?: React.Re
     <li className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
       <Link href={`/mushrooms/${s.slug}`} className="relative block">
         {img && <img src={img.src} alt={img.alt} className="aspect-[3/2] w-full object-contain bg-black/40" loading="lazy" />}
-        <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
+        <SafetyMark {...markFor(s)} />
       </Link>
       <div className="flex flex-1 flex-col gap-1.5 p-4">
         <Link href={`/mushrooms/${s.slug}`} className="font-[family-name:var(--font-heading)] text-lg font-semibold text-foreground hover:text-primary">
@@ -34,4 +34,4 @@ export function SpeciesCard({ s, detail }: { s: SpeciesRecord; detail?: React.Re
   );
 }
 
-export const EDIBILITY_ORDER: Record<SpeciesRecord["edibility"], number> = { deadly: 0, toxic: 1, "edible-with-caution": 2, inedible: 3, edible: 4 };
+export const EDIBILITY_ORDER: Record<SpeciesRecord["edibility"], number> = { deadly: 0, toxic: 1, psychoactive: 2, "edible-with-caution": 3, inedible: 4, edible: 5 };

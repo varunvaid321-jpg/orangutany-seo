@@ -7,11 +7,11 @@ import path from "path";
 import { Metadata } from "next";
 import { allSpecies, getSpeciesBySlug } from "@/data/species";
 import { ImageGallery } from "@/components/species/image-gallery";
-import { EdibilityBadge } from "@/components/species/edibility-badge";
+import { EdibilityBadge, fullWarning, shareWarning } from "@/components/species/edibility-badge";
 import { DistributionMapSection } from "@/components/species/distribution-map";
 import { FieldViews } from "@/components/species/field-views";
 import { ScanLink } from "@/components/species/scan-link";
-import { MarkedPhoto, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { MarkedPhoto, ComparisonDisclaimer, markFor } from "@/components/species/safety-mark";
 import { getAuthor } from "@/lib/authors";
 import Link from "next/link";
 import { getCardImage } from "@/lib/card-image";
@@ -29,7 +29,8 @@ function titleName(commonName: string): string {
 function edibilityWord(edibility: string): string {
   switch (edibility) {
     case "edible": return "Edibility";
-    case "edible-with-caution": return "Safety";
+    case "edible-with-caution":
+    case "psychoactive": return "Safety";
     case "toxic": return "Toxicity";
     case "deadly": return "Toxicity";
     case "inedible": return "Uses";
@@ -37,8 +38,14 @@ function edibilityWord(edibility: string): string {
   }
 }
 
+/** Text for link previews and structured data, which don't show the label: the warning comes first. */
+function sharedSummary(species: SpeciesRecord): string {
+  return [shareWarning(species), species.summary].filter(Boolean).join(" ");
+}
+
 /** Page-specific description: the species' own lead sentence, its rating and its main look-alikes. */
 function speciesDescription(species: SpeciesRecord, short: string, edibilityIntro: string): string {
+  if (species.searchText) return species.searchText;
   const lead = leadSentence(species.summary, 110) || `How to identify ${short} (${species.scientificName}).`;
   const names = (species.lookAlikes ?? []).map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
   return fitDescription(
@@ -57,8 +64,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const suffix = `Identification, ${species.lookalikeWarning ? "Safety" : edibilityWord(species.edibility)} & Look-alikes`;
   const title = `${short} (${species.scientificName}) – ${suffix}`;
   const edibilityIntro = species.lookalikeWarning ? "Has a deadly look-alike."
+    : species.deadlyLookalikes ? fullWarning(species)!
     : species.edibility === "deadly" ? "Deadly."
     : species.edibility === "toxic" ? "Toxic — not safe to eat."
+    : species.edibility === "psychoactive" ? "Psychoactive. Not safe to eat."
     : species.edibility === "edible-with-caution" ? "Edible with caution."
     : species.edibility === "edible" ? "Edible."
     : "Not edible.";
@@ -68,7 +77,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: `/mushrooms/${species.slug}` },
     openGraph: {
       title,
-      description: species.summary,
+      description: sharedSummary(species),
       images: species.images.length > 0
         ? [{ url: `/images/species/${species.slug}/${species.images[0].filename}` }]
         : [],
@@ -95,13 +104,13 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           {species.lookalikeWarning ? (
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500 px-3 py-1 text-sm font-semibold text-black">! Deadly look-alike</span>
           ) : (
-          <EdibilityBadge edibility={species.edibility} psychoactive={species.psychoactive} />
+          <EdibilityBadge edibility={species.edibility} psychoactive={species.psychoactive} deadlyLookalikes={species.deadlyLookalikes} />
           )}
-          {!species.lookalikeWarning && species.edibility !== "edible" && (
+          {!species.lookalikeWarning && !species.deadlyLookalikes && species.edibility !== "edible" && species.edibility !== "psychoactive" && (
             <span className="text-xs text-muted-foreground">
               {species.edibility === "deadly" && "fatal if ingested"}
               {species.edibility === "toxic" && "causes poisoning"}
-              {species.edibility === "edible-with-caution" && "must be cooked properly"}
+              {species.edibility === "edible-with-caution" && (species.cautionLine ?? "must be cooked properly")}
               {species.edibility === "inedible" && "not a food mushroom"}
             </span>
           )}
@@ -247,23 +256,26 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                   const laImage = linkedSpecies && linkedSpecies.images.length > 0
                     ? `/images/species/${la.slug}/${linkedSpecies.images[0].filename}`
                     : la.image && existsSync(path.join(process.cwd(), "public", imgBase, la.image)) ? `${imgBase}/${la.image}` : undefined;
+                  // The photo is the linked species' own, so name that species when the entry covers a wider group.
+                  const laAlt = linkedSpecies && !la.name.includes(linkedSpecies.scientificName) && !la.name.includes(linkedSpecies.commonName)
+                    ? `${linkedSpecies.commonName} (${linkedSpecies.scientificName})`
+                    : la.name;
                   return (
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
                     {/* The text moves under the photos when large text leaves it less than 12rem beside them */}
                     <div className="flex flex-col sm:flex-row sm:flex-wrap gap-0">
-                      <div className="grid grid-cols-2 sm:w-72 sm:max-w-full flex-shrink-0">
+                      <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))] sm:w-72 sm:max-w-full flex-shrink-0">
                         <figure className="m-0">
                           <MarkedPhoto
                             src={species.images[0] ? `${imgBase}/${species.images[0].filename}` : undefined}
                             alt={species.commonName}
-                            edibility={species.edibility}
-                            label={species.lookalikeWarning ? "Deadly look-alike" : undefined}
+                            {...markFor(species)}
                             className="aspect-square"
                           />
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">{titleName(species.commonName)}</figcaption>
                         </figure>
                         <figure className="m-0">
-                          <MarkedPhoto src={laImage} alt={la.name} edibility={linkedSpecies?.edibility} label={linkedSpecies?.lookalikeWarning ? "Deadly look-alike" : undefined} className="aspect-square" />
+                          <MarkedPhoto src={laImage} alt={laAlt} {...markFor(linkedSpecies)} className="aspect-square" />
                           <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
                         </figure>
                       </div>
@@ -307,7 +319,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
           <section className="rounded-xl border border-orange-800/30 bg-orange-950/20 p-4">
             <h2 className="mb-1 font-[family-name:var(--font-heading)] text-base font-semibold text-orange-300">
               {species.edibility === "deadly" ? `Why ${titleName(species.commonName)} Is Deadly`
-                : species.edibility === "toxic" ? `Is ${titleName(species.commonName)} Safe to Eat?`
+                : species.edibility === "toxic" || species.edibility === "psychoactive" ? `Is ${titleName(species.commonName)} Safe to Eat?`
                 : species.edibility === "inedible" ? `${titleName(species.commonName)} Edibility`
                 : species.lookalikeWarning ? `Is It Safe to Eat a Wild ${titleName(species.commonName)}?`
                 : `Is ${titleName(species.commonName)} Edible?`}
@@ -485,7 +497,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                 image: species.images.length > 0
                   ? `https://guide.orangutany.com/images/species/${species.slug}/${species.images[0].filename}`
                   : undefined,
-                description: species.summary,
+                description: sharedSummary(species),
                 parentTaxon: {
                   "@type": "Taxon",
                   name: species.taxonomy.genus,

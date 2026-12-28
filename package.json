@@ -10,7 +10,8 @@
     "check:authors": "node scripts/check-author-links.mjs",
     "check:news": "node --test scripts/check-news-labels.test.mjs && node scripts/check-news-labels.mjs",
     "check:news-page": "node scripts/test-news-labels.mjs",
-    "check": "npm run check:news && npm run check:authors && node --test scripts/check-redirects.test.mjs",
+    "check:species": "npx tsx scripts/check-species-text.ts",
+    "check": "npm run check:news && npm run check:authors && node --test scripts/check-redirects.test.mjs && npm run check:species",
     "start": "next start"
   },
   "dependencies": {

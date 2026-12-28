@@ -47,7 +47,7 @@ export default async function MonthPage({ params }: { params: Promise<{ month: s
   const prev = MONTHS[(i + 11) % 12], next = MONTHS[(i + 1) % 12];
   const dangerous = sp.filter((s) => s.edibility === "deadly" || s.edibility === "toxic").sort((a, b) => (a.edibility === "deadly" ? 0 : 1) - (b.edibility === "deadly" ? 0 : 1) || a.commonName.localeCompare(b.commonName));
   const edible = sp.filter((s) => s.edibility === "edible" || s.edibility === "edible-with-caution");
-  const other = sp.filter((s) => s.edibility === "inedible");
+  const other = sp.filter((s) => s.edibility === "inedible" || s.edibility === "psychoactive");
   return (
     <article className="mx-auto max-w-6xl px-6 py-8">
       <nav className="mb-2 flex flex-wrap justify-between gap-x-3 text-sm">
