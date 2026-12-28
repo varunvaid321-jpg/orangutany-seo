@@ -6,6 +6,7 @@
  *   npx tsx scripts/check-species-template.ts --sheet <file>   a fact sheet on its own, before the page exists
  *   npx tsx scripts/check-species-template.ts --pair <file>    a comparison fact sheet
  *   npx tsx scripts/check-species-template.ts --measure <photo...>   size and sharpness of photos you are choosing between
+ *   npx tsx scripts/check-species-template.ts --maps           the maps of every page, older ones too (never fails)
  *   npx tsx scripts/check-species-template.ts --report         how far the older pages are from the template (never fails)
  *
  * It checks what a script can see. It cannot tell whether a fact is true or a photo shows the right mushroom:
@@ -374,14 +375,45 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     for (const [run, key] of mine) if (theirs.has(run)) { out.push(`${key} shares "${run}" with ${o.slug}`); break; }
   }
 
-  if (!(mapManifest as Record<string, { approved: boolean }>)[s.slug]?.approved) out.push("no approved distribution map");
+  return out;
+}
+
+type MapEntry = { approved: boolean; renderingApproved: boolean; gbifKey: number; basemapVersion: string; projection: string };
+
+/**
+ * Is the map drawn for this species, with sightings on it, and on land? Dots near a coast spill into the sea: up to
+ * 37 percent on good maps. Maps drawn at the wrong scale have 45 percent or more.
+ */
+export async function checkMap(s: SpeciesRecord, file = path.join(ROOT, "public/images/species", s.slug, "distribution-map.png"),
+  entry = (mapManifest as Record<string, MapEntry>)[s.slug]): Promise<string[]> {
+  const out: string[] = [];
+  if (!entry) out.push("map: not in data/maps/map-manifest.json, so the page shows none");
+  else {
+    if (!entry.approved || !entry.renderingApproved) out.push("map: not approved, so the page shows none. Look at it, then approve it");
+    if (entry.gbifKey !== s.gbifKey) out.push(`map: drawn for GBIF key ${entry.gbifKey}, but the page has ${s.gbifKey}`);
+    if (entry.basemapVersion !== "world-equirectangular-v1" || entry.projection !== "equirectangular") out.push("map: other base map or projection than the page accepts");
+  }
+  if (!existsSync(file)) return [...out, "map: the picture is missing"];
+  const read = (f: string) => sharp(f).removeAlpha().toColourspace("srgb").raw().toBuffer({ resolveWithObject: true });
+  const [map, base] = await Promise.all([read(file), read(path.join(ROOT, "public/images/species/_basemap.png"))]);
+  if (map.info.width !== base.info.width || map.info.height !== base.info.height) return [...out, `map: ${map.info.width} x ${map.info.height}, needs ${base.info.width} x ${base.info.height}. It is cut off or resized`];
+  let dots = 0, sea = 0, changed = 0;
+  for (let i = 0; i < map.data.length; i += 3) {
+    const off = Math.max(...[0, 1, 2].map((c) => Math.abs(map.data[i + c] - base.data[i + c])));
+    if (off <= 40) continue;
+    changed++;
+    if (map.data[i] > map.data[i + 2] + 40) { dots++; if (base.data[i] <= 30) sea++; }
+  }
+  if (changed - dots > 1000) out.push("map: drawn on another base map");
+  if (dots < 40) out.push("map: blank, no sightings on it");
+  else if (sea / dots > 0.41) out.push(`map: ${Math.round((100 * sea) / dots)} percent of the dots are in the sea, so it is drawn at the wrong scale`);
   return out;
 }
 
 export async function checkSpecies(s: SpeciesRecord): Promise<string[]> {
   const file = path.join(ROOT, "data/fact-sheets", `${s.slug}.md`);
   const md = existsSync(file) ? readFileSync(file, "utf8") : "";
-  return [...checkText(s, md ? parseSheet(md) : null, md, allSpecies), ...(await checkPhotos(s))];
+  return [...checkText(s, md ? parseSheet(md) : null, md, allSpecies), ...(await checkPhotos(s)), ...(await checkMap(s))];
 }
 
 async function main() {
@@ -399,6 +431,12 @@ async function main() {
       const m = await sharp(f).metadata();
       console.log(`${m.width} x ${m.height}, ${Math.round(statSync(f).size / 1024)} KB, sharpness ${await sharpness(f)}  ${f}`);
     }
+    return;
+  }
+  if (args[0] === "--maps") {
+    let bad = 0;
+    for (const s of allSpecies) { const p = await checkMap(s); if (p.length) { bad++; console.log(`${s.slug}: ${p.join("; ")}`); } }
+    console.log(`${bad} of ${allSpecies.length} maps have a problem`);
     return;
   }
   if (args[0] === "--report") {

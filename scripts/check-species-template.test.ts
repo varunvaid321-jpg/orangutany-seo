@@ -1,12 +1,15 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { tmpdir } from "node:os";
+import { mkdtempSync } from "node:fs";
+import sharp from "sharp";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { allSpecies } from "../data/species";
 import good from "../docs/templates/example/lactarius-deliciosus";
 import type { SpeciesRecord } from "../lib/types";
-import { checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
+import { checkMap, checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const md = readFileSync(path.join(ROOT, "data/fact-sheets/lactarius-deliciosus.md"), "utf8");
@@ -122,4 +125,23 @@ test("fact sheet: a cut-off photo, or missing toxicity or look-alike lines, is r
   assert.match(parseSheet(md.replace(/(\| stem \| stem-.*\| )yes \|/, "$1no |")).problems.join(), /stem photo is not marked as whole in frame/);
   assert.match(parseSheet(md.replace(/^\| safe\..*\n/gm, "")).problems.join(), /safe\.label is empty.*safe\.effects is empty/);
   assert.match(parseSheet(md.replace(/^\| la\d\..*\n/gm, "")).problems.join(), /at least two look-alikes/);
+});
+
+test("maps: good ones pass, and blank, sea, cut-off, missing and wrong-species maps are rejected", async () => {
+  const get = (slug: string) => allSpecies.find((o) => o.slug === slug)!;
+  // Rare, common, coastal, island and European mushrooms
+  for (const slug of ["gymnopilus-viridans", "amanita-muscaria", "clathrus-ruber", "gliophorus-chromolimoneus", "tuber-magnatum"]) assert.deepEqual(await checkMap(get(slug)), [], slug);
+  const s = get("amanita-muscaria");
+  const dir = path.join(ROOT, "public/images/species");
+  const tmp = mkdtempSync(path.join(tmpdir(), "map-"));
+  const real = path.join(dir, s.slug, "distribution-map.png");
+  assert.match((await checkMap(s, path.join(dir, "_basemap.png"))).join(), /blank/);
+  // The same dots, moved to the southern half
+  await sharp(path.join(dir, "_basemap.png")).composite([{ input: await sharp(real).extract({ left: 0, top: 0, width: 2048, height: 512 }).toBuffer(), left: 0, top: 512 }]).toFile(path.join(tmp, "low.png"));
+  assert.match((await checkMap(s, path.join(tmp, "low.png"))).join(), /in the sea|another base map/);
+  await sharp(real).extract({ left: 0, top: 0, width: 1024, height: 1024 }).toFile(path.join(tmp, "half.png"));
+  assert.match((await checkMap(s, path.join(tmp, "half.png"))).join(), /cut off/);
+  assert.match((await checkMap(s, path.join(tmp, "none.png"))).join(), /missing/);
+  assert.match((await checkMap({ ...s, gbifKey: 1 })).join(), /drawn for GBIF key/);
+  assert.match((await checkMap({ ...s, slug: "genus-species" })).join(), /not in data.*missing/);
 });
