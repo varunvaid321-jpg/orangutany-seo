@@ -1,4 +1,5 @@
 import type { SpeciesRecord } from "@/lib/types";
+import { PSYCHOACTIVE_LINE } from "./edibility-badge";
 
 type Edibility = SpeciesRecord["edibility"] | undefined;
 
@@ -7,9 +8,18 @@ const MARK: Record<string, { icon: string; label: string; cls: string }> = {
   edible: { icon: "", label: "Edible species", cls: "bg-zinc-800 text-foreground/85" },
   "edible-with-caution": { icon: "!", label: "Edible with caution", cls: "bg-amber-500 text-black" },
   inedible: { icon: "", label: "Not edible", cls: "bg-zinc-700 text-white" },
+  psychoactive: { icon: "!", label: "Psychoactive: not safe to eat", cls: "bg-purple-800 text-white" },
   toxic: { icon: "⚠", label: "Toxic: poisonous", cls: "bg-red-600 text-white" },
   deadly: { icon: "⚠", label: "Deadly: poisonous", cls: "bg-red-700 text-white" },
 };
+
+/** The label for one species record. A danger label is kept, and "psychoactive" is added to it. */
+export function markFor(s?: SpeciesRecord): { edibility: Edibility; label?: string } {
+  if (!s) return { edibility: undefined };
+  if (s.lookalikeWarning) return { edibility: "edible-with-caution", label: "Deadly look-alike" };
+  if (s.edibility === "psychoactive") return { edibility: s.edibility, label: s.deadlyLookalikes ? PSYCHOACTIVE_LINE : undefined };
+  return { edibility: s.edibility, label: s.psychoactive ? `${MARK[s.edibility].label}, psychoactive` : undefined };
+}
 
 /**
  * Edibility label shown BELOW a photo (never over it), so the whole mushroom
@@ -40,7 +50,7 @@ export function MarkedPhoto({ src, alt, edibility, label, className = "" }: { sr
           </div>
         )}
       </div>
-      <SafetyMark edibility={label ? "edible-with-caution" : edibility} label={label} />
+      <SafetyMark edibility={edibility} label={label} />
     </div>
   );
 }

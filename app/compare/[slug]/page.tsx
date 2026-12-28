@@ -6,7 +6,7 @@ import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { Metadata } from "next";
 import Link from "next/link";
 import { allComparisons, getComparisonBySlug } from "@/lib/comparisons";
-import { SafetyMark, ComparisonDisclaimer } from "@/components/species/safety-mark";
+import { SafetyMark, markFor, ComparisonDisclaimer } from "@/components/species/safety-mark";
 import { ZoomPhoto } from "@/components/species/zoom-photo";
 import { getCardImage } from "@/lib/card-image";
 import { COMPARISON_UNDERSIDES, type UndersidePhoto } from "@/lib/comparison-undersides";
@@ -47,7 +47,7 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card">
       {img && <ZoomPhoto src={img.src} alt={img.alt} name={shortName(s.commonName)} eager className="sm:aspect-[3/2]" />}
-      <SafetyMark edibility={s.lookalikeWarning ? "edible-with-caution" : s.edibility} label={s.lookalikeWarning ? "Deadly look-alike" : undefined} />
+      <SafetyMark {...markFor(s)} />
       <div className="p-2 sm:p-4">
         <h2 className="font-[family-name:var(--font-heading)] text-base font-semibold leading-snug text-foreground sm:text-lg">
           <Link href={`/mushrooms/${s.slug}`} className="flex min-h-11 items-center underline decoration-primary/50 underline-offset-4 hover:text-primary">
@@ -55,10 +55,6 @@ function SpeciesCard({ s }: { s: SpeciesRecord }) {
           </Link>
         </h2>
         <p className="text-xs italic text-muted-foreground sm:text-sm">{s.scientificName}</p>
-        {/* The safety label is right under the photo; only what it does not say goes here */}
-        {s.psychoactive && (
-          <p className="mt-2 inline-block rounded-full bg-purple-900/50 px-2 py-1 text-xs font-medium text-purple-300 sm:px-3 sm:text-sm">Psychoactive</p>
-        )}
       </div>
     </div>
   );
