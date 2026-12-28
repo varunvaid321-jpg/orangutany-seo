@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Leccinum",
   },
   summary:
-    "A striking, flame-capped bolete that lights up birch and aspen forests like a signal flare in autumn. The Orange Birch Bolete is one of the most photogenic edible mushrooms in the Northern Hemisphere, with vivid orange to brick-red caps perched on tall, scaber-covered stems that can reach impressive sizes.",
+    "A striking, flame-capped bolete that lights up birch and aspen forests like a signal flare in autumn. The Orange Birch Bolete is one of the most photogenic mushrooms in the Northern Hemisphere, with vivid orange to brick-red caps perched on tall, scaber-covered stems that can reach impressive sizes. It is rated edible with caution because people have become ill after eating Leccinum mushrooms, including some that were well cooked.",
   description:
-    "Finding an Orange Birch Bolete in the forest feels like spotting a campfire through the trees. That blazing orange cap, sometimes the size of a dinner plate, sitting atop a sturdy white stem flecked with dark scales, is one of the most satisfying sights in mushroom foraging. The species is widespread across Europe and North America, fruiting reliably under birch and aspen from late summer through autumn.\n\nThe taxonomy of orange-capped Leccinum species is genuinely messy. Depending on which mycologist you ask, Leccinum aurantiacum may refer specifically to the aspen-associated form, while Leccinum versipelle covers the birch-associated orange boletes. For practical foraging purposes, the distinction matters less than the key features they share: orange cap, scabrous stem, flesh that stains through a sequence of colors when cut (pinkish, then grayish, then dark gray to nearly black). This color-change reaction is dramatic and unmistakable.\n\nIn Russia and Eastern Europe, this mushroom is called podossinovik ('under-aspen') and is considered among the finest wild edibles. Entire families plan autumn weekends around podossinovik hunting, and the mushroom features in traditional recipes from pickled preparations to hearty soups. Scandinavians hold it in similar regard.\n\nThe flesh is firmer than the Brown Birch Bolete, which makes it better for cooking. Young specimens with tight, convex caps are the prize. Older ones develop soft, waterlogged pore layers that should be removed before cooking. Like most Leccinum species, the Orange Birch Bolete should always be cooked thoroughly, as there are scattered reports of gastrointestinal upset from undercooked specimens.",
+    "Finding an Orange Birch Bolete in the forest feels like spotting a campfire through the trees. That blazing orange cap, sometimes the size of a dinner plate, sitting atop a sturdy white stem flecked with dark scales, is one of the most satisfying sights in mushroom foraging. The species is widespread across Europe and North America, fruiting reliably under birch and aspen from late summer through autumn.\n\nThe taxonomy of orange-capped Leccinum species is genuinely messy. Depending on which mycologist you ask, Leccinum aurantiacum may refer specifically to the aspen-associated form, while Leccinum versipelle covers the birch-associated orange boletes. For practical foraging purposes, the distinction matters less than the key features they share: orange cap, scabrous stem, flesh that stains through a sequence of colors when cut (pinkish, then grayish, then dark gray to nearly black). This color-change reaction is dramatic and unmistakable.\n\nIn Russia and Eastern Europe, this mushroom is called podossinovik ('under-aspen') and is considered among the finest wild edibles. Entire families plan autumn weekends around podossinovik hunting, and the mushroom features in traditional recipes from pickled preparations to hearty soups. Scandinavians hold it in similar regard.\n\nThe flesh is firmer than the Brown Birch Bolete, which makes it better for cooking. Young specimens with tight, convex caps are the prize. Older ones develop soft, waterlogged pore layers that should be removed before cooking. Like most Leccinum species, the Orange Birch Bolete should never be eaten raw or undercooked, as there are scattered reports of gastrointestinal upset. Related Leccinum species have made people ill even after cooking.",
   identification: {
     cap: "8-20 cm across, sometimes larger. Convex, becoming broadly convex to flattish. Surface is dry to slightly tacky, finely textured. Color ranges from vivid orange to brick-red, reddish-brown, or tawny. Can fade to brownish-orange in dry weather.",
     gills:
@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       name: "Brown Birch Bolete (Leccinum scabrum)",
       slug: "leccinum-scabrum",
       distinction:
-        "Very similar in structure and habitat but the cap is brown rather than orange. Flesh does not go through the dramatic pinkish-to-dark-gray color changes when cut. Both are edible.",
+        "Very similar in structure and habitat but the cap is brown rather than orange. Flesh does not go through the dramatic pinkish-to-dark-gray color changes when cut. Some Leccinum species have made people ill even after cooking.",
       externalUrl:
         "https://www.inaturalist.org/taxa/63232-Leccinum-scabrum",
       externalSource: "iNaturalist",
@@ -57,9 +57,11 @@ const species: SpeciesRecord = {
       externalSource: "MushroomExpert",
     },
   ],
-  edibility: "edible",
+  edibility: "edible-with-caution",
+  cautionLine: "related Leccinum species have made people ill even after cooking",
+  searchText: "Orange Birch Bolete: edible with caution. Related Leccinum species have made people ill even after cooking. How to identify it, with photos and look-alikes.",
   edibilityNote:
-    "A good edible mushroom, widely prized in Eastern Europe and Scandinavia. Must be cooked thoroughly; there are reports of gastrointestinal upset from undercooked or raw specimens. Best when young and firm. The flesh turns dark gray to black when cooked, which is normal and does not affect flavor. Remove the pore layer on mature specimens. Excellent dried.",
+    "Never eat it raw or undercooked; there are reports of gastrointestinal upset. Cooking is no guarantee: in one North American report, a person had chills, fever, and vomiting after eating a well-cooked piece of a related species, Leccinum manzanitae. Widely collected in Eastern Europe and Scandinavia. Best when young and firm. The flesh turns dark gray to black when cooked, which is normal and does not affect flavor. Remove the pore layer on mature specimens. Excellent dried.",
   gbifKey: 2524513,
   stories: [
     {

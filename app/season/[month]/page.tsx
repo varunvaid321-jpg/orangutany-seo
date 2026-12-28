@@ -47,10 +47,10 @@ export default async function MonthPage({ params }: { params: Promise<{ month: s
   const prev = MONTHS[(i + 11) % 12], next = MONTHS[(i + 1) % 12];
   const dangerous = sp.filter((s) => s.edibility === "deadly" || s.edibility === "toxic").sort((a, b) => (a.edibility === "deadly" ? 0 : 1) - (b.edibility === "deadly" ? 0 : 1) || a.commonName.localeCompare(b.commonName));
   const edible = sp.filter((s) => s.edibility === "edible" || s.edibility === "edible-with-caution");
-  const other = sp.filter((s) => s.edibility === "inedible");
+  const other = sp.filter((s) => s.edibility === "inedible" || s.edibility === "psychoactive");
   return (
     <article className="mx-auto max-w-6xl px-6 py-8">
-      <nav className="mb-2 flex justify-between text-sm">
+      <nav className="mb-2 flex flex-wrap justify-between gap-x-3 text-sm">
         <Link href={`/season/${prev}`} className="text-primary hover:underline">&larr; {monthLabel(prev)}</Link>
         <Link href="/season" className="text-primary hover:underline">All months</Link>
         <Link href={`/season/${next}`} className="text-primary hover:underline">{monthLabel(next)} &rarr;</Link>

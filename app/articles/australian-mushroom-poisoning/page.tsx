@@ -162,7 +162,7 @@ export default function AustralianMushroomPoisoningPage() {
                 <span className="w-32 flex-shrink-0 text-sm font-semibold text-foreground">
                   {item.date}
                 </span>
-                <span className="text-sm text-foreground/80">{item.event}</span>
+                <span className="min-w-0 text-sm text-foreground/80">{item.event}</span>
               </div>
             ))}
           </div>

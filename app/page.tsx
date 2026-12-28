@@ -24,7 +24,7 @@ export default function Home() {
           Mushroom identification,<br className="hidden sm:block" /> done right.
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-          Machine learning trained on millions of verified observations. Real photographs, global distribution maps, toxic look-alikes, and safety data for every species. The identification experience mushroom foragers deserve.
+          Orangutany Mushroom ID is an online tool that suggests possible mushroom matches from your photos. Use this guide to compare field marks, range maps and toxic look-alikes.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <a
@@ -183,7 +183,7 @@ export default function Home() {
             )}
             <div className="p-4">
               <div className="mb-2">
-                <EdibilityBadge edibility={s.edibility} lookalikeWarning={s.lookalikeWarning} />
+                <EdibilityBadge edibility={s.edibility} psychoactive={s.psychoactive} deadlyLookalikes={s.deadlyLookalikes} cautionLine={s.cautionLine} lookalikeWarning={s.lookalikeWarning} />
               </div>
               <h3 className="font-semibold text-foreground">{s.commonName}</h3>
               <p className="text-sm italic text-muted-foreground">{s.scientificName}</p>

@@ -31,8 +31,14 @@ export type SpeciesRecord = {
     externalUrl?: string;
     externalSource?: string;
   }[];
-  edibility: "edible" | "edible-with-caution" | "inedible" | "toxic" | "deadly";
+  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly";
   psychoactive?: boolean;
+  /** Shows the approved warning (fullWarning) as the label. Set it only when a cited source names a deadly look-alike. */
+  deadlyLookalikes?: boolean;
+  /** Replaces "must be cooked properly" beside the label, for species that can make people ill even after cooking. Needs a source. */
+  cautionLine?: string;
+  /** The whole search description, 160 characters at most, when the built one has no room for the warning and the look-alikes. */
+  searchText?: string;
   edibilityNote: string;
   /** Shown at the top instead of an edibility badge when a deadly look-alike makes any eating signal unsafe (Doof DOOF-127-ENOKI-1602). */
   lookalikeWarning?: string;

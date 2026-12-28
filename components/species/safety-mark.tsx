@@ -1,4 +1,5 @@
 import type { SpeciesRecord } from "@/lib/types";
+import { shareWarning } from "./edibility-badge";
 
 type Edibility = SpeciesRecord["edibility"] | undefined;
 
@@ -7,9 +8,17 @@ const MARK: Record<string, { icon: string; label: string; cls: string }> = {
   edible: { icon: "", label: "Edible species", cls: "bg-zinc-800 text-foreground/85" },
   "edible-with-caution": { icon: "!", label: "Edible with caution", cls: "bg-amber-500 text-black" },
   inedible: { icon: "", label: "Not edible", cls: "bg-zinc-700 text-white" },
+  psychoactive: { icon: "!", label: "Psychoactive: not safe to eat", cls: "bg-purple-800 text-white" },
   toxic: { icon: "⚠", label: "Toxic: poisonous", cls: "bg-red-600 text-white" },
   deadly: { icon: "⚠", label: "Deadly: poisonous", cls: "bg-red-700 text-white" },
 };
+
+/** The label for one species record. A danger label is kept, and "psychoactive" is added to it. */
+export function markFor(s?: SpeciesRecord): { edibility: Edibility; label?: string } {
+  if (!s) return { edibility: undefined };
+  if (s.lookalikeWarning) return { edibility: "edible-with-caution", label: "Deadly look-alike" };
+  return { edibility: s.edibility, label: shareWarning(s) ?? (s.psychoactive && s.edibility !== "psychoactive" ? `${MARK[s.edibility].label}, psychoactive` : undefined) };
+}
 
 /**
  * Edibility label shown BELOW a photo (never over it), so the whole mushroom
@@ -20,9 +29,9 @@ export function SafetyMark({ edibility, label, className = "" }: { edibility: Ed
   const m = edibility ? MARK[edibility] : undefined;
   if (!m) return null;
   return (
-    <p className={`m-0 flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold ${m.cls} ${className}`}>
-      {m.icon && <span aria-hidden="true" className="text-sm leading-none">{m.icon}</span>}
-      {label ?? m.label}
+    <p className={`m-0 flex items-center [overflow-wrap:anywhere] gap-1.5 px-2.5 py-1 text-xs font-semibold ${m.cls} ${className}`}>
+      {m.icon && <span aria-hidden="true" className="shrink-0 text-sm leading-none">{m.icon}</span>}
+      <span className="min-w-0 break-words">{label ?? m.label}</span>
     </p>
   );
 }
@@ -40,7 +49,7 @@ export function MarkedPhoto({ src, alt, edibility, label, className = "" }: { sr
           </div>
         )}
       </div>
-      <SafetyMark edibility={label ? "edible-with-caution" : edibility} label={label} />
+      <SafetyMark edibility={edibility} label={label} />
     </div>
   );
 }

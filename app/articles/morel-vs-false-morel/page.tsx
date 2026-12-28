@@ -109,7 +109,7 @@ export default function MorelVsFalseMorelPage() {
               </Link>
             </li>
             <li>/</li>
-            <li className="text-foreground/70">Morel vs False Morel</li>
+            <li className="min-w-0 text-foreground/70">Morel vs False Morel</li>
           </ol>
         </nav>
 

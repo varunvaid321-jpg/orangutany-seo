@@ -1,7 +1,7 @@
 /** Helpers for page-specific meta descriptions (Google skips templated boilerplate). */
 
 /** Split into sentences without breaking after a genus initial or common abbreviation ("A. phalloides", "e.g.", "approx."). */
-const sentences = (text: string) => {
+export const sentences = (text: string) => {
   const t = text.replace(/\s+/g, " ").trim();
   const out: string[] = [];
   let start = 0;

@@ -1,0 +1,44 @@
+/**
+ * Safety text that code builds from the species records: question-and-answer data, and which look-alike a warning names.
+ * Run: npm run check:species
+ */
+import { allSpecies, getSpeciesBySlug } from "../data/species/index";
+import { shareWarning } from "../components/species/edibility-badge";
+import { speciesFaqSchema } from "../lib/schema";
+
+const problems: string[] = [];
+
+// Tasting is never a way to tell a mushroom from a poisonous one. The bolete pages still suggest it
+// against the Bitter Bolete, which is not poisonous. Take them off this list when they are reworded.
+const TASTE_TEST = /taste[- ]test|tongue test|nibbl|(tiny|small|little) (taste|bite?) |taste a (tiny|small|little)|spit it out|taste[^.]*(key identification|useful identification|separates)/i;
+const BOLETES_TO_REWORD = ["tylopilus-felleus", "boletus-edulis", "boletus-pinophilus", "boletus-reticulatus", "imleria-badia"];
+
+for (const s of allSpecies) {
+  if (!BOLETES_TO_REWORD.includes(s.slug)) {
+    const texts = [s.description, s.edibilityNote, ...Object.values(s.identification), ...s.lookAlikes.map((l) => l.distinction), ...s.stories.flatMap((x) => [x.title, x.text]), ...s.funFacts];
+    for (const t of texts) if (t && TASTE_TEST.test(t)) problems.push(`${s.slug}: suggests tasting to identify: "${t.match(TASTE_TEST)![0]}"`);
+  }
+  for (const q of speciesFaqSchema(s).mainEntity) {
+    const text = q.acceptedAnswer.text;
+    if (!/[.!?]["')]*$/.test(text)) problems.push(`${s.slug}: "${q.name}" is cut off: ...${text.slice(-60)}`);
+    // "P. Funeral Bell (Galerina marginata):" is a sentence cut after a genus initial
+    if (/\b[A-Z]\. [^:.]+\([A-Z][a-z]+ [a-z-]+\):/.test(text)) problems.push(`${s.slug}: "${q.name}" is cut after a genus initial`);
+  }
+  if (s.deadlyLookalikes) {
+    if (!s.lookAlikes.some((l) => l.slug && getSpeciesBySlug(l.slug)?.edibility === "deadly")) problems.push(`${s.slug}: warns of deadly look-alikes but names none`);
+    if (!shareWarning(s)?.includes("deadly look-alikes")) problems.push(`${s.slug}: shared text has no look-alike warning`);
+  }
+  if (s.searchText) {
+    if (s.searchText.length > 160) problems.push(`${s.slug}: searchText is ${s.searchText.length} characters`);
+    if (s.deadlyLookalikes && !s.searchText.includes("deadly look-alikes")) problems.push(`${s.slug}: searchText has no look-alike warning`);
+    if (s.cautionLine && !s.searchText.toLowerCase().includes(s.cautionLine.toLowerCase())) problems.push(`${s.slug}: searchText leaves out the cautionLine`);
+  }
+  if (s.cautionLine && s.edibility !== "edible-with-caution") problems.push(`${s.slug}: cautionLine only shows with "edible-with-caution"`);
+  if (s.cautionLine && !/after cooking|even cooked|well-cooked/.test(s.edibilityNote)) problems.push(`${s.slug}: the eating note doesn't say that cooked ones can cause illness`);
+}
+
+if (problems.length) {
+  console.error(problems.join("\n"));
+  process.exit(1);
+}
+console.log(`Species safety text is complete on ${allSpecies.length} species`);

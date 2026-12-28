@@ -55,18 +55,18 @@ function ComparisonImages({ left, right }: {
   return (
     <>
     <ComparisonDisclaimer className="mt-6" />
-    <div className="mb-6 grid grid-cols-2 gap-3">
+    <div className="mb-6 grid grid-cols-2 gap-1.5 sm:gap-3">
       <figure>
         <div className="relative">
           <img src={left.src} alt={left.alt} className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-[4/3]" loading="lazy" />
-          <SafetyMark edibility={left.edibility} />
+          <SafetyMark edibility={left.edibility} className="max-sm:gap-1 max-sm:px-1.5" />
         </div>
         <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">{left.label}</figcaption>
       </figure>
       <figure>
         <div className="relative">
           <img src={right.src} alt={right.alt} className="w-full rounded-xl border border-border/30 object-contain bg-black/40 aspect-[4/3]" loading="lazy" />
-          <SafetyMark edibility={right.edibility} />
+          <SafetyMark edibility={right.edibility} className="max-sm:gap-1 max-sm:px-1.5" />
         </div>
         <figcaption className="mt-2 text-center text-xs font-semibold text-foreground">{right.label}</figcaption>
       </figure>
@@ -349,7 +349,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="flex-shrink-0 text-lg font-bold text-red-400">
                 1
               </span>
-              <div>
+              <div className="min-w-0">
                 <h3 className="text-sm font-semibold text-foreground">
                   Relying solely on an app for edibility decisions
                 </h3>
@@ -367,7 +367,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="flex-shrink-0 text-lg font-bold text-red-400">
                 2
               </span>
-              <div>
+              <div className="min-w-0">
                 <h3 className="text-sm font-semibold text-foreground">
                   Picking without checking the base
                 </h3>
@@ -384,7 +384,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="flex-shrink-0 text-lg font-bold text-red-400">
                 3
               </span>
-              <div>
+              <div className="min-w-0">
                 <h3 className="text-sm font-semibold text-foreground">
                   Confusing Death Cap with Paddy Straw Mushroom
                 </h3>
@@ -415,7 +415,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="flex-shrink-0 text-lg font-bold text-red-400">
                 4
               </span>
-              <div>
+              <div className="min-w-0">
                 <h3 className="text-sm font-semibold text-foreground">
                   &ldquo;It looks like what I buy at the store&rdquo;
                 </h3>
@@ -448,7 +448,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="flex-shrink-0 text-lg font-bold text-red-400">
                 5
               </span>
-              <div>
+              <div className="min-w-0">
                 <h3 className="text-sm font-semibold text-foreground">
                   Not seeking help fast enough
                 </h3>
@@ -475,7 +475,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Call{" "}
                 <a href="https://poison.org" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">poison control</a>{" "}
                 immediately:</strong>{" "}
@@ -494,7 +494,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Save a sample or take a photo.</strong> If you still have
                 the mushroom, keep it. If not, photograph anything left: the
                 cooking scraps, the spot where you picked it. This helps
@@ -506,7 +506,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>Don&apos;t wait for symptoms.</strong> Amatoxin poisoning
                 can take 6-12 hours to show up. By then your liver and kidneys
                 are already taking hits.
@@ -517,7 +517,7 @@ export default function HowToIdentifyPoisonousMushroomsPage() {
               <span className="mt-0.5 flex-shrink-0 text-orange-400">
                 &#9679;
               </span>
-              <p className="text-sm text-foreground/90">
+              <p className="min-w-0 text-sm text-foreground/90">
                 <strong>
                   Go to the ER and say &ldquo;possible amatoxin
                   exposure.&rdquo;

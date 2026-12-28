@@ -4,13 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npx tsx scripts/generate-guide-manifest.ts && next build",
+    "build": "npx tsx scripts/generate-guide-manifest.ts && next build && node scripts/check-redirects.mjs",
     "generate-manifest": "npx tsx scripts/generate-guide-manifest.ts",
     "validate-seo": "npx tsx scripts/validate-seo.ts",
     "check:authors": "node scripts/check-author-links.mjs",
     "check:news": "node --test scripts/check-news-labels.test.mjs && node scripts/check-news-labels.mjs",
     "check:news-page": "node scripts/test-news-labels.mjs",
-    "check": "npm run check:news && npm run check:authors",
+    "check:species": "npx tsx scripts/check-species-text.ts",
+    "check": "npm run check:news && npm run check:authors && node --test scripts/check-redirects.test.mjs && npm run check:species",
     "start": "next start"
   },
   "dependencies": {
