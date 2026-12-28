@@ -6,14 +6,14 @@ import { PHOTOS, LICENSE_URL, type Photo } from "./photos";
 
 const TITLE = "Santa Cruz Fungus Fair Returns January 8–10, 2027, With Experts to Look at Your Finds";
 const DEK =
-  "Volunteers are about to collect hundreds of species of local fungi for the display. What to know about tickets and talks, and which photos to bring if you want help with a find.";
+  "Volunteers are about to collect hundreds of species of local fungi for the display. Hours, ticket prices and talks, and how to bring a find or a photo for the experts to look at.";
 const SLUG = "/news/santa-cruz-fungus-fair";
 const URL = `https://guide.orangutany.com${SLUG}`;
 
 export const metadata: Metadata = {
   title: "Santa Cruz Fungus Fair 2027: Dates, Talks and What to Bring for ID",
   description:
-    "Santa Cruz Fungus Fair, January 8–10, 2027 at London Nelson Community Center: how talks and tickets work, and which photos to take so the fair's mushroom experts can help identify what you found.",
+    "Santa Cruz Fungus Fair, January 8–10, 2027 at London Nelson Community Center: opening hours, ticket prices, talks, and how to bring a specimen or photos for the fair's mushroom experts.",
   alternates: { canonical: SLUG },
   openGraph: {
     title: TITLE,
@@ -56,8 +56,9 @@ const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 const FAIR = "https://www.ffsc.us/santa-cruz-fungus-fair";
 const SCHEDULE = "https://www.ffsc.us/fair-schedule/2027";
 const PHOTO_ID = "https://www.ffsc.us/info/photography-for-id-purposes";
+const DETAILS = "https://www.ffsc.us/event-details/2027-santa-cruz-fungus-fair";
 const TICKETS = "https://www.tickettailor.com/events/ffsc/2391260/r/ffsc";
-const VENUE = "https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Community-Spaces/London-Nelson-Community-Center";
+const CALPOISON = "https://calpoison.org/plants-and-mushrooms";
 
 function Credit({ p }: { p: Photo }) {
   return (
@@ -91,9 +92,10 @@ function Figure({ p, priority = false, sizes, aspect }: { p: Photo; priority?: b
   );
 }
 
+/** All death cap photos here are upright, so the box is too: no empty bands. */
 function DeathCapPhoto({ p }: { p: Photo }) {
   return (
-    <NewsSpeciesPhoto src={p.src} alt={p.alt} species="amanita-phalloides">
+    <NewsSpeciesPhoto src={p.src} alt={p.alt} species="amanita-phalloides" aspect="aspect-[3/4]">
       {p.caption}
       <Credit p={p} />
     </NewsSpeciesPhoto>
@@ -123,7 +125,7 @@ export default function SantaCruzFungusFairPage() {
               Puja Vaid
             </Link>
             <span className="text-muted-foreground">
-              {" "}· <time dateTime="2026-12-28">December 28, 2026</time> · Sources checked December 27, 2026
+              {" "}· <time dateTime="2026-12-28">December 28, 2026</time> · Sources checked December 28, 2026
             </span>
           </p>
         </header>
@@ -141,58 +143,8 @@ export default function SantaCruzFungusFairPage() {
             look at wild mushrooms that visitors have found themselves.
           </p>
           <p>
-            If all you have is a photo, one picture of the cap is rarely enough. The cap could belong to several
-            species, and in Santa Cruz County one of them is the death cap. The features that help tell them apart are
-            often under the cap or below the soil line.
-          </p>
-        </section>
-
-        {/* At a glance */}
-        <section className="mt-8 rounded-xl border border-border/50 bg-card/50 p-5">
-          <h2 className={h2}>The fair at a glance</h2>
-          <ul className="mt-3 space-y-2 text-sm text-foreground/85 sm:text-base">
-            <li><strong>When:</strong> Friday to Sunday, January 8–10, 2027.</li>
-            <li><strong>Where:</strong> London Nelson Community Center, 301 Center Street, Santa Cruz, CA 95060.</li>
-            <li><strong>Organisers:</strong> the Fungus Federation of Santa Cruz and the Santa Cruz Museum of Natural History.</li>
-            <li><strong>Hours:</strong> the box office lists Friday 2:00 pm to Sunday 5:00 pm. It does not give hours for each day.</li>
-            <li><strong>Tickets:</strong> timed entry, sold through the organisers&apos; <a href={TICKETS} {...ext} className={link}>Ticket Tailor box office</a>. Children under 12 get in free. We found no price on the organisers&apos; own pages, so check the box office.</li>
-            <li><strong>Bring:</strong> clear photos of anything you found (see below). If you want to bring a specimen, ask the Fungus Federation first.</li>
-          </ul>
-        </section>
-
-        {/* Visitor journey: forest */}
-        <section className={`mt-10 ${body}`}>
-          <h2 className={h2}>Step one happens in the forest</h2>
-          <p>
-            The mushrooms on the display tables were growing in the region only days earlier: the organisers say
-            the collecting happens in the days before the fair.
-          </p>
-          <Figure p={PHOTOS.forest} sizes={FULL} />
-          <p>
-            The Fungus Federation&apos;s own advice for identification photos starts here, before you touch anything.
-            Photograph what the mushroom is growing on and around: the log, the leaves, the soil, the nearby trees,
-            and one or two wider shots of the place. Many mushrooms only grow with particular trees, so the
-            surroundings are evidence, not scenery.
-          </p>
-        </section>
-
-        {/* Cap is not enough */}
-        <section className={`mt-10 ${body}`}>
-          <h2 className={h2}>Why the cap alone is rarely enough</h2>
-          <p>
-            This death cap photo shows a smooth, pale greenish cap and not much else. Now look at the same species from
-            two other angles.
-          </p>
-          <DeathCapPhoto p={PHOTOS.deathCap} />
-          <div className="grid gap-4 sm:grid-cols-2">
-            <DeathCapPhoto p={PHOTOS.deathCapGills} />
-            <DeathCapPhoto p={PHOTOS.deathCapBase} />
-          </div>
-          <p>
-            White gills, a thin skirt on the stem, and a white, sac-like cup at the base: none of that shows in a
-            photo taken from above, and the cup is often still underground. The Fungus Federation says plainly that identifying
-            mushrooms from photographs alone is harder than from specimens, because experts often also need the smell,
-            the texture, colour changes when the flesh is cut or bruised, and habitat details that close-up photos miss.
+            If all you have is a photo of the cap, it is rarely enough. The cap could belong to several species, and in
+            Santa Cruz County one of them is the death cap, which can kill.
           </p>
           <div className="rounded-xl border-2 border-red-700/70 bg-red-950/30 p-4 text-sm text-foreground sm:text-base">
             <p className="font-semibold">
@@ -210,50 +162,85 @@ export default function SantaCruzFungusFairPage() {
           </div>
         </section>
 
+        {/* At a glance */}
+        <section className="mt-8 rounded-xl border border-border/50 bg-card/50 p-5">
+          <h2 className={h2}>The fair at a glance</h2>
+          <ul className="mt-3 space-y-2 text-sm text-foreground/85 sm:text-base">
+            <li><strong>Where:</strong> London Nelson Community Center, 301 Center Street, Santa Cruz, CA 95060.</li>
+            <li><strong>Friday, January 8:</strong> 2:00 to 5:00 pm. $12 in advance, $15 at the door.</li>
+            <li><strong>Saturday, January 9, and Sunday, January 10:</strong> 9:00 am to 5:00 pm. $17 in advance, $20 at the door, for each day.</li>
+            <li><strong>Students and seniors:</strong> $10 each day. <strong>Children under 12:</strong> free.</li>
+            <li><strong>Tickets:</strong> you pick an arrival time at the organisers&apos; <a href={TICKETS} {...ext} className={link}>Ticket Tailor box office</a>, and can stay all day once you are in. Prices are on their <a href={DETAILS} {...ext} className={link}>event page</a>.</li>
+            <li><strong>Organisers:</strong> the Fungus Federation of Santa Cruz and the Santa Cruz Museum of Natural History.</li>
+          </ul>
+        </section>
+
+        {/* Bringing a find */}
+        <section className={`mt-10 ${body}`}>
+          <h2 className={h2}>Bring the mushroom if you can</h2>
+          <p>
+            The Fungus Federation says its advisors identify a mushroom most reliably in person, and that people often
+            bring specimens to the fair. Its{" "}
+            <a href={PHOTO_ID} {...ext} className={link}>identification page</a> asks you to:
+          </p>
+          <ul className="list-disc space-y-2 pl-5">
+            <li>Check the rules first. Many county and government-managed parks and forests don&apos;t allow collecting without a permit.</li>
+            <li>Where collecting is allowed, dig up the whole mushroom, base included.</li>
+            <li>Carry it loosely in a paper or wax paper bag. Plastic and glassine bags are not recommended.</li>
+          </ul>
+        </section>
+
+        {/* Cap is not enough */}
+        <section className={`mt-10 ${body}`}>
+          <h2 className={h2}>What a photo of the cap leaves out</h2>
+          <p>
+            Three features help to recognise a{" "}
+            <Link href="/mushrooms/amanita-phalloides" className={link}>death cap</Link>: white gills, a thin skirt on the
+            stem, and a white, sac-like cup at the base. A picture taken from above shows none of them, and the cup is
+            often still underground. Not seeing them doesn&apos;t mean it isn&apos;t a death cap.
+          </p>
+          <div className="mx-auto max-w-md"><DeathCapPhoto p={PHOTOS.deathCap} /></div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <DeathCapPhoto p={PHOTOS.deathCapGills} />
+            <DeathCapPhoto p={PHOTOS.deathCapBase} />
+          </div>
+          <p>
+            Even good photos have limits. The Federation finds it harder to identify mushrooms from photographs alone,
+            because smell, texture and how the flesh changes colour can matter too.
+          </p>
+        </section>
+
         {/* What to photograph */}
         <section className={`mt-10 ${body}`}>
-          <h2 className={h2}>The photos to take before you go</h2>
-          <p>
-            If you cannot bring a mushroom, the organisers&apos;{" "}
-            <a href={PHOTO_ID} {...ext} className={link}>photography for ID page</a> lists what helps. In short:
-          </p>
+          <h2 className={h2}>If you can only bring photos</h2>
+          <p>The same page suggests what to photograph:</p>
           <ol className="list-decimal space-y-2 pl-5">
-            <li><strong>The habitat:</strong> what it grows on, the trees nearby, and a wide shot of the area.</li>
+            <li><strong>The place:</strong> what the mushroom grows on, the trees nearby, and a wider shot of the area.</li>
             <li><strong>The top of the cap,</strong> in sharp focus. Brace the phone on something solid.</li>
-            <li><strong>The underside:</strong> gills, ridges or pores, and how they meet the stem. A low angle with the phone near the ground helps.</li>
-            <li><strong>The stem and the base,</strong> including anything at soil level. Only dig up a specimen where collecting is allowed.</li>
-            <li><strong>Several of them,</strong> young and old, if there is a group.</li>
+            <li><strong>The underside,</strong> from a low angle, with the phone near the ground.</li>
+            <li><strong>The stem and its base.</strong></li>
+            <li><strong>Several of them,</strong> in different sizes, if there is a group.</li>
+            <li><strong>Something for scale,</strong> such as your hand or a shoe.</li>
           </ol>
-          <p>
-            The two photos below show why the underside and the base matter. The chanterelle&apos;s blunt, forked
-            ridges are one of its key features; the blewits show what a whole mushroom looks like, bases included.
-            Your photos do not need to be beautiful. They need to show the details.
-          </p>
-          <div className="mx-auto max-w-md"><Figure p={PHOTOS.chanterelle} sizes="(max-width: 640px) 92vw, 448px" /></div>
+          <div className="mx-auto max-w-md"><Figure p={PHOTOS.forest} sizes={HALF} /></div>
+          <Figure p={PHOTOS.chanterelle} sizes={FULL} />
           <Figure p={PHOTOS.blewits} sizes={FULL} />
-          <p>
-            Photos come first. For any question about bringing a specimen, including whether and how to carry one,
-            ask the Fungus Federation before you go.
-          </p>
         </section>
 
         {/* At the fair */}
         <section className={`mt-10 ${body}`}>
-          <h2 className={h2}>At the fair: the forest indoors</h2>
+          <h2 className={h2}>What is inside</h2>
           <p>
-            The fair&apos;s centrepiece is the Great Hall, where the collected mushrooms are laid out in a recreated
-            woodland and labelled. The photos below show fly agaric, which is also in the display at the top of this
-            page, and witch&apos;s butter at an earlier fair.
+            The Great Hall holds the mushroom display, set out as a woodland. You need a ticket for it, but not for the
+            hallway displays or the vendors. The food, craft and vendor areas are open on Saturday and Sunday only.
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
-            <Figure p={PHOTOS.flyAgaric} sizes={HALF} aspect="aspect-square" />
-            <Figure p={PHOTOS.witchesButter} sizes={HALF} aspect="aspect-[4/3]" />
+            <NewsSpeciesPhoto src={PHOTOS.flyAgaric.src} alt={PHOTOS.flyAgaric.alt} species="amanita-muscaria" aspect="aspect-square">
+              {PHOTOS.flyAgaric.caption}
+              <Credit p={PHOTOS.flyAgaric} />
+            </NewsSpeciesPhoto>
+            <Figure p={PHOTOS.witchesButter} sizes={HALF} aspect="aspect-square" />
           </div>
-          <p>
-            According to the organisers, science advisors and experienced members are on hand throughout the event to
-            answer questions about the exhibits and to identify wild mushrooms visitors have found themselves. That
-            is where your photos come in.
-          </p>
         </section>
 
         {/* Talks */}
@@ -262,9 +249,9 @@ export default function SantaCruzFungusFairPage() {
           <p>
             Talks run in two rooms. Room 1 talks are free with a general admission hand stamp, first come, first
             served. Room 3 is the headline room in the London Nelson Multipurpose Room; it needs same-day general
-            admission plus a separate ticket for each talk, and the box office says children under 12 still need a
-            (free) talk ticket. It also advises arriving at least 30 minutes before a talk. Highlights from the{" "}
-            <a href={SCHEDULE} {...ext} className={link}>2027 schedule</a> for anyone bringing photos:
+            admission plus a separate $5 ticket for each talk. Children under 12 need a talk ticket too, but theirs is
+            free. Arrive at least 30 minutes early to swap the ticket for a door card. Highlights from the{" "}
+            <a href={SCHEDULE} {...ext} className={link}>2027 schedule</a> for anyone bringing a find:
           </p>
           <ul className="list-disc space-y-2 pl-5">
             <li><strong>An Introduction to Mushroom Identification</strong>, Phil Carpenter, Room 1: Friday 4:00 pm, Saturday 10:00 am and Saturday 4:00 pm.</li>
@@ -278,10 +265,9 @@ export default function SantaCruzFungusFairPage() {
 
         {/* Learn more */}
         <section className={`mt-10 ${body}`}>
-          <h2 className={h2}>Before you go: learn the look-alikes</h2>
+          <h2 className={h2}>Read next</h2>
           <p>
-            Our pages on species shown in this article:{" "}
-            <Link href="/mushrooms/amanita-phalloides" className={link}>death cap</Link>,{" "}
+            Our pages on other species shown in this article:{" "}
             <Link href="/mushrooms/amanita-muscaria" className={link}>fly agaric</Link>,{" "}
             <Link href="/mushrooms/clitocybe-nuda" className={link}>blewit</Link> and{" "}
             <Link href="/mushrooms/tremella-mesenterica" className={link}>witch&apos;s butter</Link>.
@@ -290,14 +276,19 @@ export default function SantaCruzFungusFairPage() {
 
         {/* App */}
         <section className="mt-10 rounded-xl border border-border/50 bg-card/50 p-5">
-          <h2 className={h2}>Make a list of what to ask</h2>
-          <p className="mt-2 text-sm text-foreground/80 sm:text-base">
-            Orangutany can suggest what a mushroom photo might be and which features to check next, so you arrive
-            with better questions for the experts. It cannot tell you whether a mushroom is safe to eat.
+          <h2 className={h2}>Questions to ask about your find</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-foreground/80 sm:text-base">
+            <li>Which features tell you what this is?</li>
+            <li>Which dangerous mushrooms here could it be confused with?</li>
+            <li>What is missing from my photos or my specimen?</li>
+            <li>How sure are you, and what would settle it?</li>
+          </ul>
+          <p className="mt-4 text-sm text-foreground/80 sm:text-base">
+            Before you go, Orangutany can suggest what a mushroom photo might be and which features to check. It cannot tell you whether a mushroom is safe to eat.
           </p>
           <a
             href="https://orangutany.com"
-            className="mt-4 inline-block rounded-full bg-primary px-5 py-2 text-sm font-medium text-background transition hover:bg-primary/90"
+            className="mt-4 inline-block rounded-full bg-primary px-5 py-3 text-sm font-medium text-background transition hover:bg-primary/90"
           >
             Try a free scan
           </a>
@@ -311,13 +302,14 @@ export default function SantaCruzFungusFairPage() {
           <h2 className={h2}>Sources</h2>
           <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm text-foreground/80">
             <li>Fungus Federation of Santa Cruz, <a href={FAIR} {...ext} className={link}>Santa Cruz Fungus Fair</a>.</li>
+            <li>Fungus Federation of Santa Cruz, <a href={DETAILS} {...ext} className={link}>2027 event details</a> (hours, prices, address).</li>
             <li>Fungus Federation of Santa Cruz, <a href={SCHEDULE} {...ext} className={link}>2027 speaker schedule</a>.</li>
             <li>Fungus Federation of Santa Cruz, <a href={PHOTO_ID} {...ext} className={link}>Photography for ID purposes</a>.</li>
             <li>Fungus Federation of Santa Cruz box office, <a href={TICKETS} {...ext} className={link}>Ticket Tailor event page</a>.</li>
-            <li>City of Santa Cruz, <a href={VENUE} {...ext} className={link}>London Nelson Community Center</a> (address).</li>
+            <li>California Poison Control System, <a href={CALPOISON} {...ext} className={link}>Plants and mushrooms</a> (death cap).</li>
             <li>America&apos;s Poison Centers, <a href="https://www.poisonhelp.org/" {...ext} className={link}>Poison Help</a> (when to call 911).</li>
           </ol>
-          <p className="mt-3 text-xs text-muted-foreground">All sources checked December 27, 2026.</p>
+          <p className="mt-3 text-xs text-muted-foreground">All sources checked December 28, 2026.</p>
         </section>
       </article>
     </>

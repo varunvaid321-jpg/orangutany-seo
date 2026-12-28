@@ -71,34 +71,7 @@
    960
   ]
  },
- "/news/santa-cruz-fungus-fair/chanterelle-ridges-skyline.jpg": {
-  "w": 1200,
-  "h": 1600,
-  "variants": [
-   480,
-   800,
-   960
-  ]
- },
- "/news/santa-cruz-fungus-fair/death-cap-cap-wilder-ranch.jpg": {
-  "w": 1600,
-  "h": 1358,
-  "variants": [
-   480,
-   800,
-   960
-  ]
- },
  "/news/santa-cruz-fungus-fair/death-cap-cup-base-ucsc.jpg": {
-  "w": 1200,
-  "h": 1600,
-  "variants": [
-   480,
-   800,
-   960
-  ]
- },
- "/news/santa-cruz-fungus-fair/death-cap-gills-ring-ucsc.jpg": {
   "w": 1200,
   "h": 1600,
   "variants": [
@@ -118,15 +91,6 @@
  },
  "/news/santa-cruz-fungus-fair/fair-woodland-display.jpg": {
   "w": 1200,
-  "h": 1600,
-  "variants": [
-   480,
-   800,
-   960
-  ]
- },
- "/news/santa-cruz-fungus-fair/fly-agaric-wilder-ranch.jpg": {
-  "w": 1585,
   "h": 1600,
   "variants": [
    480,
@@ -233,6 +197,42 @@
  "/images/species/amanita-phalloides/04-mature.jpg": {
   "w": 1280,
   "h": 853,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/death-cap-whole-ucsc.jpg": {
+  "w": 1536,
+  "h": 2048,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/death-cap-side-davenport.jpg": {
+  "w": 1585,
+  "h": 2048,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/fly-agaric-whole-ucsc.jpg": {
+  "w": 1480,
+  "h": 2048,
+  "variants": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/news/santa-cruz-fungus-fair/chanterelle-whole-sierra-azul.jpg": {
+  "w": 1600,
+  "h": 1200,
   "variants": [
    480,
    800,

@@ -9,19 +9,22 @@ export interface NewsItem {
   region: string;
   /** Byline shown on the article and the /news card. Required for every news item. */
   author: string;
+  /** Credit for the card photo, shown under the card. Required: most licences ask for it wherever the photo appears. */
+  photo: { author: string; site: string; sourcePage: string; license: string; licenseUrl: string };
 }
 
 export const newsItems: NewsItem[] = [
   {
     slug: "/news/santa-cruz-fungus-fair",
     title: "Santa Cruz Fungus Fair Returns January 8–10, 2027, With Experts to Look at Your Finds",
-    dek: "Volunteers are about to collect hundreds of species of local fungi for the display. What to know about tickets and talks, and which photos to bring if you want help with a find.",
+    dek: "Volunteers are about to collect hundreds of species of local fungi for the display. Hours, ticket prices and talks, and how to bring a find or a photo for the experts to look at.",
     date: "2026-12-28",
     dateLabel: "December 28, 2026",
     image: "/news/santa-cruz-fungus-fair/fair-woodland-display.jpg",
     imageAlt: "A recreated woodland floor at the Santa Cruz Fungus Fair, covered in labelled wild mushrooms including red-and-white fly agarics, beside a green sign reading Oaks",
     region: "Santa Cruz, California",
     author: "Puja Vaid",
+    photo: { author: "Grendelkhan", site: "Wikimedia Commons", sourcePage: "https://commons.wikimedia.org/wiki/File:Display_at_the_Santa_Cruz_Fungus_Fair.gk.jpg", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/" },
   },
   {
     slug: "/news/toronto-winter-fungi",
@@ -33,6 +36,7 @@ export const newsItems: NewsItem[] = [
     imageAlt: "A full rosette of banded turkey tail on a dead log in early March, with snow at the edge",
     region: "Toronto, Ontario",
     author: "Puja Vaid",
+    photo: { author: "Steph Pereira", site: "iNaturalist", sourcePage: "https://www.inaturalist.org/observations/108220099", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/" },
   },
   {
     slug: "/news/pasadena-death-cap-warning",
@@ -44,5 +48,6 @@ export const newsItems: NewsItem[] = [
     imageAlt: "Two death cap mushrooms (Amanita phalloides) standing whole on a leafy forest floor",
     region: "Southern California",
     author: "Sofia Andersson",
+    photo: { author: "Holger Krisp", site: "Wikimedia Commons", sourcePage: "https://commons.wikimedia.org/wiki/File:Gr%C3%BCne_Gift-Wulstling_Amanita_phalloides.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   },
 ];
