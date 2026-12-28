@@ -15,7 +15,11 @@ const species: SpeciesRecord = {
   summary:
     "Imagine a white waterfall frozen mid-cascade on the side of a tree. That's Lion's Mane — a bizarre, shaggy mushroom that looks like a wizard's beard and has Silicon Valley convinced it can supercharge your brain.",
   description:
-    "Lion's Mane is having a moment. Scroll through any wellness influencer's feed and you'll find it sandwiched between matcha lattes and cold plunges — usually in capsule or powder form, marketed as a natural nootropic. And honestly? There's some science behind the hype. Studies have shown that compounds in Hericium erinaceus (hericenones and erinacines) can stimulate nerve growth factor (NGF) production, which is a big deal for brain health. Traditional Chinese medicine practitioners have been using it for centuries to support digestion and overall vitality, long before the supplement industry caught on.\n\nBut forget the capsules for a second — the mushroom itself is a showstopper. It doesn't look like any mushroom you've seen before. No cap. No gills. No stem to speak of. Instead, it forms a single globular clump of long, cascading white spines that dangle like icicles or a shaggy beard. Young specimens are bright white; older ones turn yellowish or even brownish. It's unmistakable once you know what you're looking at.\n\nIn the wild, Lion's Mane is a saprotroph (and sometimes a weak parasite) that grows on dead or dying hardwood trees — especially oaks, beeches, and maples. You'll usually spot it high up on a trunk or on a fallen log, fruiting in late summer through fall. It's also become one of the most popular species for home cultivation, since it grows well on supplemented hardwood sawdust blocks and produces flushes in just a couple weeks.",
+    "Lion's Mane is having a moment. Scroll through any wellness influencer's feed and you'll find it sandwiched between matcha lattes and cold plunges — usually in capsule or powder form, marketed as a natural nootropic. There is some research behind the hype. In lab studies, compounds in it (hericenones and erinacines) made cells produce more nerve growth factor. But the evidence in people is still limited, and it is not a treatment for any illness. It has been used in traditional Chinese medicine for centuries, long before the supplement industry caught on.\n\nBut forget the capsules for a second — the mushroom itself is a showstopper. It doesn't look like any mushroom you've seen before. No cap. No gills. No stem to speak of. Instead, it forms a single globular clump of long, cascading white spines that dangle like icicles or a shaggy beard. Young specimens are bright white; older ones turn yellowish or even brownish. Other white mushrooms have hanging spines too, so an expert needs to check a wild one.\n\nIn the wild, Lion's Mane is a saprotroph (and sometimes a weak parasite) that grows on dead or dying hardwood trees — especially oaks, beeches, and maples. You'll usually spot it high up on a trunk or on a fallen log, fruiting in late summer through fall. It's also become one of the most popular species for home cultivation, since it grows well on supplemented hardwood sawdust blocks and produces flushes in just a couple weeks. In Britain it is rare and the law protects it, so you may not pick it there.",
+  claimLinks: [
+    { text: "the evidence in people is still limited", url: "https://pubmed.ncbi.nlm.nih.gov/43202155/" },
+    { text: "the law protects it", url: "https://www.legislation.gov.uk/ukpga/1981/69/schedule/8" },
+  ],
   identification: {
     cap: "No traditional cap. The fruiting body is a single globular or irregular mass, typically 10-40 cm across, attached to wood at a single point. White when young, turning cream to yellowish-brown with age.",
     gills: "None — has hanging spines instead. This is what makes it so distinctive. Long, soft, icicle-like teeth (1-5 cm) dangle from the underside of the fruiting body. They start white and become brownish.",
@@ -58,7 +62,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "A prized edible with a meaty texture often compared to lobster or crab when seared in butter. Widely eaten fresh, dried, or as a supplement. No known toxic look-alikes in the Hericium genus — all species are edible. Best harvested when young and white; older yellowed specimens can taste bitter.",
+    "A prized edible with a meaty texture often compared to lobster or crab when seared in butter. Widely eaten fresh, dried, or as a supplement. Shops sell it while it is young and white; older yellowed ones can taste bitter. Expert identification is required before eating a wild one.",
   gbifKey: 5248508,
   stories: [
     {
@@ -114,7 +118,7 @@ const species: SpeciesRecord = {
     "lion's mane growing on oak tree",
   ],
   funFacts: [
-    "Lion's Mane contains two unique compound families — hericenones and erinacines — that can cross the blood-brain barrier and stimulate the production of nerve growth factor (NGF). No other mushroom is known to do this.",
+    "Lion's Mane contains two families of compounds, hericenones and erinacines, that scientists are studying for their effect on nerve cells.",
     "In Japan, it's called yamabushitake, named after the Yamabushi mountain monks whose flowing white robes the mushroom supposedly resembles.",
     "A single Lion's Mane fruiting body can weigh over 1 kg (2.2 lbs). The largest specimens on record were the size of a basketball.",
     "Lion's Mane is one of the few gourmet mushrooms you can successfully grow at home with minimal equipment — a sawdust block, a plastic bag, and some patience is all it takes.",

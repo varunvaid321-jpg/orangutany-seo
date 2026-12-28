@@ -93,7 +93,7 @@ export default function IdentifyAMushroomPage() {
         <ul className="mt-4 space-y-2 text-sm leading-relaxed text-foreground/80">
           <li>
             <span className="font-medium text-foreground">Species name</span> -
-            common and scientific names for confident identification.
+            common and scientific names of the closest matches.
           </li>
           <li>
             <span className="font-medium text-foreground">Edibility rating</span> -

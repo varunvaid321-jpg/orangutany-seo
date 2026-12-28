@@ -12,6 +12,8 @@ export type SpeciesRecord = {
   };
   summary: string;
   description: string;
+  /** Source links placed on exact phrases of the description. The build fails if a phrase is missing. */
+  claimLinks?: { text: string; url: string }[];
   identification: {
     cap?: string;
     gills?: string;
