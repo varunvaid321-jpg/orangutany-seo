@@ -5,13 +5,13 @@
   "scripts": {
     "dev": "next dev",
     "build": "npx tsx scripts/generate-guide-manifest.ts && next build",
+    "precheck": "npx tsx scripts/test-poison-box.ts",
     "generate-manifest": "npx tsx scripts/generate-guide-manifest.ts",
     "validate-seo": "npx tsx scripts/validate-seo.ts",
     "check:authors": "node scripts/check-author-links.mjs",
     "check:news": "node --test scripts/check-news-labels.test.mjs && node scripts/check-news-labels.mjs",
     "check:news-page": "node scripts/test-news-labels.mjs",
-    "check:poison-box": "npx tsx scripts/test-poison-box.ts",
-    "check": "npm run check:news && npm run check:authors && npm run check:poison-box",
+    "check": "npm run check:news && npm run check:authors",
     "start": "next start"
   },
   "dependencies": {
