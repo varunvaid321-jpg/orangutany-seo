@@ -162,6 +162,18 @@
   ],
   "common": []
  },
+ "amanita-bisporigera": {
+  "inatId": 125390,
+  "gbifKey": 5452051,
+  "scientific": [
+   "Amanita bisporigera",
+   "Amanitina bisporigera"
+  ],
+  "common": [
+   "Eastern North American Destroying Angel",
+   "North American Two-spored Destroying Angel"
+  ]
+ },
  "amanita-caesarea": {
   "inatId": 204588,
   "gbifKey": 5240269,

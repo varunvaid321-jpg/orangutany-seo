@@ -57,6 +57,12 @@ const species: SpeciesRecord = {
       externalUrl: "https://www.mushroomexpert.com/calvatia_gigantea.html",
       externalSource: "MushroomExpert",
     },
+    {
+      name: "Eastern Destroying Angel (Amanita bisporigera)",
+      slug: "amanita-bisporigera",
+      distinction:
+        "The deadly Eastern Destroying Angel starts as a white egg-shaped ball, and its button can show the outline of a cap, gills and stem inside and a sac-like cup at the base, while a Common Puffball has none of these. Throw away anything that shows such an outline. A plain white inside is no proof of a puffball, the cup can be broken or stay in the soil, and warts prove nothing either. Eating a destroying angel by mistake can kill.",
+    },
   ],
   edibility: "edible",
   edibilityNote:
