@@ -93,7 +93,7 @@ A species without good photos for every required view doesn't get a page yet.
 
 | Rule | Minimum |
 | --- | --- |
-| Views | full, cap, underside, stem, habitat. One photo each, all different. Cut as well when milk, staining or the inside separates it from a look-alike. The check requires it for milk and staining, the reviewer for the inside. A part the species doesn't have needs no photo |
+| Views | full, cap, underside, stem, habitat. One photo each, all different. Cut as well when milk, staining or the inside separates it from a look-alike. The check requires it for milk and staining, the reviewer for the inside. When a stain shows on the outside, a photo of the bruised surface counts instead: it must clearly show the color change, and its caption says what was bruised ("Pores bruised black"). A part the species doesn't have needs no photo |
 | Full view | 1920 x 1200 pixels |
 | Other views, and both photos in a pair | 1600 x 1000 pixels |
 | Sharpness | 300, from the check script. Then look at it at full size |
@@ -123,7 +123,7 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 2. Copy the approved sheet to `data/fact-sheets/<slug>.md`.
 3. Write `data/species/<slug>.ts` with `template: 2`. Use `scripts/fixtures/made-up-species.ts` for the shape. Leave `funFacts` and `seoQueries` empty.
 4. Add it to `data/species/index.ts`, and add the look-alike entry on the other species' page. Then run `npm run species:update`, which looks up its older names and adds it to `docs/SPECIES-LIST.md`.
-5. Make the map with `python3 scripts/curated-repair.py <slug>`, open it, and check it against `where.range`. `docs/DESIGN_LOCKS.md` has the method. No other way of making maps is allowed.
+5. Make the map with `python3 scripts/curated-repair.py --map <slug>`. Without `--map` the script also replaces the page's photos. It stores a fingerprint of the picture, and the check refuses any other picture: moved dots, or another mushroom's map. Open it, and check it against `where.range`. `docs/DESIGN_LOCKS.md` has the method. No other way of making maps is allowed.
 6. Run `npx tsx scripts/check-species-template.ts <slug>`, `npm run check` and `npm run build`.
 7. Open the page on a phone width and a desktop width and look at every photo.
 8. After it's live, update `species-lookup.json` in the app repo with `scripts/regenerate-species-lookup.sh`, so scans link to the page.

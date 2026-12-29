@@ -12,9 +12,10 @@ Rules enforced:
 
 Usage:
   python3 scripts/curated-repair.py agaricus-bisporus
+  python3 scripts/curated-repair.py --map agaricus-bisporus   only draws the map: photos and page stay as they are
 """
 
-import sys, os, re, json, time, urllib.request, urllib.parse
+import hashlib, sys, os, re, json, time, urllib.request, urllib.parse
 from pathlib import Path
 from io import BytesIO
 
@@ -633,7 +634,40 @@ def process(slug):
     print(f"  Check this page now and flag any wrong images.")
 
 
+def draw_map(slug):
+    """Draw one map again and add it to the manifest, not approved: someone has to look at it first."""
+    path = SPECIES_DIR / f"{slug}.ts"
+    if not path.exists():
+        sys.exit(f"ERROR: no data file for {slug}")
+    content = path.read_text()
+    name = re.search(r'scientificName:\s*"([^"]+)"', content).group(1)
+    key = int(re.search(r'gbifKey:\s*(\d+)', content).group(1))
+    match = fetch_json(f"https://api.gbif.org/v1/species/match?name={urllib.parse.quote(name)}&kingdom=Fungi&strict=true", delay=0)
+    if not match:
+        sys.exit("ERROR: GBIF can't be reached")
+    right = match.get("acceptedUsageKey") or match.get("usageKey")
+    if match.get("matchType") != "EXACT" or key != right:
+        sys.exit(f"ERROR: the page says gbifKey {key}, but GBIF has {right} for {name}. With another key the map is empty or shows another mushroom")
+    count = fetch_json(f"https://api.gbif.org/v1/occurrence/search?taxonKey={key}&hasCoordinate=true&limit=0", delay=0)
+    (IMG_DIR / slug).mkdir(parents=True, exist_ok=True)
+    if not count or not count.get("count") or not download_gbif_map(key, IMG_DIR / slug, force=True):
+        sys.exit("ERROR: no map drawn. GBIF has no sightings with a place, or didn't answer")
+    manifest_path = ROOT / "data" / "maps" / "map-manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    manifest[slug] = {
+        "speciesSlug": slug, "mapVersion": "1.0", "basemapVersion": "world-equirectangular-v1", "projection": "equirectangular",
+        "gbifKey": key, "occurrenceCount": count["count"], "fileSizeBytes": (IMG_DIR / slug / "distribution-map.png").stat().st_size,
+        "imageSha256": hashlib.sha256((IMG_DIR / slug / "distribution-map.png").read_bytes()).hexdigest(),
+        "renderingApproved": False, "approved": False,
+    }
+    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
+    print(f"  {count['count']:,} sightings. Open the map, compare it with the page's range, then set both approved fields to true in {manifest_path.relative_to(ROOT)}")
+
+
 if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "--map":
+        draw_map(sys.argv[2])
+        sys.exit()
     if len(sys.argv) < 2:
         print("Usage: python3 scripts/curated-repair.py <slug>")
         sys.exit(1)

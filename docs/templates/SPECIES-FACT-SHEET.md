@@ -98,7 +98,7 @@ A species without good photos for every required view doesn't get a page yet. Se
 
 | Rule | Minimum |
 | --- | --- |
-| Views | full, cap, underside, stem and habitat. One different photo for each. cut as well when milk, staining, or a hollow or solid inside separates it from a look-alike. A part marked "Not applicable" needs none |
+| Views | full, cap, underside, stem and habitat. One different photo for each. cut as well when milk, staining, or a hollow or solid inside separates it from a look-alike. When a stain shows on the outside, a photo of the bruised surface counts instead of cut: it must clearly show the color change. Add "Bruised: the pores, black where touched" to its "Species confirmed by" cell. A part marked "Not applicable" needs none |
 | Size of the full view | 1920 pixels on the long side and 1200 on the short side |
 | Size of the others | 1600 pixels on the long side and 1000 on the short side |
 | Sharpness | 300 or more, from the check script. Then look at it at full size |

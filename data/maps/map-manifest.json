@@ -7,6 +7,7 @@
     "gbifKey": 2534578,
     "occurrenceCount": 5000,
     "fileSizeBytes": 141764,
+    "imageSha256": "1dedaf109666a5ca5013cad4b774c202a3ee033e738423867e0e1e9581411656",
     "renderingApproved": true,
     "approved": true
   },
@@ -18,6 +19,7 @@
     "gbifKey": 3343088,
     "occurrenceCount": 2,
     "fileSizeBytes": 36280,
+    "imageSha256": "3d96c8a26c8c592fd487db73350dcf661e816c530217e6715effc3923284a25e",
     "renderingApproved": true,
     "approved": true
   },
@@ -29,6 +31,7 @@
     "gbifKey": 3349103,
     "occurrenceCount": 5000,
     "fileSizeBytes": 45713,
+    "imageSha256": "cb641766e307e33865b1cc4b4f34ba7f04f486aaf26d7a8256af05efa9163498",
     "renderingApproved": true,
     "approved": true
   },
@@ -40,6 +43,7 @@
     "gbifKey": 5243447,
     "occurrenceCount": 5000,
     "fileSizeBytes": 83794,
+    "imageSha256": "2a4feb655f55bb81104aa78fa976c846e65926c59c6232eaa5dd7efbf617702c",
     "renderingApproved": true,
     "approved": true
   },
@@ -51,6 +55,7 @@
     "gbifKey": 5243458,
     "occurrenceCount": 5000,
     "fileSizeBytes": 131015,
+    "imageSha256": "2af3d41306a86880f60b1a63e240099a47a9a645eb049d174d32b57c9340a20f",
     "renderingApproved": true,
     "approved": true
   },
@@ -62,6 +67,7 @@
     "gbifKey": 8997022,
     "occurrenceCount": 5000,
     "fileSizeBytes": 113831,
+    "imageSha256": "49a8fe84e9a3cf132cf6fd0d7f7222fda160b770b87b2bfab61192e866c34e64",
     "renderingApproved": true,
     "approved": true
   },
@@ -73,6 +79,7 @@
     "gbifKey": 5240269,
     "occurrenceCount": 5000,
     "fileSizeBytes": 70255,
+    "imageSha256": "8c1b77e5070553256590bef66f39ec97f46d016dd478a5fd3af2ebaa9b72f361",
     "renderingApproved": true,
     "approved": true
   },
@@ -84,6 +91,7 @@
     "gbifKey": 3328320,
     "occurrenceCount": 5000,
     "fileSizeBytes": 98668,
+    "imageSha256": "30dd2eb2c5cb274e274371900ec44cdd071b6d7f47787b9b671cb4f2a34d0024",
     "renderingApproved": true,
     "approved": true
   },
@@ -95,6 +103,7 @@
     "gbifKey": 5240292,
     "occurrenceCount": 5000,
     "fileSizeBytes": 81083,
+    "imageSha256": "f9e4d2555612186264320f233abaee17da6b5d391387ad683b8b15c3cd018f26",
     "renderingApproved": true,
     "approved": true
   },
@@ -106,6 +115,7 @@
     "gbifKey": 5452395,
     "occurrenceCount": 5000,
     "fileSizeBytes": 60330,
+    "imageSha256": "85b0e66e72268e45d127986c2dea8771c88c04afd9874217e9b35218c7c36bb6",
     "renderingApproved": true,
     "approved": true
   },
@@ -117,6 +127,7 @@
     "gbifKey": 8168319,
     "occurrenceCount": 5000,
     "fileSizeBytes": 198859,
+    "imageSha256": "80d6e2ccfca2fe39596d8d6cd5d191259eda2f39ddc6504b0724db798b88de32",
     "renderingApproved": true,
     "approved": true
   },
@@ -128,6 +139,7 @@
     "gbifKey": 8961574,
     "occurrenceCount": 5000,
     "fileSizeBytes": 110664,
+    "imageSha256": "a1518bf763f10277c29117d921e01dcadf0648d051db9579bcb9e171aea0d3d5",
     "renderingApproved": true,
     "approved": true
   },
@@ -139,6 +151,7 @@
     "gbifKey": 5240325,
     "occurrenceCount": 5000,
     "fileSizeBytes": 102926,
+    "imageSha256": "51656f7a61335def047fb037a3fdc0aca6084beaf62ba6e15b6107af2e39f1c1",
     "renderingApproved": true,
     "approved": true
   },
@@ -150,6 +163,7 @@
     "gbifKey": 5240323,
     "occurrenceCount": 5000,
     "fileSizeBytes": 88780,
+    "imageSha256": "3d4864e38c411c83c5a9dfa03dcef3ada7eddbfc664dcc943e27b6154a437894",
     "renderingApproved": true,
     "approved": true
   },
@@ -161,6 +175,7 @@
     "gbifKey": 2536891,
     "occurrenceCount": 5000,
     "fileSizeBytes": 125464,
+    "imageSha256": "39a06d03bf0ee808791d318e3c423be0db7b756f7641369189907d47a5f24d95",
     "renderingApproved": true,
     "approved": true
   },
@@ -172,6 +187,7 @@
     "gbifKey": 5249271,
     "occurrenceCount": 5000,
     "fileSizeBytes": 124343,
+    "imageSha256": "bc8f0499a73de15f994dcddefc71b86c326da2f4eb44e8b628f134b1de128587",
     "renderingApproved": true,
     "approved": true
   },
@@ -183,6 +199,7 @@
     "gbifKey": 5954958,
     "occurrenceCount": 5000,
     "fileSizeBytes": 146150,
+    "imageSha256": "f93c7adea52682945dfa2d4b2686608210d503f829f5fd907bb3cf207893a9d6",
     "renderingApproved": true,
     "approved": true
   },
@@ -194,6 +211,7 @@
     "gbifKey": 5954949,
     "occurrenceCount": 5000,
     "fileSizeBytes": 87655,
+    "imageSha256": "4b4f6fe6cb02ca6994aece09ac480be3c075a75ddd7a0d3c43a95bd96efdf266",
     "renderingApproved": true,
     "approved": true
   },
@@ -205,6 +223,7 @@
     "gbifKey": 5954691,
     "occurrenceCount": 5000,
     "fileSizeBytes": 91770,
+    "imageSha256": "6182073ea3723b99b750dbaed48db36a97795fab39f42fb2e56b1349ef442f67",
     "renderingApproved": true,
     "approved": true
   },
@@ -216,6 +235,7 @@
     "gbifKey": 8936224,
     "occurrenceCount": 5000,
     "fileSizeBytes": 72909,
+    "imageSha256": "6066c0bb23112fed06c4e79ff3262fbc68270a06cba017ce335ef5cef28fc0f4",
     "renderingApproved": true,
     "approved": true
   },
@@ -227,6 +247,7 @@
     "gbifKey": 2536058,
     "occurrenceCount": 5000,
     "fileSizeBytes": 104741,
+    "imageSha256": "98103b1ba675c6c73b7c821432ad9d394f00050f39cde28e89d6381c57064aaa",
     "renderingApproved": true,
     "approved": true
   },
@@ -238,6 +259,7 @@
     "gbifKey": 5249504,
     "occurrenceCount": 5000,
     "fileSizeBytes": 127075,
+    "imageSha256": "28139cf4d3b069abd396276ee6f6b336e02a98877c7fb7f13ffc47bcd530ea7d",
     "renderingApproved": true,
     "approved": true
   },
@@ -249,6 +271,7 @@
     "gbifKey": 5249599,
     "occurrenceCount": 5000,
     "fileSizeBytes": 63652,
+    "imageSha256": "782ae34dfbbbc9b5b0b3b39dfece85700e24b8b7ee50644d574f1f0cea70a076",
     "renderingApproved": true,
     "approved": true
   },
@@ -260,6 +283,7 @@
     "gbifKey": 8411734,
     "occurrenceCount": 5000,
     "fileSizeBytes": 124258,
+    "imageSha256": "a0fc09d9657c8c7294093af22141e1c2baf96802a6f13c7ab3a37960fe697cb9",
     "renderingApproved": true,
     "approved": true
   },
@@ -271,6 +295,7 @@
     "gbifKey": 5243168,
     "occurrenceCount": 5000,
     "fileSizeBytes": 127625,
+    "imageSha256": "c09e08be966446ab07ff087b04e82f8ede68de500ccc163fba3f7ceb9aa6ed64",
     "renderingApproved": true,
     "approved": true
   },
@@ -282,6 +307,7 @@
     "gbifKey": 5955395,
     "occurrenceCount": 5000,
     "fileSizeBytes": 99657,
+    "imageSha256": "6f470f179d7177a42b430a84d682fda7c76e3862c5689fc89daa8aee433c29a0",
     "renderingApproved": true,
     "approved": true
   },
@@ -293,6 +319,7 @@
     "gbifKey": 5239476,
     "occurrenceCount": 5000,
     "fileSizeBytes": 75962,
+    "imageSha256": "f1810284fc56dbd67e2873a8d488e45d4e3c8a1fa541dde1246749ae58c0fd52",
     "renderingApproved": true,
     "approved": true
   },
@@ -304,6 +331,7 @@
     "gbifKey": 2531052,
     "occurrenceCount": 10705,
     "fileSizeBytes": 86023,
+    "imageSha256": "6fea0b555fae50091923c09d51f0be00160633f91a25fe10df69265ecd1d166e",
     "renderingApproved": true,
     "approved": true
   },
@@ -315,6 +343,7 @@
     "gbifKey": 5242048,
     "occurrenceCount": 5000,
     "fileSizeBytes": 102116,
+    "imageSha256": "c321907461ea4fc20e854e947db1c47aa7ecd15e38d42e27e25b1b20c13cb3e5",
     "renderingApproved": true,
     "approved": true
   },
@@ -326,6 +355,7 @@
     "gbifKey": 2529789,
     "occurrenceCount": 5000,
     "fileSizeBytes": 61204,
+    "imageSha256": "8cc300a2d4cde97bb16fceb7979ca3a2d1cbce5a737a43a8f9398895b86f9019",
     "renderingApproved": true,
     "approved": true
   },
@@ -337,6 +367,7 @@
     "gbifKey": 5242740,
     "occurrenceCount": 5000,
     "fileSizeBytes": 130795,
+    "imageSha256": "d871aea386efa82630381f2680ad8f3db083b2fe2573ee115a44311ddf930f40",
     "renderingApproved": true,
     "approved": true
   },
@@ -348,6 +379,7 @@
     "gbifKey": 7987658,
     "occurrenceCount": 5000,
     "fileSizeBytes": 215472,
+    "imageSha256": "1c434dc7e395e91d6256a8a95356ace3e1e0855863f9a2761eb7fcf9e0d007ae",
     "renderingApproved": true,
     "approved": true
   },
@@ -359,6 +391,7 @@
     "gbifKey": 5242777,
     "occurrenceCount": 5000,
     "fileSizeBytes": 92246,
+    "imageSha256": "f9963b1df920d0dd2b9a76e42ae9cfdd3d32b21f05af9d6a2e751324fdbf0cdd",
     "renderingApproved": true,
     "approved": true
   },
@@ -370,6 +403,7 @@
     "gbifKey": 7567077,
     "occurrenceCount": 5000,
     "fileSizeBytes": 94651,
+    "imageSha256": "c31a2d01561feb9ab364e015b77af98e1a71858c4e6fdd8e4bb657b64cdb4a3d",
     "renderingApproved": true,
     "approved": true
   },
@@ -381,6 +415,7 @@
     "gbifKey": 2528663,
     "occurrenceCount": 5000,
     "fileSizeBytes": 68630,
+    "imageSha256": "414567cb6b73b0295a07717785302aa80630e299847585ed3e35cdec7079e9c0",
     "renderingApproved": true,
     "approved": true
   },
@@ -392,6 +427,7 @@
     "gbifKey": 2554662,
     "occurrenceCount": 5000,
     "fileSizeBytes": 124787,
+    "imageSha256": "c28aea7b93bf2196dab7fffb8e79827be5d769328d9c2bbc2da96d433646ca32",
     "renderingApproved": true,
     "approved": true
   },
@@ -403,6 +439,7 @@
     "gbifKey": 2554536,
     "occurrenceCount": 5000,
     "fileSizeBytes": 111410,
+    "imageSha256": "26cd7fa3bd8bf0165ea8a24a555038095dde616673d9709d88ccc8f7f95a970a",
     "renderingApproved": true,
     "approved": true
   },
@@ -414,6 +451,7 @@
     "gbifKey": 2539308,
     "occurrenceCount": 5000,
     "fileSizeBytes": 69809,
+    "imageSha256": "adbe3040085ad71466e48724660ad66735412152e0de3aa79fbc548d66e5765f",
     "renderingApproved": true,
     "approved": true
   },
@@ -425,6 +463,7 @@
     "gbifKey": 2531012,
     "occurrenceCount": 5000,
     "fileSizeBytes": 99751,
+    "imageSha256": "a867948208c6d8d6550c11d5979a145d4784ee511f35d220f7095e8afea9ca85",
     "renderingApproved": true,
     "approved": true
   },
@@ -436,6 +475,7 @@
     "gbifKey": 3341441,
     "occurrenceCount": 5000,
     "fileSizeBytes": 124234,
+    "imageSha256": "954cfa7a5dc4dc1854d696c26863a831ab5936b4edf648e7e56097d9088af879",
     "renderingApproved": true,
     "approved": true
   },
@@ -447,6 +487,7 @@
     "gbifKey": 8118872,
     "occurrenceCount": 5000,
     "fileSizeBytes": 119982,
+    "imageSha256": "5c8ee641a2b1fc98d78e1fc9d6d7cc5bf3a6bf4454851993a3ed4b8dbc2a2d3e",
     "renderingApproved": true,
     "approved": true
   },
@@ -458,6 +499,7 @@
     "gbifKey": 2549730,
     "occurrenceCount": 5000,
     "fileSizeBytes": 135165,
+    "imageSha256": "bbfa123e3b268d0e7737efb202fb7e08130fedd080522399ca3b490f7b619f45",
     "renderingApproved": true,
     "approved": true
   },
@@ -469,6 +511,7 @@
     "gbifKey": 2540800,
     "occurrenceCount": 5000,
     "fileSizeBytes": 87123,
+    "imageSha256": "4fb9defb5e2a618a878c0cd628417eb0d7903028e587a951e7edf969c1045f2c",
     "renderingApproved": true,
     "approved": true
   },
@@ -480,6 +523,7 @@
     "gbifKey": 2533674,
     "occurrenceCount": 21824,
     "fileSizeBytes": 105573,
+    "imageSha256": "3075f8f93c1815b9cc7322844d6177a122a161994b0ae1d5e9446eb7b1885ee2",
     "renderingApproved": true,
     "approved": true
   },
@@ -491,6 +535,7 @@
     "gbifKey": 5258510,
     "occurrenceCount": 5000,
     "fileSizeBytes": 112347,
+    "imageSha256": "ffceb5a0f6d3ea03af8975ab7ad941f148ed7ff0a4b7880ce8dfd4834e41cce1",
     "renderingApproved": true,
     "approved": true
   },
@@ -502,6 +547,7 @@
     "gbifKey": 5248508,
     "occurrenceCount": 5000,
     "fileSizeBytes": 94895,
+    "imageSha256": "4196092ce4db0e45fe7f430aa4773bef1babfbac71080df028c78571f2608ab8",
     "renderingApproved": true,
     "approved": true
   },
@@ -513,6 +559,7 @@
     "gbifKey": 2554716,
     "occurrenceCount": 5000,
     "fileSizeBytes": 126902,
+    "imageSha256": "5d16426214a17a0a30f355043ce599c1da99ff1fa50e2cb62638de064c954c7b",
     "renderingApproved": true,
     "approved": true
   },
@@ -524,6 +571,7 @@
     "gbifKey": 2538445,
     "occurrenceCount": 5000,
     "fileSizeBytes": 101649,
+    "imageSha256": "ceea30f244bf19dc13a03f79e2dad9f7e90b9f24d5de0d4d5a71045a980c025c",
     "renderingApproved": true,
     "approved": true
   },
@@ -535,6 +583,7 @@
     "gbifKey": 3293632,
     "occurrenceCount": 5000,
     "fileSizeBytes": 143868,
+    "imageSha256": "4fa5b20b666cf809d9d29f8c6bb886b7342ae82b16480ddc0ed5d0488d5822f9",
     "renderingApproved": true,
     "approved": true
   },
@@ -546,6 +595,7 @@
     "gbifKey": 2521089,
     "occurrenceCount": 5000,
     "fileSizeBytes": 109675,
+    "imageSha256": "28b2d7a4c31b1135ece238240cfaa6cc33f3f66c50b9fbbae57f2a5d38556917",
     "renderingApproved": true,
     "approved": true
   },
@@ -557,6 +607,7 @@
     "gbifKey": 5248629,
     "occurrenceCount": 5000,
     "fileSizeBytes": 129669,
+    "imageSha256": "6efbb63de0bba5229ac53c235c4b9a8d002041405839f6c712697e7b63b075b1",
     "renderingApproved": true,
     "approved": true
   },
@@ -568,6 +619,7 @@
     "gbifKey": 9072021,
     "occurrenceCount": 5000,
     "fileSizeBytes": 146220,
+    "imageSha256": "e26d4803abebe28da769f31bff75a1497757b00d41dae69184c4f4163b792300",
     "renderingApproved": true,
     "approved": true
   },
@@ -579,6 +631,7 @@
     "gbifKey": 2524513,
     "occurrenceCount": 5000,
     "fileSizeBytes": 107169,
+    "imageSha256": "7cc8eb9c4e50e94a71a358235f06252d05cc2883f9cb9e0aeadde3d4311cc68d",
     "renderingApproved": true,
     "approved": true
   },
@@ -590,6 +643,7 @@
     "gbifKey": 9141390,
     "occurrenceCount": 5000,
     "fileSizeBytes": 130857,
+    "imageSha256": "95fb78cc24291c6520d139300260c67f4554bbcebc68e9e0a2d5458a2a21abc6",
     "renderingApproved": true,
     "approved": true
   },
@@ -601,6 +655,7 @@
     "gbifKey": 2537743,
     "occurrenceCount": 5000,
     "fileSizeBytes": 59245,
+    "imageSha256": "0c7524ff8198a6ba6295535e50277a269864aec9041bcd59aee875777fa7187e",
     "renderingApproved": true,
     "approved": true
   },
@@ -612,6 +667,7 @@
     "gbifKey": 2535598,
     "occurrenceCount": 5000,
     "fileSizeBytes": 157033,
+    "imageSha256": "f4ec8202605b8c0f6c5a22e7d6e4b41581b0205aa07f74567960fdd668e18b26",
     "renderingApproved": true,
     "approved": true
   },
@@ -623,6 +679,7 @@
     "gbifKey": 5243258,
     "occurrenceCount": 5000,
     "fileSizeBytes": 177932,
+    "imageSha256": "2ce8dae5bb6bf8763fe89f1512c7b134cab65dbc12825ca200e3cb2ef785d2d3",
     "renderingApproved": true,
     "approved": true
   },
@@ -634,6 +691,7 @@
     "gbifKey": 10852503,
     "occurrenceCount": 75367,
     "fileSizeBytes": 168725,
+    "imageSha256": "a3b10f13c5476f6347780d3c98899e1c482750e50fe9516219eea307865e243b",
     "renderingApproved": true,
     "approved": true
   },
@@ -645,6 +703,7 @@
     "gbifKey": 8914748,
     "occurrenceCount": 5000,
     "fileSizeBytes": 112024,
+    "imageSha256": "3ba8906a4ab206b9dcc5d883a705dda27dc6ce6693f0321dc17544880345e638",
     "renderingApproved": true,
     "approved": true
   },
@@ -656,6 +715,7 @@
     "gbifKey": 2537250,
     "occurrenceCount": 5000,
     "fileSizeBytes": 140279,
+    "imageSha256": "9843ca21e60c04dbf7c130cc612a89fe0d6eb2acdf7685520e07c5ffb8a7f8fe",
     "renderingApproved": true,
     "approved": true
   },
@@ -667,6 +727,7 @@
     "gbifKey": 2594626,
     "occurrenceCount": 5000,
     "fileSizeBytes": 78871,
+    "imageSha256": "26752b4fba88b2a742dc9b9f2b9b02b511eaabebef243bdaa2144c0d57d71685",
     "renderingApproved": true,
     "approved": true
   },
@@ -678,6 +739,7 @@
     "gbifKey": 2594602,
     "occurrenceCount": 5000,
     "fileSizeBytes": 97352,
+    "imageSha256": "ed05e96d000df28fbf1c875b9c67516a9213635e2c814b7b362a81331b179dfa",
     "renderingApproved": true,
     "approved": true
   },
@@ -689,6 +751,7 @@
     "gbifKey": 5239473,
     "occurrenceCount": 5000,
     "fileSizeBytes": 80636,
+    "imageSha256": "4acf445a917d2096442b0049cb92addbe8ca5d7ecd6389e044cc16a7bbe96057",
     "renderingApproved": true,
     "approved": true
   },
@@ -700,6 +763,7 @@
     "gbifKey": 2526942,
     "occurrenceCount": 5000,
     "fileSizeBytes": 118548,
+    "imageSha256": "504df87061d0c09e8cb875f7b53aa6f5a37cf8c6a90b26828c0824667511cc41",
     "renderingApproved": true,
     "approved": true
   },
@@ -711,6 +775,7 @@
     "gbifKey": 2538088,
     "occurrenceCount": 5000,
     "fileSizeBytes": 69337,
+    "imageSha256": "6a8b9c1ae37d9923e583a388c25a9ce9a94e0f2488e2949bc1b55be9433485a1",
     "renderingApproved": true,
     "approved": true
   },
@@ -722,6 +787,7 @@
     "gbifKey": 2526769,
     "occurrenceCount": 5000,
     "fileSizeBytes": 74600,
+    "imageSha256": "0e4ceb0907df21793892e6978f138b40c30c8887b2e2af0c54f1e2bc8f9f3e76",
     "renderingApproved": true,
     "approved": true
   },
@@ -733,6 +799,7 @@
     "gbifKey": 5240002,
     "occurrenceCount": 5000,
     "fileSizeBytes": 123302,
+    "imageSha256": "696ee4161b4e40c4f560cf142ee32a39d3f4a39731cd4507903f44fa75846a03",
     "renderingApproved": true,
     "approved": true
   },
@@ -744,6 +811,7 @@
     "gbifKey": 2524103,
     "occurrenceCount": 5831,
     "fileSizeBytes": 94354,
+    "imageSha256": "356832fa07931e6dcd801a7ba3e976b59e7689e314ed8914820ed260572e8056",
     "renderingApproved": true,
     "approved": true
   },
@@ -755,6 +823,7 @@
     "gbifKey": 3314876,
     "occurrenceCount": 5000,
     "fileSizeBytes": 111909,
+    "imageSha256": "2a995f15647573388d16dd9343f66a06bce98a054ec4808bdbc915b5b7aa85a1",
     "renderingApproved": true,
     "approved": true
   },
@@ -766,6 +835,7 @@
     "gbifKey": 2526530,
     "occurrenceCount": 5000,
     "fileSizeBytes": 148454,
+    "imageSha256": "102543b3631045082e4cede7754f61e1c0c7b005dfd8df432fae03833fdc0053",
     "renderingApproved": true,
     "approved": true
   },
@@ -777,6 +847,7 @@
     "gbifKey": 5242469,
     "occurrenceCount": 5000,
     "fileSizeBytes": 41470,
+    "imageSha256": "4456a38dfc0a7ad2eebeb89e7eb07dc740faa7ce175f9558b4bf6851195099f9",
     "renderingApproved": true,
     "approved": true
   },
@@ -788,6 +859,7 @@
     "gbifKey": 5242510,
     "occurrenceCount": 5000,
     "fileSizeBytes": 84749,
+    "imageSha256": "fc227cae13b3b7a4bcd0df5ce08639eacb923023d116bae2fe604eb554923857",
     "renderingApproved": true,
     "approved": true
   },
@@ -799,6 +871,7 @@
     "gbifKey": 5242465,
     "occurrenceCount": 5000,
     "fileSizeBytes": 56963,
+    "imageSha256": "87373fe1685b89871a2a3b800eeeb752205183658cf2883bc5823cd0f84f642a",
     "renderingApproved": true,
     "approved": true
   },
@@ -810,6 +883,7 @@
     "gbifKey": 5242507,
     "occurrenceCount": 5000,
     "fileSizeBytes": 80041,
+    "imageSha256": "ec16f79b093e4a4e4cfba68be4ab6fd34993787cbebd86dad5c3c986095cce3f",
     "renderingApproved": true,
     "approved": true
   },
@@ -821,6 +895,7 @@
     "gbifKey": 7486196,
     "occurrenceCount": 5000,
     "fileSizeBytes": 75609,
+    "imageSha256": "6083026acebd0301a221aec7aa409f075d8158bbbff8a868ad7fe6063db68e22",
     "renderingApproved": true,
     "approved": true
   },
@@ -832,6 +907,7 @@
     "gbifKey": 7722553,
     "occurrenceCount": 5000,
     "fileSizeBytes": 64090,
+    "imageSha256": "457726173f248845a6cfe3c98b8f884bd074561d71277a975a039e896caadedf",
     "renderingApproved": true,
     "approved": true
   },
@@ -843,6 +919,7 @@
     "gbifKey": 2551542,
     "occurrenceCount": 5000,
     "fileSizeBytes": 98287,
+    "imageSha256": "7fb12c8ee3cbc4e7a5a1dd82812b6eb4c9254aee3ec62d1e600c15991c51a871",
     "renderingApproved": true,
     "approved": true
   },
@@ -854,6 +931,7 @@
     "gbifKey": 2551213,
     "occurrenceCount": 5000,
     "fileSizeBytes": 98146,
+    "imageSha256": "79f897bcf6a37541ead9b102e59c7a91dcccb47d9caddf62f8307dd260264012",
     "renderingApproved": true,
     "approved": true
   },
@@ -865,6 +943,7 @@
     "gbifKey": 2551423,
     "occurrenceCount": 5000,
     "fileSizeBytes": 83383,
+    "imageSha256": "4ffac5bf483ca2ceb6be49664153444c027bcec4fba99a9c8498e34fd93f343a",
     "renderingApproved": true,
     "approved": true
   },
@@ -876,6 +955,7 @@
     "gbifKey": 5239982,
     "occurrenceCount": 5000,
     "fileSizeBytes": 112174,
+    "imageSha256": "ed8d4a2ffab1c2a00ae71cbb2e5b0dc16434a0c1b53d78df059865d4b4aaf852",
     "renderingApproved": true,
     "approved": true
   },
@@ -887,6 +967,7 @@
     "gbifKey": 2550247,
     "occurrenceCount": 5000,
     "fileSizeBytes": 82145,
+    "imageSha256": "2384ef452c66773a0276c468b3c9feb283b5a480d7befea4b3dd5f427389442a",
     "renderingApproved": true,
     "approved": true
   },
@@ -898,6 +979,7 @@
     "gbifKey": 2553128,
     "occurrenceCount": 119311,
     "fileSizeBytes": 169938,
+    "imageSha256": "6a2e799aaec03cbd14861d4b2b9509fcbd0a2d54d7296641caa61553dcdb51ed",
     "renderingApproved": true,
     "approved": true
   },
@@ -909,6 +991,7 @@
     "gbifKey": 2533347,
     "occurrenceCount": 5000,
     "fileSizeBytes": 82702,
+    "imageSha256": "95daf37b6a1aa9f6aa4c658fdd17574826250075a6b52282bfa3711ebabc22e2",
     "renderingApproved": true,
     "approved": true
   },
@@ -920,6 +1003,7 @@
     "gbifKey": 8146046,
     "occurrenceCount": 5000,
     "fileSizeBytes": 137616,
+    "imageSha256": "1706e124c4b956a91c100de1d878ce0cce440cb3998f04d6c3fcee840a4498ea",
     "renderingApproved": true,
     "approved": true
   },
@@ -931,6 +1015,7 @@
     "gbifKey": 7777157,
     "occurrenceCount": 5000,
     "fileSizeBytes": 129380,
+    "imageSha256": "46f614ccda5bc507f0c9e7db8438e83cf7e825db1e80ef3be65bb409a68fcae7",
     "renderingApproved": true,
     "approved": true
   },
@@ -942,6 +1027,7 @@
     "gbifKey": 2548311,
     "occurrenceCount": 5000,
     "fileSizeBytes": 188487,
+    "imageSha256": "85a030719793b39bbfb9af1c6cb62d04720775e5edd8b1c3ac14808506378fe2",
     "renderingApproved": true,
     "approved": true
   },
@@ -953,6 +1039,7 @@
     "gbifKey": 3324883,
     "occurrenceCount": 5000,
     "fileSizeBytes": 102483,
+    "imageSha256": "4338dea1e618a69c7c7d95912c6128c61d658a8a31e0812af6d4a96d7574ec91",
     "renderingApproved": true,
     "approved": true
   },
@@ -964,6 +1051,7 @@
     "gbifKey": 5241820,
     "occurrenceCount": 5000,
     "fileSizeBytes": 58735,
+    "imageSha256": "aa7dc95cdac7a7973f622fbac3b593ac9fa30c4c64a105b7ec508c074d1758aa",
     "renderingApproved": true,
     "approved": true
   },
@@ -975,6 +1063,7 @@
     "gbifKey": 5258468,
     "occurrenceCount": 343,
     "fileSizeBytes": 45894,
+    "imageSha256": "cbc80bdd7311f411b6397b322b1d2ede28ab61d634e7bab93b6e8bd9734b8d8f",
     "renderingApproved": true,
     "approved": true
   },
@@ -986,6 +1075,7 @@
     "gbifKey": 5259057,
     "occurrenceCount": 5000,
     "fileSizeBytes": 90618,
+    "imageSha256": "655c71514384efaaed4c9ddfdd5a6c1ea1ac255d770cef29060e3d94c3be9b01",
     "renderingApproved": true,
     "approved": true
   },
@@ -997,6 +1087,7 @@
     "gbifKey": 5241445,
     "occurrenceCount": 5000,
     "fileSizeBytes": 61999,
+    "imageSha256": "c2d798b7fc5357dec37d2542fc0ec96f88404c55ab2fbc032f407d14b723bbc5",
     "renderingApproved": true,
     "approved": true
   },
@@ -1008,6 +1099,7 @@
     "gbifKey": 2519413,
     "occurrenceCount": 5000,
     "fileSizeBytes": 97715,
+    "imageSha256": "baea1f529c0f9d0fcb7a8e88985ffd8bebccbafb95f6d8957c6e5ab20c8f9186",
     "renderingApproved": true,
     "approved": true
   },
@@ -1019,6 +1111,7 @@
     "gbifKey": 2527302,
     "occurrenceCount": 5000,
     "fileSizeBytes": 105132,
+    "imageSha256": "0ecaa9af2104d3ea0f985c2ad0a12126eb9d5147a2d1fafb70009d4b19a6a05c",
     "renderingApproved": true,
     "approved": true
   },
@@ -1041,6 +1134,7 @@
     "gbifKey": 10776858,
     "occurrenceCount": 7893,
     "fileSizeBytes": 63202,
+    "imageSha256": "39b4c0a729ef6d5adefca0fa79720ee2108cc8651b7024e440f6afbdbded626c",
     "renderingApproved": true,
     "approved": true
   },
@@ -1052,6 +1146,7 @@
     "gbifKey": 9698565,
     "occurrenceCount": 235,
     "fileSizeBytes": 46279,
+    "imageSha256": "7f58807812d5a470f4318074f04fdd87f7f18ab7e2091a9654d708ee8f8a88ad",
     "renderingApproved": true,
     "approved": true
   },
@@ -1063,6 +1158,7 @@
     "gbifKey": 7364443,
     "occurrenceCount": 598,
     "fileSizeBytes": 53762,
+    "imageSha256": "9669b7b53dea34018d769a91d29b00a956d5dd5238a154850ca95b36aca4c254",
     "renderingApproved": true,
     "approved": true
   },
@@ -1074,6 +1170,7 @@
     "gbifKey": 5242543,
     "occurrenceCount": 5000,
     "fileSizeBytes": 40480,
+    "imageSha256": "41304be63097d360cc28bc5a3374b17a9ce09d3771290d23b603f34e5af6a812",
     "renderingApproved": true,
     "approved": true
   },
@@ -1085,6 +1182,7 @@
     "gbifKey": 3331845,
     "occurrenceCount": 5000,
     "fileSizeBytes": 41217,
+    "imageSha256": "c5f2085ddc13fd0d99ff74d9afe09e2f4074f59339d72b8b389758f8658f9be5",
     "renderingApproved": true,
     "approved": true
   },
@@ -1096,6 +1194,7 @@
     "gbifKey": 5241274,
     "occurrenceCount": 5000,
     "fileSizeBytes": 72127,
+    "imageSha256": "44ccc5af0c86e90bf0094ad9601d3f557dd632304e74d4bbdf9f3e29cc3eea46",
     "renderingApproved": true,
     "approved": true
   },
@@ -1107,6 +1206,7 @@
     "gbifKey": 2547092,
     "occurrenceCount": 5000,
     "fileSizeBytes": 128591,
+    "imageSha256": "e4a6dbccf716832e286aba2be4698a9ee8b08dde357922ec3c02146b4c5600df",
     "renderingApproved": true,
     "approved": true
   },
@@ -1118,6 +1218,7 @@
     "gbifKey": 2524910,
     "occurrenceCount": 5000,
     "fileSizeBytes": 99213,
+    "imageSha256": "dc14dcc479d15d7aa6ea189616c9d71119eeea352bbbbba02fc50ae253c537fa",
     "renderingApproved": true,
     "approved": true
   },
@@ -1129,6 +1230,7 @@
     "gbifKey": 5466954,
     "occurrenceCount": 5000,
     "fileSizeBytes": 49484,
+    "imageSha256": "e25e8280f82060fa23161f86521033ec984a7d4533526d374e51acb29cf263ac",
     "renderingApproved": true,
     "approved": true
   },
@@ -1140,6 +1242,7 @@
     "gbifKey": 5452054,
     "occurrenceCount": 5000,
     "fileSizeBytes": 139143,
+    "imageSha256": "91aec462b9f60c1d670b002ee0b8b15ad071da128b26c4d01609578bab359c56",
     "renderingApproved": true,
     "approved": true
   },
@@ -1151,6 +1254,7 @@
     "gbifKey": 7496350,
     "occurrenceCount": 5000,
     "fileSizeBytes": 214050,
+    "imageSha256": "276c9dbd1cac73f7461910541c94d4a4c634581cc2598791ad927cbe897eee5f",
     "renderingApproved": true,
     "approved": true
   },
@@ -1162,6 +1266,7 @@
     "gbifKey": 7240188,
     "occurrenceCount": 5000,
     "fileSizeBytes": 78153,
+    "imageSha256": "f0c855d4e485d75e17067218b1f9ba7256316a6f42d1531199eb4d09186d2e25",
     "renderingApproved": true,
     "approved": true
   },
@@ -1173,6 +1278,7 @@
     "gbifKey": 2531072,
     "occurrenceCount": 5000,
     "fileSizeBytes": 105475,
+    "imageSha256": "7b5efdfc57bf51e6d7467688b544e031be2bae0cb92f6a5228c6ef7d7ec935c5",
     "renderingApproved": true,
     "approved": true
   },
@@ -1184,6 +1290,7 @@
     "gbifKey": 7832732,
     "occurrenceCount": 5000,
     "fileSizeBytes": 91772,
+    "imageSha256": "2c6b2264b7ec213c5fbf0ecc6e9f73ef07fbaf82e5eea8c093ad0646c37c17e2",
     "renderingApproved": true,
     "approved": true
   },
@@ -1195,6 +1302,7 @@
     "gbifKey": 5243403,
     "occurrenceCount": 5000,
     "fileSizeBytes": 102919,
+    "imageSha256": "a9634c2e8620567d10add8c0c367f3c18ac4dfdc009963ff685a042a8d094ddd",
     "renderingApproved": true,
     "approved": true
   },
@@ -1206,6 +1314,7 @@
     "gbifKey": 5243412,
     "occurrenceCount": 5000,
     "fileSizeBytes": 91068,
+    "imageSha256": "a75f4c6b040dcb52c326a8e228a84fa50f690a0762b40ba3be9caaf56e35a522",
     "renderingApproved": true,
     "approved": true
   },
@@ -1217,6 +1326,7 @@
     "gbifKey": 2533424,
     "occurrenceCount": 5000,
     "fileSizeBytes": 108325,
+    "imageSha256": "f35d238a00536bee0d9412750c7e8a790ea7a745a60f71b3c40418935ccd0bb8",
     "renderingApproved": true,
     "approved": true
   },
@@ -1228,6 +1338,7 @@
     "gbifKey": 2530926,
     "occurrenceCount": 5000,
     "fileSizeBytes": 149358,
+    "imageSha256": "a6e409ca7c137d19cb6d2b0901bdfa1bc5b922df63c13ba48dedb59f78f911a7",
     "renderingApproved": true,
     "approved": true
   },
@@ -1239,6 +1350,7 @@
     "gbifKey": 2526548,
     "occurrenceCount": 5000,
     "fileSizeBytes": 134371,
+    "imageSha256": "75e72e42c8a109387d7389a7a8e2d8d6837a2114a52ed5daa20fd9eccef291b6",
     "renderingApproved": true,
     "approved": true
   },
@@ -1250,6 +1362,7 @@
     "gbifKey": 8956209,
     "occurrenceCount": 5000,
     "fileSizeBytes": 123994,
+    "imageSha256": "beb2ec8b1e79ecfd125a9f6c1ec3f01c3086fe18970c81975bb7fe374c2e2a24",
     "renderingApproved": true,
     "approved": true
   },
@@ -1261,6 +1374,7 @@
     "gbifKey": 2576893,
     "occurrenceCount": 5000,
     "fileSizeBytes": 120198,
+    "imageSha256": "b3e0b78986c8577e98bd9d53aec0385cb6ce79fb80792a3f3a8eb8bd80af74fd",
     "renderingApproved": true,
     "approved": true
   },
@@ -1272,6 +1386,7 @@
     "gbifKey": 11945016,
     "occurrenceCount": 5000,
     "fileSizeBytes": 166058,
+    "imageSha256": "caaabc36c10689336b43ff9e0aea913f10fdb98ff9dbd968ba5e2906724099e6",
     "renderingApproved": true,
     "approved": true
   },
@@ -1283,6 +1398,7 @@
     "gbifKey": 5237434,
     "occurrenceCount": 5000,
     "fileSizeBytes": 112682,
+    "imageSha256": "7340afc3062d36cb32ee6848a4db9ded0d3f2f6dae53098d31ec5115332c3829",
     "renderingApproved": true,
     "approved": true
   },
@@ -1294,6 +1410,7 @@
     "gbifKey": 7240044,
     "occurrenceCount": 5000,
     "fileSizeBytes": 73100,
+    "imageSha256": "e8947e16e66344d9150bf1fdfcff6dca296e1f9129e95602037e85bde6c7b505",
     "renderingApproved": true,
     "approved": true
   },
@@ -1305,6 +1422,7 @@
     "gbifKey": 7765582,
     "occurrenceCount": 5000,
     "fileSizeBytes": 109814,
+    "imageSha256": "bacf7af904c63298f0507211bc5344669249268a3078717a28870ed3c6d5d04c",
     "renderingApproved": true,
     "approved": true
   },
@@ -1316,6 +1434,7 @@
     "gbifKey": 2530983,
     "occurrenceCount": 5000,
     "fileSizeBytes": 102794,
+    "imageSha256": "f4ca264ee2fa0b1f510cb907c1f4926b62383d37ce2f0d7c9a5951fb4f8cb1ea",
     "renderingApproved": true,
     "approved": true
   },
@@ -1327,6 +1446,7 @@
     "gbifKey": 2525710,
     "occurrenceCount": 5000,
     "fileSizeBytes": 117738,
+    "imageSha256": "6ea0825fffedeb75400ebfbee45c65df2dc0c3b4154141dfb73b081903829ace",
     "renderingApproved": true,
     "approved": true
   },
@@ -1338,6 +1458,7 @@
     "gbifKey": 9819973,
     "occurrenceCount": 5000,
     "fileSizeBytes": 123333,
+    "imageSha256": "1c9eeeb33b15e5a2b551144d7168985ab1569cd4e7eef5498e7a16d9cb5446f8",
     "renderingApproved": true,
     "approved": true
   },
@@ -1349,6 +1470,7 @@
     "gbifKey": 5248532,
     "occurrenceCount": 5000,
     "fileSizeBytes": 136799,
+    "imageSha256": "bf65bfc4358d33cb84b258b2fb3a22735b51a71ab2f5f2b89398657770c38b70",
     "renderingApproved": true,
     "approved": true
   },
@@ -1360,6 +1482,7 @@
     "gbifKey": 8122710,
     "occurrenceCount": 5000,
     "fileSizeBytes": 108192,
+    "imageSha256": "c6dc44fb4e6630f7ce8f6bda3e83cdfbed0520a1978d2b0574d16ab1a2cd4f34",
     "renderingApproved": true,
     "approved": true
   },
@@ -1371,6 +1494,7 @@
     "gbifKey": 2525455,
     "occurrenceCount": 5000,
     "fileSizeBytes": 118995,
+    "imageSha256": "5142db7a77f8df12b489c66e72a7de2e8c2cc1041691d3d8bfbf5be725da33d5",
     "renderingApproved": true,
     "approved": true
   },
@@ -1382,6 +1506,7 @@
     "gbifKey": 2538851,
     "occurrenceCount": 819,
     "fileSizeBytes": 44719,
+    "imageSha256": "68bc25f9293e2468e823ce947d0fda3329c19ec37f8c6a6ebd1034319a872f8f",
     "renderingApproved": true,
     "approved": true
   },
@@ -1393,6 +1518,7 @@
     "gbifKey": 2526880,
     "occurrenceCount": 5000,
     "fileSizeBytes": 113332,
+    "imageSha256": "89fa70d92cb76706f2ddfeadb4c50c3e766803791fd14c59c207b014c227b79c",
     "renderingApproved": true,
     "approved": true
   },
@@ -1404,6 +1530,7 @@
     "gbifKey": 9127230,
     "occurrenceCount": 5000,
     "fileSizeBytes": 132057,
+    "imageSha256": "3be8d377e48f3161d0669a5839734dba269db647bcfbc42eee151234db278aca",
     "renderingApproved": true,
     "approved": true
   },
@@ -1415,6 +1542,7 @@
     "gbifKey": 2522210,
     "occurrenceCount": 5000,
     "fileSizeBytes": 93001,
+    "imageSha256": "131d73d0be4b32fafa278454a0fa98c7fa81f8a673ebdda1bcd05ab18eb68f0c",
     "renderingApproved": true,
     "approved": true
   },
@@ -1426,6 +1554,7 @@
     "gbifKey": 3343100,
     "occurrenceCount": 5000,
     "fileSizeBytes": 71240,
+    "imageSha256": "563e0673004f7926fd465a05c2e50cb89ec6c8d0adf561609d8a81f97e381c07",
     "renderingApproved": true,
     "approved": true
   },
@@ -1437,6 +1566,7 @@
     "gbifKey": 2535471,
     "occurrenceCount": 5000,
     "fileSizeBytes": 119207,
+    "imageSha256": "201d00ebdb85932c6abf25f6b20b185f1c2cea63508c5cfa5100f9fabc11dc4b",
     "renderingApproved": true,
     "approved": true
   },
@@ -1448,6 +1578,7 @@
     "gbifKey": 8351552,
     "occurrenceCount": 5000,
     "fileSizeBytes": 43082,
+    "imageSha256": "6dc6b75881766de52d1f63fb86fa5a9dad789f635b2c2ebf30c5c51b20544ee5",
     "renderingApproved": true,
     "approved": true
   },
@@ -1459,6 +1590,7 @@
     "gbifKey": 2533962,
     "occurrenceCount": 5000,
     "fileSizeBytes": 101889,
+    "imageSha256": "d3ea088eac52d218a7c6e2237c25ad374ac97bf15846b576a3d03e7ef475ddac",
     "renderingApproved": true,
     "approved": true
   },
@@ -1470,6 +1602,7 @@
     "gbifKey": 5258463,
     "occurrenceCount": 5000,
     "fileSizeBytes": 51988,
+    "imageSha256": "07dcc6501f327794eafc09e52bd6ad47c7c591d031c90580d66f009502884908",
     "renderingApproved": true,
     "approved": true
   },
@@ -1481,6 +1614,7 @@
     "gbifKey": 5242497,
     "occurrenceCount": 100,
     "fileSizeBytes": 47846,
+    "imageSha256": "1246c43fe7b80e181a1cbbb8636197ba096c0aa471051c3f886af89df4832f69",
     "renderingApproved": true,
     "approved": true
   },
@@ -1492,6 +1626,7 @@
     "gbifKey": 5242538,
     "occurrenceCount": 100,
     "fileSizeBytes": 40812,
+    "imageSha256": "0a027e96651856ed22fcfff70046f38d609a6ed439710c00c3696249cd270581",
     "renderingApproved": true,
     "approved": true
   },
@@ -1503,6 +1638,7 @@
     "gbifKey": 5242500,
     "occurrenceCount": 100,
     "fileSizeBytes": 37091,
+    "imageSha256": "bb251ad0295e2ed3c9985d91508bfdc9ae492dc8046fe26370498cbaf21fd4a3",
     "renderingApproved": true,
     "approved": true
   },
@@ -1514,6 +1650,7 @@
     "gbifKey": 9050242,
     "occurrenceCount": 10909,
     "fileSizeBytes": 132864,
+    "imageSha256": "e1a016cbcd4260142729cc892c0985873be75237ab812d2dbcf143d6dc602fe4",
     "renderingApproved": true,
     "approved": true
   },
@@ -1525,6 +1662,7 @@
     "gbifKey": 12008655,
     "occurrenceCount": 38720,
     "fileSizeBytes": 159325,
+    "imageSha256": "4ad371e0c161f06668585ae1a65a85d1b6df1bd597a99cf4cbc9e0acc4efbeda",
     "renderingApproved": true,
     "approved": true
   },
@@ -1536,6 +1674,7 @@
     "gbifKey": 2536755,
     "occurrenceCount": 1033,
     "fileSizeBytes": 49395,
+    "imageSha256": "da0b6042bf365a81d4b7cd2a28af2fb7a7c7591dd640077d07bd6afa72afd7a4",
     "renderingApproved": true,
     "approved": true
   },
@@ -1547,6 +1686,7 @@
     "gbifKey": 5247228,
     "occurrenceCount": 22526,
     "fileSizeBytes": 133505,
+    "imageSha256": "d428b42951cc3225fcec98a50319a4f9fd76062ae31905aa98ee0e22bf46e7bd",
     "renderingApproved": true,
     "approved": true
   },
@@ -1555,6 +1695,7 @@
     "mapVersion": "1.0",
     "basemapVersion": "world-equirectangular-v1",
     "projection": "equirectangular",
+    "imageSha256": "6847271228cb5c6c31619a21e5c0cefea6cdd01d86ba3b0d9ba3ceef4e93435d",
     "renderingApproved": true,
     "approved": true,
     "gbifKey": 2528684,
@@ -1566,6 +1707,7 @@
     "mapVersion": "1.0",
     "basemapVersion": "world-equirectangular-v1",
     "projection": "equirectangular",
+    "imageSha256": "c029e737866507948fbf2b05921e37957331c9ea3a2985dcc3650f0294b72370",
     "renderingApproved": true,
     "approved": true,
     "gbifKey": 7941167,
@@ -1577,6 +1719,7 @@
     "mapVersion": "1.0",
     "basemapVersion": "world-equirectangular-v1",
     "projection": "equirectangular",
+    "imageSha256": "245dd3f1c3c94864de435335e0faafb2d6d9f3fa5376f16df952d08b1a85db52",
     "renderingApproved": true,
     "approved": true,
     "gbifKey": 2535390,
@@ -1588,6 +1731,7 @@
     "mapVersion": "1.0",
     "basemapVersion": "world-equirectangular-v1",
     "projection": "equirectangular",
+    "imageSha256": "b551185b2f83b0417d52cd57c23bc906ec5bb6c567a0bb0df0d5f5990de7b392",
     "renderingApproved": true,
     "approved": true,
     "gbifKey": 5242070,
@@ -1599,6 +1743,7 @@
     "mapVersion": "1.0",
     "basemapVersion": "world-equirectangular-v1",
     "projection": "equirectangular",
+    "imageSha256": "b5972ca3a9b7ac9423996d8fe731879ee0cda1957f6409a906d0c0d49c366b4c",
     "renderingApproved": true,
     "approved": true,
     "gbifKey": 2560562,
@@ -1610,6 +1755,7 @@
     "mapVersion": "1.0",
     "basemapVersion": "world-equirectangular-v1",
     "projection": "equirectangular",
+    "imageSha256": "139469a08ad16ebefe2faaf9e321e4d70363b269a220bfa573a46d8622238b9e",
     "renderingApproved": true,
     "approved": true,
     "gbifKey": 5258456,

@@ -6,11 +6,13 @@
  *   npx tsx scripts/check-species-template.ts --sheet <file>   a fact sheet on its own, before the page exists
  *   npx tsx scripts/check-species-template.ts --pair <file>    a comparison fact sheet
  *   npx tsx scripts/check-species-template.ts --measure <photo...>   size and sharpness of photos you are choosing between
+ *   npx tsx scripts/check-species-template.ts --maps           the maps of every page, older ones too (never fails)
  *   npx tsx scripts/check-species-template.ts --report         how far the older pages are from the template (never fails)
  *
  * It checks what a script can see. It cannot tell whether a fact is true or a photo shows the right mushroom:
  * the fact sheet review and dev QA do that.
  */
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -139,8 +141,16 @@ const NOT_APPLICABLE = /^(not applicable|n\/?a\b)/i;
 const WITH_REASON = /^not applicable: \S+ \S+/i;
 /** The label a sheet's safe.label line starts with, followed by a full stop, a colon or nothing. */
 const sheetLabel = (s: Sheet) => s.facts.get("safe.label")?.text.match(/^(edible-with-caution|edible|inedible|psychoactive|toxic|deadly|unknown)(?=[.:]|$)/i)?.[1].toLowerCase();
-/** Milk, or a colour change when damaged: a reader can only see these in a cut mushroom. Whether the inside alone needs a cut photo is for the reviewer. */
+/** Milk, or a colour change when damaged: a cut photo shows it, or a photo of the bruised surface when the stain is on the outside. Whether the inside alone needs a cut photo is for the reviewer. */
 const NEEDS_CUT = /\b(milk|milky|latex|sap|stain\w*|bruis\w*|discolou?r\w*|(?:turn|change)\w*\b[^.]{0,60}\b(?:cut|touched|handled|damaged|pressed|rubbed|scratched|air))\b/i;
+/** Milk, or a change inside: only a cut mushroom shows it. */
+const INSIDE = /\b(milk|milky|latex|sap|juice|flesh|inside|cut|sliced|broken|air)\b/i;
+const colors = (text: string) => (text.toLowerCase().match(/\b(black|blue|brown|red|pink|yellow|green|orange|purple|violet|gr[ae]y|rust)/g) ?? []).map((c) => c.replace("grey", "gray"));
+/** A caption that says which outer part was bruised, and into which color: "Pores bruised black". */
+const showsBruise = (text: string) => /\b(caps?|gills?|pores?|stems?|spines?|teeth|ridges|skin|surface|edges?|base)\b/i.test(text) && /\b(bruised|stained|touched|handled|rubbed|pressed|scratched|damaged)\b/i.test(text) && colors(text).length > 0 && !/\b(no|not|never|without|none|isn't|doesn't|didn't)\b/i.test(text);
+/** Milk or staining tells the two apart, and no photo shows it: there is no cut photo, and none of the captions names the same bruise on the outside. */
+const unseen = (difference: string, captions: string[]) => NEEDS_CUT.test(difference) && (INSIDE.test(difference) || !captions.some((c) => showsBruise(c) && (!colors(difference).length || colors(c).some((x) => colors(difference).includes(x)))));
+const OR_BRUISED = "When the stain shows on the outside, a photo of the bruised surface will do, if its caption says what was bruised and which color it turned";
 const withoutNames = (text: string, names: string[]) => names.filter(Boolean).reduce((t, n) => t.replaceAll(n, "").replaceAll(n.toLowerCase(), ""), text);
 /** The parts a species can lack, with their line on the sheet and the photo that goes with them. */
 const PARTS: { key: string; line: string; view?: string; glance?: "underside" | "sporePrint" }[] = [
@@ -200,8 +210,9 @@ export function parseSheet(md: string): Sheet {
   const gone = absent(sheet).map((p) => p.view);
   for (const v of PHOTO.views) if (!gone.includes(v) && !photos.some((p) => p[0] === v)) problems.push(`the sheet has no ${v} photo`);
   const names = [facts.get("id.common")?.text ?? "", ...las.map((l) => facts.get(`${l}.name`)?.text ?? "")].flatMap((n) => n.split(/\s*[(),]\s*/));
-  const cut = las.flatMap((l) => [`${l}.diff1`, `${l}.diff2`]).find((id) => NEEDS_CUT.test(withoutNames(facts.get(id)?.text ?? "", names)));
-  if (cut && !photos.some((p) => p[0] === "cut")) problems.push(`the sheet has no cut photo, and ${cut} tells the two apart by milk or staining`);
+  const bruised = photos.flatMap((p) => p[7]?.match(/\bBruised: [^.]+/i) ?? []);
+  const cut = las.flatMap((l) => [`${l}.diff1`, `${l}.diff2`]).find((id) => unseen(withoutNames(facts.get(id)?.text ?? "", names), bruised));
+  if (cut && !photos.some((p) => p[0] === "cut")) problems.push(`the sheet has no cut photo, and ${cut} tells the two apart by milk or staining. ${OR_BRUISED}`);
   for (const p of photos) {
     if (p.length < 9 || p.some((x) => !x)) problems.push(`the ${p[0]} photo row has an empty cell`);
     if (!/^yes$/i.test(p[8] ?? "")) problems.push(`the ${p[0]} photo is not marked as whole in frame: no mushroom may be cut off by the edge`);
@@ -242,7 +253,7 @@ export async function checkPhotos(s: SpeciesRecord, root = ROOT, others: Species
   const names = [s.commonName, ...s.lookAlikes.map((l) => l.name.replace(/\s*\(.*/, ""))];
   // "Both have ..." is what they share, not what tells them apart.
   const differences = s.lookAlikes.flatMap((l) => sentences(`${l.distinction} ${l.opening ?? ""}`)).filter((x) => !/\b(both|neither|either)\b/i.test(x));
-  if (differences.some((x) => NEEDS_CUT.test(withoutNames(x, names))) && !s.images.some((i) => i.view === "cut")) out.push("no cut photo, and milk or staining tells this species from a look-alike");
+  if (differences.some((x) => unseen(withoutNames(x, names), s.images.map((i) => i.note ?? ""))) && !s.images.some((i) => i.view === "cut")) out.push(`no cut photo, and milk or staining tells this species from a look-alike. ${OR_BRUISED}`);
   const seen = new Set<string>();
   for (const [n, img] of s.images.entries()) {
     const at = `photo ${img.filename}`;
@@ -465,7 +476,46 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     for (const [run, key] of mine) if (theirs.has(run)) { out.push(`${key} shares "${run}" with ${o.slug}`); break; }
   }
 
-  if (!(mapManifest as Record<string, { approved: boolean }>)[s.slug]?.approved) out.push("no approved distribution map");
+  return out;
+}
+
+type MapEntry = { approved: boolean; renderingApproved: boolean; gbifKey: number; basemapVersion: string; projection: string; imageSha256?: string };
+
+/**
+ * Is the map drawn for this species, with sightings on it, and on land? Dots near a coast spill into the sea: up to
+ * 37 percent on good maps. Maps drawn at the wrong scale have 45 percent or more.
+ * A look at the picture can't tell whose dots they are, or whether they moved. So `curated-repair.py --map` stores a
+ * fingerprint of the picture when it draws it from GBIF for the page's key, and any other picture is refused.
+ */
+export async function checkMap(s: SpeciesRecord, file = path.join(ROOT, "public/images/species", s.slug, "distribution-map.png"),
+  entry = (mapManifest as Record<string, MapEntry>)[s.slug]): Promise<string[]> {
+  const out: string[] = [];
+  if (!entry) out.push("map: not in data/maps/map-manifest.json, so the page shows none");
+  else {
+    if (!entry.approved || !entry.renderingApproved) out.push("map: not approved, so the page shows none. Look at it, then approve it");
+    if (entry.gbifKey !== s.gbifKey) out.push(`map: drawn for GBIF key ${entry.gbifKey}, but the page has ${s.gbifKey}`);
+    if (entry.basemapVersion !== "world-equirectangular-v1" || entry.projection !== "equirectangular") out.push("map: other base map or projection than the page accepts");
+  }
+  if (!existsSync(file)) return [...out, "map: the picture is missing"];
+  const sha = createHash("sha256").update(readFileSync(file)).digest("hex");
+  const redraw = `Draw it with: python3 scripts/curated-repair.py --map ${s.slug}`;
+  if (entry && !entry.imageSha256) out.push(`map: no fingerprint, so nothing shows that it was drawn from GBIF for this mushroom. ${redraw}`);
+  else if (entry && entry.imageSha256 !== sha) out.push(`map: not the picture that was drawn from GBIF for key ${entry.gbifKey}. The dots were moved, or it is another mushroom's map. ${redraw}`);
+  const twin = Object.entries(mapManifest as Record<string, MapEntry>).find(([slug, e]) => slug !== s.slug && e.imageSha256 === sha);
+  if (twin) out.push(`map: the same picture as ${twin[0]}`);
+  const read = (f: string) => sharp(f).removeAlpha().toColourspace("srgb").raw().toBuffer({ resolveWithObject: true });
+  const [map, base] = await Promise.all([read(file), read(path.join(ROOT, "public/images/species/_basemap.png"))]);
+  if (map.info.width !== base.info.width || map.info.height !== base.info.height) return [...out, `map: ${map.info.width} x ${map.info.height}, needs ${base.info.width} x ${base.info.height}. It is cut off or resized`];
+  let dots = 0, sea = 0, changed = 0;
+  for (let i = 0; i < map.data.length; i += 3) {
+    const off = Math.max(...[0, 1, 2].map((c) => Math.abs(map.data[i + c] - base.data[i + c])));
+    if (off <= 40) continue;
+    changed++;
+    if (map.data[i] > map.data[i + 2] + 40) { dots++; if (base.data[i] <= 30) sea++; }
+  }
+  if (changed - dots > 1000) out.push("map: drawn on another base map");
+  if (dots < 40) out.push("map: blank, no sightings on it");
+  else if (sea / dots > 0.41) out.push(`map: ${Math.round((100 * sea) / dots)} percent of the dots are in the sea, so it is drawn at the wrong scale`);
   return out;
 }
 
@@ -473,7 +523,7 @@ export async function checkSpecies(s: SpeciesRecord): Promise<string[]> {
   const file = path.join(ROOT, "data/fact-sheets", `${s.slug}.md`);
   const md = existsSync(file) ? readFileSync(file, "utf8") : "";
   const sheet = md ? parseSheet(md) : null;
-  return [...checkText(s, sheet, md, allSpecies), ...(await checkPhotos(s, ROOT, allSpecies, sheet))];
+  return [...checkText(s, sheet, md, allSpecies), ...(await checkPhotos(s, ROOT, allSpecies, sheet)), ...(await checkMap(s))];
 }
 
 async function main() {
@@ -491,6 +541,12 @@ async function main() {
       const m = await sharp(f).metadata();
       console.log(`${m.width} x ${m.height}, ${Math.round(statSync(f).size / 1024)} KB, sharpness ${await sharpness(f)}  ${f}`);
     }
+    return;
+  }
+  if (args[0] === "--maps") {
+    let bad = 0;
+    for (const s of allSpecies) { const p = await checkMap(s); if (p.length) { bad++; console.log(`${s.slug}: ${p.join("; ")}`); } }
+    console.log(`${bad} of ${allSpecies.length} maps have a problem`);
     return;
   }
   if (args[0] === "--report") {

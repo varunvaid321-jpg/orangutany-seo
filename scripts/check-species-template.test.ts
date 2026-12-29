@@ -9,10 +9,11 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { SpeciesTemplatePage } from "../components/species/species-template-page";
 import { allSpecies } from "../data/species";
+import mapManifest from "../data/maps/map-manifest.json";
 import { searchDescription } from "../lib/species-description";
 import type { SpeciesRecord } from "../lib/types";
 import { fakecap, testcap as good, testcapSheet as md, testPairSheet, VIEWS } from "./fixtures/made-up-species";
-import { checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
+import { checkMap, checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const others = [...allSpecies, fakecap];
@@ -31,8 +32,7 @@ before(async () => {
 });
 after(() => rmSync(PHOTOS, { recursive: true, force: true }));
 const photos = (s: SpeciesRecord, sheet = md) => checkPhotos(s, PHOTOS, others, parseSheet(sheet));
-// A made-up mushroom has no distribution map.
-const text = (s: SpeciesRecord, sheet = md) => checkText(s, parseSheet(sheet), sheet, others).filter((p) => p !== "no approved distribution map");
+const text = (s: SpeciesRecord, sheet = md) => checkText(s, parseSheet(sheet), sheet, others);
 const run = (change: (s: SpeciesRecord) => void, sheet = md) => {
   const s = structuredClone(good);
   change(s);
@@ -144,6 +144,25 @@ test("fact sheet: a cut-off photo, or missing toxicity or look-alike lines, is r
   assert.match(parseSheet(md.replace(/^\| la\d\..*\n/gm, "")).problems.join(), /at least two look-alikes/);
 });
 
+test("maps: good ones pass, and blank, sea, cut-off, missing and wrong-species maps are rejected", async () => {
+  const get = (slug: string) => allSpecies.find((o) => o.slug === slug)!;
+  // Rare, common, coastal, island and European mushrooms
+  for (const slug of ["gymnopilus-viridans", "amanita-muscaria", "clathrus-ruber", "gliophorus-chromolimoneus", "tuber-magnatum"]) assert.deepEqual(await checkMap(get(slug)), [], slug);
+  const s = get("amanita-muscaria");
+  const dir = path.join(ROOT, "public/images/species");
+  const tmp = mkdtempSync(path.join(tmpdir(), "map-"));
+  const real = path.join(dir, s.slug, "distribution-map.png");
+  assert.match((await checkMap(s, path.join(dir, "_basemap.png"))).join(), /blank/);
+  // The same dots, moved to the southern half
+  await sharp(path.join(dir, "_basemap.png")).composite([{ input: await sharp(real).extract({ left: 0, top: 0, width: 2048, height: 512 }).toBuffer(), left: 0, top: 512 }]).toFile(path.join(tmp, "low.png"));
+  assert.match((await checkMap(s, path.join(tmp, "low.png"))).join(), /in the sea|another base map/);
+  await sharp(real).extract({ left: 0, top: 0, width: 1024, height: 1024 }).toFile(path.join(tmp, "half.png"));
+  assert.match((await checkMap(s, path.join(tmp, "half.png"))).join(), /cut off/);
+  assert.match((await checkMap(s, path.join(tmp, "none.png"))).join(), /missing/);
+  assert.match((await checkMap({ ...s, gbifKey: 1 })).join(), /drawn for GBIF key/);
+  assert.match((await checkMap({ ...s, slug: "genus-species" })).join(), /not in data.*missing/);
+});
+
 // The danger must reach a reader who sees only one part of the page.
 rejects("poisonous look-alike not named in the opening summary", (s) => { s.summary = s.summary.replace("The poisonous Fakecap", "Another mushroom"); }, /summary does not name the dangerous look-alike Fakecap/);
 for (const [label, line] of [["deadly", "a species labelled deadly"], ["toxic", "a species labelled toxic"], ["unknown", "a species labelled unknown"]] as const)
@@ -174,6 +193,30 @@ test("page: warning under every photo of the species, whole photos, and the unkn
   }
   assert.ok(!own(page({})).some((p) => p.includes("Edible species")));
   assert.doesNotMatch(page({}), /object-cover/);
+});
+
+test("maps: dots moved 60 degrees east, and another mushroom's map under the right GBIF key, are rejected", async () => {
+  const s = allSpecies.find((o) => o.slug === "amanita-phalloides")!;
+  const dir = path.join(ROOT, "public/images/species");
+  assert.deepEqual(await checkMap(s), []);
+  // Only the dots move: every changed pixel lands 60 degrees (341 of 2048 pixels) further east on a clean base map.
+  const raw = (f: string) => sharp(f).removeAlpha().toColourspace("srgb").raw().toBuffer({ resolveWithObject: true });
+  const [map, base] = await Promise.all([raw(path.join(dir, s.slug, "distribution-map.png")), raw(path.join(dir, "_basemap.png"))]);
+  const { width, height } = map.info;
+  const out = Buffer.from(base.data);
+  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) {
+    const from = (y * width + x) * 3, to = (y * width + ((x + 341) % width)) * 3;
+    if ([0, 1, 2].some((c) => map.data[from + c] !== base.data[from + c])) map.data.copy(out, to, from, from + 3);
+  }
+  const moved = path.join(mkdtempSync(path.join(tmpdir(), "map-")), "moved.png");
+  await sharp(out, { raw: { width, height, channels: 3 } }).png().toFile(moved);
+  assert.match((await checkMap(s, moved)).join(), /not the picture that was drawn/);
+  assert.match((await checkMap(s, path.join(dir, "amanita-virosa/distribution-map.png"))).join(), /not the picture that was drawn/);
+  // Its fingerprint copied along with it
+  const entry = (slug: string) => (mapManifest as unknown as Record<string, Parameters<typeof checkMap>[2]>)[slug]!;
+  const copied = { ...entry(s.slug), imageSha256: entry("amanita-virosa").imageSha256 };
+  assert.match((await checkMap(s, path.join(dir, "amanita-virosa/distribution-map.png"), copied)).join(), /same picture as amanita-virosa/);
+  assert.match((await checkMap(s, undefined, { ...entry(s.slug), imageSha256: undefined })).join(), /no fingerprint/);
 });
 
 // Dev QA's second round: five ways past the check.
@@ -253,3 +296,25 @@ test("look-alike without a page: a dangerous one can't be swapped for another mu
 rejects("a text that denies a danger", (s) => { s.lookAlikes[1].distinction += " It is not poisonous."; }, /"not poisonous" \(denies a danger\)/);
 test("'not applicable' is refused on what makes a look-alike misleading", () =>
   assert.match(parseSheet(line("la1.misleads", "Not applicable: nothing misleads")).problems.join(), /la1\.misleads can't be "not applicable"/));
+
+test("staining on the outside: a photo of the bruised surface counts instead of a cut photo", async () => {
+  const noCut = md.replace(/^\| cut \|.*\n/m, "").replace("Milk: none. Fakecap: orange", "Pores: turn black where touched. Fakecap: no change");
+  const sheet = (note: string, from = noCut) => parseSheet(from.replace(/^\| underside \|.*$/m, (row) => { const c = row.split("|"); c[8] = ` ${c[8].trim()}. Bruised: ${note} `; return c.join("|"); })).problems;
+  assert.deepEqual(sheet("the pores, black where touched"), []);
+  // It must say what was bruised and into which color, and that color must be the one that tells the two apart.
+  for (const note of ["black", "the pores", "the pores, not black", "the pores, blue where touched"]) assert.match(sheet(note).join(), /no cut photo/, note);
+  // Milk, and a change inside, still need a cut photo.
+  for (const text of ["Milk: black. Fakecap: none", "Flesh: turns black when cut. Fakecap: no change", "Turns black in air. Fakecap: no change"])
+    assert.match(sheet("the pores, black where touched", noCut.replace("Pores: turn black where touched. Fakecap: no change", text)).join(), /no cut photo/, text);
+
+  const s = structuredClone(good);
+  s.images = s.images.filter((i) => i.view !== "cut");
+  s.lookAlikes[0].distinction = s.lookAlikes[0].distinction.replace(" and orange milk", "");
+  s.lookAlikes[0].opening = "Touch the pores. Fakecap is poisonous, and its pores never change. The pores of Testcap turn black where touched.";
+  const under = s.images.find((i) => i.view === "underside")!;
+  const page = async (note: string) => { under.note = note; return (await photos(s)).join(); };
+  assert.equal(await page("Pores bruised black where a finger pressed them."), "");
+  for (const note of ["The pores from below.", "Pores bruised by a finger.", "Bruised black.", "Pores not bruised black."]) assert.match(await page(note), /no cut photo/, note);
+  s.lookAlikes[0].opening += " Testcap has no milk.";
+  assert.match(await page("Pores bruised black where a finger pressed them."), /no cut photo/);
+});
