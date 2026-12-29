@@ -163,6 +163,17 @@ const species: SpeciesRecord = {
       view: "cap",
       note: "Smooth, slightly shiny cap, often with a white veil patch. Colour ranges from olive-green to yellowish or almost white.",
     },
+    {
+      filename: "06-underside.jpg",
+      alt: "Death Cap seen from below: white gills, a ring on a pale stem and a white cup at the base",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/63534337",
+      author: "Sigrid Jakob",
+      license: "CC0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      view: "underside",
+      note: "White gills under the cap, with the ring on the stem and the white cup at the base in the same photo.",
+    },
   ],
 };
 

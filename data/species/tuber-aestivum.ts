@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
       name: "Common False Truffle (Scleroderma citrinum)",
       slug: "scleroderma-citrinum",
       distinction:
-        "Not a true truffle. Grows at or just below the soil surface, often partially exposed. Exterior is thick, yellowish, and warty. Interior is dark purple-black with white veining when young. Unpleasant rubbery odor. Mildly toxic. Much more common than true truffles.",
+        "Not a true truffle. Grows at or just below the soil surface, often partially exposed. Exterior is thick, yellowish, and warty. Interior is nearly white when very young, then turns dark purple-black with white veining. Unpleasant rubbery odor. Mildly toxic. Much more common than true truffles.",
       externalUrl:
         "https://www.first-nature.com/fungi/scleroderma-citrinum.php",
       externalSource: "First Nature",

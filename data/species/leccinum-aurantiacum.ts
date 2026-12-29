@@ -42,6 +42,14 @@ const species: SpeciesRecord = {
     },
     {
       name: "Leccinum vulpinum (Foxy Bolete)",
+      image: "lookalike-leccinum-vulpinum.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/241189634",
+        author: "kallne",
+        license: "CC0",
+        licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      },
       distinction:
         "Found under pine rather than birch or aspen. Cap color is darker, more reddish-brown to fox-red. Scabers on the stem tend to be more rusty-brown. Edible but less commonly collected.",
       externalUrl:
@@ -50,6 +58,14 @@ const species: SpeciesRecord = {
     },
     {
       name: "Harrya chromapes (Chrome-footed Bolete)",
+      image: "lookalike-harrya-chromapes.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/3743224",
+        author: "Carrie Seltzer",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
         "Found in eastern North America. Has a pinkish cap and a distinctive bright yellow to chrome-yellow base of the stem. Pore surface bruises brownish. Smaller overall.",
       externalUrl:

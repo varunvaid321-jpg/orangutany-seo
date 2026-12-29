@@ -27,7 +27,11 @@ export type SpeciesRecord = {
     name: string;
     slug?: string;
     distinction: string;
+    /** File in this page's own photo folder. Shown only when `slug` has no page of its own; needs `imageCredit`. */
     image?: string;
+    /** Says what `image` shows when the name alone does not, such as an underside. */
+    imageAlt?: string;
+    imageCredit?: Pick<SpeciesImage, "source" | "sourceUrl" | "author" | "license" | "licenseUrl">;
     externalUrl?: string;
     externalSource?: string;
   }[];
