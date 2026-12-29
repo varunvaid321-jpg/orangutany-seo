@@ -39,7 +39,7 @@ const species: SpeciesRecord = {
       name: "Parasol Mushroom (Macrolepiota procera)",
       slug: "macrolepiota-procera",
       distinction:
-        "Much larger (cap 15-30 cm), with a tall stem marked by a snakeskin pattern and a movable double ring. The Parasol is one of the best edible mushrooms in Europe, but only large specimens should be collected. Small Lepiota species are where the danger lies.",
+        "Much larger (cap 15-30 cm), with a tall stem marked by a snakeskin pattern and a movable double ring. The Parasol is one of the best edible mushrooms in Europe, but size does not prove one is safe: the poisonous Green-Spored Parasol can grow just as large. Small Lepiota species can be deadly.",
     },
     {
       name: "Stinking Dapperling (Lepiota cristata)",

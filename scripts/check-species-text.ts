@@ -68,7 +68,7 @@ for (const s of allSpecies) {
 const BLUE = /\bblu(e|ish|ing)\b/i;
 const PROOF = /hallmark|diagnostic|gives [^.]* away|helps identify|key (identification|difference)|field clue|never bruises blue|like (all|other) psilocybin|indicates/i;
 const SETTLES = /indicates (the )?(presence of )?psilocybin|absence of blue bruising is|lack of bruising separate/i;
-const BLUE_TO_REWORD = ["imleria-badia", "boletus-edulis", "boletus-pinophilus"];
+const BLUE_TO_REWORD = ["boletus-edulis", "boletus-pinophilus"];
 for (const s of allSpecies) {
   if (BLUE_TO_REWORD.includes(s.slug)) continue;
   const texts = [s.summary, s.description, s.edibilityNote, ...Object.values(s.identification), ...s.lookAlikes.map((l) => l.distinction), ...s.stories.map((x) => x.text), ...s.funFacts];
