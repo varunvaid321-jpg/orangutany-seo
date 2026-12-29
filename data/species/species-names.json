@@ -1114,6 +1114,23 @@
    "Daldinia concentrica group"
   ]
  },
+ "desarmillaria-caespitosa": {
+  "inatId": 1238700,
+  "gbifKey": 12258431,
+  "scientific": [
+   "Agaricus caespitosus",
+   "Clitocybe monadelpha",
+   "Desarmillaria caespitosa",
+   "Lentinus caespitosus",
+   "Monodelphus caespitosus",
+   "Panus caespitosus",
+   "Pleurotus caespitosus",
+   "Pocillaria caespitosa"
+  ],
+  "common": [
+   "Ringless Honey Mushroom"
+  ]
+ },
  "entoloma-sinuatum": {
   "inatId": 510199,
   "gbifKey": 2539308,

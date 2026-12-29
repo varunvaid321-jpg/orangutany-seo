@@ -101,6 +101,7 @@ A species without good photos for every required view doesn't get a page yet.
 | Licence | CC0, public domain, CC BY or CC BY-SA |
 | Credit | Named author, source page and licence link |
 | Species | iNaturalist Research Grade with two or more others agreeing and nobody disagreeing, or a museum, herbarium, university or agency. If a close species looks the same in the photo, the caption says so. If that species is more dangerous than this page's label, the photo needs a microscope, DNA or a named specialist's identification, or it stays out |
+| How it was identified | When the sheet gives a line on it, the photo carries it in `identified`, word for word. It stands under the caption and doesn't count toward its 20 words |
 | In frame | No mushroom cut off by the edge, in any photo. Whoever fills in the sheet looks at all four edges and writes "yes" for each photo |
 | Place | Where the species is known to grow |
 | On the page | Shown whole, never cropped to fill a box, with no label on top of the photo. The page does this |

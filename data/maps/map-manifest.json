@@ -1871,5 +1871,17 @@
     "fileSizeBytes": 141101,
     "renderingApproved": true,
     "approved": true
+  },
+  "desarmillaria-caespitosa": {
+    "speciesSlug": "desarmillaria-caespitosa",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 12258431,
+    "occurrenceCount": 20988,
+    "fileSizeBytes": 57727,
+    "imageSha256": "d9c244d11ed6524835c84aa256a2b0aabc35b96a0afb248245466e8f814e95d4",
+    "renderingApproved": true,
+    "approved": true
   }
 }

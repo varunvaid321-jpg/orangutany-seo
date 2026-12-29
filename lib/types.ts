@@ -99,6 +99,8 @@ export type SpeciesImage = {
   view?: "full" | "cap" | "underside" | "stem" | "cut" | "habitat";
   /** One-line field note shown under the photo in Field views. */
   note?: string;
+  /** How the mushroom in the photo was identified, word for word from the fact sheet. Shown under the caption, also in a matched pair. Template pages only. */
+  identified?: string;
   /** Optional link shown under the photo in Field views, e.g. to the matching look-alike comparison. */
   compare?: { href: string; label: string };
   /** Kept because an article cites this file, but left out of the species gallery (a better photo replaced it there). */
