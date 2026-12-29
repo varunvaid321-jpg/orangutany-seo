@@ -6,7 +6,7 @@ To look for one mushroom: `npm run species:find -- "name"`.
 Names in the last two columns come from GBIF and iNaturalist. They can be incomplete, or used for more than one mushroom.
 They are for finding duplicates, not for text on a page.
 
-157 pages.
+158 pages.
 
 | Page | Common name | Scientific name | Other scientific names | Other English names |
 | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ They are for finding duplicates, not for text on a page.
 | /mushrooms/agaricus-xanthodermus | Yellow Stainer | Agaricus xanthodermus | Agaricus pearsonianus, Agaricus pseudocretaceus, Agaricus velenovskyi, Agaricus xanthoderma, Agaricus xanthodermis, Fungus xanthodermus, Pratella xanthoderma, Psalliota flavescens, Psalliota grisea, Psalliota xanthoderma | Yellowing Mushroom |
 | /mushrooms/agrocybe-pediades | Common Fieldcap | Agrocybe pediades | Agaricus arenicola, Agaricus pediades, Agaricus semiorbicularis, Agaricus temulentus, Agrocybe arenaria, Agrocybe arenicola, Agrocybe imaii, Agrocybe semiorbicularis, Agrocybe subpediades, Agrocybe temulenta, Derminus pediades, Derminus semiorbicularis, Hylophila semiorbicularis, Hylophila temulenta, Naucoria arenaria, Naucoria arenicola, Naucoria pediades, Naucoria semiorbicularis, Naucoria subpediades, Naucoria temulenta, Nolanea pediades, Pseudodeconica semiorbicularis, Simocybe pediades, Simocybe semiorbicularis |  |
 | /mushrooms/agrocybe-praecox | Spring Fieldcap | Agrocybe praecox | Agaricus britzelmayrii, Agaricus candicans, Agaricus cereolus, Agaricus gibberosus, Agaricus mesodactylus, Agaricus niveobrunneus, Agaricus niveoflavens, Agaricus praecox, Agaricus sphaleromorphus, Agaricus togularis, Agrocybe gibberosa, Agrocybe sphaleromorpha, Conocybe togularis, Cyclopus praecox, Dryophila praecox, Dryophila sphaleromorpha, Dryophila togularis, Galera togularis, Hylophila praecox, Hylophila sphaleromorpha, Hylophila togularis, Hypholoma britzelmayrii, Naucoria praecox, Pholiota gibberosa, Pholiota praecox, Pholiota sphaleromorpha, Pholiota togularis, Pholiotella gibberosa, Pholiotina togularis, Pratella praecox, Togaria praecox, Togaria sphaleromorpha, Togaria togularis |  |
+| /mushrooms/amanita-bisporigera | Eastern Destroying Angel | Amanita bisporigera | Amanitina bisporigera | Eastern North American Destroying Angel, North American Two-spored Destroying Angel |
 | /mushrooms/amanita-caesarea | Caesar's Mushroom | Amanita caesarea | Agaricus aurantiacus, Agaricus aurantius, Agaricus aureus, Agaricus caesareus, Amanita aurantia, Amanita aurantiaca, Fungus caesareus, Helvella ciceronis, Hypophyllum caesareum, Venenarius caesareus, Volvoamanita caesarea | Caesar |
 | /mushrooms/amanita-citrina | False Death Cap | Amanita citrina | Agaricus bulbosus, Agaricus citrinus, Agaricus mappa, Agaricus olivaceus, Amanita bulbosa, Amanita mappa, Amanitina citrina, Venenarius mappa |  |
 | /mushrooms/amanita-fulva | Tawny Grisette | Amanita fulva | Agaricus fulvus, Amanitopsis fulva, Vaginata fulva |  |

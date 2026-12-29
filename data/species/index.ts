@@ -4,6 +4,7 @@ import agaricusArvensis from "./agaricus-arvensis";
 import agaricusCampestris from "./agaricus-campestris";
 import agaricusXanthodermus from "./agaricus-xanthodermus";
 import agrocybePraecox from "./agrocybe-praecox";
+import amanitaBisporigera from "./amanita-bisporigera";
 import amanitaCaesarea from "./amanita-caesarea";
 import amanitaCitrina from "./amanita-citrina";
 import amanitaGemmata from "./amanita-gemmata";
@@ -165,6 +166,7 @@ export const allSpecies: SpeciesRecord[] = [
   agaricusCampestris,
   agaricusXanthodermus,
   agrocybePraecox,
+  amanitaBisporigera,
   amanitaCaesarea,
   amanitaCitrina,
   amanitaGemmata,

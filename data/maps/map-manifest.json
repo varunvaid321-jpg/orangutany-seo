@@ -1883,5 +1883,17 @@
     "imageSha256": "d9c244d11ed6524835c84aa256a2b0aabc35b96a0afb248245466e8f814e95d4",
     "renderingApproved": true,
     "approved": true
+  },
+  "amanita-bisporigera": {
+    "speciesSlug": "amanita-bisporigera",
+    "mapVersion": "1.0",
+    "basemapVersion": "world-equirectangular-v1",
+    "projection": "equirectangular",
+    "gbifKey": 5452051,
+    "occurrenceCount": 3215,
+    "fileSizeBytes": 72468,
+    "imageSha256": "e234c624ad5d07f718843a8a101d2e7f9aca7d8defce496064f69c02e3eb0c30",
+    "renderingApproved": true,
+    "approved": true
   }
 }
