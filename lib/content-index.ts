@@ -492,7 +492,7 @@ export const articles: ContentEntry[] = [
     title: "Can AI Apps Really Identify Mushrooms? The Science Says Not Yet",
     slug: "/articles/ai-mushroom-identification-apps",
     type: "article",
-    summary: "A 2026 Nature study found the best AI app fails 15% of the time. Here's what that means for foragers.",
+    summary: "In a 2026 test, the top tool gave no correct answer in almost 15% of cases.",
     keyword: "mushroom identification app accuracy",
     ctaType: "try-app",
     hub: "/articles",
