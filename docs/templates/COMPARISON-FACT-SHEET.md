@@ -36,7 +36,7 @@ Set the status to "complete" only when `npx tsx scripts/check-species-template.t
 | pair.search | The search it answers, with figures and where they came from |
 | pair.pages | Both pages exist, and each lists the other as a look-alike |
 | pair.danger | The rating of each: edible, edible-with-caution, inedible, psychoactive, toxic or deadly. Two sources |
-| pair.sentence | One sentence naming both mushrooms and at least two differences. Scan results show this sentence alone |
+| pair.sentence | One sentence naming both mushrooms: first which one is poisonous or deadly, then at least two differences. Scan results show this sentence alone |
 | pair.opening | The opening of the page, written for this pair. Start with the features that separate them, then what they share and what can mislead. Don't join the two species notes. Two sources |
 | pair.shared | Why people mix them up. Two sources |
 | diff1, diff2 | Two different features, and what each mushroom has. Two sources for every line |

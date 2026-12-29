@@ -18,6 +18,7 @@ import sharp from "sharp";
 import { allSpecies } from "../data/species";
 import oldSlugs from "../data/species/pre-template-slugs.json";
 import mapManifest from "../data/maps/map-manifest.json";
+import { sentences } from "../lib/meta-text";
 import { searchDescription } from "../lib/species-description";
 import type { SpeciesRecord } from "../lib/types";
 
@@ -70,9 +71,11 @@ const OWN_DANGER: Partial<Record<SpeciesRecord["edibility"], RegExp>> = {
   deadly: /\b(deadly|fatal|kills?|killed|deaths?)\b/i,
   toxic: /\b(toxic|poison\w*)\b/i,
   psychoactive: /\b(psychoactive|not safe)\b/i,
-  "edible-with-caution": /\b(caution|ill|illness|sick|sickness|poison\w*|toxic)\b/i,
   unknown: /\b(unknown|not known)\b/i,
 };
+
+/** How a text says that a look-alike is dangerous. */
+const DANGER_WORD: Partial<Record<string, RegExp>> = { deadly: /\b(deadly|fatal|kills?|death)\b/i, toxic: /\b(poison\w*|toxic|deadly)\b/i };
 
 export const words = (t?: string) => (t ?? "").split(/\s+/).filter(Boolean).length;
 const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");
@@ -130,6 +133,25 @@ const LOOKALIKE_IDS = ["name", "danger", "shared", "diff1", "diff2", "misleads",
 const TWO_SOURCES = /^(safe\.(label|effects)|la\d\.(danger|diff1|diff2))$/;
 const NO_SOURCE_NEEDED = /^(id\.duplicates|why\.search|la\d\.page)$/;
 
+/** "Not applicable: a truffle has no cap". Never on a line where a mistake can hurt someone. */
+const NOT_APPLICABLE = /^(not applicable|n\/?a\b)/i;
+const WITH_REASON = /^not applicable: \S+ \S+/i;
+/** The label a sheet's safe.label line starts with, followed by a full stop, a colon or nothing. */
+const sheetLabel = (s: Sheet) => s.facts.get("safe.label")?.text.match(/^(edible-with-caution|edible|inedible|psychoactive|toxic|deadly|unknown)(?=[.:]|$)/i)?.[1].toLowerCase();
+/** Milk, or a colour change when damaged: a reader can only see these in a cut mushroom. Whether the inside alone needs a cut photo is for the reviewer. */
+const NEEDS_CUT = /\b(milk|milky|latex|sap|stain\w*|bruis\w*|discolou?r\w*|(?:turn|change)\w*\b[^.]{0,60}\b(?:cut|touched|handled|damaged|pressed|rubbed|scratched|air))\b/i;
+const withoutNames = (text: string, names: string[]) => names.filter(Boolean).reduce((t, n) => t.replaceAll(n, "").replaceAll(n.toLowerCase(), ""), text);
+/** The parts a species can lack, with their line on the sheet and the photo that goes with them. */
+const PARTS: { key: string; line: string; view?: string; glance?: "underside" | "sporePrint" }[] = [
+  { key: "identification.cap", line: "ident.cap", view: "cap" },
+  { key: "identification.gills", line: "ident.underside", view: "underside", glance: "underside" },
+  { key: "identification.stem", line: "ident.stem", view: "stem" },
+  { key: "identification.flesh", line: "ident.flesh" },
+  { key: "identification.sporePrint", line: "ident.print", glance: "sporePrint" },
+  { key: "identification.odor", line: "ident.smell" },
+];
+const absent = (sheet: Sheet | null) => PARTS.filter((p) => WITH_REASON.test(sheet?.facts.get(p.line)?.text ?? ""));
+
 const cells = (line: string) => line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
 
 export function parseSheet(md: string): Sheet {
@@ -161,13 +183,24 @@ export function parseSheet(md: string): Sheet {
     const f = facts.get(id);
     if (!f || !f.text) { problems.push(`${id} is empty`); continue; }
     if (/not found|^\?|tbd|todo/i.test(f.text)) { problems.push(`${id} is not filled in`); continue; }
-    if (/^not applicable: \S+/i.test(f.text) || NO_SOURCE_NEEDED.test(id) || (id === "only.here" && /^Photo:/.test(f.text))) continue;
+    if (NOT_APPLICABLE.test(f.text)) {
+      if (TWO_SOURCES.test(id)) problems.push(`${id} can't be "not applicable": say what the sources report. Without a rating, the label is unknown`);
+      else if (!WITH_REASON.test(f.text)) problems.push(`${id} needs a reason: "Not applicable: a truffle has no cap"`);
+      continue;
+    }
+    if (NO_SOURCE_NEEDED.test(id) || (id === "only.here" && /^Photo:/.test(f.text))) continue;
     if (f.sources.length === 0) problems.push(`${id} has no source`);
     for (const sid of f.sources) if (!sources.has(sid)) problems.push(`${id} names ${sid}, which is not in the source list`);
     const hosts = new Set(f.sources.filter((x) => sources.has(x)).map((x) => hostOf(sources.get(x)!)));
     if (TWO_SOURCES.test(id) && hosts.size < 2) problems.push(`${id} needs two sources from different publishers`);
   }
-  for (const v of PHOTO.views) if (!photos.some((p) => p[0] === v)) problems.push(`the sheet has no ${v} photo`);
+  const sheet: Sheet = { problems, facts, sources, photos, complete };
+  if (facts.get("safe.label")?.text && !sheetLabel(sheet)) problems.push("safe.label must start with one label and a full stop: edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown");
+  const gone = absent(sheet).map((p) => p.view);
+  for (const v of PHOTO.views) if (!gone.includes(v) && !photos.some((p) => p[0] === v)) problems.push(`the sheet has no ${v} photo`);
+  const names = [facts.get("id.common")?.text ?? "", ...las.map((l) => facts.get(`${l}.name`)?.text ?? "")].flatMap((n) => n.split(/\s*[(),]\s*/));
+  const cut = las.flatMap((l) => [`${l}.diff1`, `${l}.diff2`]).find((id) => NEEDS_CUT.test(withoutNames(facts.get(id)?.text ?? "", names)));
+  if (cut && !photos.some((p) => p[0] === "cut")) problems.push(`the sheet has no cut photo, and ${cut} tells the two apart by milk or staining`);
   for (const p of photos) {
     if (p.length < 9 || p.some((x) => !x)) problems.push(`the ${p[0]} photo row has an empty cell`);
     if (!/^yes$/i.test(p[8] ?? "")) problems.push(`the ${p[0]} photo is not marked as whole in frame: no mushroom may be cut off by the edge`);
@@ -176,7 +209,7 @@ export function parseSheet(md: string): Sheet {
     if (!(long >= min.long && short >= min.short)) problems.push(`the ${p[0]} photo is ${p[5]}, smaller than ${min.long} x ${min.short}`);
     if (!LICENCES.test(p[4] ?? "")) problems.push(`the ${p[0]} photo's licence (${p[4]}) does not allow our use`);
   }
-  return { problems, facts, sources, photos, complete };
+  return sheet;
 }
 
 /**
@@ -200,10 +233,15 @@ export async function sharpness(file: string): Promise<number> {
   return Math.round(tiles.sort((a, b) => b - a)[2]);
 }
 
-export async function checkPhotos(s: SpeciesRecord, root = ROOT): Promise<string[]> {
+export async function checkPhotos(s: SpeciesRecord, root = ROOT, others: SpeciesRecord[] = allSpecies, sheet: Sheet | null = null): Promise<string[]> {
   const out: string[] = [];
   if (s.images[0]?.view !== "full") out.push("the first photo must be the full view");
-  for (const v of PHOTO.views) if (!s.images.some((i) => i.view === v)) out.push(`no ${v} photo`);
+  const gone = absent(sheet).map((p) => p.view);
+  for (const v of PHOTO.views) if (!gone.includes(v) && !s.images.some((i) => i.view === v)) out.push(`no ${v} photo`);
+  const names = [s.commonName, ...s.lookAlikes.map((l) => l.name.replace(/\s*\(.*/, ""))];
+  // "Both have ..." is what they share, not what tells them apart.
+  const differences = s.lookAlikes.flatMap((l) => sentences(`${l.distinction} ${l.opening ?? ""}`)).filter((x) => !/\b(both|neither|either)\b/i.test(x));
+  if (differences.some((x) => NEEDS_CUT.test(withoutNames(x, names))) && !s.images.some((i) => i.view === "cut")) out.push("no cut photo, and milk or staining tells this species from a look-alike");
   const seen = new Set<string>();
   for (const [n, img] of s.images.entries()) {
     const at = `photo ${img.filename}`;
@@ -230,8 +268,9 @@ export async function checkPhotos(s: SpeciesRecord, root = ROOT): Promise<string
   for (const l of s.lookAlikes) {
     if (!l.slug || !l.pair) continue;
     const at = `pair photo ${l.slug}/${l.pair.file}`;
-    const file = path.join(ROOT, "public/images/species", l.slug, l.pair.file);
-    if (!allSpecies.find((o) => o.slug === l.slug)?.images.some((i) => i.filename === l.pair!.file) || !existsSync(file)) { out.push(`${at} is not on that species' page`); continue; }
+    const inRoot = path.join(root, "public/images/species", l.slug, l.pair.file);
+    const file = existsSync(inRoot) ? inRoot : path.join(ROOT, "public/images/species", l.slug, l.pair.file);
+    if (!others.find((o) => o.slug === l.slug)?.images.some((i) => i.filename === l.pair!.file) || !existsSync(file)) { out.push(`${at} is not on that species' page`); continue; }
     const m = await sharp(file).metadata();
     const long = Math.max(m.width ?? 0, m.height ?? 0), short = Math.min(m.width ?? 0, m.height ?? 0);
     if (long < PHOTO.other.long || short < PHOTO.other.short) out.push(`${at} is ${m.width} x ${m.height}, smaller than ${PHOTO.other.long} x ${PHOTO.other.short}`);
@@ -277,6 +316,9 @@ export function parsePairSheet(md: string): string[] {
     if (from.size < 2) problems.push(`${id} needs two sources from different publishers`);
   }
   const sentence = facts.get("pair.sentence")?.text ?? "";
+  for (const [id, f] of facts) if (NOT_APPLICABLE.test(f.text) && /^(pair\.danger|diff\d\.\w)$/.test(id)) problems.push(`${id} can't be "not applicable"`);
+  const danger = facts.get("pair.danger")?.text ?? "";
+  if (sentence && ((/\bdeadly\b/i.test(danger) && !DANGER_WORD.deadly!.test(sentence)) || (/\btoxic\b/i.test(danger) && !DANGER_WORD.toxic!.test(sentence)))) problems.push("pair.sentence must say which mushroom is poisonous or deadly, before the differences");
   if (sentence && (words(sentence) < 14 || /\.\s+\S/.test(sentence))) problems.push("pair.sentence must be one sentence of at least 14 words, with two differences");
   for (const side of ["a", "b"]) if (photos.filter((p) => p[0] === side).length !== 1) problems.push(`the sheet needs exactly one photo for side ${side}`);
   if (new Set(photos.map((p) => p[1])).size > 1) problems.push("the two photos show different parts of the mushroom");
@@ -296,10 +338,14 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
   const t = texts(s);
   if (s.template !== 2) out.push("template is not set to 2");
 
+  // A part the species doesn't have is left out, but only when the sheet says why.
+  const gone = absent(sheet);
   for (const key of Object.keys(WORDS)) {
-    if (!words(t[key])) out.push(`${key} is missing`);
+    const none = gone.find((p) => p.key === key);
+    if (none && words(t[key])) out.push(`${key}: the fact sheet says this species has none, so leave it out`);
+    if (!none && !words(t[key])) out.push(`${key} is missing`);
   }
-  for (const [k, v] of Object.entries(s.glance ?? { glance: "" })) if (!v || words(v) > 14) out.push(`glance.${k} must have 1 to 14 words`);
+  for (const [k, v] of Object.entries(s.glance ?? { glance: "" })) if (gone.some((p) => p.glance === k) ? v : !v || words(v) > 14) out.push(`glance.${k} must have 1 to 14 words, or be empty for a part the species doesn't have`);
   if (Object.keys(s.glance ?? {}).length !== 6) out.push("the at-a-glance table needs all six rows");
   if (s.funFacts.length || s.seoQueries.length) out.push("funFacts and seoQueries must be empty: the template has no such sections");
   if (s.stories.length > 3) out.push(`${s.stories.length} stories, needs none to three`);
@@ -325,6 +371,8 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     // The app shows only the text up to the first full stop, so that sentence must hold two differences by itself.
     const first = l.distinction.split(".")[0];
     if (words(first) < 14) out.push(`${at}: the first sentence is what scan results show. It needs both species and at least two differences`);
+    const word = l.danger && DANGER_WORD[l.danger];
+    if (word && !word.test(first.split(/\s+/).slice(0, 12).join(" "))) out.push(`${at}: the first sentence must start with the danger, "The ${l.danger === "deadly" ? "deadly" : "poisonous"} ${l.name.replace(/\s*\(.*/, "")} ...", then the differences`);
     if (!/\b(both|neither|either)\b/i.test(l.distinction.slice(first.length))) out.push(`${at}: say what the two share, or what can mislead ("Both ...")`);
     if (l.slug) {
       if (!l.opening) out.push(`${at} has no opening for the comparison page`);
@@ -343,6 +391,9 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     }
   });
 
+  if (s.edibility === "edible-with-caution" && !s.cautionLine) out.push("edible-with-caution needs a cautionLine: who or what the caution is about, in this species' own words");
+  const label = sheet && sheetLabel(sheet);
+  if (label && label !== s.edibility) out.push(`the page is labelled ${s.edibility}, but the fact sheet says ${label}`);
   // The danger has to be where people read first: the opening summary and the search description.
   const search = searchDescription(s);
   if (search.length > 160) out.push(`the search description has ${search.length} characters, so its end can be cut off. Write searchText, 160 at most, with the warning and the dangerous look-alikes`);
@@ -350,7 +401,12 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     // "The poisonous Woolly Milk Cap" says nothing about this species.
     const own = [" look-alikes?", ...la.map((l) => ` ${l.name.replace(/\s*\(.*/, "")}`)].reduce((x, n) => x.replace(new RegExp(`(deadly|toxic|poisonous)${n}`, "gi"), ""), text);
     if (OWN_DANGER[s.edibility] && !OWN_DANGER[s.edibility]!.test(own)) out.push(`${where} does not give the warning for a species labelled ${s.edibility}`);
-    if (s.cautionLine && !/\b(ill|illness|sick|sickness|poison\w*)\b/i.test(own)) out.push(`${where} does not say that people have become ill`);
+    if (s.cautionLine && !text.toLowerCase().includes(s.cautionLine.toLowerCase())) out.push(`${where} does not have the caution line, word for word: "${s.cautionLine}"`);
+    for (const l of la) {
+      const word = l.danger && DANGER_WORD[l.danger], n = l.name.replace(/\s*\(.*/, "");
+      const at = sentences(text).filter((x) => x.includes(n));
+      if (word && at.length && !at.some((x) => word.test(x))) out.push(`${where} names ${n} without saying that it is ${l.danger === "deadly" ? "deadly" : "poisonous"}, in the same sentence`);
+    }
     const missing = la.filter((l) => l.danger === "deadly" || l.danger === "toxic").map((l) => l.name.replace(/\s*\(.*/, "")).filter((n) => !text.includes(n));
     if (missing.length) out.push(`${where} does not name the dangerous look-alike ${missing.join(", ")}`);
   }
@@ -403,7 +459,8 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
 export async function checkSpecies(s: SpeciesRecord): Promise<string[]> {
   const file = path.join(ROOT, "data/fact-sheets", `${s.slug}.md`);
   const md = existsSync(file) ? readFileSync(file, "utf8") : "";
-  return [...checkText(s, md ? parseSheet(md) : null, md, allSpecies), ...(await checkPhotos(s))];
+  const sheet = md ? parseSheet(md) : null;
+  return [...checkText(s, sheet, md, allSpecies), ...(await checkPhotos(s, ROOT, allSpecies, sheet))];
 }
 
 async function main() {
