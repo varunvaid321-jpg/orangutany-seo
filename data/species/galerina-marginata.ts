@@ -59,7 +59,7 @@ const species: SpeciesRecord = {
       name: "Ringless Honey Mushroom (Desarmillaria caespitosa)",
       slug: "desarmillaria-caespitosa",
       distinction:
-        "Ringless Honey Mushroom usually has brown scales on the cap and a white spore print, while the cap of the deadly Funeral Bell is usually smooth and its print rusty brown. Both can grow in clusters on wood and from buried wood. The scales can be few on older caps, and a missing ring, a dry cap or any other single feature cannot rule out Funeral Bell. A white print does not show that a mushroom is safe. Do not eat either one: people have been ill after eating cooked mushrooms identified as Ringless Honey.",
+        "Ringless Honey Mushroom has a white spore print and, on most caps, brown scales, while the cap of the deadly Funeral Bell is usually smooth and its print rusty brown. Both can form clusters on wood, or grow from wood buried in the ground. Older Ringless Honey caps can have few scales, and no single feature, a missing ring or a dry cap included, rules out Funeral Bell. White prints are no proof of safety, because deadly Amanita species have them too. Do not eat either one: people got ill after cooked meals of mushrooms identified as Ringless Honey.",
     },
   ],
   edibility: "deadly",
