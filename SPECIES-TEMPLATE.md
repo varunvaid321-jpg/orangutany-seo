@@ -23,8 +23,8 @@ Pages written before this template are listed in `data/species/pre-template-slug
 | # | Section | Usual words | What it says | Sheet lines | Photo |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Name and label | none | Common name, scientific name, the edibility label. Names any toxic or deadly look-alike straight away | id, safe.label, la.danger | none |
-| 2 | Main photo | caption up to 20 | The whole mushroom where it grows | none | full |
-| 3 | In short | 40 to 70 | What it looks like, where it grows, and what it gets mistaken for | ident, where, la1 | none |
+| 2 | Main photo | caption up to 20 | The whole mushroom where it grows, with the warning under it | none | full |
+| 3 | In short | 40 to 70 | Opens with a true, sourced hook: the thing about this species that makes people read on. Then what it looks like, where it grows, its danger, and every toxic or deadly look-alike by name | ident, where, safe, la.danger | none |
 | 4 | At a glance | up to 14 a row | Six rows: size, underside, spore print, grows with, season, range | ident, where | none |
 | 5 | How to identify it: cap | 15 to 55 | Size in cm, shape young and old, colour, surface, edge | ident.cap | cap |
 | | underside | 15 to 55 | Gills, pores or spines. Colour, spacing, how they meet the stem | ident.underside | underside |
@@ -43,6 +43,18 @@ Pages written before this template are listed in `data/species/pre-template-slug
 | 12 | Related | none | Built by the page itself | none | none |
 
 Every section is required, but not every story. If a part doesn't exist, such as the cap of a truffle, say so in its place. The template has no fun facts, no "people also search for" and no FAQ.
+
+## Where the danger must show
+
+A reader may see only one of these places, so each carries the warning by itself. The check refuses a page that misses one.
+
+| Place | What it says |
+| --- | --- |
+| Label at the top | The label from the sheet, with "Edibility unknown" when that is the honest answer |
+| In short | What makes this species dangerous, if it is, and the name of every toxic or deadly look-alike |
+| Under every photo of the species | The label for a toxic, deadly, psychoactive, edible-with-caution or unknown species. With a `cautionLine`, the whole line, such as people getting ill even after cooking. The page adds it |
+| Search description | The warning and the name of every toxic or deadly look-alike, first, within 160 characters. The page builds it. If they don't fit, write `searchText` with all of them. Never "Edible" there |
+| Look-alikes | The most dangerous first, with their labels |
 
 ## Three lines that decide whether the page is worth building
 
@@ -63,9 +75,10 @@ Every section is required, but not every story. If a part doesn't exist, such as
 ## Eating and poisoning
 
 - Both lines on the sheet are required for every species, edible ones too: the label, and what the mushroom does to people. So are at least two look-alikes. A sheet without them fails the check.
-- The label comes from the sheet: edible, edible-with-caution, inedible, psychoactive, toxic or deadly. If sources disagree, use the more cautious one.
+- The label comes from the sheet: edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown. If sources disagree, use the more cautious one.
 - Never say or suggest that a wild mushroom is safe to eat, and no green label or tick. No cooking advice, no praise for the flavour, no tasting.
 - **Edible or edible-with-caution:** what sources record, who should avoid it, what harm has been reported, and what people confuse it with.
+- **Unknown** ("Edibility unknown"): when no good source rates it. Say that it is unknown and that this is no sign it is harmless. Never leave the label out, and never guess one.
 - **Inedible:** why.
 - **Toxic or deadly:** what it does, how soon it starts, how serious it gets, and that feeling better can be misleading where the source says so.
 - **Psychoactive:** never an edible label. Set `psychoactive: true`, and `deadlyLookalikes: true` when a source names a deadly look-alike.
@@ -89,6 +102,7 @@ A species without good photos for every required view doesn't get a page yet.
 | Species | iNaturalist Research Grade with two or more others agreeing, or a museum, herbarium, university or agency |
 | In frame | No mushroom cut off by the edge, in any photo. Whoever fills in the sheet looks at all four edges and writes "yes" for each photo |
 | Place | Where the species is known to grow |
+| On the page | Shown whole, never cropped to fill a box, with no label on top of the photo. The page does this |
 
 No drawings, microscope pictures, spore prints alone, or lab shots with letters burned in. The sharpness score can't tell a sharp mushroom from sharp leaves behind it, so someone still has to look.
 

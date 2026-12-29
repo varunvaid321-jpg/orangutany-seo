@@ -45,7 +45,7 @@ export type SpeciesRecord = {
     /** Matched photos: the same part of both species. `view` is our photo, `file` is from the look-alike's own page. Template pages only. */
     pair?: { view: NonNullable<SpeciesImage["view"]>; file: string; shows: string };
   }[];
-  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly";
+  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly" | "unknown";
   psychoactive?: boolean;
   /** Shows the approved warning (fullWarning) as the label. Set it only when a cited source names a deadly look-alike. */
   deadlyLookalikes?: boolean;

@@ -9,6 +9,7 @@ const MARK: Record<string, { icon: string; label: string; cls: string }> = {
   "edible-with-caution": { icon: "!", label: "Edible with caution", cls: "bg-amber-500 text-black" },
   inedible: { icon: "", label: "Not edible", cls: "bg-zinc-700 text-white" },
   psychoactive: { icon: "!", label: "Psychoactive: not safe to eat", cls: "bg-purple-800 text-white" },
+  unknown: { icon: "!", label: "Edibility unknown", cls: "bg-amber-500 text-black" },
   toxic: { icon: "⚠", label: "Toxic: poisonous", cls: "bg-red-600 text-white" },
   deadly: { icon: "⚠", label: "Deadly: poisonous", cls: "bg-red-700 text-white" },
 };
