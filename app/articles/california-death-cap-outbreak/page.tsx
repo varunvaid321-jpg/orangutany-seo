@@ -651,8 +651,17 @@ export default function CaliforniaDeathCapOutbreakPage() {
           <p>
             If you think you or someone you know may have eaten a poisonous or
             unidentified wild mushroom, get medical help right away. Do not wait
-            for symptoms, which can take 6 to 24 hours to appear. If early
-            symptoms fade, the danger is not over. Call the{" "}
+            for symptoms. After a death cap or western destroying angel, they{" "}
+            <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
+              may not appear for 6 to 24 hours
+            </a>
+            , and if early symptoms fade, the danger is not over. Vomiting,
+            diarrhea or stomach pain that starts{" "}
+            <a href="https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
+              6 or more hours after the meal
+            </a>{" "}
+            is a danger sign, but symptoms that start sooner do not rule out a
+            deadly mushroom. Call the{" "}
             <a
               href="https://www.calpoison.org/"
               className="text-primary underline hover:text-primary/80 transition"
