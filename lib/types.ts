@@ -43,6 +43,8 @@ export type SpeciesRecord = {
   cautionLine?: string;
   /** The whole search description, 160 characters at most, when the built one has no room for the warning and the look-alikes. */
   searchText?: string;
+  /** Puts the whole edibilityNote in the "safe to eat" search answer, when the usual 280 characters would cut off a warning. Toxic species only. */
+  fullSearchAnswer?: boolean;
   edibilityNote: string;
   /** Shown at the top instead of an edibility badge when a deadly look-alike makes any eating signal unsafe (Doof DOOF-127-ENOKI-1602). */
   lookalikeWarning?: string;
