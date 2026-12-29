@@ -51,7 +51,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "deadly",
   edibilityNote:
-    "Contains amatoxins (alpha-amanitin), the same compounds found in Amanita phalloides. Symptoms are delayed 6-12 hours: severe gastrointestinal distress, followed by a deceptive period of improvement, then catastrophic liver and kidney failure over 3-7 days. Even a few small caps can cause serious organ damage. There is no antidote. Treatment requires intensive care and potentially liver transplant. Do not eat any small brown lawn mushroom.",
+    "Contains amatoxins (alpha-amanitin), the same compounds found in Amanita phalloides. Symptoms usually start 6 to 24 hours after the meal: severe gastrointestinal distress, followed by a deceptive period of improvement, then catastrophic liver and kidney failure over 3-7 days. Even a few small caps can cause serious organ damage. There is no antidote. Treatment requires intensive care and potentially liver transplant. Do not eat any small brown lawn mushroom.",
   gbifKey: 2529789,
   stories: [
     {

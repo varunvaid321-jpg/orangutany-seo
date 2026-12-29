@@ -50,7 +50,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "deadly",
   edibilityNote:
-    "Contains amatoxins (alpha-amanitin and related compounds), the same class of toxins found in Amanita phalloides. A few small caps can contain a lethal dose. Symptoms follow the classic amatoxin pattern: delayed onset (6-12 hours) of severe gastrointestinal distress, followed by a deceptive improvement period, then rapid liver failure. Mortality rate without aggressive treatment (including potential liver transplant) is very high. Cooking does not destroy the toxins.",
+    "Contains amatoxins (alpha-amanitin and related compounds), the same class of toxins found in Amanita phalloides. A few small caps can contain a lethal dose. Symptoms follow the classic amatoxin pattern: delayed onset (6 to 24 hours after the meal) of severe gastrointestinal distress, followed by a deceptive improvement period, then rapid liver failure. Mortality rate without aggressive treatment (including potential liver transplant) is very high. Cooking does not destroy the toxins.",
   gbifKey: 2535390,
   stories: [
     {
