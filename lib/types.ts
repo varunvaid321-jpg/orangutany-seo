@@ -31,7 +31,11 @@ export type SpeciesRecord = {
     name: string;
     slug?: string;
     distinction: string;
+    /** File in this page's own photo folder. Shown only when `slug` has no page of its own; needs `imageCredit`. */
     image?: string;
+    /** Says what `image` shows when the name alone does not, such as an underside. */
+    imageAlt?: string;
+    imageCredit?: Pick<SpeciesImage, "source" | "sourceUrl" | "author" | "license" | "licenseUrl">;
     externalUrl?: string;
     externalSource?: string;
     /** Rating of the look-alike itself. Dangerous ones are listed first. Template pages only. */
@@ -41,7 +45,7 @@ export type SpeciesRecord = {
     /** Matched photos: the same part of both species. `view` is our photo, `file` is from the look-alike's own page. Template pages only. */
     pair?: { view: NonNullable<SpeciesImage["view"]>; file: string; shows: string };
   }[];
-  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly";
+  edibility: "edible" | "edible-with-caution" | "inedible" | "psychoactive" | "toxic" | "deadly" | "unknown";
   psychoactive?: boolean;
   /** Shows the approved warning (fullWarning) as the label. Set it only when a cited source names a deadly look-alike. */
   deadlyLookalikes?: boolean;
@@ -49,6 +53,8 @@ export type SpeciesRecord = {
   cautionLine?: string;
   /** The whole search description, 160 characters at most, when the built one has no room for the warning and the look-alikes. */
   searchText?: string;
+  /** Puts the whole edibilityNote in the "safe to eat" search answer, when the usual 280 characters would cut off a warning. Toxic species only. */
+  fullSearchAnswer?: boolean;
   edibilityNote: string;
   /** Shown at the top instead of an edibility badge when a deadly look-alike makes any eating signal unsafe (Doof DOOF-127-ENOKI-1602). */
   lookalikeWarning?: string;

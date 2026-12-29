@@ -49,7 +49,14 @@ const species: SpeciesRecord = {
     },
     {
       name: "Scaly Vase Chanterelle (Turbinellus floccosus)",
-      image: "lookalike-floccosus.jpg",
+      image: "lookalike-turbinellus-floccosus.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/15787807",
+        author: "Tom Norton",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
         "Vase-shaped like a chanterelle but covered in coarse, shaggy scales on the cap surface. Much larger overall. The inside is hollow. Found mainly in western North America under conifers. Can cause significant GI distress — not considered edible.",
       externalUrl:
@@ -137,6 +144,7 @@ const species: SpeciesRecord = {
       author: "Björn S...",
       license: "CC BY-SA 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+      view: "habitat",
     },
     {
       filename: "03-side.jpg",
@@ -178,6 +186,26 @@ const species: SpeciesRecord = {
       author: "Dr. Hans-Günter Wagner",
       license: "CC BY-SA 2.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    },
+    {
+      filename: "06-cap.jpg",
+      alt: "Golden Chanterelle cap from above: wavy, frilled edge and a sunken centre, in grass",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/181950480",
+      author: "Michel Langeveld",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      view: "cap",
+    },
+    {
+      filename: "07-stem.jpg",
+      alt: "Whole Golden Chanterelle lying on its side: ridges running down onto a pale yellow stem, with the base out of the ground",
+      source: "iNaturalist",
+      sourceUrl: "https://www.inaturalist.org/observations/410315955",
+      author: "Dave",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      view: "stem",
     },
   ],
 };

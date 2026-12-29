@@ -266,7 +266,6 @@
    "Amanita aureola",
    "Amanita circinnata",
    "Amanita formosa",
-   "Amanita gemmata",
    "Amanita muscaria",
    "Amanita muscaria alba",
    "Amanita puella",
@@ -3355,13 +3354,15 @@
  },
  "tuber-aestivum": {
   "inatId": 352626,
-  "gbifKey": 7364443,
+  "gbifKey": 5258469,
   "scientific": [
-   "Hymenangium aestivum",
-   "Lycoperdon aestivum",
-   "Rhizopogon aestivus",
+   "Aschion nigrum",
+   "Tuber aestivalis",
    "Tuber aestivum",
    "Tuber blotii",
+   "Tuber bohemicum",
+   "Tuber culinare",
+   "Tuber gallicum",
    "Tuber uncinatum"
   ],
   "common": [

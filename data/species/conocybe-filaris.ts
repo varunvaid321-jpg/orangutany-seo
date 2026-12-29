@@ -34,7 +34,7 @@ const species: SpeciesRecord = {
       name: "Psilocybe cyanescens (Wavy Cap)",
       slug: "psilocybe-cyanescens",
       distinction:
-        "Also small and brown, also found on wood chips. Critical differences: Psilocybe cyanescens bruises blue, has a wavy cap margin, and produces a dark purple-brown spore print. Conocybe filaris never bruises blue and has a rusty brown spore print. Confusing the two could be fatal.",
+        "Also small and brown, also found on wood chips. Psilocybe cyanescens has a wavy cap margin and a dark purple-brown spore print, while Conocybe filaris has a rusty brown spore print. Do not rely on blue bruising: a Galerina species that also contains amatoxins can bruise blue too. No single feature makes a small brown mushroom safe. Confusing the two could be fatal.",
     },
     {
       name: "Agrocybe praecox (Spring Fieldcap)",

@@ -24,20 +24,26 @@ export interface Names { inatId: number | null; gbifKey: number | null; scientif
 export interface Page { slug: string; commonName: string; scientificName: string }
 /** Two pages that may share one name, and why. */
 export interface Allowed { pages: [string, string]; name: string; why: string }
-export interface Clash { pages: [string, string]; name: string; kind: "scientific" | "common" | "record" }
+export interface Clash { pages: [string, string]; name: string; kind: "scientific" | "common" | "record" | "possible" }
 
 /** Lower case, without accents, punctuation, author ranks or a leading "The". */
 export const plain = (n: string) =>
   n.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/['’`.]/g, "").replace(/[^a-z0-9]+/g, " ")
     .trim().replace(/^the /, "").replace(/ (var|f|subsp|ssp) /g, " ");
 
+/** A species keeps the last word of its name when it moves to another genus, give or take its ending: rivulosa, rivulosus. */
+export const lastWord = (n: string) => (plain(n).split(" ")[1] ?? "").replace(/(us|um|a|is|e)$/, "");
+
 /** "Wine Cap / King Stropharia" is two names. */
 export const commonNames = (p: Page) => p.commonName.split("/").map((x) => x.trim()).filter(Boolean);
 
 /**
  * Two pages for one mushroom: the same record in GBIF or iNaturalist, a shared common name, or one page's own
- * scientific name among the older names of the other. Two pages that only share an older name are fine: botanists
- * of the 1700s and 1800s often gave one name, such as Agaricus aureus, to several mushrooms.
+ * scientific name among the older names of the other.
+ * "possible": sources may disagree on whether the two are one mushroom. They share an older name that has the last
+ * word of one page's own name: GBIF puts Clitocybe rivulosa under the Ivory Funnel, iNaturalist under Collybia
+ * rivulosa. Any other shared older name is fine: early botanists often gave one name, such as Agaricus aureus, to
+ * several mushrooms.
  */
 export function findClashes(pages: Page[], names: Record<string, Names>): Clash[] {
   const out: Clash[] = [];
@@ -57,6 +63,12 @@ export function findClashes(pages: Page[], names: Record<string, Names>): Clash[
   compare("common", commonNames, commonNames);
   const record = (p: Page) => [`GBIF ${names[p.slug]?.gbifKey ?? `none ${p.slug}`}`, `iNaturalist ${names[p.slug]?.inatId ?? `none ${p.slug}`}`];
   compare("record", record, record);
+  const older = (p: Page) => names[p.slug]?.scientific ?? [];
+  const ownWord = new Set(pages.flatMap((p) => current(p).map((n) => `${p.slug} ${lastWord(n)}`)));
+  const sharers = new Map<string, string[]>();
+  for (const p of pages) for (const n of new Set(older(p).map(plain))) sharers.set(n, [...(sharers.get(n) ?? []), p.slug]);
+  for (const p of pages) for (const n of older(p)) if (ownWord.has(`${p.slug} ${lastWord(n)}`))
+    for (const other of sharers.get(plain(n)) ?? []) add(p.slug, other, n, "possible");
   return out;
 }
 
@@ -67,7 +79,8 @@ export function check(pages: Page[], names: Record<string, Names>, allowed: Allo
   for (const p of pages) if (!names[p.slug]) problems.push(`${p.slug}: its older names haven't been looked up. Run: npm run species:update`);
   for (const c of findClashes(pages, names)) {
     const ok = allowed.some((a) => a.why && plain(a.name) === plain(c.name) && [...a.pages].sort().join() === c.pages.join());
-    if (!ok) problems.push(`${c.pages.join(" and ")} share the ${c.kind === "record" ? "record" : `${c.kind} name`} "${c.name}". If the mushroom already has a page, improve that one instead`);
+    if (!ok && c.kind === "possible") problems.push(`${c.pages.join(" and ")} may be one mushroom: sources put the older name "${c.name}" under both. Stop here until it is settled. If they are different, add the pair to data/species/known-name-clashes.json with the reason`);
+    else if (!ok) problems.push(`${c.pages.join(" and ")} share the ${c.kind === "record" ? "record" : `${c.kind} name`} "${c.name}". If the mushroom already has a page, improve that one instead`);
   }
   if (!problems.length && list !== render(pages, names)) problems.push("docs/SPECIES-LIST.md is out of date. Run: npm run species:update");
   return problems;
@@ -97,22 +110,23 @@ ${rows.join("\n")}
 `;
 }
 
-/** Pages under this name, pages that share its last word (a species that moved to another genus keeps it), and pages whose text has it. */
-export function find(query: string, pages: Page[], names: Record<string, Names>): { found: string[]; similar: string[]; mentioned: string[] } {
+/** Pages under this name, pages that may be the same mushroom under another genus name, pages with a similar name, and pages whose text has it. */
+export function find(query: string, pages: Page[], names: Record<string, Names>): { found: string[]; possible: string[]; similar: string[]; mentioned: string[] } {
   const q = plain(query);
-  const found: string[] = [], similar: string[] = [], mentioned: string[] = [];
-  if (!q) return { found, similar, mentioned };
-  const last = q.split(" ").at(-1)!;
+  const found: string[] = [], possible: string[] = [], similar: string[] = [], mentioned: string[] = [];
+  if (!q) return { found, possible, similar, mentioned };
+  const last = lastWord(q);
   const short = q.replace(/^(\w)\w+ (?=\w+$)/, "$1 "); // page texts also write "G. autumnalis"
   for (const p of pages) {
     const sci = [p.scientificName, p.slug.replace("-", " "), ...(names[p.slug]?.scientific ?? [])];
     const all = [...commonNames(p), ...sci, ...(names[p.slug]?.common ?? [])];
     const line = `/mushrooms/${p.slug}  ${p.commonName} (${p.scientificName})`;
     if (all.some((n) => plain(n) === q)) found.push(line);
-    else if (all.some((n) => ` ${plain(n)} `.includes(` ${q} `)) || sci.some((n) => plain(n).split(" ")[1] === last)) similar.push(line);
+    else if (last && sci.some((n) => lastWord(n) === last)) possible.push(line);
+    else if (all.some((n) => ` ${plain(n)} `.includes(` ${q} `))) similar.push(line);
     else if ([q, short].some((x) => ` ${plain(JSON.stringify(p))} `.includes(` ${x} `))) mentioned.push(line);
   }
-  return { found, similar, mentioned };
+  return { found, possible, similar, mentioned };
 }
 
 /** Each name once, in order. */
@@ -193,10 +207,12 @@ async function main() {
   if (mode === "--find") {
     const q = rest.join(" ");
     if (!plain(q)) { console.error('Give a name: npm run species:find -- "Lepista nuda"'); process.exit(2); }
-    const { found, similar, mentioned } = find(q, allSpecies, names);
-    console.log(found.length ? `We have a page for "${q}":\n  ${found.join("\n  ")}` : `No page for "${q}".`);
-    if (similar.length) console.log(`Similar names, check that they are other mushrooms:\n  ${similar.join("\n  ")}`);
+    const { found, possible, similar, mentioned } = find(q, allSpecies, names);
+    console.log(found.length ? `We have a page for "${q}":\n  ${found.join("\n  ")}` : possible.length ? `No page is called "${q}", but there may be one for the same mushroom.` : `No page for "${q}".`);
+    if (possible.length && !found.length) console.log(`POSSIBLE DUPLICATE, don't start a page yet. These have the same last word in their name or an older one. Sources can disagree on whether they are one mushroom, so look it up in GBIF and iNaturalist first:\n  ${possible.join("\n  ")}`);
+    if (similar.length) console.log(`Similar names, not compared:\n  ${similar.join("\n  ")}`);
     if (mentioned.length) console.log(`Named in the text of these pages, as a look-alike or an older name:\n  ${mentioned.join("\n  ")}`);
+    if (found.length || possible.length) process.exitCode = 1; // a script that starts a page stops here
     return;
   }
   if (mode !== "--check" && mode !== "--update") { console.error("Use --print, --find NAME, --update or --check"); process.exit(2); }

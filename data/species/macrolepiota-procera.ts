@@ -55,7 +55,7 @@ const species: SpeciesRecord = {
       slug: "lepiota-brunneoincarnata",
       image: "lookalike-brunneoincarnata.jpg",
       distinction:
-        "Much smaller (cap under 7 cm) — this is a critical difference. Contains deadly amatoxins, the same poisons found in Death Caps. The cap has pinkish-brown scales on a paler background. No movable ring on the stem. Rule of thumb: never eat a small parasol-shaped mushroom. If the cap is under 10 cm, leave it alone.",
+        "Much smaller (cap under 7 cm) — this is a critical difference. Contains deadly amatoxins, the same poisons found in Death Caps. The cap has pinkish-brown scales on a paler background. No movable ring on the stem. Never eat a small parasol-shaped mushroom. A bigger cap does not prove one is safe: the poisonous Green-Spored Parasol can grow just as large as a Parasol.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Lepiota_brunneoincarnata",
       externalSource: "Wikipedia",

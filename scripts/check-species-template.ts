@@ -18,6 +18,7 @@ import sharp from "sharp";
 import { allSpecies } from "../data/species";
 import oldSlugs from "../data/species/pre-template-slugs.json";
 import mapManifest from "../data/maps/map-manifest.json";
+import { searchDescription } from "../lib/species-description";
 import type { SpeciesRecord } from "../lib/types";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -63,6 +64,15 @@ const BANNED: [RegExp, string][] = [
   [/\b(lorem|todo|tbd|tbc|not found|unknown source)\b/i, "leftover placeholder"],
   [/—/, "em dash"],
 ];
+
+/** What the summary and the search description must say for each label. An edible or inedible species still names its dangerous look-alikes. */
+const OWN_DANGER: Partial<Record<SpeciesRecord["edibility"], RegExp>> = {
+  deadly: /\b(deadly|fatal|kills?|killed|deaths?)\b/i,
+  toxic: /\b(toxic|poison\w*)\b/i,
+  psychoactive: /\b(psychoactive|not safe)\b/i,
+  "edible-with-caution": /\b(caution|ill|illness|sick|sickness|poison\w*|toxic)\b/i,
+  unknown: /\b(unknown|not known)\b/i,
+};
 
 export const words = (t?: string) => (t ?? "").split(/\s+/).filter(Boolean).length;
 const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");
@@ -332,6 +342,18 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
       }
     }
   });
+
+  // The danger has to be where people read first: the opening summary and the search description.
+  const search = searchDescription(s);
+  if (search.length > 160) out.push(`the search description has ${search.length} characters, so its end can be cut off. Write searchText, 160 at most, with the warning and the dangerous look-alikes`);
+  for (const [where, text] of [["summary", s.summary], ["the search description", search]]) {
+    // "The poisonous Woolly Milk Cap" says nothing about this species.
+    const own = [" look-alikes?", ...la.map((l) => ` ${l.name.replace(/\s*\(.*/, "")}`)].reduce((x, n) => x.replace(new RegExp(`(deadly|toxic|poisonous)${n}`, "gi"), ""), text);
+    if (OWN_DANGER[s.edibility] && !OWN_DANGER[s.edibility]!.test(own)) out.push(`${where} does not give the warning for a species labelled ${s.edibility}`);
+    if (s.cautionLine && !/\b(ill|illness|sick|sickness|poison\w*)\b/i.test(own)) out.push(`${where} does not say that people have become ill`);
+    const missing = la.filter((l) => l.danger === "deadly" || l.danger === "toxic").map((l) => l.name.replace(/\s*\(.*/, "")).filter((n) => !text.includes(n));
+    if (missing.length) out.push(`${where} does not name the dangerous look-alike ${missing.join(", ")}`);
+  }
 
   for (const [key, text] of Object.entries(t)) {
     for (const [re, why] of BANNED) { const m = text.match(re); if (m) out.push(`${key}: "${m[0]}" (${why})`); }

@@ -151,7 +151,7 @@ export function speciesFaqSchema(species: SpeciesRecord) {
       name: `Is ${name} safe to eat?`,
       text: species.deadlyLookalikes
         ? `No. ${fullWarning(species)} ${truncate(species.edibilityNote, 280)}`
-        : `No — ${name} (${species.scientificName}) is toxic. ${truncate(species.edibilityNote, 280)}`,
+        : `No — ${name} (${species.scientificName}) is toxic. ${species.fullSearchAnswer ? species.edibilityNote : truncate(species.edibilityNote, 280)}`,
     });
   } else if (species.edibility === "psychoactive") {
     questions.push({

@@ -42,11 +42,11 @@ test("find: older name, other English name, moved genus, only in a text, nothing
   const f = (q: string) => find(q, allSpecies, names);
   assert.match(f("Tricholoma nudum").found.join(), /clitocybe-nuda/);
   assert.match(f("Penny Bun").found.join(), /boletus-edulis/);
-  assert.match(f("Newgenus nebularis").similar.join(), /clitocybe-nebularis/);
+  assert.match(f("Newgenus nebularis").possible.join(), /clitocybe-nebularis/);
   assert.match(f("Galerina autumnalis").found.join(), /galerina-marginata/);
   assert.match(f("Ganoderma tsugae").mentioned.join(), /ganoderma-lucidum/);
-  assert.deepEqual(f("Xyz qwerty"), { found: [], similar: [], mentioned: [] });
-  assert.deepEqual(f(" - "), { found: [], similar: [], mentioned: [] });
+  assert.deepEqual(f("Xyz qwerty"), { found: [], possible: [], similar: [], mentioned: [] });
+  assert.deepEqual(f(" - "), { found: [], possible: [], similar: [], mentioned: [] });
 });
 test("the same GBIF record is the same mushroom, whatever its name", () =>
   assert.match(add({}, [], names["galerina-marginata"].gbifKey), /galerina-marginata and genus-species share the record/));
@@ -68,4 +68,19 @@ test("look-up takes only a single exact match", () => {
 test("the list on disk names every page", () => {
   const md = readFileSync(new URL("../docs/SPECIES-LIST.md", import.meta.url), "utf8");
   for (const s of allSpecies) assert.ok(md.includes(`| /mushrooms/${s.slug} |`), s.slug);
+});
+test("names a database gives to the wrong mushroom stay out", () => {
+  // iNaturalist lists the Jewelled Amanita under the Fly Agaric. Rhizopogon aestivus is a false truffle's name in some databases.
+  assert.ok(!names["amanita-muscaria"].scientific.includes("Amanita gemmata"));
+  assert.ok(!names["tuber-aestivum"].scientific.includes("Rhizopogon aestivus"));
+});
+test("sources that disagree: a possible duplicate stops, and is not called another mushroom", () => {
+  // GBIF puts Clitocybe rivulosa under the Ivory Funnel. iNaturalist has it as Collybia rivulosa, a mushroom of its own.
+  assert.match(add({ scientificName: "Collybia rivulosa" }, ["Collybia rivulosa", "Clitocybe rivulosa"]), /clitocybe-dealbata and genus-species may be one mushroom.*Stop here/);
+  assert.match(find("Collybia rivulosa", allSpecies, names).possible.join(), /clitocybe-dealbata/);
+  assert.match(find("Agaricus nudus", allSpecies, names).found.concat(find("Agaricus nudus", allSpecies, names).possible).join(), /clitocybe-nuda/);
+});
+test("Summer Truffle has Vittadini's record, not the one built on Wulfen's older name", () => {
+  assert.equal(names["tuber-aestivum"].gbifKey, 5258469);
+  for (const n of ["Lycoperdon aestivum", "Hymenangium aestivum"]) assert.ok(!names["tuber-aestivum"].scientific.includes(n));
 });

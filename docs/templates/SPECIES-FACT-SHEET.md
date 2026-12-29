@@ -76,7 +76,7 @@ Rules for filling this in:
 | where.habitat | Partner tree or what it feeds on, and the ground it grows from |
 | where.season | Months, and the country they are true for |
 | where.range | Where it is native, where it was brought, and where records are doubtful |
-| safe.label | edible, edible-with-caution, inedible, psychoactive, toxic or deadly. **Two sources.** If they disagree, use the more cautious one |
+| safe.label | edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown. **Two sources.** If they disagree, use the more cautious one. Write "unknown" when the sources you found describe the mushroom and none rates it |
 | safe.effects | What it does, how soon, and to whom. For an edible species, who should avoid it and any reported harm. **Two sources** |
 | la1 to la4 | Two to four look-alikes, the most dangerous first. Copy the la2 lines for la3 and la4 |
 | la.danger | deadly, toxic or other, then why. **Two sources** |

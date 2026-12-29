@@ -13,18 +13,18 @@ const species: SpeciesRecord = {
     genus: "Lycoperdon",
   },
   summary:
-    "A small, pear-shaped puffball that grows in dense clusters on decaying wood, stumps, and buried roots. The only puffball species that consistently fruits on wood rather than soil. Edible when young and the interior flesh (gleba) is pure white, but small and not particularly flavorful.",
+    "A small, pear-shaped puffball that grows in dense clusters on decaying wood, stumps, and buried roots. One of only a few puffballs that grow on wood rather than soil. An edible species when young, but small and not particularly flavorful. A white inside alone does not prove it is safe.",
   description:
-    "Lycoperdon pyriforme is the puffball that breaks the rules. While virtually every other puffball species grows on soil or in leaf litter, the Pear-shaped Puffball is a dedicated wood decomposer. You will find it in dense clusters, sometimes hundreds strong, covering the surface of rotting logs, stumps, and buried roots in deciduous and mixed forests throughout the temperate world. White rhizomorphs (root-like mycelial cords) visible at the base of the fruiting bodies connect the cluster to its woody food source.\n\nThe mushroom is small, typically 2-4 cm tall, with a distinctive pear or pestle shape: rounded on top, narrowing to a stubby base. The outer surface is covered in tiny granules or spines that are pale brown to tan, giving the surface a sandpapery texture. These spines eventually wear off, leaving a smooth, papery skin. When mature, a small hole (ostiole) opens at the top, and any disturbance, such as a raindrop or a passing animal, sends a puff of olive-brown spore dust into the air.\n\nAs an edible, L. pyriforme is in the \"fine but unremarkable\" category. When the interior gleba is uniformly white and firm, the mushroom can be sliced, sauteed, and eaten. The flavor is mild, slightly nutty, and inoffensive. Once the interior begins to turn yellowish or olive, the mushroom is past its prime for eating and will soon be full of powdery spores. The small size means you need to collect quite a few to make a meaningful dish, but the dense clustering often provides that opportunity.\n\nThe species is extremely common and nearly cosmopolitan. It is one of the first mushrooms many people learn to identify because the combination of pear shape, wood substrate, dense clustering, and white rhizomorphs is distinctive. It does have a deadly look-alike: the egg stage of a Death Cap or Destroying Angel can look like a small puffball. Always slice every puffball in half from top to bottom to confirm the interior is uniformly white with no sign of a developing mushroom, which would indicate a deadly Amanita egg.",
+    "Lycoperdon pyriforme is the puffball that breaks the rules. While virtually every other puffball species grows on soil or in leaf litter, the Pear-shaped Puffball is a dedicated wood decomposer. You will find it in dense clusters, sometimes hundreds strong, covering the surface of rotting logs, stumps, and buried roots in deciduous and mixed forests throughout the temperate world. White rhizomorphs (root-like mycelial cords) visible at the base of the fruiting bodies connect the cluster to its woody food source.\n\nThe mushroom is small, typically 2-4 cm tall, with a distinctive pear or pestle shape: rounded on top, narrowing to a stubby base. The outer surface is covered in tiny granules or spines that are pale brown to tan, giving the surface a sandpapery texture. These spines eventually wear off, leaving a smooth, papery skin. When mature, a small hole (ostiole) opens at the top, and any disturbance, such as a raindrop or a passing animal, sends a puff of olive-brown spore dust into the air.\n\nAs an edible, L. pyriforme is in the \"fine but unremarkable\" category. The flavor is mild, slightly nutty, and inoffensive. Once the interior begins to turn yellowish or olive, the mushroom is past its prime for eating and will soon be full of powdery spores. The small size means you need to collect quite a few to make a meaningful dish, but the dense clustering often provides that opportunity.\n\nThe species is extremely common and nearly cosmopolitan. It is one of the first mushrooms many people learn to identify because the combination of pear shape, wood substrate, dense clustering, and white rhizomorphs is distinctive. It does have a deadly look-alike: the egg stage of a Death Cap or Destroying Angel can look like a small puffball. Always slice every puffball in half from top to bottom, and throw it away if you see any color or any sign of a developing mushroom, which can mean a deadly Amanita egg. Seeing neither does not prove it is safe, because a very young earthball can be nearly white inside too.",
   identification: {
     cap: "Not a traditional cap. Fruiting body is 1.5-4 cm wide and 2-5 cm tall, pear-shaped or pestle-shaped: rounded on top, narrowing to a stubby sterile base. Surface covered in tiny granules or short spines when young (pale tan to light brown), wearing smooth with age. Skin becomes papery and develops an apical pore (ostiole) when mature.",
-    gills: "None. Puffballs produce spores internally in a mass called the gleba. When young and edible, the gleba is firm and uniformly white. As it matures, the gleba turns yellowish, then olive-brown, and finally becomes a powdery mass of olive-brown spores.",
+    gills: "None. Puffballs produce spores internally in a mass called the gleba. When young and edible, the gleba is firm and uniformly white. A white inside alone does not prove it is safe. As it matures, the gleba turns yellowish, then olive-brown, and finally becomes a powdery mass of olive-brown spores.",
     stem: "Not a true stem. The narrow lower portion (subgleba) is sterile, whitish, and spongy. It serves as the attachment point to the wood substrate. White rhizomorphs (cord-like mycelial strands) extend from the base into the wood, a distinctive feature of this species.",
     sporePrint: "Olive-brown spore mass released as a puff from the apical pore when the fruiting body is disturbed.",
     odor: "Mild, slightly earthy or musty. Not distinctive when young. Mature specimens releasing spores may have a slightly acrid or metallic scent.",
   },
   habitat:
-    "Saprotrophic on decaying wood. Grows in dense clusters on rotting logs, stumps, buried roots, and woody debris in deciduous and mixed forests. The only common puffball that consistently fruits on wood. White rhizomorphs connecting the fruiting bodies to the substrate are a key identification feature.",
+    "Saprotrophic on decaying wood. Grows in dense clusters on rotting logs, stumps, buried roots, and woody debris in deciduous and mixed forests. One of only a few puffballs that grow on wood. White rhizomorphs connecting the fruiting bodies to the substrate are a key identification feature.",
   season:
     "Late summer through autumn, typically August through November. Peak fruiting in September and October in temperate regions. Can appear earlier in wet years.",
   range:
@@ -34,24 +34,24 @@ const species: SpeciesRecord = {
       name: "Lycoperdon perlatum (Gem-studded Puffball)",
       slug: "lycoperdon-perlatum",
       distinction:
-        "Also edible, also small. Distinguished by growing on soil or leaf litter (not on wood) and having taller, more prominent spines or \"gems\" on the surface that leave a distinctive net-like pattern when they fall off. Both are edible when white inside.",
+        "Also edible, also small. Distinguished by growing on soil or leaf litter (not on wood) and having taller, more prominent spines or \"gems\" on the surface that leave a distinctive net-like pattern when they fall off. Both are edible species when young, but a white inside alone does not prove it is safe.",
     },
     {
       name: "Immature Amanita (Death Cap or Destroying Angel egg)",
       slug: "amanita-phalloides",
       distinction:
-        "DEADLY. The egg stage of Amanita species can resemble small puffballs from the outside. Always slice every puffball in half from top to bottom. A true puffball will show uniform white flesh throughout. An Amanita egg will show the outline of a developing mushroom (cap, gills, stem) inside. This check is mandatory.",
+        "DEADLY. The egg stage of Amanita species can resemble small puffballs from the outside. Always slice every puffball in half from top to bottom. A young puffball will show uniform white flesh throughout, but a very young earthball can be nearly white too, so white is not proof. An Amanita egg will show the outline of a developing mushroom (cap, gills, stem) inside. This check is mandatory.",
     },
     {
       name: "Scleroderma citrinum (Common Earthball)",
       slug: "scleroderma-citrinum",
       distinction:
-        "Toxic. Superficially similar in shape and size. Distinguished by the thick, tough, yellowish rind, dark purple-black interior (even when young), and growth on soil rather than wood. Earthballs never have the white interior of an edible puffball.",
+        "Common Earthball is poisonous, and a very young one can be nearly white inside like a puffball. Superficially similar in shape and size. It has a thick, tough, yellowish rind and usually grows on the ground, though it can also turn up on wood debris. The inside turns purplish and then blackish with age, but a very young one can be nearly white inside, so a white inside does not prove it is a puffball.",
     },
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible when the interior gleba is uniformly white and firm. Slice every specimen in half to confirm: if the interior is yellow, olive, or shows any developing structure, do not eat it. The flavor is mild and slightly nutty. Best sauteed in butter. Small size means you need quantity. Always confirm you are not looking at an Amanita egg by checking for a developing mushroom outline inside.",
+    "An edible species when young, but a white inside does not prove one is safe. Slice every one in half. Do not eat it if the inside is yellow, olive or dark, or shows the outline of a developing mushroom, which can mean a deadly Amanita egg. Seeing no outline does not prove it is safe either: a very young poisonous earthball can be nearly white inside too. The flavor is mild and slightly nutty.",
   gbifKey: 10852503,
   stories: [
     {
@@ -89,7 +89,7 @@ const species: SpeciesRecord = {
     "puffball mushroom spore cloud",
   ],
   funFacts: [
-    "Lycoperdon pyriforme is the only common puffball species that grows on wood. Every other frequently encountered puffball grows on soil or leaf litter, making the substrate an instant identification clue.",
+    "Lycoperdon pyriforme is one of only a few puffballs that grow on wood. Most others grow on soil or leaf litter, which makes the wood a useful clue, but not proof.",
     "A single mature Lycoperdon pyriforme can release over 1 million spores in a single puff. Rain drops are the primary trigger, with each impact sending a cloud of olive-brown spores several centimeters into the air.",
     "The white rhizomorphs at the base of L. pyriforme clusters can extend over a meter into the wood, forming a visible network of root-like cords that are among the most conspicuous mycelial structures in the fungal kingdom.",
     "The genus name Lycoperdon translates from Greek as 'wolf fart,' a reference to the puff of spores released when the mature fruiting body is squeezed or struck.",

@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "2-8 cm across. Convex when young, flattening with age, often with a slight central bump (umbo). Golden-brown to pale yellowish when dry, darker caramel-brown when wet. Surface is smooth and slightly sticky. Bruises blue when damaged.",
     gills: "Closely spaced, attached to the stem (adnate to adnexed). Start out pale gray, darken to deep purple-brown as spores mature. Edges may appear slightly lighter or mottled.",
-    stem: "4-15 cm tall, 0.5-1.5 cm thick. White to off-white, often with a thin partial veil ring (annulus) that catches falling spores and turns purplish-black. Bruises blue when handled — a hallmark of psilocybin-containing species. Base may have whitish mycelial strands.",
+    stem: "4-15 cm tall, 0.5-1.5 cm thick. White to off-white, often with a thin partial veil ring (annulus) that catches falling spores and turns purplish-black. Bruises blue when handled, but so can a deadly Galerina species. Base may have whitish mycelial strands.",
     sporePrint: "Dark purple-brown to nearly black. Always take a spore print when identifying. A spore print is only one clue. It can't prove a mushroom is safe to eat.",
     bruising: "Distinctive blue-green bruising on cap and stem within minutes of handling or cutting. Caused by oxidation of psilocin. Blue bruising alone cannot identify this mushroom or rule out a poisonous look-alike.",
   },
@@ -62,7 +62,7 @@ const species: SpeciesRecord = {
   deadlyLookalikes: true,
   searchText: "A well-known psychoactive mushroom. Toxic: poisonous. Psychoactive. Not safe to eat: deadly look-alikes. Also resembles Liberty Cap and Blue Meanie.",
   edibilityNote:
-    "Contains psilocybin and psilocin, which are Schedule I controlled substances in the United States and illegal in most countries worldwide. Effects include visual hallucinations, altered perception of time, euphoria, and anxiety. While psilocybin has a relatively low physiological toxicity and fatal overdoses are extremely rare, it is not a food mushroom. Psychological risks include panic attacks, psychotic episodes, and dangerous behavior during intoxication. Do not consume this mushroom.",
+    "Do not consume this mushroom in any form. Confusing it with a deadly Galerina species can be fatal. It contains psilocybin and psilocin, which are Schedule I controlled substances in the United States and illegal in most countries worldwide. Effects include visual hallucinations, altered perception of time, euphoria, and anxiety. Risks include panic attacks, psychotic episodes, and dangerous behavior during intoxication.",
   gbifKey: 5242510,
   stories: [
     {
@@ -119,7 +119,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Psilocybe cubensis was first scientifically described from specimens collected in Cuba in 1906 by American mycologist Franklin Sumner Earle — hence the name 'cubensis.'",
-    "The blue bruising reaction that gives magic mushrooms away is caused by the oxidation and polymerization of psilocin — essentially the same chemistry as indigo dye formation.",
+    "The blue bruising reaction is caused by the oxidation and polymerization of psilocin — essentially the same chemistry as indigo dye formation. It does not identify a mushroom or make it safe: a deadly Galerina species can bruise blue too.",
     "A single Psilocybe cubensis cap can release up to 16 billion spores, and those spores can survive passage through a cow's entire digestive system completely unharmed.",
     "Terence McKenna's 'Stoned Ape' hypothesis proposed that early hominids who ate psilocybin mushrooms in African grasslands gained cognitive advantages — including enhanced visual acuity and creativity — that accelerated human brain evolution.",
     "In 2018, researchers found that psilocybin increases connectivity between brain regions that don't normally communicate, essentially creating temporary 'shortcuts' across the brain — which may explain the compound's therapeutic potential.",
