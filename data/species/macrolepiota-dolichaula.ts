@@ -69,11 +69,6 @@ const species: SpeciesRecord = {
       source: "Berkeley & Broome, Fungi of Ceylon",
     },
     {
-      title: "The Green-Spored Double",
-      text: "In warm regions the most common cause of mushroom poisoning is Chlorophyllum molybdites, a parasol that looks almost identical to edible species like M. dolichaula from above. The only reliable field test is the spore print: white for the edible parasol, green for the toxic one.",
-      location: "Tropics worldwide",
-    },
-    {
       title: "A Monsoon Mushroom",
       text: "Across South and Southeast Asia, large white parasols appear in fields and bamboo groves within days of the monsoon rains. Some are gathered for local markets, which is why mycologists in the region stress spore prints and expert checks before anyone cooks them.",
       location: "South and Southeast Asia",

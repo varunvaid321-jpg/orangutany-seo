@@ -52,23 +52,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Generally considered inedible and mildly toxic. Contains bufotenine and can cause nausea, vomiting, and stomach cramps. While not life-threatening, eating it is unwise both because of its own toxicity and because of the risk of confusing it with the genuinely deadly Amanita phalloides.",
   gbifKey: 3328320,
-  stories: [
-    {
-      title: "The Potato Smell That Saved a Picker",
-      text: "A forager near Fontainebleau, France, in 2017 collected several pale Amanitas thinking they were edible species. While cleaning them at home, the strong raw potato smell made her pause and consult a local pharmacist. The pharmacist confirmed they were False Death Caps and praised her caution.",
-      location: "Fontainebleau, Ile-de-France, France",
-    },
-    {
-      title: "Mycology Class Mix-Up in Hampshire",
-      text: "During a guided foray in the New Forest in 2019, a participant brought a basket of pale Amanitas to the identification table. The instructor used them to demonstrate the difference between the False Death Cap's marginate bulb and the Death Cap's sac-like volva. Several students later said it was the most memorable lesson of the course.",
-      location: "New Forest, Hampshire, England",
-    },
-    {
-      title: "Polish Immigrant Scare in Chicago",
-      text: "In autumn 2014, a Polish family in suburban Chicago found pale mushrooms under oak trees in their yard. Familiar with mushroom foraging from Poland, they initially thought they were safe. A neighbor who was a nurse urged them to have the mushrooms checked. A mycologist identified them as Amanita citrina, not phalloides, but the family stopped foraging from their yard entirely.",
-      location: "Chicago, Illinois, USA",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "false death cap mushroom",
     "amanita citrina identification",

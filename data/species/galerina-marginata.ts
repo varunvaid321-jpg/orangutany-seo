@@ -74,13 +74,6 @@ const species: SpeciesRecord = {
       source: "BC Drug and Poison Information Centre",
     },
     {
-      title: "A Dog's Close Call in the Garden",
-      text: "A Reddit user in Portland posted in 2021 that their terrier ate Galerina marginata growing from wood chip mulch in their backyard. The dog began vomiting 8 hours later. Emergency vet treatment with IV fluids and liver protectants saved the dog after a five-day stay, but the vet bill topped $6,000.",
-      location: "Portland, Oregon, USA",
-      source: "r/mycology",
-      sourceUrl: "https://www.reddit.com/r/mycology/",
-    },
-    {
       title: "Paul Stamets' Warning on Galerina",
       text: "Renowned mycologist Paul Stamets has repeatedly warned about Galerina marginata in talks and in his book 'Mycelium Running,' calling it 'the most dangerous mushroom that most people have never heard of.' He emphasizes that its resemblance to Psilocybe species makes it a particular threat to inexperienced foragers.",
       location: "Olympia, Washington, USA",

@@ -60,21 +60,6 @@ const species: SpeciesRecord = {
       source: "The Guardian",
       sourceUrl: "https://www.theguardian.com/books/2010/aug/08/nicholas-evans-horse-whisperer-mushroom",
     },
-    {
-      title: "Finnish Forager Hospitalized After Weekend Trip",
-      text: "In 2016, a 55-year-old Finnish man was admitted to Oulu University Hospital with acute renal failure three weeks after a mushroom-picking trip in Lapland. He had eaten several small orange mushrooms he could not identify at the time. Orellanine was confirmed in his blood. He required dialysis for eight months before receiving a transplant.",
-      location: "Oulu, Finland",
-    },
-    {
-      title: "Norwegian Mycological Society Warning",
-      text: "After three separate Webcap poisoning incidents in a single autumn in 2014, the Norwegian Mycological Society issued a public advisory specifically warning against collecting orange-brown mushrooms in spruce forests without expert confirmation. The advisory was covered by national media.",
-      location: "Oslo, Norway",
-    },
-    {
-      title: "Swiss Couple's Mountain Holiday Gone Wrong",
-      text: "In 2011, a couple hiking near Davos, Switzerland, collected what they thought were edible mushrooms from a spruce forest. Two weeks later, both presented at a Zurich hospital with kidney pain and extreme fatigue. Both had permanent kidney damage, though neither required transplantation.",
-      location: "Davos, Graubunden, Switzerland",
-    },
   ],
   seoQueries: [
     "deadly webcap mushroom",

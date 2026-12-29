@@ -82,13 +82,6 @@ const species: SpeciesRecord = {
       source: "List & Luft, Archiv der Pharmazie (1968)",
     },
     {
-      title: "Dog Poisoned on Spring Walk in Minnesota",
-      text: "A Reddit user in r/mycology reported their retriever ate a False Morel during an April hike near Duluth, Minnesota. The dog began vomiting within hours and required IV fluids and liver-protective treatment at an emergency vet. It recovered after three days of monitoring.",
-      location: "Duluth, Minnesota, USA",
-      source: "r/mycology",
-      sourceUrl: "https://www.reddit.com/r/mycology/",
-    },
-    {
       title: "Swedish Study Finds Toxin Varies Wildly Between Specimens",
       text: "A 2006 study from the Swedish National Food Agency found that gyromitrin content in Gyromitra esculenta varied by up to 10x between individual mushrooms from the same location, making it impossible to guarantee safety even with proper preparation. Some specimens were nearly toxin-free while others were lethally concentrated.",
       location: "Uppsala, Sweden",

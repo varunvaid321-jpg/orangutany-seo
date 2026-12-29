@@ -58,23 +58,7 @@ const species: SpeciesRecord = {
   edibilityNote:
     "Contains ibotenic acid and muscimol in variable amounts. Poisoning symptoms include dizziness, confusion, visual disturbances, muscle twitching, and in severe cases, seizures and loss of consciousness. Onset is typically 30 minutes to 2 hours after ingestion. Most patients recover with supportive care, but severe cases, especially in children, can be dangerous. Not recommended for consumption under any circumstances.",
   gbifKey: 5240292,
-  stories: [
-    {
-      title: "Child Hospitalized After Backyard Encounter",
-      text: "In 2019, a three-year-old in suburban Munich bit into a Jewelled Amanita growing under a pine tree in the family's garden. The child began vomiting within an hour and was taken to a children's hospital. After overnight observation and IV fluids, the child recovered fully.",
-      location: "Munich, Bavaria, Germany",
-    },
-    {
-      title: "Mistaken for Caesar's Mushroom in Tuscany",
-      text: "An English tourist foraging near Siena in 2017 collected Jewelled Amanitas thinking they were the prized Caesar's Mushroom. A restaurant chef he showed them to immediately spotted the white gills (Caesar's has yellow) and refused to prepare them. The tourist later called it the luckiest meal he never ate.",
-      location: "Siena, Tuscany, Italy",
-    },
-    {
-      title: "Oregon Trail Mix-Up",
-      text: "During a mushroom foray on the Oregon coast in 2020, a participant placed several Jewelled Amanitas in their basket alongside chanterelles. The foray leader caught the error during the sorting session, using the striate cap margin and white veil patches to identify the species.",
-      location: "Tillamook, Oregon, USA",
-    },
-  ],
+  stories: [],
   seoQueries: [
     "jewelled amanita mushroom",
     "amanita gemmata identification",
