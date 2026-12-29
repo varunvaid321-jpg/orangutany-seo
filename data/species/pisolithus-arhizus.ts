@@ -38,7 +38,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "Similar round shape and tough exterior, but Earthball has a smooth to warty yellowish surface and a solid interior that turns dark purple-black, marbled with white veins, with age. A very young one can be nearly white inside. It has no mosaic of individual spore compartments like Dyeball's. Earthball is toxic and should never be eaten.",
+        "Similar round shape and tough exterior, but Earthball has a smooth to warty yellowish surface and a solid interior that turns dark purple-black, marbled with white veins, with age. A very young one can be nearly white inside. Common Earthball lacks Dyeball's mosaic of spore compartments. Earthball is toxic and should never be eaten.",
       externalUrl:
         "https://www.inaturalist.org/taxa/56065-Scleroderma-citrinum",
       externalSource: "iNaturalist",

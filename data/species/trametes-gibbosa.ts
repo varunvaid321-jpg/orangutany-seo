@@ -39,15 +39,6 @@ const species: SpeciesRecord = {
     },
     {
       name: "Blushing Bracket (Daedaleopsis confragosa)",
-      image: "lookalike-daedaleopsis-confragosa.jpg",
-      imageAlt: "Blushing Bracket (Daedaleopsis confragosa) from below: long, slot-like pores",
-      imageCredit: {
-        source: "iNaturalist",
-        sourceUrl: "https://www.inaturalist.org/observations/400090984",
-        author: "Gwen Englebach",
-        license: "CC0",
-        licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-      },
       distinction:
         "Similar shape and slot-like pores, but the pore surface turns pink to red when bruised and the cap is brownish.",
       externalUrl: "https://en.wikipedia.org/wiki/Daedaleopsis_confragosa",
@@ -55,15 +46,6 @@ const species: SpeciesRecord = {
     },
     {
       name: "Hairy Bracket (Trametes hirsuta)",
-      image: "lookalike-trametes-hirsuta.jpg",
-      imageAlt: "Hairy Bracket (Trametes hirsuta) from below: small, round pores",
-      imageCredit: {
-        source: "iNaturalist",
-        sourceUrl: "https://www.inaturalist.org/observations/422132592",
-        author: "chrischalfant",
-        license: "CC BY 4.0",
-        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
-      },
       distinction:
         "Hairier, greyer cap and thinner; pores small and round, not slot-like.",
       externalUrl: "https://en.wikipedia.org/wiki/Trametes_hirsuta",
@@ -71,15 +53,6 @@ const species: SpeciesRecord = {
     },
     {
       name: "Birch Mazegill (Lenzites betulinus)",
-      image: "lookalike-trametes-betulina.jpg",
-      imageAlt: "Birch Mazegill (Lenzites betulinus) from below: gill-like plates",
-      imageCredit: {
-        source: "iNaturalist",
-        sourceUrl: "https://www.inaturalist.org/observations/142214615",
-        author: "Anne Parker",
-        license: "CC BY 4.0",
-        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
-      },
       distinction:
         "Zoned, hairy caps, but with true gill-like plates underneath instead of pores.",
       externalUrl: "https://en.wikipedia.org/wiki/Lenzites_betulinus",

@@ -35,7 +35,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "This one is poisonous. Earthballs usually have thicker, tougher skin, and the inside turns purplish and then blackish with age. A very young earthball can be nearly white inside, so a white inside does not prove it is a puffball. If the inside is dark, drop it immediately. Earthballs can cause stomach upset, nausea and vomiting.",
+        "Common Earthball is poisonous: if the inside is dark, drop it, but don't trust a white inside either. Earthballs usually have thicker, tougher skin, and the inside turns purplish and then blackish with age. A very young earthball can be nearly white inside, so a white inside does not prove it is a puffball. Earthballs can cause stomach upset, nausea and vomiting.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -44,7 +44,7 @@ const species: SpeciesRecord = {
       slug: "lycoperdon-pyriforme",
       image: "lookalike-pyriforme.jpg",
       distinction:
-        "Grows on rotting wood (stumps, logs, buried wood) rather than soil. Smoother surface without the prominent gem-like warts. Slightly smaller on average. Growing on wood is a clue, not proof.",
+        "Pear-shaped Puffball grows on rotting wood (stumps, logs, buried wood) rather than soil. Smoother surface without the prominent gem-like warts. Slightly smaller on average. Growing on wood is a clue, not proof.",
       externalUrl: "https://www.inaturalist.org/taxa/972793-Apioperdon-pyriforme",
       externalSource: "iNaturalist",
     },
@@ -60,7 +60,7 @@ const species: SpeciesRecord = {
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible and good when young — the interior must be pure white and firm throughout. Always slice it in half, but only to reject it: a white inside does not prove it is safe, because a very young poisonous earthball can be nearly white inside too. If there's any yellow, olive, or brown discoloration, or if you can see the outline of a developing mushroom inside (which would mean it's a young Amanita, not a puffball), do not eat it. Mild flavor, takes on seasonings well. Slice and saute in butter.",
+    "An edible species when young, but a white inside does not prove one is safe. Slice every one in half. Do not eat it if there is any yellow, olive, brown or dark color inside, or the outline of a developing mushroom, which can mean a deadly Amanita. A very young poisonous earthball can be nearly white inside too. The flavor is mild.",
   gbifKey: 5243258,
   stories: [
     {
@@ -71,7 +71,7 @@ const species: SpeciesRecord = {
     },
     {
       title: "A Reddit Forager's First Find",
-      text: "A user on r/foraging posted their first-ever wild mushroom harvest in 2021 — a bag full of Common Puffballs from a Vermont trail. They sliced each one in half to verify the white interior, breaded and fried them, and described them as 'like mild mozzarella sticks but earthier.' A white inside alone does not prove a puffball is safe.",
+      text: "A user on r/foraging posted their first-ever wild mushroom harvest in 2021 — a bag full of Common Puffballs from a Vermont trail. They sliced each one in half, breaded and fried them, and described them as 'like mild mozzarella sticks but earthier.' A white inside alone does not prove a puffball is safe.",
       location: "Vermont, USA",
       source: "r/foraging",
       sourceUrl: "https://www.reddit.com/r/foraging/",
