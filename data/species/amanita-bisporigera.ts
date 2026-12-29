@@ -72,7 +72,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "2.5 to 10 cm across in one guide, 5 to 13 cm in another. Egg-shaped at first, flattening with age, sometimes with a low bump in the middle. Smooth, dry or slightly sticky. White to ivory, now and then tinged yellow or pink. The edge is usually without lines.",
     gills: "White gills that stay white. They are crowded, with many short gills in between, and free of the stem or nearly so.",
-    stem: "White, 5.5 to 14 cm tall and 0.5 to 2 cm thick, with a thin skirt-like ring near the top. The swollen base sits inside a white sac-like cup, which is often below the soil surface.",
+    stem: "White, 5.5 to 14 cm high, with a thickness of 0.5 to 2 cm and a thin skirt-like ring near the top. The swollen base sits inside a white sac-like cup, which is often below the soil surface.",
     flesh: "White throughout.",
     sporePrint: "White.",
     odor: "None to speak of when young, unpleasant with age.",
