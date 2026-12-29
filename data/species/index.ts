@@ -47,6 +47,7 @@ import craterellusCornucopioides from "./craterellus-cornucopioides";
 import craterellusTubaeformis from "./craterellus-tubaeformis";
 import cyclocybeAegerita from "./cyclocybe-aegerita";
 import daldiniaConcentrica from "./daldinia-concentrica";
+import desarmillariaCaespitosa from "./desarmillaria-caespitosa";
 import entolomaSinuatum from "./entoloma-sinuatum";
 import fistulinaHepatica from "./fistulina-hepatica";
 import flammulinaVelutipes from "./flammulina-velutipes";
@@ -206,6 +207,7 @@ export const allSpecies: SpeciesRecord[] = [
   craterellusTubaeformis,
   cyclocybeAegerita,
   daldiniaConcentrica,
+  desarmillariaCaespitosa,
   entolomaSinuatum,
   fistulinaHepatica,
   flammulinaVelutipes,

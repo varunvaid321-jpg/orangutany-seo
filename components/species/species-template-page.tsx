@@ -36,6 +36,8 @@ function Credit({ img }: { img: SpeciesImage }) {
   );
 }
 
+const Identified = ({ img }: { img: SpeciesImage }) => (img.identified ? <span className="block text-xs text-foreground/70">{img.identified}</span> : null);
+
 /**
  * The whole photo, never cropped. A species with a warning label has it under every photo. An edible or inedible one
  * has no warning of its own, so its main photo carries a general one: the photo is never a reason to eat a mushroom.
@@ -61,6 +63,7 @@ function Photo({ img, species, isMain = false }: { img: SpeciesImage; species: S
       )}
       <figcaption className="mt-1.5">
         {img.note && <span className="block text-sm text-foreground/80">{img.note}</span>}
+        <Identified img={img} />
         <Credit img={img} />
       </figcaption>
     </figure>
@@ -197,6 +200,7 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
                           <MarkedPhoto src={`/images/species/${sp.slug}/${img.filename}`} alt={img.alt} {...markFor(sp)} className="aspect-square" />
                           <figcaption className="px-3 py-1.5">
                             <span className="block text-sm font-semibold text-foreground">{sp.commonName}</span>
+                            <Identified img={img} />
                             <Credit img={img} />
                           </figcaption>
                         </figure>
