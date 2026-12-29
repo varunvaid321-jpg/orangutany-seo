@@ -47,17 +47,17 @@ const species: SpeciesRecord = {
       externalSource: "Wikipedia",
     },
     {
-      name: "Ringless Honey Mushroom (Desarmillaria tabescens)",
+      name: "Ringless Honey Mushroom (Desarmillaria caespitosa)",
       image: "lookalike-tabescens.jpg",
       distinction:
-        "Very similar to the honey fungus and also edible when cooked. The key difference is right in the name — it lacks a ring on the stem. Cap tends to be smoother with fewer scales. Same clustered growth habit on wood. Previously classified as Armillaria tabescens.",
-      externalUrl: "https://en.wikipedia.org/wiki/Desarmillaria_tabescens",
-      externalSource: "Wikipedia",
+        "Do not eat it: people have become ill after eating cooked ones. It looks very similar to Honey Fungus and also grows in clusters on wood. It has no ring on the stem and a dry, scaly cap, but a missing ring does not rule out the deadly Funeral Bell. Older books call the North American one Armillaria tabescens.",
+      externalUrl: "https://mdc.mo.gov/discover-nature/field-guide/ringless-honey-mushroom",
+      externalSource: "Missouri Department of Conservation",
     },
   ],
   edibility: "edible-with-caution",
   edibilityNote:
-    "Edible and widely eaten in parts of Europe and Asia, but MUST be thoroughly cooked — at least 15–20 minutes of boiling or sauteing. Raw or undercooked honey fungus contains heat-labile toxins that cause nausea, vomiting, and diarrhea. Even well-cooked, some individuals are simply intolerant and get GI upset regardless. First-timers should try a small portion. Always discard tough stems and cooking water if boiling.",
+    "Edible and widely eaten in parts of Europe and Asia, but MUST be thoroughly cooked — at least 15–20 minutes of boiling or sauteing. Raw or undercooked honey fungus contains heat-labile toxins that cause nausea, vomiting, and diarrhea. Some people have become ill even after eating well-cooked ones, sometimes 8 hours or more after the meal. A small portion does not show that it is safe for you. Always discard tough stems and cooking water if boiling.",
   gbifKey: 2536891,
   stories: [
     {

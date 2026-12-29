@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       name: "Shaggy Parasol (Chlorophyllum rhacodes)",
       slug: "chlorophyllum-rhacodes",
       distinction:
-        "Much larger (cap 10-20 cm), with coarser shaggy scales and flesh that turns orange-red when cut. The size difference is the most obvious: Deadly Dapperlings are small mushrooms. Any parasol-type mushroom under 10 cm cap diameter should be approached with extreme caution.",
+        "Much larger (cap 10-20 cm), with coarser shaggy scales and flesh that turns orange-red when cut. Deadly Dapperlings are small, so never eat a small parasol-type mushroom. A bigger cap does not prove one is safe: Shaggy Parasol makes some people ill, and the poisonous Green-Spored Parasol can grow just as large.",
     },
     {
       name: "Parasol Mushroom (Macrolepiota procera)",

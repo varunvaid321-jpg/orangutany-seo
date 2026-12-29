@@ -13,12 +13,12 @@ const species: SpeciesRecord = {
     genus: "Macrolepiota",
   },
   summary:
-    "Meet the absolute unit of the mushroom world. The Parasol Mushroom can tower over 30 cm tall with a cap the size of a dinner plate — and in Central Europe, people literally bread and fry that cap like a schnitzel. It's one of the best wild edibles out there, and once you've seen a mature one, you won't mistake it for anything else.",
+    "Meet the absolute unit of the mushroom world. The Parasol Mushroom can tower over 30 cm tall with a cap the size of a dinner plate — and in Central Europe, people literally bread and fry that cap like a schnitzel. But even large, mature ones have been mistaken for others: the poisonous Green-Spored Parasol can look very similar.",
   description:
     "If you've ever walked through a European meadow in autumn and spotted what looks like a drumstick standing in the grass, congratulations — you've found a Parasol. Young specimens look exactly like a drum mallet: a round, closed cap perched on top of a tall, slender stem. As they mature, that cap opens out into a massive parasol shape (hence the name), sometimes reaching 30-40 cm across. They're genuinely impressive mushrooms, the kind that make you stop and take a photo.\n\nIn Czech Republic, Poland, Hungary, and across Central Europe, the Parasol is a culinary institution. People pick the big flat caps, dip them in egg and breadcrumbs, and pan-fry them like a Wiener Schnitzel. Seriously — \"mushroom schnitzel\" is a thing, and it's delicious. The stem is too tough and fibrous to eat, so foragers snap it off and use just the cap. Some folks dry the stems and grind them into a powder for seasoning soups and stocks.\n\nThe Parasol is a saprotrophic mushroom, meaning it feeds on decaying organic matter rather than forming partnerships with trees. You'll find it in grasslands, meadow edges, forest clearings, parks, and even gardens. It tends to pop up in the same spots year after year, so once you find a patch, mark it on your mental map. Just be absolutely sure you can tell it apart from its toxic look-alikes — especially the green-spored Chlorophyllum molybdites in North America, which sends more people to the hospital than any other mushroom on the continent.",
   identification: {
     cap: "10–30 cm across (sometimes even larger). Starts as a closed, egg-shaped drum mallet on the stem. Opens flat with age, becoming parasol-shaped with a distinct raised bump (umbo) in the center. Surface is pale cream to tan, covered with large brown scales that get sparser toward the edges. The scales are shaggy and distinctive — like someone stuck bits of brown paper to it.",
-    gills: "White to cream, densely packed, free from the stem. They don't change color when bruised — this is important for distinguishing from toxic look-alikes. A white spore print confirms the ID.",
+    gills: "White to cream, densely packed, free from the stem. They don't change color when bruised, but that does not rule out a poisonous look-alike. A white spore print does not confirm it: the deadly Death Cap and Deadly Dapperling have white prints too. A green print means the poisonous Green-Spored Parasol.",
     stem: "15–30 cm tall, slender (1–2 cm thick), with a prominent snakeskin-like pattern of brown zigzag bands. The base has a noticeable bulb. A large, thick, movable double ring sits partway up — you can slide it up and down the stem like a bracelet. This sliding ring is a key identification feature.",
     sporePrint: "White to very pale cream.",
     odor: "Pleasant, mildly nutty. Nothing alarming.",
@@ -45,7 +45,7 @@ const species: SpeciesRecord = {
       slug: "chlorophyllum-molybdites",
       image: "lookalike-molybdites.jpg",
       distinction:
-        "The most commonly eaten poisonous mushroom in North America. Looks very similar when young but the spore print is distinctly green (not white). Mature gills develop a greenish tinge. Causes severe vomiting and diarrhea. If you're in North America, ALWAYS take a spore print before eating any parasol-type mushroom.",
+        "The most commonly eaten poisonous mushroom in North America. Looks very similar when young but the spore print is distinctly green (not white). Mature gills develop a greenish tinge. Causes severe vomiting and diarrhea. A green print is a reason to throw it away, but a white print does not prove a mushroom is safe.",
       externalUrl:
         "https://en.wikipedia.org/wiki/Chlorophyllum_molybdites",
       externalSource: "Wikipedia",
