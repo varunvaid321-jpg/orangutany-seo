@@ -119,7 +119,7 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 
 ## Building the page
 
-1. Run `npm run species:find -- "name"` for the common, scientific and older names. If the species has a page, stop. Open any page it calls similar.
+1. Run `npm run species:find -- "name"` for the common, scientific and older names. If the species has a page, stop. If it says POSSIBLE DUPLICATE, stop too: sources can disagree on whether two names are one mushroom, and the mycologist settles that before a page is started.
 2. Copy the approved sheet to `data/fact-sheets/<slug>.md`.
 3. Write `data/species/<slug>.ts` with `template: 2`. Use `scripts/fixtures/made-up-species.ts` for the shape. Leave `funFacts` and `seoQueries` empty.
 4. Add it to `data/species/index.ts`, and add the look-alike entry on the other species' page. Then run `npm run species:update`, which looks up its older names and adds it to `docs/SPECIES-LIST.md`.

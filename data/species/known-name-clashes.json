@@ -1,18 +1,58 @@
 [
  {
   "pages": [
-   "amanita-caesarea",
-   "leucocoprinus-birnbaumii"
+   "tuber-aestivum",
+   "tuber-borchii"
   ],
-  "name": "Agaricus aureus",
-  "why": "Different mushrooms. iNaturalist lists this old name under both."
+  "name": "Tuber aestivum",
+  "why": "Different truffles, each with its own GBIF record. GBIF lists a second use of the name, by Fries, under Bianchetto Truffle."
  },
  {
   "pages": [
-   "clitocybe-nuda",
-   "lepista-saeva"
+   "lepiota-cristata",
+   "suillus-granulatus"
   ],
-  "name": "Tricholoma personatum",
-  "why": "Wood Blewit and Field Blewit are different mushrooms. iNaturalist lists this old name under both."
+  "name": "Agaricus granulatus",
+  "why": "Different mushrooms: one has gills, the other has pores. Early botanists gave the name to both."
+ },
+ {
+  "pages": [
+   "armillaria-mellea",
+   "trametes-versicolor"
+  ],
+  "name": "Agaricus versicolor",
+  "why": "Different mushrooms: a gilled mushroom and a bracket fungus. Early botanists gave the name to both."
+ },
+ {
+  "pages": [
+   "gyromitra-esculenta",
+   "morchella-esculenta"
+  ],
+  "name": "Helvella esculenta",
+  "why": "Different mushrooms: False Morel and Common Morel. Early botanists gave the name to both."
+ },
+ {
+  "pages": [
+   "amanita-phalloides",
+   "amanita-virosa"
+  ],
+  "name": "Agaricus virosus",
+  "why": "Different mushrooms: Death Cap and Destroying Angel, each with its own GBIF record. The old name was used for both."
+ },
+ {
+  "pages": [
+   "amanita-caesarea",
+   "hygrophoropsis-aurantiaca"
+  ],
+  "name": "Agaricus aurantiacus",
+  "why": "Different mushrooms: Caesar's Mushroom and False Chanterelle. Early botanists gave the name to both."
+ },
+ {
+  "pages": [
+   "bolbitius-titubans",
+   "tricholoma-equestre"
+  ],
+  "name": "Agaricus equestris",
+  "why": "Different mushrooms: Yellow Fieldcap and Yellow Knight. Early botanists gave the name to both."
  }
 ]
