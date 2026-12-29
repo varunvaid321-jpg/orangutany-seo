@@ -26,7 +26,7 @@ export function LocalList({ scope, limit }: { scope: Scope; limit: number }) {
         {rows.map((r) => {
           const s = getSpeciesBySlug(r.slug)!;
           const img = getCardImage(s);
-          const compare = s.lookAlikes.find((la) => la.slug && getSpeciesBySlug(la.slug));
+          const compare = s.lookAlikes.find((la) => la.slug && !la.textOnly && getSpeciesBySlug(la.slug));
           return (
             <li key={r.slug} className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
               <Link href={`/mushrooms/${s.slug}`} className="relative block">

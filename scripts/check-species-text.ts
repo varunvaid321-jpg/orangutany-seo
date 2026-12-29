@@ -5,6 +5,7 @@
 import { existsSync } from "node:fs";
 import { allSpecies, getSpeciesBySlug } from "../data/species/index";
 import { shareWarning } from "../components/species/edibility-badge";
+import { getComparisonBySlug } from "../lib/comparisons";
 import { speciesFaqSchema } from "../lib/schema";
 
 const problems: string[] = [];
@@ -60,6 +61,22 @@ for (const s of allSpecies) {
     if (!l.image || !existsSync(`public/images/species/${s.slug}/${l.image}`)) problems.push(`${s.slug}: no photo file for ${l.name}`);
     if (!c.author || !c.source || !c.license || !/^https:/.test(c.sourceUrl) || !/^https:/.test(c.licenseUrl)) problems.push(`${s.slug}: photo credit for ${l.name} is not complete`);
     if (!/^(CC0|CC BY(-SA)? \d\.\d|Public domain)$/.test(c.license)) problems.push(`${s.slug}: photo licence "${c.license}" is not free to use`);
+  }
+}
+
+// A card without photos still needs its danger label, which comes from the look-alike's own page. It must not make a
+// comparison page or push another look-alike out of the search answer, and a written search description names every poisonous one.
+for (const s of allSpecies) {
+  const answer = speciesFaqSchema(s).mainEntity.find((q) => q.name.startsWith("What mushrooms look like"))?.acceptedAnswer.text ?? "";
+  for (const l of s.lookAlikes.filter((x) => x.textOnly)) {
+    if (!l.slug || !getSpeciesBySlug(l.slug)) problems.push(`${s.slug}: text-only card ${l.name} has no page, so no danger label`);
+    if (!answer.includes(l.name)) problems.push(`${s.slug}: search answer leaves out ${l.name}`);
+    if (s.lookAlikes.filter((x) => !x.textOnly).slice(0, 3).some((x) => !answer.includes(x.name))) problems.push(`${s.slug}: a text-only card pushed a look-alike out of the search answer`);
+    if (l.slug && getComparisonBySlug([s.slug, l.slug].sort().join("-vs-")) && !getSpeciesBySlug(l.slug)?.lookAlikes.some((x) => x.slug === s.slug && !x.textOnly)) problems.push(`${s.slug}: text-only card ${l.name} made a comparison page`);
+  }
+  if (s.searchText && s.lookAlikes.some((l) => l.textOnly)) for (const l of s.lookAlikes) {
+    const other = l.slug ? getSpeciesBySlug(l.slug) : undefined;
+    if (other && ["toxic", "deadly"].includes(other.edibility) && !s.searchText.includes(other.commonName)) problems.push(`${s.slug}: searchText leaves out the poisonous ${other.commonName}`);
   }
 }
 

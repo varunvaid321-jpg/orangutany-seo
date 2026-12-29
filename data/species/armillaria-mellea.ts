@@ -48,11 +48,10 @@ const species: SpeciesRecord = {
     },
     {
       name: "Ringless Honey Mushroom (Desarmillaria caespitosa)",
-      image: "lookalike-tabescens.jpg",
+      slug: "desarmillaria-caespitosa",
+      textOnly: true,
       distinction:
         "Do not eat it: people have become ill after eating cooked ones. It looks very similar to Honey Fungus and also grows in clusters on wood. It has no ring on the stem and a dry, scaly cap, but a missing ring does not rule out the deadly Funeral Bell. Older books call the North American one Armillaria tabescens.",
-      externalUrl: "https://mdc.mo.gov/discover-nature/field-guide/ringless-honey-mushroom",
-      externalSource: "Missouri Department of Conservation",
     },
   ],
   edibility: "edible-with-caution",

@@ -11,7 +11,7 @@ import { EdibilityBadge, shareWarning } from "@/components/species/edibility-bad
 import { DistributionMapSection } from "@/components/species/distribution-map";
 import { FieldViews } from "@/components/species/field-views";
 import { ScanLink } from "@/components/species/scan-link";
-import { MarkedPhoto, ComparisonDisclaimer, markFor } from "@/components/species/safety-mark";
+import { MarkedPhoto, SafetyMark, ComparisonDisclaimer, markFor } from "@/components/species/safety-mark";
 import { getAuthor } from "@/lib/authors";
 import Link from "next/link";
 import { getCardImage } from "@/lib/card-image";
@@ -241,6 +241,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
                     {/* The text moves under the photos when large text leaves it less than 12rem beside them */}
                     <div className="flex flex-col sm:flex-row sm:flex-wrap gap-0">
+                      {!la.textOnly && (
                       <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))] sm:w-72 sm:max-w-full flex-shrink-0">
                         <figure className="m-0">
                           <MarkedPhoto
@@ -274,7 +275,9 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                           </figcaption>
                         </figure>
                       </div>
+                      )}
                       <div className="flex flex-col justify-center p-3 sm:min-w-0 sm:flex-1 sm:basis-48">
+                        {la.textOnly && <SafetyMark {...markFor(linkedSpecies)} className="mb-2 self-start rounded" />}
                         {la.slug && linkedSpecies ? (
                           <Link href={`/mushrooms/${la.slug}`} className="text-sm font-semibold text-primary hover:underline">
                             {la.name}
@@ -283,7 +286,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                           <h3 className="text-sm font-semibold text-foreground">{la.name}</h3>
                         )}
                         <p className="mt-1 text-xs leading-relaxed text-foreground/80">{la.distinction}</p>
-                        {la.slug && linkedSpecies && (
+                        {la.slug && linkedSpecies && !la.textOnly && (
                           <Link
                             href={`/compare/${[species.slug, la.slug].sort().join("-vs-")}`}
                             className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline"
@@ -345,7 +348,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
             // 2. Look-alike species in our DB (max 1)
             for (const la of species.lookAlikes) {
               if (related.length >= 3) break;
-              if (la.slug && !used.has(la.slug)) {
+              if (la.slug && !la.textOnly && !used.has(la.slug)) {
                 const match = others.find((s) => s.slug === la.slug);
                 if (match) { related.push(match); used.add(match.slug); }
               }

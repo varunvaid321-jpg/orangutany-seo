@@ -32,6 +32,8 @@ const species: SpeciesRecord = {
   lookAlikes: [
     {
       name: "Brown Rollrim (Paxillus involutus)",
+      slug: "paxillus-involutus",
+      textOnly: true,
       distinction:
         "Brown Rollrim is poisonous and can kill, and it has been mistaken for Saffron Milk Cap in New Zealand. Its gills turn brown when bruised, and it has no orange milk. Both can have a rolled-in cap edge and gills that run down the stem. If you see no clear orange milk, leave it alone. Orange milk alone does not prove a mushroom is safe.",
     },
@@ -59,6 +61,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "edible",
+  searchText:
+    "Poisonous look-alikes of Saffron Milk Cap: Brown Rollrim, which can kill, and Woolly Milk Cap. Orange milk alone does not prove a mushroom is safe.",
   edibilityNote:
     "A prized edible mushroom across the Mediterranean world with a firm texture and mildly nutty, slightly resinous flavor. Best grilled, roasted, or sauteed. In Catalonia, traditionally grilled over vine cuttings (a la brasa) and served with alioli. Can also be pickled or preserved in olive oil. The carotenoid pigments may temporarily tint urine orange-red after consuming large quantities; this is harmless. Milk that is not orange is a reason to leave a mushroom alone, but orange milk does not prove it is safe. The poisonous Brown Rollrim, which can kill, has been mistaken for this one.",
   gbifKey: 5248629,
