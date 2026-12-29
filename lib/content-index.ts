@@ -1,6 +1,9 @@
 // Central typed index of all content pages and relationships.
 // Used by: related content blocks, hub pages, sitemap, nav.
 
+import { HUB, hrefOf, readyCountries } from "@/lib/rare-by-country";
+import { FUNERAL_BELL_READY, SEASON_READY } from "@/lib/season-pages";
+
 export type ContentType = "species" | "article" | "guide" | "hub" | "author" | "resource";
 export type FunnelRole = "discovery" | "trust" | "conversion";
 export type CtaType = "identify" | "upload" | "signup" | "try-app" | "distribution" | "none";
@@ -82,6 +85,54 @@ export const hubs: ContentEntry[] = [
     featured: false,
   },
 ];
+
+const seasonPages: ContentEntry[] = [
+  {
+    title: "When Is Mushroom Season in Australia? Month by Month",
+    slug: "/articles/mushroom-season-australia",
+    type: "article",
+    summary: "April to July, with May the busiest month. The peak in each state, and when death caps appear.",
+    keyword: "mushroom season australia",
+    ctaType: "identify",
+    hub: "/articles",
+    relatedSlugs: ["/articles/australian-mushroom-poisoning", "/mushrooms/amanita-phalloides"],
+    published: true,
+    featured: false,
+    author: "elena-marchetti",
+  },
+  {
+    title: "When Is Mushroom Season in New Zealand? Month by Month",
+    slug: "/articles/mushroom-season-new-zealand",
+    type: "article",
+    summary: "April and May. Sightings month by month, and when death caps appear.",
+    keyword: "mushroom season new zealand",
+    ctaType: "identify",
+    hub: "/articles",
+    relatedSlugs: ["/articles/mushrooms-by-region", "/mushrooms/amanita-phalloides"],
+    published: true,
+    featured: false,
+    author: "elena-marchetti",
+  },
+];
+const seasonEntries = seasonPages.filter((_, i) => (i === 0 ? SEASON_READY.au : SEASON_READY.nz));
+
+const funeralBellEntries: ContentEntry[] = FUNERAL_BELL_READY
+  ? [
+  {
+    title: "Funeral Bell Look-Alikes: 20 Mushrooms Compared",
+    slug: "/articles/funeral-bell-look-alikes",
+    type: "article",
+    summary: "The deadly Funeral Bell looks like many small brown mushrooms. What differs, and links to 20 side-by-side comparisons.",
+    keyword: "funeral bell look alikes",
+    ctaType: "identify",
+    hub: "/articles",
+    relatedSlugs: ["/mushrooms/galerina-marginata", "/articles/how-to-identify-poisonous-mushrooms"],
+    published: true,
+    featured: false,
+    author: "elena-marchetti",
+  },
+    ]
+  : [];
 
 // --- Articles ---
 export const articles: ContentEntry[] = [
@@ -605,6 +656,22 @@ export const articles: ContentEntry[] = [
     featured: false,
     author: "orangutany-team",
   },
+  // These join the list, and the sitemap, only when their photos are in.
+  ...readyCountries.map((c): ContentEntry => ({
+    title: c.title,
+    slug: hrefOf(c),
+    type: "article",
+    summary: c.description,
+    keyword: c.title.toLowerCase(),
+    ctaType: "try-app",
+    hub: "/articles",
+    relatedSlugs: [HUB, "/articles/what-makes-mushroom-rare"],
+    published: true,
+    featured: false,
+    author: "elena-marchetti",
+  })),
+  ...seasonEntries,
+  ...funeralBellEntries,
 ];
 
 // --- Guides (practical how-to content) ---

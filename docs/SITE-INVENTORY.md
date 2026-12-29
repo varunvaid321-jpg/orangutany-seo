@@ -58,6 +58,11 @@ Hub: `/articles`
 | /articles/mushroom-poisoning-immigrant-communities | Cultural lookalike danger |
 | /articles/truffle-fraud-problem | Truffle industry fraud |
 
+### Waiting for photos (built, hidden from Google and all lists until ready)
+
+- Rarest mushrooms by country, under `/articles/rarest-mushrooms-in-the-world`: Italy, United States, Canada, Mexico, Australia, New Zealand, Germany. Data and readiness: `lib/rare-by-country.ts`
+- `/articles/funeral-bell-look-alikes`, `/articles/mushroom-season-australia`, `/articles/mushroom-season-new-zealand`. Readiness flags: `lib/season-pages.ts`
+
 ## Recipes (8, under /articles/cooking-wild-mushrooms/)
 
 Source of truth: `data/recipes.ts`

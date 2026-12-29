@@ -2,6 +2,7 @@ import { getContentByHub } from "@/lib/content-index";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/shared/breadcrumb";
 import { CtaBlock } from "@/components/shared/cta-block";
 import { websiteSchema } from "@/lib/schema";
+import { hrefOf, readyCountries } from "@/lib/rare-by-country";
 import Link from "next/link";
 
 export const metadata = {
@@ -28,6 +29,7 @@ const categories: { label: string; slugs: string[] }[] = [
       "/articles/spore-print-limits",
       "/articles/mushroom-yellow-bruising",
       "/articles/mushroom-cup-volva",
+      "/articles/funeral-bell-look-alikes",
       "/articles/funeral-bell-buried-wood",
     ],
   },
@@ -55,6 +57,8 @@ const categories: { label: string; slugs: string[] }[] = [
       "/articles/largest-living-organism-fungus",
       "/articles/mycoremediation-fungi-cleaning-pollution",
       "/articles/climate-change-mushroom-season",
+      "/articles/mushroom-season-australia",
+      "/articles/mushroom-season-new-zealand",
     ],
   },
   {
@@ -63,6 +67,7 @@ const categories: { label: string; slugs: string[] }[] = [
       "/articles/cooking-wild-mushrooms",
       "/articles/most-expensive-mushrooms",
       "/articles/rarest-mushrooms-in-the-world",
+      ...readyCountries.map(hrefOf),
       "/articles/truffle-fraud-problem",
     ],
   },

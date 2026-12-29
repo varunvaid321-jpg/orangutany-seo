@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Breadcrumb } from "@/components/shared/breadcrumb";
 import { CtaBlock } from "@/components/shared/cta-block";
 import { WholePhoto } from "@/components/whole-photo";
+import { hrefOf, readyCountries } from "@/lib/rare-by-country";
 
 export const metadata: Metadata = {
   title: "What Is the Rarest Mushroom in the World? 10 Remarkable Fungi",
@@ -455,6 +456,23 @@ export default function RarestMushroomsPage() {
             ))}
           </section>
         ))}
+
+        {readyCountries.length > 0 && (
+          <section className="mt-12 text-base leading-relaxed text-foreground/80">
+            <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
+              The rarest mushrooms by country
+            </h2>
+            <ul className="mt-3 list-disc space-y-1 pl-5">
+              {readyCountries.map((c) => (
+                <li key={c.slug}>
+                  <Link href={hrefOf(c)} className={link}>
+                    {c.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="mt-12 space-y-4 text-base leading-relaxed text-foreground/80">
           <h2 className="font-[family-name:var(--font-heading)] text-xl font-bold text-foreground">
