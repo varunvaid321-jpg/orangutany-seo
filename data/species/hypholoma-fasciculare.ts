@@ -49,6 +49,8 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "toxic",
+  searchText:
+    "Sulphur Tuft is poisonous, and its bitter taste does not reliably stop people from eating it. Toxic: not safe to eat. Look-alikes: Sheathed Woodtuft, Brick Cap.",
   edibilityNote:
     "Contains fasciculol E and other toxic sesquiterpenes. It tastes very bitter, but that does not reliably stop people from eating it. Eating it causes nausea, vomiting, and diarrhea, followed by delayed liver and kidney damage over 2 to 6 days. Fatal cases have been reported. Cooking does not eliminate the bitterness or the toxins. Even small quantities can cause gastrointestinal distress.",
   gbifKey: 3293632,
