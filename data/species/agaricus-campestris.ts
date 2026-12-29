@@ -49,8 +49,15 @@ const species: SpeciesRecord = {
       externalSource: "Wikipedia",
     },
     {
-      name: "White Dapperling (Leucoagaricus leucothites)",
-      image: "lookalike-leucothites.jpg",
+      name: "White Dapperling (Leucocoprinus leucothites)",
+      image: "lookalike-leucoagaricus-leucothites.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/96546954",
+        author: "Mandy Hackney",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
         "Grows in similar grassy habitats and looks like a white Field Mushroom at first glance. Key difference: its gills start WHITE (not pink) and slowly turn pinkish, then brown. The spore print is white to pale cream, not dark brown. Some people eat it, but it's been confused with deadly species and is best avoided.",
       externalUrl:

@@ -246,8 +246,10 @@ export default function MushroomsInYourYardPage() {
               <p className="mt-2 text-sm leading-relaxed text-foreground/80">
                 Little white balls sitting in your grass. Kids love stomping on
                 them because they puff out a cloud of brown spores, which,
-                honestly, is pretty satisfying. Puffballs are edible when
-                they&apos;re young and the inside is pure white. If you slice one
+                honestly, is pretty satisfying. Common Puffballs are an edible
+                species when they&apos;re young and pure white inside, but a
+                white inside alone doesn&apos;t prove one is safe: a very young
+                poisonous earthball can be nearly white too. If you slice one
                 open and it&apos;s yellow, brown, or has any internal structure
                 that looks like a tiny mushroom forming, don&apos;t eat it.
                 That&apos;s either an old puffball or, worst case, a young

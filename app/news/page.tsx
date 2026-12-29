@@ -30,6 +30,11 @@ export default function NewsIndexPage() {
                 <p className="mt-2 text-sm text-foreground/75">{n.dek}</p>
               </div>
             </Link>
+            <p className="mt-1 px-4 text-xs text-muted-foreground">
+              Photo: {n.photo.author} /{" "}
+              <a href={n.photo.sourcePage} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{n.photo.site}</a>{" "}
+              (<a href={n.photo.licenseUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{n.photo.license}</a>)
+            </p>
           </li>
         ))}
       </ul>

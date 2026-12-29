@@ -15,7 +15,7 @@ const species: SpeciesRecord = {
   summary:
     "A mushroom that can grow to the size of a basketball — or bigger. The Giant Puffball is one of the easiest fungi on the planet to identify, and when you find a fresh young one, you've basically stumbled onto a free volleyball-sized block of mild, edible mushroom meat.",
   description:
-    "If you've ever been walking through a meadow and thought someone left a soccer ball in the grass, congratulations — you may have just found a Giant Puffball. These things are absurd. They can reach 50 cm (20 inches) or more across and weigh several kilograms. The largest recorded specimens have tipped the scales at over 20 kg.\n\nWhen young and fresh, the interior is pure white, firm, and has a texture like tofu or marshmallow. This is when it's edible — slice it into thick steaks, bread and fry it, or cube it into stir-fries. The moment the inside starts turning yellow or olive-green, you're looking at trillions of spores maturing, and it's no longer good to eat. A single mature Giant Puffball can produce around 7 trillion spores. If every one germinated and grew to full size, the resulting fungal mass would be about 800 times the size of Earth.\n\nThey pop up seemingly overnight in meadows, pastures, parks, and woodland edges — anywhere there's rich, disturbed soil. You'll often find them in the same spot year after year because the underground mycelium persists. Despite their size, they have no stem, no gills, no cap in the traditional sense — just one big round blob of fungus sitting on the ground.",
+    "If you've ever been walking through a meadow and thought someone left a soccer ball in the grass, congratulations — you may have just found a Giant Puffball. These things are absurd. They can reach 50 cm (20 inches) or more across and weigh several kilograms. The largest recorded specimens have tipped the scales at over 20 kg.\n\nWhen young and fresh, the interior is pure white, firm, and has a texture like tofu or marshmallow. The moment the inside starts turning yellow or olive-green, you're looking at trillions of spores maturing, and it's no longer good to eat. A white inside alone does not prove it is safe: a very young poisonous earthball can be nearly white inside too. A single mature Giant Puffball can produce around 7 trillion spores. If every one germinated and grew to full size, the resulting fungal mass would be about 800 times the size of Earth.\n\nThey pop up seemingly overnight in meadows, pastures, parks, and woodland edges — anywhere there's rich, disturbed soil. You'll often find them in the same spot year after year because the underground mycelium persists. Despite their size, they have no stem, no gills, no cap in the traditional sense — just one big round blob of fungus sitting on the ground.",
   identification: {
     cap: "Not really a cap — it's a round to slightly flattened sphere, 10–50 cm (sometimes larger). Smooth white skin when young that becomes leathery and tan-brown with age. No visible pores or gills on the outside. Eventually cracks open to release clouds of olive-brown spores.",
     stem: "Essentially absent. Attaches to the ground via a small cord-like base. No ring, no volva, no stalk to speak of.",
@@ -33,7 +33,7 @@ const species: SpeciesRecord = {
       slug: "scleroderma-citrinum",
       image: "lookalike-scleroderma.jpg",
       distinction:
-        "The dangerous one to watch for. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and the inside is purplish-black even when young — not white. If you slice it open and see anything other than pure white, put it down. Earthballs cause vomiting and gastrointestinal distress.",
+        "The dangerous one to watch for. Common Earthball is poisonous: put down anything not pure white inside, and don't trust white alone. Earthballs are smaller (5–12 cm), have a thick, tough, yellowish-brown skin with a rough warty texture, and an inside that turns purplish and then blackish with age. A very young one can be nearly white inside, so a white inside does not prove it is a puffball. If you slice it open and see anything other than pure white, put it down. Earthballs cause vomiting and gastrointestinal distress.",
       externalUrl: "https://www.inaturalist.org/taxa/55927-Scleroderma-citrinum",
       externalSource: "iNaturalist",
     },
@@ -42,23 +42,30 @@ const species: SpeciesRecord = {
       slug: "lycoperdon-perlatum",
       image: "lookalike-lycoperdon.jpg",
       distinction:
-        "Much smaller — golf ball to tennis ball sized. Covered in tiny spines or bumps that rub off. Has a visible stem-like base. Also edible when the interior is white, so this is a friendly look-alike. The key difference is simply size — Giant Puffballs dwarf these.",
+        "Much smaller — golf ball to tennis ball sized. Covered in tiny spines or bumps that rub off. Has a visible stem-like base. Also an edible species when young, but a white inside alone does not prove it is safe. The key difference is simply size — Giant Puffballs dwarf these.",
       externalUrl: "https://www.inaturalist.org/taxa/48443-Lycoperdon-perlatum",
       externalSource: "iNaturalist",
     },
     {
       name: "Purple-Spored Puffball (Calvatia cyathiformis)",
       slug: "calvatia-cyathiformis",
-      image: "lookalike-cyathiformis.jpg",
+      image: "lookalike-calvatia-cyathiformis.jpg",
+      imageCredit: {
+        source: "iNaturalist",
+        sourceUrl: "https://www.inaturalist.org/observations/31871428",
+        author: "Patty Mitchum",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
       distinction:
-        "A close relative that's also edible when young. Slightly smaller, more pear-shaped, and develops a purple-tinged interior as spores mature (vs. olive-brown in Giant Puffball). Often found in similar habitats. Not dangerous — just a different species.",
+        "A close relative that's also edible when young. Slightly smaller, more pear-shaped, and develops a purple-tinged interior as spores mature (vs. olive-brown in Giant Puffball). Often found in similar habitats. Not dangerous — just a different species. A white inside alone does not prove it is one of the two.",
       externalUrl: "https://www.inaturalist.org/taxa/153296-Calvatia-cyathiformis",
       externalSource: "iNaturalist",
     },
   ],
   edibility: "edible",
   edibilityNote:
-    "Edible and delicious when young and the interior is uniformly pure white. Slice it open before eating — if there's any yellow, green, or brown discoloration inside, it's past its prime and should not be eaten. Also check that the interior is featureless white flesh with no outline of a developing mushroom inside (which would indicate a young Amanita egg, not a puffball). Commonly sliced into steaks and pan-fried with butter, or breaded and deep-fried.",
+    "An edible species when young, but a white inside does not prove one is safe. Slice every one in half. Throw it away if there is any yellow, green, brown or dark color inside, or the outline of a developing mushroom, which can mean a deadly Amanita. A very young poisonous earthball can be nearly white inside too.",
   gbifKey: 2536058,
   stories: [
     {
