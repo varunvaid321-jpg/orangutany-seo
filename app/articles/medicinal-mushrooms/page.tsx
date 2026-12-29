@@ -179,39 +179,44 @@ export default function MedicinalMushroomsPage() {
           {/* --- Turkey Tail --- */}
           <section>
             <h2 className="text-xl font-bold text-foreground">
-              Turkey Tail (Trametes versicolor): The One With Actual
-              Pharmaceutical Approval
+              Turkey Tail (Trametes versicolor): What the PSK Research
+              Shows
             </h2>
             <div className="mt-4 space-y-3">
               <p>
                 <Link href="/mushrooms/trametes-versicolor" className="text-primary underline hover:text-primary/80 transition">Turkey tail</Link> contains a compound called PSK
-                (polysaccharopeptide, also known as krestin), which has been
-                approved as an adjunct cancer therapy in Japan since the 1980s.
-                Read that again. This is not some fringe supplement claim. PSK
-                is a prescription pharmaceutical used alongside chemotherapy in
-                Japanese oncology. It has been the subject of dozens of clinical
-                trials in gastric, colorectal, and lung cancers.
+                (polysaccharide K, also known as krestin). According to the{" "}
+                <a href="https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition">US National Cancer Institute</a>,
+                PSK is an approved product in Japan and has been used there
+                alongside standard cancer treatment since the mid-1970s. It has
+                been studied in gastric, colorectal, and lung cancers. In the
+                US, the FDA has not approved turkey tail or PSK to treat cancer
+                or any other medical condition.
               </p>
               <p>
-                The key word is &ldquo;adjunct.&rdquo; PSK is used alongside
-                conventional treatment, not instead of it. The evidence suggests
-                it may improve survival rates when combined with chemotherapy,
-                likely through immune system modulation. A meta-analysis of
-                randomized controlled trials found that PSK combined with
-                chemotherapy improved 5-year survival in gastric cancer patients
-                compared to chemotherapy alone
+                PSK is an add-on. It is used alongside conventional treatment,
+                not instead of it. A meta-analysis of older
+                trials in stomach cancer reported longer survival with PSK plus
+                chemotherapy than with chemotherapy alone
                 <sup className="text-xs text-muted-foreground"> Oba et al., 2007</sup>.
+                Other studies found no clear difference, and treatment has
+                changed since then. None of this shows that a supplement helps
+                people live longer. See the{" "}
+                <a href="https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition">National Cancer Institute review</a>.
               </p>
               <p>
-                In the US, a Phase I clinical trial funded by Paul Stamets
-                (through Fungi Perfecti) tested turkey tail extract in breast
-                cancer patients who had completed radiation therapy. The study
-                found evidence of immune activation, specifically increased
-                natural killer cell activity, at higher doses
+                In the US, a{" "}
+                <a href="https://pubmed.ncbi.nlm.nih.gov/22701186/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition">Phase I clinical trial</a>{" "}
+                funded by the National Institutes of Health and the Gateway for
+                Cancer Research tested a turkey tail preparation in women with
+                breast cancer who had completed radiation therapy. Nine of the
+                eleven women finished it, and nine side effects were reported, one
+                of them severe. The authors reported trends toward higher
+                lymphocyte counts, and toward higher natural killer cell activity
+                at the middle dose
                 <sup className="text-xs text-muted-foreground"> Torkelson et al., 2012</sup>.
-                It was a small, early-phase safety trial, not a proof of
-                efficacy. But it demonstrated that oral turkey tail extract could
-                produce measurable immunological changes.
+                It was a small, early-phase safety trial. It did not test whether
+                turkey tail treats cancer.
               </p>
               <p>
                 Here is what you need to understand: the PSK approved in Japan
@@ -298,7 +303,7 @@ export default function MedicinalMushroomsPage() {
               loading="lazy"
             />
             <figcaption className="mt-2 text-center text-xs text-muted-foreground">
-              Turkey tail (Trametes versicolor), the only medicinal mushroom with pharmaceutical approval in Japan — Photo: NorbertNagel / <a href="https://commons.wikimedia.org/wiki/File:Trametes_versicolor_-_Coriolus_versicolor_-_Polyporus_versicolor_-_Schmetterlingstramete_-_Bunte_Tramete_-_Schmetterlingsporling_-_01.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
+              Turkey tail (Trametes versicolor), the source of PSK, an extract used in Japan alongside standard cancer treatment — Photo: NorbertNagel / <a href="https://commons.wikimedia.org/wiki/File:Trametes_versicolor_-_Coriolus_versicolor_-_Polyporus_versicolor_-_Schmetterlingstramete_-_Bunte_Tramete_-_Schmetterlingsporling_-_01.jpg" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Wikimedia Commons</a> (CC BY-SA 3.0)
             </figcaption>
           </figure>
 
@@ -488,8 +493,8 @@ export default function MedicinalMushroomsPage() {
               </p>
               <p>
                 The medicinal mushrooms space is not all hype. Lion&apos;s mane
-                has genuine promise. Turkey tail has actual pharmaceutical
-                validation in Japan. The biology is real and worth studying. But
+                has genuine promise. PSK, an extract of turkey tail, has
+                been studied in cancer trials in Japan. The biology is real and worth studying. But
                 the distance between a promising in vitro finding and a proven
                 human health intervention is vast, and most of these species
                 have not crossed it yet. Be skeptical of anyone who tells you
