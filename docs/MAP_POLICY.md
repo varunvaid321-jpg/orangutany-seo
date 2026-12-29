@@ -1,5 +1,7 @@
 # Map Policy
 
+> Superseded where it differs: `docs/DESIGN_LOCKS.md` and `scripts/curated-repair.py` decide how maps are made.
+
 ## Architecture
 
 All map rendering follows `docs/DESIGN_LOCKS.md` map architecture lock.

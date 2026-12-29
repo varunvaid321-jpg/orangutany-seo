@@ -1,0 +1,18 @@
+[
+ {
+  "pages": [
+   "amanita-caesarea",
+   "leucocoprinus-birnbaumii"
+  ],
+  "name": "Agaricus aureus",
+  "why": "Different mushrooms. iNaturalist lists this old name under both."
+ },
+ {
+  "pages": [
+   "clitocybe-nuda",
+   "lepista-saeva"
+  ],
+  "name": "Tricholoma personatum",
+  "why": "Wood Blewit and Field Blewit are different mushrooms. iNaturalist lists this old name under both."
+ }
+]

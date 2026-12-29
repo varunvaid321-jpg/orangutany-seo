@@ -1,5 +1,7 @@
 # Image Policy
 
+New species pages use the stricter photo minimums in `SPECIES-TEMPLATE.md`. Where the two differ, the template wins.
+
 ## Allowed Image Classes
 
 - `hero` - primary species photo, whole specimen
