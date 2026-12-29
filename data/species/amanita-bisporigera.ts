@@ -72,7 +72,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "2.5 to 10 cm across in one guide, 5 to 13 cm in another. Egg-shaped at first, flattening with age, sometimes with a low bump in the middle. Smooth, dry or slightly sticky. White to ivory, now and then tinged yellow or pink. The edge is usually without lines.",
     gills: "White gills that stay white. They are crowded, with many short gills in between, and free of the stem or nearly so.",
-    stem: "5.5 to 14 cm tall and 0.5 to 2 cm thick. White, with a thin skirt-like ring near the top. The swollen base sits inside a white sac-like cup, which is often below the soil surface.",
+    stem: "White, 5.5 to 14 cm tall and 0.5 to 2 cm thick, with a thin skirt-like ring near the top. The swollen base sits inside a white sac-like cup, which is often below the soil surface.",
     flesh: "White throughout.",
     sporePrint: "White.",
     odor: "None to speak of when young, unpleasant with age.",
@@ -123,7 +123,7 @@ const species: SpeciesRecord = {
     { id: "S8", title: "Agaricus campestris", publisher: "MushroomExpert", url: "https://www.mushroomexpert.com/agaricus_campestris.html", opened: "28 December 2026" },
     { id: "S9", title: "Gem-Studded Puffball", publisher: "Missouri Department of Conservation", url: "https://mdc.mo.gov/discover-nature/field-guide/gem-studded-puffball", opened: "28 December 2026" },
     { id: "S10", title: "Species match, Amanita bisporigera", publisher: "GBIF", url: "https://api.gbif.org/v1/species/match?name=Amanita%20bisporigera&kingdom=Fungi", opened: "28 December 2026" },
-    { id: "S13", title: "Mushroom of the Month, April 2015 (by the author of S1, so not a separate opinion)", publisher: "Wisconsin Mycological Society", url: "https://wisconsinmycologicalsociety.org/mushroomofthemonth/archives/04-2015", opened: "28 December 2026" },
+    { id: "S13", title: "Mushroom of the Month, April 2015", publisher: "Wisconsin Mycological Society", url: "https://wisconsinmycologicalsociety.org/mushroomofthemonth/archives/04-2015", opened: "28 December 2026" },
     { id: "S14", title: "Lycoperdon perlatum, Common Puffball", publisher: "First Nature", url: "https://www.first-nature.com/fungi/lycoperdon-perlatum.php", opened: "28 December 2026" },
     { id: "S15", title: "Amanita phalloides, Death cap (on Amanita buttons and puffballs)", publisher: "Beaty Biodiversity Museum, University of British Columbia", url: "https://explore.beatymuseum.ubc.ca/mushroomsup/A_phalloides.html", opened: "28 December 2026" },
     { id: "S16", title: "Volvopluteus gloiocephalus, Stubble Rosegill", publisher: "First Nature", url: "https://www.first-nature.com/fungi/volvopluteus-gloiocephalus.php", opened: "28 December 2026" },
