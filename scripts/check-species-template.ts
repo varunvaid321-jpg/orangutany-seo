@@ -462,6 +462,8 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
   else {
     out.push(...sheet.problems.map((p) => `fact sheet: ${p}`));
     for (const x of src.values()) if (sheet.sources.get(x.id) !== x.url) out.push(`source ${x.id} is not the same on the fact sheet`);
+    // How a photo was identified is a safety line, so it is the sheet's own text, not a shorter version.
+    for (const i of s.images) if (i.identified && !sheetText.includes(i.identified)) out.push(`photo ${i.filename}: how it was identified is not on the fact sheet, word for word`);
     const numbers = new Set(sheetText.match(/\d+(?:\.\d+)?/g) ?? []);
     for (const [key, text] of [...Object.entries(t), ...Object.entries(s.glance ?? {}).map(([k, v]) => [`glance.${k}`, v])]) {
       for (const n of text.match(/\d+(?:\.\d+)?/g) ?? []) if (!numbers.has(n)) out.push(`${key}: the number ${n} is not on the fact sheet`);

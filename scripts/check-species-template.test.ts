@@ -318,3 +318,15 @@ test("staining on the outside: a photo of the bruised surface counts instead of 
   s.lookAlikes[0].opening += " Testcap has no milk.";
   assert.match(await page("Pores bruised black where a finger pressed them."), /no cut photo/);
 });
+
+test("how a photo was identified: the sheet's own words, shown under the photo and in the matched pair", () => {
+  const line = "Identified from photos by made-up users, not by microscope or DNA.";
+  const sheet = `${md}\n**Caption:** ${line}\n`;
+  const s = structuredClone(good);
+  for (const i of s.images) i.identified = line;
+  assert.deepEqual(text(s, sheet), []);
+  assert.match(text(s).join(), /how it was identified is not on the fact sheet/);
+  assert.equal(renderToStaticMarkup(createElement(SpeciesTemplatePage, { species: s })).split(line).length - 1, s.images.length);
+  s.images[0].identified = "Identified by made-up users.";
+  assert.match(text(s, sheet).join(), /photo full\.jpg: how it was identified is not on the fact sheet/);
+});

@@ -6,7 +6,7 @@ To look for one mushroom: `npm run species:find -- "name"`.
 Names in the last two columns come from GBIF and iNaturalist. They can be incomplete, or used for more than one mushroom.
 They are for finding duplicates, not for text on a page.
 
-156 pages.
+157 pages.
 
 | Page | Common name | Scientific name | Other scientific names | Other English names |
 | --- | --- | --- | --- | --- |
@@ -60,6 +60,7 @@ They are for finding duplicates, not for text on a page.
 | /mushrooms/craterellus-tubaeformis | Trumpet Chanterelle | Craterellus tubaeformis | Agaricus cantharelloides, Agaricus pruinatus, Cantharellus cantharelloides, Cantharellus infundibuliformis, Cantharellus tubaeformis, Cantharellus xanthopus, Chanterel infundibuliformis, Craterellus cantharelloides, Craterellus xanthopus, Helvella cantharelloides, Helvella tubaeformis, Helvella tubiformis, Hyponevris pruinata, Merulius cantharelloides, Merulius fuligineus, Merulius helvelloides, Merulius infundibularis, Merulius infundibuliformis, Merulius lutescens, Merulius pruinatus, Merulius tubiformis, Merulius villosus, Merulius xanthopus, Peziza undulata, Trombetta lutescens | Funnel Chanterelle, Winter Chanterelle, Yellowfoot |
 | /mushrooms/cyclocybe-aegerita | Pioppino | Cyclocybe aegerita | Agaricus aegerita, Agaricus piopparello, Agrocybe aegerita, Agrocybe cylindracea, Cyclocybe cylindracea, Dryophila aegerita, Pholiota aegerita | Poplar Fieldcap |
 | /mushrooms/daldinia-concentrica | Cramp Balls | Daldinia concentrica | Daldinia atra, Daldinia tuberosa, Fungus fraxineus, Gamosphaera concentrica, Hemisphaeria concentrica, Hemisphaeria tuberosa, Hypoxylon concentricum, Hypoxylon tuberosum, Lycoperdon atrum, Lycoperdon fraxineum, Peripherostoma concentricum, Sphaeria concentrica, Sphaeria fraxinea, Sphaeria tuberosa, Sphaeria tunicata, Stromatosphaeria concentrica, Valsa tuberosa | Daldinia concentrica group |
+| /mushrooms/desarmillaria-caespitosa | Ringless Honey Mushroom | Desarmillaria caespitosa | Agaricus caespitosus, Clitocybe monadelpha, Lentinus caespitosus, Monodelphus caespitosus, Panus caespitosus, Pleurotus caespitosus, Pocillaria caespitosa |  |
 | /mushrooms/entoloma-sinuatum | Livid Pinkgill | Entoloma sinuatum | Agaricus arenarius, Agaricus lividus, Agaricus phonospermus, Agaricus sinuatus, Entoloma camelinum, Entoloma eulividum, Entoloma lividum, Hyporrhodius lividus, Hyporrhodius sinuatus, Rhodophyllus lividus, Rhodophyllus sinuatus |  |
 | /mushrooms/fistulina-hepatica | Beefsteak Fungus | Fistulina hepatica | Agarico-carnis lingua-bovis, Boletus buglossum, Boletus bulliardii, Boletus hepaticus, Buglossus quercinus, Ceriomyces hepaticus, Confistulina hepatica, Fistulina buglossoides, Fistulina buglossum, Fistulina endoxantha, Fistulina sarcoides, Hypodrys hepaticus, Ptychogaster hepaticus | Beefsteak Polypore |
 | /mushrooms/flammulina-velutipes | Enoki | Flammulina velutipes | Agaricus atropes, Agaricus fuscipes, Agaricus nigripes, Agaricus sphinx, Agaricus velutipes, Collybia eriocephala, Collybia lactea, Collybia veluticeps, Collybia velutipes, Collybidium velutipes, Flammulina velutipes velutipes, Gymnopus velutipes, Myxocollybia velutipes, Paxillus veluticeps, Pleurotus velutipes | Enoki Mushroom, Velvet Foot, Velvet shank |
