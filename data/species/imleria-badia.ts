@@ -19,7 +19,7 @@ const species: SpeciesRecord = {
   identification: {
     cap: "4–15 cm across, convex becoming flatter with age. Dark chestnut-brown to bay-brown, smooth, slightly sticky when wet, with a fine velvety texture when dry. The color is notably darker and more uniform than porcini.",
     gills:
-      "No gills — has a pore surface like all boletes. Pores are pale yellow when young, becoming olive-yellow with age. The key diagnostic: pores bruise blue-green when pressed, a reaction that happens within seconds and is unmistakable.",
+      "No gills — has a pore surface like all boletes. Pores are pale yellow when young, becoming olive-yellow with age. The pores nearly always bruise blue-green when pressed. That is a clue, not proof: the poisonous Satan's Bolete has flesh that turns blue too.",
     stem: "4–12 cm tall, 1.5–4 cm wide, cylindrical to slightly club-shaped. Pale brown with darker brown streaks or fibers. Crucially, it lacks the white reticulation (net pattern) found on porcini stems — this is one of the fastest ways to tell them apart.",
     sporePrint: "Olive-brown to yellowish-brown.",
     odor: "Mild and pleasant, slightly mushroomy. Nothing distinctive — no strong nutty or yeasty notes like porcini.",
