@@ -1,5 +1,5 @@
 import type { SpeciesRecord } from "@/lib/types";
-import { leadSentence, fitDescription } from "@/lib/meta-text";
+import { searchDescription, titleName } from "@/lib/species-description";
 import { notFound } from "next/navigation";
 import { TryAndUpgrade } from "@/components/conversion/try-and-upgrade";
 import { existsSync } from "fs";
@@ -7,7 +7,7 @@ import path from "path";
 import { Metadata } from "next";
 import { allSpecies, getSpeciesBySlug } from "@/data/species";
 import { ImageGallery } from "@/components/species/image-gallery";
-import { EdibilityBadge, fullWarning, shareWarning } from "@/components/species/edibility-badge";
+import { EdibilityBadge, shareWarning } from "@/components/species/edibility-badge";
 import { DistributionMapSection } from "@/components/species/distribution-map";
 import { FieldViews } from "@/components/species/field-views";
 import { ScanLink } from "@/components/species/scan-link";
@@ -20,11 +20,6 @@ import { speciesFaqSchema, speciesBreadcrumbSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
   return allSpecies.map((s) => ({ slug: s.slug }));
-}
-
-/** Short common name for titles/H2s — uses part before "/" for multi-name species */
-function titleName(commonName: string): string {
-  return commonName.includes("/") ? commonName.split("/")[0].trim() : commonName;
 }
 
 function edibilityWord(edibility: string): string {
@@ -44,19 +39,6 @@ function sharedSummary(species: SpeciesRecord): string {
   return [shareWarning(species), species.summary].filter(Boolean).join(" ");
 }
 
-/** Page-specific description: the species' own lead sentence, its rating and its main look-alikes. */
-function speciesDescription(species: SpeciesRecord, short: string, edibilityIntro: string): string {
-  if (species.searchText) return species.searchText;
-  const lead = leadSentence(species.summary, 110) || `How to identify ${short} (${species.scientificName}).`;
-  const names = (species.lookAlikes ?? []).map((l) => titleName(l.name.replace(/\s*\(.*\)\s*$/, "")));
-  return fitDescription(
-    [lead, edibilityIntro],
-    [names.length >= 2 ? `Look-alikes: ${names[0]} and ${names[1]}.` : "", names.length ? `Look-alike: ${names[0]}.` : ""].filter(
-      (x, i, arr) => x && !(i === 1 && arr[0]),
-    ),
-  );
-}
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const species = getSpeciesBySlug(slug);
@@ -64,18 +46,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const short = titleName(species.commonName);
   const suffix = `Identification, ${species.lookalikeWarning ? "Safety" : edibilityWord(species.edibility)} & Look-alikes`;
   const title = `${short} (${species.scientificName}) – ${suffix}`;
-  const edibilityIntro = species.lookalikeWarning ? "Has a deadly look-alike."
-    : species.deadlyLookalikes ? fullWarning(species)!
-    : species.template === 2 && species.edibility === "edible" ? "Compare it with its look-alikes."
-    : species.edibility === "deadly" ? "Deadly."
-    : species.edibility === "toxic" ? "Toxic — not safe to eat."
-    : species.edibility === "psychoactive" ? "Psychoactive. Not safe to eat."
-    : species.edibility === "edible-with-caution" ? "Edible with caution."
-    : species.edibility === "edible" ? "Edible."
-    : "Not edible.";
   return {
     title,
-    description: speciesDescription(species, short, edibilityIntro),
+    description: searchDescription(species),
     alternates: { canonical: `/mushrooms/${species.slug}` },
     openGraph: {
       title,
@@ -262,7 +235,8 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                   // The photo is the linked species' own, so name that species when the entry covers a wider group.
                   const laAlt = linkedSpecies && !la.name.includes(linkedSpecies.scientificName) && !la.name.includes(linkedSpecies.commonName)
                     ? `${linkedSpecies.commonName} (${linkedSpecies.scientificName})`
-                    : la.name;
+                    : (laImage && la.imageAlt) || la.name;
+                  const laCredit = linkedSpecies ? linkedSpecies.images[0] : la.imageCredit;
                   return (
                   <div key={la.name} className="overflow-hidden rounded-lg border border-border bg-card">
                     {/* The text moves under the photos when large text leaves it less than 12rem beside them */}
@@ -279,7 +253,25 @@ export default async function SpeciesPage({ params }: { params: Promise<{ slug: 
                         </figure>
                         <figure className="m-0">
                           <MarkedPhoto src={laImage} alt={laAlt} {...markFor(linkedSpecies)} className="aspect-square" />
-                          <figcaption className="px-2 py-1 text-[11px] text-muted-foreground">Look-alike</figcaption>
+                          <figcaption className="px-2 py-1 text-[11px] text-muted-foreground [overflow-wrap:anywhere]">
+                            Look-alike
+                            {laImage && laCredit && (
+                              <span className="block">
+                                Photo:{" "}
+                                <a href={laCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                                  {laCredit.author}, {laCredit.source}
+                                </a>{" "}
+                                &middot;{" "}
+                                {laCredit.licenseUrl ? (
+                                  <a href={laCredit.licenseUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                                    {laCredit.license}
+                                  </a>
+                                ) : (
+                                  laCredit.license
+                                )}
+                              </span>
+                            )}
+                          </figcaption>
                         </figure>
                       </div>
                       <div className="flex flex-col justify-center p-3 sm:min-w-0 sm:flex-1 sm:basis-48">

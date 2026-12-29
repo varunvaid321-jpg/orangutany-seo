@@ -21,7 +21,7 @@ const species: SpeciesRecord = {
     gills: "Adnate to adnexed, moderately spaced. Gray to purple-brown at maturity. Edges whitish.",
     stem: "4-12 cm tall, 1-3 mm thick. Thin, wiry, and flexible. Yellowish to reddish-brown, darker toward the base. Hollow. May show faint blue-green bruising when handled.",
     sporePrint: "Dark purple-brown.",
-    bruising: "Blue-green bruising on stem and cap when damaged, though often faint. Indicates presence of psilocybin.",
+    bruising: "Blue-green bruising on stem and cap when damaged, though often faint. Blue bruising does not identify this mushroom or make it safe: a deadly Galerina species can bruise blue too.",
   },
   habitat:
     "Grows in small groups on mossy, grassy slopes and trails in subtropical cloud forests, often among mosses and grasses at elevations of 1,000-1,800 meters. Also found in meadows and roadsides at the margins of forests. Occasionally in disturbed grassy areas.",

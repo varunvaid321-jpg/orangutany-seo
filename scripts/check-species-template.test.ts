@@ -6,8 +6,13 @@ import { mkdtempSync } from "node:fs";
 import sharp from "sharp";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { SpeciesTemplatePage } from "../components/species/species-template-page";
 import { allSpecies } from "../data/species";
+import mapManifest from "../data/maps/map-manifest.json";
 import good from "../docs/templates/example/lactarius-deliciosus";
+import { searchDescription } from "../lib/species-description";
 import type { SpeciesRecord } from "../lib/types";
 import { checkMap, checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
 
@@ -144,4 +149,61 @@ test("maps: good ones pass, and blank, sea, cut-off, missing and wrong-species m
   assert.match((await checkMap(s, path.join(tmp, "none.png"))).join(), /missing/);
   assert.match((await checkMap({ ...s, gbifKey: 1 })).join(), /drawn for GBIF key/);
   assert.match((await checkMap({ ...s, slug: "genus-species" })).join(), /not in data.*missing/);
+});
+
+// The danger must reach a reader who sees only one part of the page.
+rejects("poisonous look-alike not named in the opening summary", (s) => { s.summary = s.summary.replace("The poisonous Woolly Milk Cap", "Another mushroom"); }, /summary does not name the dangerous look-alike Woolly Milk Cap/);
+for (const [label, line] of [["deadly", "a species labelled deadly"], ["toxic", "a species labelled toxic"], ["unknown", "a species labelled unknown"]] as const)
+  rejects(`${label} species whose summary doesn't say so`, (s) => { s.edibility = label; }, new RegExp(`summary does not give the warning for ${line}`));
+rejects("illness after cooking missing from the summary", (s) => { s.edibility = "edible-with-caution"; s.cautionLine = "it has made people ill even after cooking"; }, /summary does not say that people have become ill/);
+rejects("search description without the warning", (s) => { s.edibility = "deadly"; s.searchText = "An orange mushroom. Deadly look-alike: Woolly Milk Cap."; }, /search description does not give the warning/);
+rejects("search description without the look-alike", (s) => { s.searchText = "An orange, ringed mushroom of European pine woods."; }, /search description does not name the dangerous look-alike/);
+rejects("search description that would be cut off", (s) => { s.lookAlikes = Array.from({ length: 4 }, (_, i) => ({ ...s.lookAlikes[0], name: `Very Long Poisonous Mushroom Name Number ${i} (Genus species)` })); }, /its end can be cut off/);
+
+test("search description: the warning comes before anything else, and never says edible", () => {
+  const text = (change: Partial<SpeciesRecord>) => searchDescription({ ...good, ...change });
+  assert.match(text({}), /^Saffron Milk Cap\. Poisonous look-alike: Woolly Milk Cap\. /);
+  assert.doesNotMatch(text({}), /edible/i);
+  assert.match(text({ edibility: "deadly" }), /^Saffron Milk Cap\. Deadly\./);
+  assert.match(text({ edibility: "unknown" }), /^Saffron Milk Cap\. Edibility unknown\./);
+  assert.match(text({ edibility: "edible-with-caution", cautionLine: "people get ill even after cooking" }), /^Saffron Milk Cap\. Edible with caution: people get ill even after cooking\./);
+});
+
+test("page: warning under every photo of the species, whole photos, and the unknown label", () => {
+  const page = (change: Partial<SpeciesRecord>) => renderToStaticMarkup(createElement(SpeciesTemplatePage, { species: { ...good, ...change } }));
+  const own = (html: string) => html.split("<figure").slice(1).map((x) => x.split("</figure>")[0]).filter((x) => x.includes("aspect-[4/3]"));
+  for (const [change, label] of [
+    [{ edibility: "edible-with-caution", cautionLine: "people get ill even after cooking" }, "Edible with caution: people get ill even after cooking."],
+    [{ edibility: "deadly" }, "Deadly: poisonous"], [{ edibility: "unknown" }, "Edibility unknown"],
+  ] as [Partial<SpeciesRecord>, string][]) {
+    const photos = own(page(change));
+    assert.equal(photos.length, 6);
+    for (const p of photos) assert.ok(p.includes(label), `${label} missing under a photo`);
+  }
+  assert.ok(!own(page({})).some((p) => p.includes("Edible species")));
+  assert.doesNotMatch(page({}), /object-cover/);
+});
+
+test("maps: dots moved 60 degrees east, and another mushroom's map under the right GBIF key, are rejected", async () => {
+  const s = allSpecies.find((o) => o.slug === "amanita-phalloides")!;
+  const dir = path.join(ROOT, "public/images/species");
+  assert.deepEqual(await checkMap(s), []);
+  // Only the dots move: every changed pixel lands 60 degrees (341 of 2048 pixels) further east on a clean base map.
+  const raw = (f: string) => sharp(f).removeAlpha().toColourspace("srgb").raw().toBuffer({ resolveWithObject: true });
+  const [map, base] = await Promise.all([raw(path.join(dir, s.slug, "distribution-map.png")), raw(path.join(dir, "_basemap.png"))]);
+  const { width, height } = map.info;
+  const out = Buffer.from(base.data);
+  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) {
+    const from = (y * width + x) * 3, to = (y * width + ((x + 341) % width)) * 3;
+    if ([0, 1, 2].some((c) => map.data[from + c] !== base.data[from + c])) map.data.copy(out, to, from, from + 3);
+  }
+  const moved = path.join(mkdtempSync(path.join(tmpdir(), "map-")), "moved.png");
+  await sharp(out, { raw: { width, height, channels: 3 } }).png().toFile(moved);
+  assert.match((await checkMap(s, moved)).join(), /not the picture that was drawn/);
+  assert.match((await checkMap(s, path.join(dir, "amanita-virosa/distribution-map.png"))).join(), /not the picture that was drawn/);
+  // Its fingerprint copied along with it
+  const entry = (slug: string) => (mapManifest as unknown as Record<string, Parameters<typeof checkMap>[2]>)[slug]!;
+  const copied = { ...entry(s.slug), imageSha256: entry("amanita-virosa").imageSha256 };
+  assert.match((await checkMap(s, path.join(dir, "amanita-virosa/distribution-map.png"), copied)).join(), /same picture as amanita-virosa/);
+  assert.match((await checkMap(s, undefined, { ...entry(s.slug), imageSha256: undefined })).join(), /no fingerprint/);
 });

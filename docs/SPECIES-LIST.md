@@ -21,7 +21,7 @@ They are for finding duplicates, not for text on a page.
 | /mushrooms/amanita-fulva | Tawny Grisette | Amanita fulva |  |  |
 | /mushrooms/amanita-gemmata | Jewelled Amanita | Amanita gemmata | Amanita junquillea |  |
 | /mushrooms/amanita-jacksonii | American Caesar's Mushroom | Amanita jacksonii | Amanita tullossii | American slender caesar, Jackson's amanita, Jackson's slender Caesar |
-| /mushrooms/amanita-muscaria | Fly Agaric | Amanita muscaria | Amanita gemmata, Amanita muscaria alba, Amanita puella | Euro-Asian Fly Agaric, Fly Amanita |
+| /mushrooms/amanita-muscaria | Fly Agaric | Amanita muscaria | Amanita muscaria alba, Amanita puella | Euro-Asian Fly Agaric, Fly Amanita |
 | /mushrooms/amanita-novinupta | Blushing Bride | Amanita novinupta |  | Blushing Bride Amanita, New Bride Blusher |
 | /mushrooms/amanita-pantherina | Panther Cap | Amanita pantherina | Amanita muscaria eu-umbrina | European Panther, Panthercap |
 | /mushrooms/amanita-phalloides | Death Cap | Amanita phalloides | Amanita dunensis | Deathcap, Euro-Asian Death Cap |
@@ -156,7 +156,7 @@ They are for finding duplicates, not for text on a page.
 | /mushrooms/trichaptum-biforme | Violet-toothed Polypore | Trichaptum biforme | Coriolus biformis, Hirschioporus pargamenus, Polyporus biformis, Polyporus pergamenus, Polystictus biformis, Polystictus pargamenus, Polystictus pergamenus, Polystictus prolificans, Trichaptum biformis | Purple Tree Fungus |
 | /mushrooms/tricholoma-equestre | Yellow Knight | Tricholoma equestre | Tricholoma auratum, Tricholoma flavovirens | Man-on-Horseback |
 | /mushrooms/tricholoma-matsutake | Matsutake | Tricholoma matsutake | Tricholoma nauseosum |  |
-| /mushrooms/tuber-aestivum | Summer Truffle | Tuber aestivum | Rhizopogon aestivus, Tuber uncinatum |  |
+| /mushrooms/tuber-aestivum | Summer Truffle | Tuber aestivum | Tuber uncinatum |  |
 | /mushrooms/tuber-borchii | Bianchetto Truffle | Tuber borchii |  |  |
 | /mushrooms/tuber-magnatum | White Truffle | Tuber magnatum |  |  |
 | /mushrooms/tuber-melanosporum | Black Truffle | Tuber melanosporum |  | Black Périgord Truffle |

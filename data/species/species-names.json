@@ -124,7 +124,6 @@
  "amanita-muscaria": {
   "inatId": 48715,
   "scientific": [
-   "Amanita gemmata",
    "Amanita muscaria",
    "Amanita muscaria alba",
    "Amanita puella"
@@ -1670,7 +1669,6 @@
  "tuber-aestivum": {
   "inatId": 352626,
   "scientific": [
-   "Rhizopogon aestivus",
    "Tuber aestivum",
    "Tuber uncinatum"
   ],

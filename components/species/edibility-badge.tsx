@@ -17,6 +17,7 @@ const styles: Record<string, { bg: string; text: string; label: string }> = {
   edible: { bg: "bg-green-900/50", text: "text-green-300", label: "Edible" },
   "edible-with-caution": { bg: "bg-yellow-900/50", text: "text-yellow-300", label: "Edible with Caution" },
   inedible: { bg: "bg-gray-800/50", text: "text-gray-300", label: "Inedible" },
+  unknown: { bg: "bg-yellow-900/50", text: "text-yellow-300", label: "Edibility unknown" },
   toxic: { bg: "bg-orange-900/50", text: "text-orange-300", label: "Toxic" },
   deadly: { bg: "bg-red-900/50", text: "text-red-300", label: "Deadly" },
   psychoactive: { bg: "bg-purple-900/50", text: "text-purple-300", label: "Psychoactive" },

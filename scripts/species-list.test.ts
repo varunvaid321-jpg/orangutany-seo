@@ -58,3 +58,8 @@ test("the list on disk names every page", () => {
   const md = readFileSync(new URL("../docs/SPECIES-LIST.md", import.meta.url), "utf8");
   for (const s of allSpecies) assert.ok(md.includes(`| /mushrooms/${s.slug} |`), s.slug);
 });
+test("names a database gives to the wrong mushroom stay out", () => {
+  // iNaturalist lists the Jewelled Amanita under the Fly Agaric. Rhizopogon aestivus is a false truffle's name in some databases.
+  assert.ok(!names["amanita-muscaria"].scientific.includes("Amanita gemmata"));
+  assert.ok(!names["tuber-aestivum"].scientific.includes("Rhizopogon aestivus"));
+});

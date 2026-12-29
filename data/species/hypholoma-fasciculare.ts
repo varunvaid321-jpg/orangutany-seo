@@ -13,9 +13,9 @@ const species: SpeciesRecord = {
     genus: "Hypholoma",
   },
   summary:
-    "Sulphur Tuft is one of the most common woodland mushrooms on Earth, forming dense yellow-green clusters on dead stumps year-round. Its bitter taste should stop anyone from swallowing it, but those who persist face liver and kidney damage that can take days to manifest.",
+    "Sulphur Tuft is one of the most common woodland mushrooms on Earth, forming dense yellow-green clusters on dead stumps year-round. It is poisonous, and its bitter taste does not reliably stop people from eating it. Eating it can cause severe vomiting and diarrhea, and organ damage has been reported, even after people seemed to get better.",
   description:
-    "Hypholoma fasciculare is everywhere. If you have ever walked through a temperate woodland and noticed clusters of bright sulfur-yellow mushrooms erupting from dead stumps and fallen logs, you have almost certainly seen Sulphur Tuft. It is one of the most prolific wood-decay fungi in the Northern Hemisphere, fruiting from spring through winter, sometimes even in mild January weather. Its abundance makes it one of the first mushrooms most beginners encounter, which is unfortunate because it is genuinely toxic.\n\nThe bitterness of Sulphur Tuft is its first line of defense against being eaten. The cap flesh is intensely bitter, but never taste a mushroom to identify it: taste does not show whether a mushroom is poisonous. Those who push past the bitterness and consume a full meal face a more serious problem. The mushroom contains fasciculol E and other sesquiterpenes that cause initial gastrointestinal symptoms (nausea, vomiting, diarrhea) followed by delayed liver and kidney damage. Fatal cases have been reported in Japan and Europe.\n\nSulphur Tuft grows in dense clusters of dozens or even hundreds of fruiting bodies, all connected to the same network of mycelium decomposing dead wood. The caps are bright sulfur-yellow at the margin, darkening to orange-brown at the center. The gills start yellow and pass through green to dark purple-brown as the spores mature. That greenish tinge to the gills is a useful field mark that separates it from edible cluster-growing species.",
+    "Hypholoma fasciculare is everywhere. If you have ever walked through a temperate woodland and noticed clusters of bright sulfur-yellow mushrooms erupting from dead stumps and fallen logs, you have almost certainly seen Sulphur Tuft. It is one of the most prolific wood-decay fungi in the Northern Hemisphere, fruiting from spring through winter, sometimes even in mild January weather. Its abundance makes it one of the first mushrooms most beginners encounter, which is unfortunate because it is genuinely toxic.\n\nThe cap flesh of Sulphur Tuft is intensely bitter, but that does not protect anyone: a few can go unnoticed in a meal with other mushrooms. Never taste a mushroom to identify it: taste does not show whether a mushroom is poisonous. Eating it can cause severe nausea, vomiting, and diarrhea. These often start 5 to 10 hours later, but can start within 30 minutes. Even small quantities can make someone ill. Liver and kidney damage has been reported too, and liver damage can come after someone seems to get better. The mushroom contains toxic compounds, including fasciculol E. Fatal cases have been reported in Japan and Europe.\n\nSulphur Tuft grows in dense clusters of dozens or even hundreds of fruiting bodies, all connected to the same network of mycelium decomposing dead wood. The caps are bright sulfur-yellow at the margin, darkening to orange-brown at the center. The gills start yellow and pass through green to dark purple-brown as the spores mature. That greenish tinge to the gills is a useful field mark that separates it from edible cluster-growing species.",
   identification: {
     cap: "2-7 cm across. Convex, becoming broadly convex to flat. Sulfur-yellow at the margin, deepening to orange or tawny-brown at the center. Surface smooth, sometimes with faint veil remnants at the margin when young.",
     gills: "Adnate (broadly attached to the stem). Start sulfur-yellow, then turn greenish-yellow, and finally darken to purple-brown as spores mature. The green tinge in mid-development is distinctive.",
@@ -49,8 +49,11 @@ const species: SpeciesRecord = {
     },
   ],
   edibility: "toxic",
+  searchText:
+    "Sulphur Tuft is poisonous, and its bitter taste does not reliably stop people from eating it. Toxic: not safe to eat. Look-alikes: Sheathed Woodtuft, Brick Cap.",
+  fullSearchAnswer: true,
   edibilityNote:
-    "Contains fasciculol E and other toxic sesquiterpenes. Extremely bitter taste usually deters consumption, but ingestion of significant quantities causes nausea, vomiting, and diarrhea, followed by delayed liver and kidney damage over 2 to 6 days. Fatal cases have been reported. Cooking does not eliminate the bitterness or the toxins. Even small quantities can cause gastrointestinal distress.",
+    "Contains fasciculol E and other toxic sesquiterpenes. It tastes very bitter, but that does not reliably stop people from eating it. Eating it can cause severe nausea, vomiting, and diarrhea. These often start 5 to 10 hours later, but can start within 30 minutes. Liver and kidney damage and death have been reported. Liver damage can come after someone seems to get better, so feeling better does not mean it is over. Cooking does not eliminate the bitterness or the toxins. Even small quantities can cause gastrointestinal distress.",
   gbifKey: 3293632,
   stories: [
     {
@@ -86,7 +89,7 @@ const species: SpeciesRecord = {
   ],
   funFacts: [
     "Sulphur Tuft may be the most common mushroom in temperate forests worldwide. On a single autumn walk through any European woodland, you are almost guaranteed to see it.",
-    "The intensely bitter taste of Sulphur Tuft is actually a useful safety feature. Most accidental poisonings involve people who ignored the bitterness or masked it with strong flavors.",
+    "Sulphur Tuft tastes intensely bitter, but that is no protection: the bitterness can go unnoticed when a few are mixed into a meal with other mushrooms.",
     "A single dead tree stump can produce Sulphur Tuft clusters for 5 to 10 years as the mycelium slowly decomposes the wood. The same stump may produce hundreds of fruiting bodies per season.",
     "Sulphur Tuft mycelium produces compounds that inhibit the growth of other fungi, helping it dominate the dead wood it colonizes. This antifungal activity has attracted interest from pharmaceutical researchers.",
   ],

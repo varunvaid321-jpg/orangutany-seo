@@ -12,6 +12,7 @@
  * It checks what a script can see. It cannot tell whether a fact is true or a photo shows the right mushroom:
  * the fact sheet review and dev QA do that.
  */
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,6 +20,7 @@ import sharp from "sharp";
 import { allSpecies } from "../data/species";
 import oldSlugs from "../data/species/pre-template-slugs.json";
 import mapManifest from "../data/maps/map-manifest.json";
+import { searchDescription } from "../lib/species-description";
 import type { SpeciesRecord } from "../lib/types";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -64,6 +66,15 @@ const BANNED: [RegExp, string][] = [
   [/\b(lorem|todo|tbd|tbc|not found|unknown source)\b/i, "leftover placeholder"],
   [/—/, "em dash"],
 ];
+
+/** What the summary and the search description must say for each label. An edible or inedible species still names its dangerous look-alikes. */
+const OWN_DANGER: Partial<Record<SpeciesRecord["edibility"], RegExp>> = {
+  deadly: /\b(deadly|fatal|kills?|killed|deaths?)\b/i,
+  toxic: /\b(toxic|poison\w*)\b/i,
+  psychoactive: /\b(psychoactive|not safe)\b/i,
+  "edible-with-caution": /\b(caution|ill|illness|sick|sickness|poison\w*|toxic)\b/i,
+  unknown: /\b(unknown|not known)\b/i,
+};
 
 export const words = (t?: string) => (t ?? "").split(/\s+/).filter(Boolean).length;
 const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");
@@ -334,6 +345,18 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
     }
   });
 
+  // The danger has to be where people read first: the opening summary and the search description.
+  const search = searchDescription(s);
+  if (search.length > 160) out.push(`the search description has ${search.length} characters, so its end can be cut off. Write searchText, 160 at most, with the warning and the dangerous look-alikes`);
+  for (const [where, text] of [["summary", s.summary], ["the search description", search]]) {
+    // "The poisonous Woolly Milk Cap" says nothing about this species.
+    const own = [" look-alikes?", ...la.map((l) => ` ${l.name.replace(/\s*\(.*/, "")}`)].reduce((x, n) => x.replace(new RegExp(`(deadly|toxic|poisonous)${n}`, "gi"), ""), text);
+    if (OWN_DANGER[s.edibility] && !OWN_DANGER[s.edibility]!.test(own)) out.push(`${where} does not give the warning for a species labelled ${s.edibility}`);
+    if (s.cautionLine && !/\b(ill|illness|sick|sickness|poison\w*)\b/i.test(own)) out.push(`${where} does not say that people have become ill`);
+    const missing = la.filter((l) => l.danger === "deadly" || l.danger === "toxic").map((l) => l.name.replace(/\s*\(.*/, "")).filter((n) => !text.includes(n));
+    if (missing.length) out.push(`${where} does not name the dangerous look-alike ${missing.join(", ")}`);
+  }
+
   for (const [key, text] of Object.entries(t)) {
     for (const [re, why] of BANNED) { const m = text.match(re); if (m) out.push(`${key}: "${m[0]}" (${why})`); }
   }
@@ -378,11 +401,13 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
   return out;
 }
 
-type MapEntry = { approved: boolean; renderingApproved: boolean; gbifKey: number; basemapVersion: string; projection: string };
+type MapEntry = { approved: boolean; renderingApproved: boolean; gbifKey: number; basemapVersion: string; projection: string; imageSha256?: string };
 
 /**
  * Is the map drawn for this species, with sightings on it, and on land? Dots near a coast spill into the sea: up to
  * 37 percent on good maps. Maps drawn at the wrong scale have 45 percent or more.
+ * A look at the picture can't tell whose dots they are, or whether they moved. So `curated-repair.py --map` stores a
+ * fingerprint of the picture when it draws it from GBIF for the page's key, and any other picture is refused.
  */
 export async function checkMap(s: SpeciesRecord, file = path.join(ROOT, "public/images/species", s.slug, "distribution-map.png"),
   entry = (mapManifest as Record<string, MapEntry>)[s.slug]): Promise<string[]> {
@@ -394,6 +419,12 @@ export async function checkMap(s: SpeciesRecord, file = path.join(ROOT, "public/
     if (entry.basemapVersion !== "world-equirectangular-v1" || entry.projection !== "equirectangular") out.push("map: other base map or projection than the page accepts");
   }
   if (!existsSync(file)) return [...out, "map: the picture is missing"];
+  const sha = createHash("sha256").update(readFileSync(file)).digest("hex");
+  const redraw = `Draw it with: python3 scripts/curated-repair.py --map ${s.slug}`;
+  if (entry && !entry.imageSha256) out.push(`map: no fingerprint, so nothing shows that it was drawn from GBIF for this mushroom. ${redraw}`);
+  else if (entry && entry.imageSha256 !== sha) out.push(`map: not the picture that was drawn from GBIF for key ${entry.gbifKey}. The dots were moved, or it is another mushroom's map. ${redraw}`);
+  const twin = Object.entries(mapManifest as Record<string, MapEntry>).find(([slug, e]) => slug !== s.slug && e.imageSha256 === sha);
+  if (twin) out.push(`map: the same picture as ${twin[0]}`);
   const read = (f: string) => sharp(f).removeAlpha().toColourspace("srgb").raw().toBuffer({ resolveWithObject: true });
   const [map, base] = await Promise.all([read(file), read(path.join(ROOT, "public/images/species/_basemap.png"))]);
   if (map.info.width !== base.info.width || map.info.height !== base.info.height) return [...out, `map: ${map.info.width} x ${map.info.height}, needs ${base.info.width} x ${base.info.height}. It is cut off or resized`];

@@ -34,4 +34,4 @@ export function SpeciesCard({ s, detail }: { s: SpeciesRecord; detail?: React.Re
   );
 }
 
-export const EDIBILITY_ORDER: Record<SpeciesRecord["edibility"], number> = { deadly: 0, toxic: 1, psychoactive: 2, "edible-with-caution": 3, inedible: 4, edible: 5 };
+export const EDIBILITY_ORDER: Record<SpeciesRecord["edibility"], number> = { deadly: 0, toxic: 1, psychoactive: 2, unknown: 3, "edible-with-caution": 4, inedible: 5, edible: 6 };

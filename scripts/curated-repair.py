@@ -15,7 +15,7 @@ Usage:
   python3 scripts/curated-repair.py --map agaricus-bisporus   only draws the map: photos and page stay as they are
 """
 
-import sys, os, re, json, time, urllib.request, urllib.parse
+import hashlib, sys, os, re, json, time, urllib.request, urllib.parse
 from pathlib import Path
 from io import BytesIO
 
@@ -657,6 +657,7 @@ def draw_map(slug):
     manifest[slug] = {
         "speciesSlug": slug, "mapVersion": "1.0", "basemapVersion": "world-equirectangular-v1", "projection": "equirectangular",
         "gbifKey": key, "occurrenceCount": count["count"], "fileSizeBytes": (IMG_DIR / slug / "distribution-map.png").stat().st_size,
+        "imageSha256": hashlib.sha256((IMG_DIR / slug / "distribution-map.png").read_bytes()).hexdigest(),
         "renderingApproved": False, "approved": False,
     }
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")

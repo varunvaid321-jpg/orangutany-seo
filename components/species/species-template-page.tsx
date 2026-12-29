@@ -21,6 +21,7 @@ const EDIBILITY_HEADING: Record<SpeciesRecord["edibility"], (n: string) => strin
   "edible-with-caution": (n) => `Can you eat ${n}?`,
   inedible: (n) => `Can you eat ${n}?`,
   psychoactive: (n) => `Is ${n} safe to eat?`,
+  unknown: (n) => `Can you eat ${n}?`,
   toxic: (n) => `How poisonous is ${n}?`,
   deadly: (n) => `Why ${n} is deadly`,
 };
@@ -35,15 +36,18 @@ function Credit({ img }: { img: SpeciesImage }) {
   );
 }
 
-function Photo({ img, slug, eager = false }: { img: SpeciesImage; slug: string; eager?: boolean }) {
+/** The whole photo, never cropped, with the species' warning under it. An edible or inedible species has its label at the top only. */
+function Photo({ img, species, eager = false }: { img: SpeciesImage; species: SpeciesRecord; eager?: boolean }) {
+  const warn = species.edibility !== "edible" && species.edibility !== "inedible";
   return (
     <figure className="m-0">
       <img
-        src={`/images/species/${slug}/${img.filename}`}
+        src={`/images/species/${species.slug}/${img.filename}`}
         alt={img.alt}
         loading={eager ? "eager" : "lazy"}
         className="aspect-[4/3] w-full rounded-xl border border-border bg-[#1a1a1a] object-contain"
       />
+      {warn && <SafetyMark {...markFor(species)} className="mt-1 rounded-lg" />}
       <figcaption className="mt-1.5">
         {img.note && <span className="block text-sm text-foreground/80">{img.note}</span>}
         <Credit img={img} />
@@ -126,7 +130,7 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
         )}
 
         {/* 2. Main photo */}
-        <div className="mt-4"><Photo img={main} slug={species.slug} eager /></div>
+        <div className="mt-4"><Photo img={main} species={species} eager /></div>
 
         {/* 3. In short */}
         <p className="mt-4 text-lg leading-relaxed text-foreground">{species.summary}{cite("summary")}</p>
@@ -154,7 +158,7 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
             <div key={p.key}>
               <h3 className="mb-2 text-lg font-semibold text-foreground">{p.title}</h3>
               <div className={p.img ? "grid gap-3 sm:grid-cols-2 sm:gap-5" : ""}>
-                {p.img && <Photo img={p.img} slug={species.slug} />}
+                {p.img && <Photo img={p.img} species={species} />}
                 <p className={BODY}>{p.text}{cite(p.key)}</p>
               </div>
             </div>
@@ -228,7 +232,7 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
           <p className={BODY}>{species.season}{cite("season")}</p>
           <p className={BODY}>{species.range}{cite("range")}</p>
         </div>
-        {photo("habitat") && <div className="mt-4"><Photo img={photo("habitat")!} slug={species.slug} /></div>}
+        {photo("habitat") && <div className="mt-4"><Photo img={photo("habitat")!} species={species} /></div>}
         <div className="mt-6"><DistributionMap slug={species.slug} /></div>
       </section>
 

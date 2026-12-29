@@ -77,6 +77,10 @@ export default function CaliforniaDeathCapOutbreakPage() {
             (figures checked December 19, 2026).
           </p>
           <p>
+            If you think someone may have eaten a death cap, do not wait for
+            symptoms. In the US, call Poison Control at 1-800-222-1222 right away.
+          </p>
+          <p>
             The culprit was{" "}
             <Link
               href="/mushrooms/amanita-phalloides"
@@ -645,9 +649,19 @@ export default function CaliforniaDeathCapOutbreakPage() {
             And by the time you feel sick, it may already be too late.
           </p>
           <p>
-            If you or someone you know has eaten a wild mushroom and develops
-            symptoms &mdash; especially GI symptoms that appear 6 or more hours
-            after the meal &mdash; call the{" "}
+            If you think you or someone you know may have eaten a poisonous or
+            unidentified wild mushroom, get medical help right away. Do not wait
+            for symptoms. After a death cap or western destroying angel, they{" "}
+            <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
+              may not appear for 6 to 24 hours
+            </a>
+            , and if early symptoms fade, the danger is not over. Vomiting,
+            diarrhea or stomach pain that starts{" "}
+            <a href="https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm" className="text-primary underline hover:text-primary/80 transition" target="_blank" rel="noopener noreferrer">
+              6 or more hours after the meal
+            </a>{" "}
+            is a danger sign, but symptoms that start sooner do not rule out a
+            deadly mushroom. Call the{" "}
             <a
               href="https://www.calpoison.org/"
               className="text-primary underline hover:text-primary/80 transition"
@@ -656,8 +670,8 @@ export default function CaliforniaDeathCapOutbreakPage() {
             >
               California Poison Control System
             </a>{" "}
-            at 1-800-222-1222 immediately. Time is the most important factor in
-            survival.
+            at 1-800-222-1222. Call 911 if the person collapses, has a seizure,
+            has trouble breathing or cannot be woken.
           </p>
         </section>
 
