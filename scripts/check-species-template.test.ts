@@ -1,32 +1,49 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import path from "node:path";
-import { test } from "node:test";
+import { after, before, test } from "node:test";
 import { fileURLToPath } from "node:url";
+import sharp from "sharp";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { SpeciesTemplatePage } from "../components/species/species-template-page";
 import { allSpecies } from "../data/species";
-import good from "../docs/templates/example/lactarius-deliciosus";
 import { searchDescription } from "../lib/species-description";
 import type { SpeciesRecord } from "../lib/types";
+import { fakecap, testcap as good, testcapSheet as md, testPairSheet, VIEWS } from "./fixtures/made-up-species";
 import { checkPhotos, checkText, parsePairSheet, parseSheet } from "./check-species-template";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const md = readFileSync(path.join(ROOT, "data/fact-sheets/lactarius-deliciosus.md"), "utf8");
-// The example is not a live page, so its photos sit beside it.
-const EXAMPLE = path.join(ROOT, "docs/templates/example");
+const others = [...allSpecies, fakecap];
+
+// Made-up photos: noise, sharp and large enough to pass.
+const PHOTOS = mkdtempSync(path.join(tmpdir(), "template-"));
+const noise = (file: string, width: number, height: number, blur = 0) => {
+  mkdirSync(path.dirname(file), { recursive: true });
+  const small = Buffer.from(Array.from({ length: 200 * 150 }, (_, i) => (i * 7919 + ((i * i) % 251) * 31) % 256));
+  const img = sharp(small, { raw: { width: 200, height: 150, channels: 1 } }).resize(width, height, { kernel: "nearest", fit: "fill" });
+  return (blur ? img.blur(blur) : img).jpeg({ quality: 80 }).toFile(file);
+};
+before(async () => {
+  for (const slug of [good.slug, fakecap.slug]) for (const v of VIEWS) await noise(path.join(PHOTOS, "public/images/species", slug, `${v}.jpg`), v === "full" ? 2048 : 1700, v === "full" ? 1536 : 1100);
+  await noise(path.join(PHOTOS, "public/images/species", fakecap.slug, "soft.jpg"), 1700, 1100, 20);
+});
+after(() => rmSync(PHOTOS, { recursive: true, force: true }));
+const photos = (s: SpeciesRecord, sheet = md) => checkPhotos(s, PHOTOS, others, parseSheet(sheet));
+// A made-up mushroom has no distribution map.
+const text = (s: SpeciesRecord, sheet = md) => checkText(s, parseSheet(sheet), sheet, others).filter((p) => p !== "no approved distribution map");
 const run = (change: (s: SpeciesRecord) => void, sheet = md) => {
   const s = structuredClone(good);
   change(s);
-  return checkText(s, parseSheet(sheet), sheet, allSpecies);
+  return text(s, sheet);
 };
 const rejects = (name: string, change: (s: SpeciesRecord) => void, why: RegExp) =>
   test(name, () => assert.ok(run(change).some((p) => why.test(p)), `expected ${why}, got ${JSON.stringify(run(change))}`));
 
-test("the example page passes", async () => {
+test("the made-up page passes", async () => {
   assert.deepEqual(run(() => {}), []);
-  assert.deepEqual(await checkPhotos(good, EXAMPLE), []);
+  assert.deepEqual(await photos(good), []);
 });
 
 rejects("missing section", (s) => { s.names = undefined; }, /names is missing/);
@@ -41,7 +58,7 @@ rejects("no opening for the comparison page", (s) => { s.lookAlikes[0].opening =
 rejects("fun facts come back", (s) => { s.funFacts = ["x"]; }, /must be empty/);
 rejects("number that is not on the fact sheet", (s) => { s.identification.cap += " Some reach 47 cm."; }, /number 47 is not on the fact sheet/);
 rejects("claim without a source", (s) => { delete s.cites!.habitat; }, /habitat has no source/);
-rejects("safety claim with one publisher", (s) => { s.cites!.edibilityNote = ["S1", "S7"]; }, /two different publishers/);
+rejects("safety claim with one publisher", (s) => { s.cites!.edibilityNote = ["S1"]; }, /two different publishers/);
 rejects("Wikipedia as a source", (s) => { s.sources![0].url = "https://en.wikipedia.org/wiki/X"; }, /does not count as a source/);
 rejects("promise of safety", (s) => { s.edibilityNote += " It is safe to eat."; }, /promises safety/);
 rejects("one-feature rule", (s) => { s.habitat += " If the milk is white, it's not this one."; }, /one-step rule/);
@@ -55,7 +72,7 @@ rejects("look-alike page that does not exist", (s) => { s.lookAlikes[0].slug = "
 rejects("sentence copied from another page", (s) => { s.habitat = allSpecies.find((o) => o.slug === "amanita-phalloides")!.habitat; }, /shares ".*" with amanita-phalloides/);
 rejects("sentence copied with the name swapped", (s) => {
   const other = allSpecies.find((o) => o.slug === "amanita-phalloides")!;
-  s.habitat = other.funFacts[1].replaceAll("Death Cap", "Saffron Milk Cap");
+  s.habitat = other.funFacts[1].replaceAll("Death Cap", "Testcap");
 }, /habitat shares .* with amanita-phalloides/);
 
 test("health is not a health claim, but heals is", () => {
@@ -63,7 +80,7 @@ test("health is not a health claim, but heals is", () => {
   assert.ok(run((s) => { s.season += " It heals."; }).some((p) => /health claim/.test(p)));
 });
 
-test("no fact sheet means no page", () => assert.ok(checkText(good, null, "", allSpecies).some((p) => /no fact sheet/.test(p))));
+test("no fact sheet means no page", () => assert.ok(checkText(good, null, "", others).some((p) => /no fact sheet/.test(p))));
 
 test("blank fact sheet is rejected", () => {
   const blank = readFileSync(path.join(ROOT, "docs/templates/SPECIES-FACT-SHEET.md"), "utf8");
@@ -75,9 +92,9 @@ test("blank fact sheet is rejected", () => {
 test("fact sheet: 'not found', one-publisher safety line, small photo and closed licence are rejected", () => {
   const bad = md
     .replace(/\| ident\.smell \|[^|]*\|/, "| ident.smell | not found |")
-    .replace(/(\| la1\.danger \|[^|]*\|)[^|]*\|/, "$1 S1, S7 |")
-    .replace("2048 x 1536 | 950", "1200 x 900 | 950")
-    .replace("Katrin Simon | CC BY 4.0", "Katrin Simon | CC BY-NC 4.0");
+    .replace(/(\| la1\.danger \|[^|]*\|)[^|]*\|/, "$1 S1 |")
+    .replace("2048 x 1536", "1200 x 900")
+    .replace(/(\| underside \|.*\| )CC BY 4\.0/, "$1CC BY-NC 4.0");
   const p = parseSheet(bad).problems.join("\n");
   assert.match(p, /ident\.smell is not filled in/);
   assert.match(p, /la1\.danger needs two sources/);
@@ -91,7 +108,7 @@ test("photos: missing view, unnamed author, closed licence, missing file", async
   s.images[1].author = "Unknown";
   s.images[2].license = "CC BY-NC 4.0";
   s.images[3].filename = "gone.jpg";
-  const p = (await checkPhotos(s, EXAMPLE)).join("\n");
+  const p = (await photos(s)).join("\n");
   assert.match(p, /no habitat photo/);
   assert.match(p, /no named author/);
   assert.match(p, /licence we can't use/);
@@ -105,45 +122,43 @@ test("photos: a small, soft photo from an older page is rejected", async () => {
 
 test("pair photos: a small or missing photo of the look-alike is rejected", async () => {
   const s = structuredClone(good);
-  s.lookAlikes[0].pair!.file = "05-young.jpg";
-  assert.match((await checkPhotos(s, EXAMPLE)).join("\n"), /05-young\.jpg is not sharp enough/);
+  s.lookAlikes[0].pair!.file = "soft.jpg";
+  assert.match((await photos(s)).join("\n"), /soft\.jpg is not sharp enough/);
   s.lookAlikes[0].pair!.file = "nope.jpg";
-  assert.match((await checkPhotos(s, EXAMPLE)).join("\n"), /nope\.jpg is not on that species' page/);
+  assert.match((await photos(s)).join("\n"), /nope\.jpg is not on that species' page/);
 });
 
-test("comparison sheet: the example passes, and different parts, one source or two sentences are rejected", () => {
-  const pair = readFileSync(path.join(ROOT, "data/fact-sheets/compare/lactarius-deliciosus-vs-lactarius-torminosus.md"), "utf8");
+test("comparison sheet: the made-up one passes, and different parts, one source or two sentences are rejected", () => {
+  const pair = testPairSheet;
   assert.deepEqual(parsePairSheet(pair), []);
-  assert.match(parsePairSheet(pair.replace("| b | cap |", "| b | underside |")).join(), /different parts/);
-  assert.match(parsePairSheet(pair.replace(/(\| diff1\.b \|[^|]*\|)[^|]*\|/, "$1 S3 |")).join(), /diff1\.b needs two sources/);
+  assert.match(parsePairSheet(pair.replace("| b | stem |", "| b | underside |")).join(), /different parts/);
+  assert.match(parsePairSheet(pair.replace(/(\| diff1\.b \|[^|]*\|)[^|]*\|/, "$1 S1 |")).join(), /diff1\.b needs two sources/);
   assert.match(parsePairSheet(pair.replace(/(\| pair\.sentence \|)[^|]*\|/, "$1 White milk. Orange milk. |")).join(), /one sentence/);
   assert.ok(parsePairSheet(readFileSync(path.join(ROOT, "docs/templates/COMPARISON-FACT-SHEET.md"), "utf8")).length > 10);
 });
 
 test("fact sheet: a cut-off photo, or missing toxicity or look-alike lines, is rejected", () => {
-  const md = readFileSync(path.join(ROOT, "data/fact-sheets/lactarius-deliciosus.md"), "utf8");
   assert.deepEqual(parseSheet(md).problems, []);
-  assert.match(parseSheet(md.replace(/(\| stem \| stem-.*\| )yes \|/, "$1no |")).problems.join(), /stem photo is not marked as whole in frame/);
+  assert.match(parseSheet(md.replace(/(\| stem \| stem\.jpg.*\| )yes \|/, "$1no |")).problems.join(), /stem photo is not marked as whole in frame/);
   assert.match(parseSheet(md.replace(/^\| safe\..*\n/gm, "")).problems.join(), /safe\.label is empty.*safe\.effects is empty/);
   assert.match(parseSheet(md.replace(/^\| la\d\..*\n/gm, "")).problems.join(), /at least two look-alikes/);
 });
 
 // The danger must reach a reader who sees only one part of the page.
-rejects("poisonous look-alike not named in the opening summary", (s) => { s.summary = s.summary.replace("The poisonous Woolly Milk Cap", "Another mushroom"); }, /summary does not name the dangerous look-alike Woolly Milk Cap/);
+rejects("poisonous look-alike not named in the opening summary", (s) => { s.summary = s.summary.replace("The poisonous Fakecap", "Another mushroom"); }, /summary does not name the dangerous look-alike Fakecap/);
 for (const [label, line] of [["deadly", "a species labelled deadly"], ["toxic", "a species labelled toxic"], ["unknown", "a species labelled unknown"]] as const)
   rejects(`${label} species whose summary doesn't say so`, (s) => { s.edibility = label; }, new RegExp(`summary does not give the warning for ${line}`));
-rejects("illness after cooking missing from the summary", (s) => { s.edibility = "edible-with-caution"; s.cautionLine = "it has made people ill even after cooking"; }, /summary does not say that people have become ill/);
-rejects("search description without the warning", (s) => { s.edibility = "deadly"; s.searchText = "An orange mushroom. Deadly look-alike: Woolly Milk Cap."; }, /search description does not give the warning/);
-rejects("search description without the look-alike", (s) => { s.searchText = "An orange, ringed mushroom of European pine woods."; }, /search description does not name the dangerous look-alike/);
+rejects("search description without the warning", (s) => { s.edibility = "deadly"; s.searchText = "A grey mushroom. Poisonous look-alike: Fakecap."; }, /search description does not give the warning/);
+rejects("search description without the look-alike", (s) => { s.searchText = "A square grey mushroom."; }, /search description does not name the dangerous look-alike/);
 rejects("search description that would be cut off", (s) => { s.lookAlikes = Array.from({ length: 4 }, (_, i) => ({ ...s.lookAlikes[0], name: `Very Long Poisonous Mushroom Name Number ${i} (Genus species)` })); }, /its end can be cut off/);
 
 test("search description: the warning comes before anything else, and never says edible", () => {
   const text = (change: Partial<SpeciesRecord>) => searchDescription({ ...good, ...change });
-  assert.match(text({}), /^Saffron Milk Cap\. Poisonous look-alike: Woolly Milk Cap\. /);
+  assert.match(text({}), /^Testcap\. Poisonous look-alike: Fakecap\. /);
   assert.doesNotMatch(text({}), /edible/i);
-  assert.match(text({ edibility: "deadly" }), /^Saffron Milk Cap\. Deadly\./);
-  assert.match(text({ edibility: "unknown" }), /^Saffron Milk Cap\. Edibility unknown\./);
-  assert.match(text({ edibility: "edible-with-caution", cautionLine: "people get ill even after cooking" }), /^Saffron Milk Cap\. Edible with caution: people get ill even after cooking\./);
+  assert.match(text({ edibility: "deadly" }), /^Testcap\. Deadly\./);
+  assert.match(text({ edibility: "unknown" }), /^Testcap\. Edibility unknown\./);
+  assert.match(text({ edibility: "edible-with-caution", cautionLine: "people get ill even after cooking" }), /^Testcap\. Edible with caution: people get ill even after cooking\./);
 });
 
 test("page: warning under every photo of the species, whole photos, and the unknown label", () => {
@@ -160,3 +175,81 @@ test("page: warning under every photo of the species, whole photos, and the unkn
   assert.ok(!own(page({})).some((p) => p.includes("Edible species")));
   assert.doesNotMatch(page({}), /object-cover/);
 });
+
+// Dev QA's second round: five ways past the check.
+const line = (id: string, text: string) => md.replace(new RegExp(`(\\| ${id.replace(".", "\\.")} \\|)[^|]*\\|`), `$1 ${text} |`);
+test("gap 1: 'not applicable' is refused where a mistake can hurt, and needs a reason elsewhere", () => {
+  for (const id of ["safe.label", "safe.effects", "la1.danger", "la2.danger", "la1.diff1"])
+    for (const text of ["Not applicable: nobody eats it", "N/A"]) assert.match(parseSheet(line(id, text)).problems.join(), new RegExp(`${id} can't be "not applicable"`), id);
+  assert.match(parseSheet(line("ident.cap", "Not applicable")).problems.join(), /ident\.cap needs a reason/);
+  assert.match(parsePairSheet(testPairSheet.replace("Testcap: edible. Fakecap: toxic", "Not applicable: not eaten")).join(), /pair\.danger can't be/);
+});
+test("gap 2: the page's label must be the approved sheet's", () => {
+  const sheet = line("safe.label", "deadly. Made up for this test");
+  assert.match(run(() => {}, sheet).join(), /labelled edible, but the fact sheet says deadly/);
+  assert.match(parseSheet(line("safe.label", "Edible species")).problems.join(), /must start with one label/);
+  assert.match(parseSheet(line("safe.label", "edible, or toxic")).problems.join(), /must start with one label/);
+});
+rejects("gap 3: search description that names a poisonous look-alike without saying so", (s) => { s.searchText = "Testcap is a square grey mushroom. Compare it with Fakecap."; }, /search description names Fakecap without saying that it is poisonous/);
+rejects("gap 3: the species' own warning doesn't count for the look-alike", (s) => { s.searchText = "Poisonous when made up. Compare it with Fakecap."; }, /search description names Fakecap without/);
+rejects("gap 3: 'poisonous' is not enough for a deadly look-alike", (s) => { s.lookAlikes[0].danger = "deadly"; s.searchText = "Poisonous look-alike: Fakecap."; }, /search description names Fakecap without saying that it is deadly/);
+test("gap 4: milk or staining as a difference needs a cut photo, on the sheet and on the page", async () => {
+  const noCut = md.replace(/^\| cut \|.*\n/m, "");
+  assert.match(parseSheet(noCut).problems.join(), /no cut photo, and la1\.diff2/);
+  const plain = noCut.replace("Milk: none. Fakecap: orange", "Ring: none. Fakecap: wide");
+  assert.deepEqual(parseSheet(plain).problems, []);
+  for (const text of ["Pores: turn black where touched. Fakecap: no change", "Bruising: none. Fakecap: blue"])
+    assert.match(parseSheet(plain.replace("Ring: none. Fakecap: wide", text)).problems.join(), /no cut photo/, text);
+  const s = structuredClone(good);
+  s.images = s.images.filter((i) => i.view !== "cut");
+  assert.match((await photos(s)).join(), /no cut photo/);
+  s.lookAlikes[0].distinction = s.lookAlikes[0].distinction.replace(" and orange milk", "");
+  s.lookAlikes[0].opening = "Look at the stem. Fakecap is poisonous, with a striped stem. Testcap has a plain stem. Both can stain.";
+  assert.deepEqual(await photos(s), []);
+});
+rejects("gap 5: edible with caution, without a caution line of its own", (s) => { s.edibility = "edible-with-caution"; s.summary += " It can make people ill, so use caution."; }, /needs a cautionLine/);
+rejects("gap 5: general wording in the summary instead of the caution line", (s) => { s.edibility = "edible-with-caution"; s.cautionLine = "it has made people ill even after cooking"; s.summary += " Some people were ill, so use caution."; }, /summary does not have the caution line/);
+rejects("gap 5: general wording in the search description", (s) => { s.edibility = "edible-with-caution"; s.cautionLine = "it has made people ill even after cooking"; s.searchText = "Use caution, people were ill. Poisonous look-alike: Fakecap."; }, /search description does not have the caution line/);
+test("gap 5: with its own caution line everywhere, a page passes", () => {
+  const p = run((s) => { s.edibility = "edible-with-caution"; s.cautionLine = "it has made people ill even after cooking"; s.summary += " It has made people ill even after cooking."; }, line("safe.label", "edible-with-caution. Made up"));
+  assert.deepEqual(p, []);
+});
+
+rejects("look-alike whose first sentence leaves out the danger", (s) => { s.lookAlikes[0].distinction = s.lookAlikes[0].distinction.replace("The poisonous Fakecap", "Fakecap"); }, /first sentence must start with the danger/);
+test("comparison sheet: the scan sentence states the danger", () =>
+  assert.match(parsePairSheet(testPairSheet.replace("The poisonous Fakecap has", "The Fakecap has")).join(), /must say which mushroom is poisonous/));
+
+test("a part the species doesn't have is left out of the page, only with a reason on the sheet", async () => {
+  const sheet = line("ident.cap", "Not applicable: a truffle has no cap").replace(/^\| cap \|.*\n/m, "");
+  const s = structuredClone(good);
+  s.identification.cap = undefined;
+  s.images = s.images.filter((i) => i.view !== "cap");
+  assert.deepEqual(text(s, sheet), []);
+  assert.deepEqual(await photos(s, sheet), []);
+  assert.match(text(good, sheet).join(), /says this species has none, so leave it out/);
+  assert.match(text(s).join(), /identification\.cap is missing/);
+  const page = renderToStaticMarkup(createElement(SpeciesTemplatePage, { species: { ...s, glance: { ...s.glance!, underside: "" } } }));
+  assert.doesNotMatch(page, />Cap</);
+  assert.equal(page.split("Underside").length, 2); // the section heading, not the empty table row
+});
+
+test("page: a warning under the main photo of an edible species too", () => {
+  const main = (change: Partial<SpeciesRecord>) => renderToStaticMarkup(createElement(SpeciesTemplatePage, { species: { ...good, ...change } })).split("<figure")[1].split("</figure>")[0];
+  assert.match(main({}), /Has a poisonous look-alike\. *Do not use a photo to decide whether to eat a wild mushroom/);
+  assert.match(main({ lookAlikes: [{ ...good.lookAlikes[0], danger: "deadly" }] }), /Has a deadly look-alike/);
+  assert.match(main({ edibility: "inedible", lookAlikes: [good.lookAlikes[1]] }), /<\/span>Do not use a photo to decide/);
+  assert.match(main({ edibility: "deadly" }), /Deadly: poisonous/);
+});
+
+// From the mycologist, 29 December 2026: a dangerous look-alike without a page of its own.
+const deadlyMockcap = line("la2.danger", "deadly. Made up for this test");
+test("look-alike without a page: the page can't play down the sheet's danger", () =>
+  assert.match(run(() => {}, deadlyMockcap).join(), /look-alike Mockcap \(Testus tertius\) is deadly on the fact sheet but other on the page/));
+test("look-alike without a page: a dangerous one can't be swapped for another mushroom", () => {
+  const p = run((s) => { s.lookAlikes[1].name = "Othercap (Testus quartus)"; }, deadlyMockcap).join();
+  assert.match(p, /Mockcap \(Testus tertius\) is deadly on the fact sheet, but it is not among the page's look-alikes/);
+  assert.match(p, /look-alike Othercap \(Testus quartus\) is not on the fact sheet/);
+});
+rejects("a text that denies a danger", (s) => { s.lookAlikes[1].distinction += " It is not poisonous."; }, /"not poisonous" \(denies a danger\)/);
+test("'not applicable' is refused on what makes a look-alike misleading", () =>
+  assert.match(parseSheet(line("la1.misleads", "Not applicable: nothing misleads")).problems.join(), /la1\.misleads can't be "not applicable"/));

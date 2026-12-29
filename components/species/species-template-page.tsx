@@ -36,18 +36,29 @@ function Credit({ img }: { img: SpeciesImage }) {
   );
 }
 
-/** The whole photo, never cropped, with the species' warning under it. An edible or inedible species has its label at the top only. */
-function Photo({ img, species, eager = false }: { img: SpeciesImage; species: SpeciesRecord; eager?: boolean }) {
+/**
+ * The whole photo, never cropped. A species with a warning label has it under every photo. An edible or inedible one
+ * has no warning of its own, so its main photo carries a general one: the photo is never a reason to eat a mushroom.
+ */
+function Photo({ img, species, isMain = false }: { img: SpeciesImage; species: SpeciesRecord; isMain?: boolean }) {
+  const worst = ["deadly", "toxic"].find((d) => species.lookAlikes.some((l) => l.danger === d));
   const warn = species.edibility !== "edible" && species.edibility !== "inedible";
   return (
     <figure className="m-0">
       <img
         src={`/images/species/${species.slug}/${img.filename}`}
         alt={img.alt}
-        loading={eager ? "eager" : "lazy"}
+        loading={isMain ? "eager" : "lazy"}
         className="aspect-[4/3] w-full rounded-xl border border-border bg-[#1a1a1a] object-contain"
       />
       {warn && <SafetyMark {...markFor(species)} className="mt-1 rounded-lg" />}
+      {!warn && isMain && (
+        <p className="m-0 mt-1 rounded-lg border border-amber-500/40 bg-amber-950/30 px-2.5 py-1.5 text-xs font-semibold text-foreground/90 [overflow-wrap:anywhere]">
+          <span aria-hidden="true">⚠ </span>
+          {worst === "deadly" ? "Has a deadly look-alike. " : worst === "toxic" ? "Has a poisonous look-alike. " : ""}
+          Do not use a photo to decide whether to eat a wild mushroom.
+        </p>
+      )}
       <figcaption className="mt-1.5">
         {img.note && <span className="block text-sm text-foreground/80">{img.note}</span>}
         <Credit img={img} />
@@ -130,7 +141,7 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
         )}
 
         {/* 2. Main photo */}
-        <div className="mt-4"><Photo img={main} species={species} eager /></div>
+        <div className="mt-4"><Photo img={main} species={species} isMain /></div>
 
         {/* 3. In short */}
         <p className="mt-4 text-lg leading-relaxed text-foreground">{species.summary}{cite("summary")}</p>
@@ -141,7 +152,7 @@ export function SpeciesTemplatePage({ species }: { species: SpeciesRecord }) {
       <section aria-labelledby="glance">
         <h2 id="glance" className={H2}>At a glance</h2>
         <dl className="divide-y divide-border rounded-xl border border-border bg-card text-sm">
-          {glance.map(([label, value]) => (
+          {glance.filter(([, value]) => value).map(([label, value]) => (
             <div key={label} className="flex flex-wrap gap-x-3 px-4 py-2.5">
               <dt className="w-28 max-w-full text-muted-foreground">{label}</dt>
               <dd className="m-0 min-w-0 flex-1 basis-28 text-foreground/90 [overflow-wrap:anywhere]">{value}</dd>
