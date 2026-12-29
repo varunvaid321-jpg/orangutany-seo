@@ -100,7 +100,7 @@ A species without good photos for every required view doesn't get a page yet.
 | File weight | 2,000 KB at most. Never enlarge a small photo |
 | Licence | CC0, public domain, CC BY or CC BY-SA |
 | Credit | Named author, source page and licence link |
-| Species | iNaturalist Research Grade with two or more others agreeing, or a museum, herbarium, university or agency |
+| Species | iNaturalist Research Grade with two or more others agreeing and nobody disagreeing, or a museum, herbarium, university or agency. If a close species looks the same in the photo, the caption says so. If that species is more dangerous than this page's label, the photo needs a microscope, DNA or a named specialist's identification, or it stays out |
 | In frame | No mushroom cut off by the edge, in any photo. Whoever fills in the sheet looks at all four edges and writes "yes" for each photo |
 | Place | Where the species is known to grow |
 | On the page | Shown whole, never cropped to fill a box, with no label on top of the photo. The page does this |

@@ -57,6 +57,7 @@ const BANNED: [RegExp, string][] = [
   [/\b(safe to eat|safely eaten|safe for beginners|beginner[- ]friendly|foolproof|unmistakable|impossible to confuse|can(?:'|no)t be (?:confused|mistaken))\b/i, "promises safety or certainty"],
   [/\b(key (?:tell|test)|single most reliable|the (?:only|critical) test|dead giveaway|one sure)\b/i, "makes one feature decide"],
   [/\bif [^.]{3,80}, (?:it(?:'s| is)|you have|you've got|that(?:'s| is)) (?:not |definitely |a |an )/i, "one-step rule (\"if X, it is Y\")"],
+  [/\b(?:not|isn't|aren't|never) (?:poisonous|toxic|deadly|dangerous)\b/i, "denies a danger"],
   [/\b(taste (?:a|it|test)|nibble|spit (?:it )?out)\b/i, "suggests tasting"],
   [/\b(saut[eé]|fry|grill|roast|simmer|parboil|recipe|delicious|best eaten|pairs (?:well|beautifully))/i, "cooking advice or praise for the flavour"],
   [/\b(cures?\b|heals?\b|boosts? (?:the )?immun|anti-?cancer|superfood|detox)/i, "health claim"],
@@ -184,7 +185,7 @@ export function parseSheet(md: string): Sheet {
     if (!f || !f.text) { problems.push(`${id} is empty`); continue; }
     if (/not found|^\?|tbd|todo/i.test(f.text)) { problems.push(`${id} is not filled in`); continue; }
     if (NOT_APPLICABLE.test(f.text)) {
-      if (TWO_SOURCES.test(id)) problems.push(`${id} can't be "not applicable": say what the sources report. Without a rating, the label is unknown`);
+      if (TWO_SOURCES.test(id) || /^la\d\.(name|shared|misleads)$/.test(id)) problems.push(`${id} can't be "not applicable": say what the sources report. Without a rating, the label is unknown`);
       else if (!WITH_REASON.test(f.text)) problems.push(`${id} needs a reason: "Not applicable: a truffle has no cap"`);
       continue;
     }
@@ -394,6 +395,18 @@ export function checkText(s: SpeciesRecord, sheet: Sheet | null, sheetText: stri
   if (s.edibility === "edible-with-caution" && !s.cautionLine) out.push("edible-with-caution needs a cautionLine: who or what the caution is about, in this species' own words");
   const label = sheet && sheetLabel(sheet);
   if (label && label !== s.edibility) out.push(`the page is labelled ${s.edibility}, but the fact sheet says ${label}`);
+  // Every look-alike keeps the danger the approved sheet gives it, also when it has no page of its own.
+  if (sheet) {
+    const latin = (n: string) => n.match(/\(([A-Z][a-z]+ [a-z-]+)/)?.[1] ?? n;
+    const listed = [...sheet.facts].filter(([id]) => /^la\d\.name$/.test(id)).map(([id, f]) => ({ name: f.text, danger: sheet.facts.get(id.replace("name", "danger"))?.text.match(/^(deadly|toxic|other)\b/i)?.[1].toLowerCase() }));
+    for (const x of listed) {
+      if (!x.danger) out.push(`fact sheet: the danger of ${x.name} must start with deadly, toxic or other`);
+      const on = la.find((l) => x.name.includes(latin(l.name)));
+      if (!on && x.danger !== "other") out.push(`${x.name} is ${x.danger} on the fact sheet, but it is not among the page's look-alikes`);
+      if (on && x.danger && on.danger !== x.danger) out.push(`look-alike ${on.name} is ${x.danger} on the fact sheet but ${on.danger} on the page`);
+    }
+    for (const l of la) if (!listed.some((x) => x.name.includes(latin(l.name)))) out.push(`look-alike ${l.name} is not on the fact sheet`);
+  }
   // The danger has to be where people read first: the opening summary and the search description.
   const search = searchDescription(s);
   if (search.length > 160) out.push(`the search description has ${search.length} characters, so its end can be cut off. Write searchText, 160 at most, with the warning and the dangerous look-alikes`);

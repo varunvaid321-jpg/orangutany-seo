@@ -240,3 +240,16 @@ test("page: a warning under the main photo of an edible species too", () => {
   assert.match(main({ edibility: "inedible", lookAlikes: [good.lookAlikes[1]] }), /<\/span>Do not use a photo to decide/);
   assert.match(main({ edibility: "deadly" }), /Deadly: poisonous/);
 });
+
+// From the mycologist, 29 December 2026: a dangerous look-alike without a page of its own.
+const deadlyMockcap = line("la2.danger", "deadly. Made up for this test");
+test("look-alike without a page: the page can't play down the sheet's danger", () =>
+  assert.match(run(() => {}, deadlyMockcap).join(), /look-alike Mockcap \(Testus tertius\) is deadly on the fact sheet but other on the page/));
+test("look-alike without a page: a dangerous one can't be swapped for another mushroom", () => {
+  const p = run((s) => { s.lookAlikes[1].name = "Othercap (Testus quartus)"; }, deadlyMockcap).join();
+  assert.match(p, /Mockcap \(Testus tertius\) is deadly on the fact sheet, but it is not among the page's look-alikes/);
+  assert.match(p, /look-alike Othercap \(Testus quartus\) is not on the fact sheet/);
+});
+rejects("a text that denies a danger", (s) => { s.lookAlikes[1].distinction += " It is not poisonous."; }, /"not poisonous" \(denies a danger\)/);
+test("'not applicable' is refused on what makes a look-alike misleading", () =>
+  assert.match(parseSheet(line("la1.misleads", "Not applicable: nothing misleads")).problems.join(), /la1\.misleads can't be "not applicable"/));
