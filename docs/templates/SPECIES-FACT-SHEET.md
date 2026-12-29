@@ -7,7 +7,7 @@ Filled in: DATE
 Rules for filling this in:
 - One species per sheet. Fill in every line. Open every source yourself on the day you fill it in.
 - Write only what the source says, with its numbers and units. If two sources differ, give both and say which is which.
-- If a line can't apply (a truffle has no cap), write "Not applicable: " and the reason. If you can't find a fact, leave the line empty and the status "incomplete", and say what is missing at the end. Never guess, and never write a fact from memory.
+- If a line can't apply (a truffle has no cap), write "Not applicable: " and the reason. The page then leaves that part out. Never on safe.label, safe.effects or a look-alike's danger or differences. If you can't find a fact, leave the line empty and the status "incomplete", and say what is missing at the end. Never guess, and never write a fact from memory.
 - **Two sources** means two different publishers, neither copying the other.
 - Doesn't count as a source: Wikipedia, Reddit, social media, videos, shops, AI answers, and our own site. Use them only to find a real source.
 - Good sources: museums, universities, herbariums, mycological societies, poison centres, health and forestry agencies, journals, and named field guides such as MushroomExpert and First Nature.
@@ -76,10 +76,10 @@ Rules for filling this in:
 | where.habitat | Partner tree or what it feeds on, and the ground it grows from |
 | where.season | Months, and the country they are true for |
 | where.range | Where it is native, where it was brought, and where records are doubtful |
-| safe.label | edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown. **Two sources.** If they disagree, use the more cautious one. Write "unknown" when the sources you found describe the mushroom and none rates it |
+| safe.label | One label and a full stop, then why: edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown. **Two sources.** If they disagree, use the more cautious one. Write "unknown" when the sources you found describe the mushroom and none rates it |
 | safe.effects | What it does, how soon, and to whom. For an edible species, who should avoid it and any reported harm. **Two sources** |
 | la1 to la4 | Two to four look-alikes, the most dangerous first. Copy the la2 lines for la3 and la4 |
-| la.danger | deadly, toxic or other, then why. **Two sources** |
+| la.danger | deadly, toxic or other and a full stop, then why. **Two sources** |
 | la.shared | What makes people mix them up |
 | la.diff1, la.diff2 | Two different features you can see, true of both species, saying what each one has. **Two sources each** |
 | la.misleads | When those features fail: worn off, buried, faded, or the same in young ones |
@@ -98,7 +98,7 @@ A species without good photos for every required view doesn't get a page yet. Se
 
 | Rule | Minimum |
 | --- | --- |
-| Views | full, cap, underside, stem and habitat. One different photo for each. cut as well when milk, staining, or a hollow or solid inside separates it from a look-alike |
+| Views | full, cap, underside, stem and habitat. One different photo for each. cut as well when milk, staining, or a hollow or solid inside separates it from a look-alike. When a stain shows on the outside, a photo of the bruised surface counts instead of cut: it must clearly show the color change. Add "Bruised: the pores, black where touched" to its "Species confirmed by" cell. A part marked "Not applicable" needs none |
 | Size of the full view | 1920 pixels on the long side and 1200 on the short side |
 | Size of the others | 1600 pixels on the long side and 1000 on the short side |
 | Sharpness | 300 or more, from the check script. Then look at it at full size |

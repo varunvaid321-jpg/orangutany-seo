@@ -5,8 +5,8 @@ Every new species page follows this template exactly. Same sections, same order.
 Write plain, specific and sourced. Lengths below are a guide: a short section is fine, padding is not.
 
 - Blank sheet to fill in: `docs/templates/SPECIES-FACT-SHEET.md`
-- Finished example: `docs/templates/example/lactarius-deliciosus.ts` with its photos, made from `data/fact-sheets/lactarius-deliciosus.md`. It isn't a live page
-- Comparisons: `docs/templates/COMPARISON-FACT-SHEET.md`, with an example in `data/fact-sheets/compare/`
+- Which field goes where: `scripts/fixtures/made-up-species.ts`. It is made-up test data, not a real mushroom. Copy its shape, never its text
+- Comparisons: `docs/templates/COMPARISON-FACT-SHEET.md`
 
 Pages written before this template are listed in `data/species/pre-template-slugs.json`. They stay as they are: small additions and corrections in place, nothing removed or restructured. Never add a slug to that list.
 
@@ -42,7 +42,7 @@ Pages written before this template are listed in `data/species/pre-template-slug
 | 11 | Sources | four or more | Numbered. Every section above links to the ones it used | Sources | none |
 | 12 | Related | none | Built by the page itself | none | none |
 
-Every section is required, but not every story. If a part doesn't exist, such as the cap of a truffle, say so in its place. The template has no fun facts, no "people also search for" and no FAQ.
+Every section is required, but not every story. If the species doesn't have a part, such as the cap of a truffle, the sheet says "Not applicable: " and why, and the page leaves out that part, its row in the table and its photo. Leave the field empty and write nothing about it. The template has no fun facts, no "people also search for" and no FAQ.
 
 ## Where the danger must show
 
@@ -51,10 +51,11 @@ A reader may see only one of these places, so each carries the warning by itself
 | Place | What it says |
 | --- | --- |
 | Label at the top | The label from the sheet, with "Edibility unknown" when that is the honest answer |
-| In short | What makes this species dangerous, if it is, and the name of every toxic or deadly look-alike |
-| Under every photo of the species | The label for a toxic, deadly, psychoactive, edible-with-caution or unknown species. With a `cautionLine`, the whole line, such as people getting ill even after cooking. The page adds it |
-| Search description | The warning and the name of every toxic or deadly look-alike, first, within 160 characters. The page builds it. If they don't fit, write `searchText` with all of them. Never "Edible" there |
-| Look-alikes | The most dangerous first, with their labels |
+| In short | What makes this species dangerous, if it is, its `cautionLine` word for word, and the name of every toxic or deadly look-alike with "poisonous" or "deadly" in the same sentence |
+| Under the main photo | A warning on every page, edible ones too. An edible or inedible species gets "Do not use a photo to decide whether to eat a wild mushroom", and first that it has a poisonous or deadly look-alike when it has one. The page adds it |
+| Under every photo of the species | The label for a toxic, deadly, psychoactive, edible-with-caution or unknown species, the main photo included. With a `cautionLine`, the whole line, such as people getting ill even after cooking. The page adds it |
+| Search description | The warning and the name of every toxic or deadly look-alike, first, within 160 characters. The page builds it. If they don't fit, write `searchText` with all of them, by the same rules as In short. Never "Edible" there |
+| Look-alikes | The most dangerous first, with their labels. The first sentence says "poisonous" or "deadly" before the differences |
 
 ## Three lines that decide whether the page is worth building
 
@@ -65,7 +66,7 @@ A reader may see only one of these places, so each carries the warning by itself
 ## Look-alikes
 
 - At least one has its own page, and that page lists this species back. That's what creates the comparison page and its button.
-- The first sentence names both mushrooms and at least two differences. Scan results in the app show that sentence and nothing else.
+- The first sentence states the danger, then the difference: "The deadly X has ..., while Y has ...". It names both mushrooms and at least two differences. Scan results in the app show that sentence and nothing else.
 - Then say what the two share ("Both ..."), and what can mislead: features that wear off, get buried, fade, or look the same in young ones.
 - Never let one feature decide, and never let a missing one clear a dangerous look-alike. "No ring, so it isn't X" is wrong when rings fall off.
 - Every difference has two sources from two publishers.
@@ -75,14 +76,14 @@ A reader may see only one of these places, so each carries the warning by itself
 ## Eating and poisoning
 
 - Both lines on the sheet are required for every species, edible ones too: the label, and what the mushroom does to people. So are at least two look-alikes. A sheet without them fails the check.
-- The label comes from the sheet: edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown. If sources disagree, use the more cautious one.
+- The label is the one on the approved sheet, and the check compares them: edible, edible-with-caution, inedible, psychoactive, toxic, deadly or unknown. If sources disagree, use the more cautious one.
 - Never say or suggest that a wild mushroom is safe to eat, and no green label or tick. No cooking advice, no praise for the flavour, no tasting.
 - **Edible or edible-with-caution:** what sources record, who should avoid it, what harm has been reported, and what people confuse it with.
 - **Unknown** ("Edibility unknown"): when no good source rates it. Say that it is unknown and that this is no sign it is harmless. Never leave the label out, and never guess one.
 - **Inedible:** why.
 - **Toxic or deadly:** what it does, how soon it starts, how serious it gets, and that feeling better can be misleading where the source says so.
 - **Psychoactive:** never an edible label. Set `psychoactive: true`, and `deadlyLookalikes: true` when a source names a deadly look-alike.
-- **Edible, but people get ill even after cooking:** use `edible-with-caution` and say so in `cautionLine`, with a source.
+- **Edible-with-caution** always has a `cautionLine`: what the caution is about for this species, with a source, in one short sentence. If people get ill even after cooking, it says that.
 - **Scan link:** one, after the look-alikes. Never in the eating or poisoning section.
 - **Pro offer:** never on a toxic or deadly page.
 
@@ -92,14 +93,14 @@ A species without good photos for every required view doesn't get a page yet.
 
 | Rule | Minimum |
 | --- | --- |
-| Views | full, cap, underside, stem, habitat. One photo each, all different. Cut as well when milk, staining or the inside separates it from a look-alike |
+| Views | full, cap, underside, stem, habitat. One photo each, all different. Cut as well when milk, staining or the inside separates it from a look-alike. The check requires it for milk and staining, the reviewer for the inside. When a stain shows on the outside, a photo of the bruised surface counts instead: it must clearly show the color change, and its caption says what was bruised ("Pores bruised black"). A part the species doesn't have needs no photo |
 | Full view | 1920 x 1200 pixels |
 | Other views, and both photos in a pair | 1600 x 1000 pixels |
 | Sharpness | 300, from the check script. Then look at it at full size |
 | File weight | 2,000 KB at most. Never enlarge a small photo |
 | Licence | CC0, public domain, CC BY or CC BY-SA |
 | Credit | Named author, source page and licence link |
-| Species | iNaturalist Research Grade with two or more others agreeing, or a museum, herbarium, university or agency |
+| Species | iNaturalist Research Grade with two or more others agreeing and nobody disagreeing, or a museum, herbarium, university or agency. If a close species looks the same in the photo, the caption says so. If that species is more dangerous than this page's label, the photo needs a microscope, DNA or a named specialist's identification, or it stays out |
 | In frame | No mushroom cut off by the edge, in any photo. Whoever fills in the sheet looks at all four edges and writes "yes" for each photo |
 | Place | Where the species is known to grow |
 | On the page | Shown whole, never cropped to fill a box, with no label on top of the photo. The page does this |
@@ -120,7 +121,7 @@ To measure photos before choosing: `npx tsx scripts/check-species-template.ts --
 
 1. Run `npm run species:find -- "name"` for the common, scientific and older names. If the species has a page, stop. Open any page it calls similar.
 2. Copy the approved sheet to `data/fact-sheets/<slug>.md`.
-3. Write `data/species/<slug>.ts` with `template: 2`. Use `docs/templates/example/lactarius-deliciosus.ts` as the pattern. Leave `funFacts` and `seoQueries` empty.
+3. Write `data/species/<slug>.ts` with `template: 2`. Use `scripts/fixtures/made-up-species.ts` for the shape. Leave `funFacts` and `seoQueries` empty.
 4. Add it to `data/species/index.ts`, and add the look-alike entry on the other species' page. Then run `npm run species:update`, which looks up its older names and adds it to `docs/SPECIES-LIST.md`.
 5. Make the map with `python3 scripts/curated-repair.py --map <slug>`. Without `--map` the script also replaces the page's photos. It stores a fingerprint of the picture, and the check refuses any other picture: moved dots, or another mushroom's map. Open it, and check it against `where.range`. `docs/DESIGN_LOCKS.md` has the method. No other way of making maps is allowed.
 6. Run `npx tsx scripts/check-species-template.ts <slug>`, `npm run check` and `npm run build`.
