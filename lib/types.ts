@@ -40,6 +40,8 @@ export type SpeciesRecord = {
     externalSource?: string;
     /** Rating of the look-alike itself. Dangerous ones are listed first. Template pages only. */
     danger?: "deadly" | "toxic" | "other";
+    /** Shows the card with its danger label and a link to the look-alike's page, but no photos, and makes no comparison page. Needs `slug`. */
+    textOnly?: boolean;
     /** How to tell the pair apart, written for the comparison page and shown there in place of the two look-alike notes. */
     opening?: string;
     /** Matched photos: the same part of both species. `view` is our photo, `file` is from the look-alike's own page. Template pages only. */

@@ -25,7 +25,7 @@ export function allComparisons(): ComparisonPair[] {
   const map = new Map<string, ComparisonPair>();
   for (const s of allSpecies) {
     for (const la of s.lookAlikes) {
-      if (!la.slug) continue;
+      if (!la.slug || la.textOnly) continue;
       const other = getSpeciesBySlug(la.slug);
       if (!other || other.slug === s.slug) continue;
 

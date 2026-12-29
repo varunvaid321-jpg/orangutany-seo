@@ -185,7 +185,8 @@ export function speciesFaqSchema(species: SpeciesRecord) {
   // Q3: Look-alikes
   if (species.lookAlikes.length > 0) {
     const laText = species.lookAlikes
-      .slice(0, 3)
+      // Three look-alikes with photos, and every text-only one, so adding a warning card never drops another look-alike.
+      .filter((la, i, all) => la.textOnly || all.slice(0, i).filter((x) => !x.textOnly).length < 3)
       .map((la) => `${la.name}: ${truncate(la.distinction, 80)}`)
       .join(" ");
     questions.push({
